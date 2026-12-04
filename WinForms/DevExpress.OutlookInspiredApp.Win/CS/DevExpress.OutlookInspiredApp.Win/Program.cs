@@ -59,7 +59,9 @@ namespace DevExpress.DevAV {
                 AzureOpenAIClient azureOpenAIClient = new AzureOpenAIClient(AzureOpenAIEndpoint, AzureOpenAIKey, new AzureOpenAIClientOptions() {
                     Transport = new PromoteHttpStatusErrorsPipelineTransport()
                 });
-                var chatClient = azureOpenAIClient.GetChatClient("demo").AsIChatClient();
+                #pragma warning disable OPENAI001
+                var chatClient = azureOpenAIClient.GetResponsesClient().AsIChatClient("demo");
+                #pragma warning restore OPENAI001
                 var serviceCollection = new ServiceCollection();
                 serviceCollection.AddSingleton(chatClient);
                 

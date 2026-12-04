@@ -49,7 +49,7 @@ Namespace DevExpress.AI.ReportDesigner.Demo
             SetDataDirectory(directory)
             XtraReports.Configuration.Settings.Default.UserDesignerOptions.ConvertBindingsToExpressions = XtraReports.UI.PromptBoolean.False
             Dim azureOpenAIClient As AzureOpenAIClient = New AzureOpenAIClient(AzureOpenAIEndpointUri, AzureOpenAIKeyCredentials, New AzureOpenAIClientOptions() With {.Transport = New PromoteHttpStatusErrorsPipelineTransport()})
-            Dim chatClient As IChatClient = azureOpenAIClient.GetChatClient("demo").AsIChatClient()
+            Dim chatClient As IChatClient = azureOpenAIClient.GetResponsesClient().AsIChatClient("demo")
             '
             Dim container = AIExtensionsContainerDesktop.Default
             container.RegisterChatClient(chatClient)

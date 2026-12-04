@@ -11,7 +11,7 @@ namespace DevExpress.AI.Demos {
         Tables
     }
 
-    public partial class AIChatFileAttachmentsMessageTemplate : ComponentBase {
+    public partial class AIChatFileAttachmentsMessageContentTemplate : ComponentBase {
         [Parameter] public BlazorChatMessage Context { get; set; } = default!;
         [Parameter] public List<string> ImageExtensions  { get; set; } = default!;
         [Parameter] public string FileIconBase64 { get; set; } = default!;
@@ -21,15 +21,10 @@ namespace DevExpress.AI.Demos {
             return $"data:{file.Type};base64,{base64}";
         }
 
-        string GetMessageClasses(BlazorChatMessage message) {
-            return DevExpress.Blazor.Internal.Utils.CombineCssClasses("dxbl-chatui-message", message.Role switch {
-                ChatMessageRole.User => "dxbl-chatui-message-user",
-                ChatMessageRole.System => "dxbl-chatui-message-system",
-                ChatMessageRole.Assistant => "dxbl-chatui-message-assistant",
-                ChatMessageRole.Tool => "dxbl-chatui-message-assistant",
-                ChatMessageRole.Error => "dxbl-chatui-message-error",
-                _ => string.Empty
-            });
+        string GetFileIconStyle() {
+            if(string.IsNullOrEmpty(FileIconBase64))
+                return null;
+            return $"-webkit-mask-image: url('{FileIconBase64}'); mask-image: url('{FileIconBase64}');";
         }
     }
 }

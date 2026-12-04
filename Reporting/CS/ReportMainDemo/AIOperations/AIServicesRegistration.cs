@@ -15,7 +15,9 @@ namespace XtraReportsDemos.AIOperations {
             AzureOpenAIClient azureOpenAIClient = new AzureOpenAIClient(azureOpenAIEndpoint, azureOpenAIKey, new AzureOpenAIClientOptions() {
                 Transport = new PromoteHttpStatusErrorsPipelineTransport()
             });
-            IChatClient chatClient = azureOpenAIClient.GetChatClient("demo").AsIChatClient();
+            #pragma warning disable OPENAI001
+            IChatClient chatClient = azureOpenAIClient.GetResponsesClient().AsIChatClient("demo");
+            #pragma warning restore OPENAI001
             var container = AIExtensionsContainerDesktop.Default;
             container.RegisterChatClient(chatClient);
             container.RegisterAIExceptionHandler(new AIExceptionHandler());

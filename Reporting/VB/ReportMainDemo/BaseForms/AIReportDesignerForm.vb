@@ -35,7 +35,7 @@ Namespace XtraReportsDemos
             '
             ' reportDesigner1
             '
-            behaviorManager1.SetBehaviors(reportDesigner1, New Behaviors.Behavior() {CType(ReportPromptToReportBehavior.Create(GetType(XRDesignMdiControllerGenerationBehaviorSource), 3, True, 0F), Behaviors.Behavior), CType(CType((Behaviors.Behavior.Create(GetType(ReportLocalizationBehavior), GetType(XRDesignMdiControllerLocalizationBehaviorSource), New Object() {(CObj(3)), (CObj(False)), (CObj(0F))})), ReportLocalizationBehavior), Behaviors.Behavior), CType(ReportTestDataSourceBehavior.Create(GetType(XRDesignMdiControllerTestDataSourceBehaviorSource), 10, Nothing), Behaviors.Behavior), CType(ReportPromptToExpressionBehavior.Create(GetType(XRDesignMdiControllerPromptToReportExpressionBehaviorSource)), Behaviors.Behavior)})
+            behaviorManager1.SetBehaviors(reportDesigner1, New Behaviors.Behavior() {CType(ReportPromptToReportBehavior.Create(GetType(XRDesignMdiControllerGenerationBehaviorSource), 3, True, Nothing), Behaviors.Behavior), CType(CType((Behaviors.Behavior.Create(GetType(ReportLocalizationBehavior), GetType(XRDesignMdiControllerLocalizationBehaviorSource), New Object() {(CObj(3)), (CObj(False)), (CObj(0F))})), ReportLocalizationBehavior), Behaviors.Behavior), CType(ReportTestDataSourceBehavior.Create(GetType(XRDesignMdiControllerTestDataSourceBehaviorSource), 10, Nothing), Behaviors.Behavior), CType(ReportPromptToExpressionBehavior.Create(GetType(XRDesignMdiControllerPromptToReportExpressionBehaviorSource)), Behaviors.Behavior)})
             ' 
             ' AIReportDesignerForm
             ' 

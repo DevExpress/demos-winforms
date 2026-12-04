@@ -190,6 +190,11 @@
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
+    <Reference Include="DevExpress.RichEdit.v26.1.Export">
+      <Name>DevExpress.RichEdit.v26.1.Export</Name>
+      <HintPath></HintPath>
+      <Private>False</Private>
+    </Reference>
     <Reference Include="DevExpress.XtraRichEdit.v26.1">
       <Name>DevExpress.XtraRichEdit.v26.1</Name>
       <HintPath></HintPath>

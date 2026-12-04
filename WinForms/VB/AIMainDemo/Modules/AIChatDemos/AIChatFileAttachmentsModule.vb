@@ -42,8 +42,8 @@ Namespace DevExpress.AI.Demos
                 ));
             } catch { }
 
-            ChatControl.SetMessageTemplate((message) => (builder) => {
-                builder.OpenComponent<AIChatFileAttachmentsMessageTemplate>(0);
+            ChatControl.SetMessageContentTemplate((message) => (builder) => {
+                builder.OpenComponent<AIChatFileAttachmentsMessageContentTemplate>(0);
                 builder.AddAttribute(1, "Context", message);
                 builder.AddAttribute(2, "ImageExtensions", Extensions[FileTypes.Images]);
                 builder.AddAttribute(3, "FileIconBase64", GetFileIconBase64());

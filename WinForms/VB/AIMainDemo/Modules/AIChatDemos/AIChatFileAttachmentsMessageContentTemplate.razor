@@ -1,0 +1,98 @@
+﻿@namespace DevExpress.AI.Demos
+@using Microsoft.AspNetCore.Components.Web
+@using DevExpress.AIIntegration.Blazor.Chat
+@using System.IO
+
+<div class="demo-chat-content">
+    @if(Context.Role == ChatMessageRole.Assistant) {
+        <AIGeneratedLabel />
+    }
+    @if(Context.Files != null && Context.Files.Count > 0) {
+        <div class="demo-chat-file-list">
+            @foreach(var file in Context.Files) {
+                var isImage = ImageExtensions.Contains(Path.GetExtension(file.Name));
+                @if(isImage) {
+                    <div class="demo-chat-file-base custom-preview">
+                        <img src="@GetImageSrc(file)" class="demo-chat-file-preview" alt="@file.Name" />
+                    </div>
+                } else {
+                    <div class="demo-chat-file-base default-preview">
+                        <div class="demo-chat-file-icon-container">
+                            <span class="demo-chat-file-icon" style="@GetFileIconStyle()"></span>
+                        </div>
+                        <span class="demo-chat-file-name">@file.Name</span>
+                    </div>
+                }
+            }
+        </div>
+    }
+    <div class="dxbl-chatui-message-text-plain" dir="auto">@Context.Text</div>
+</div>
+
+<style>
+    .dxbl-chatui-root .dxbl-chatui .dxbl-chatui-messages .dxbl-chatui-message-attachments {
+        display: none;
+    }
+    .demo-chat-content {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+    }
+    .demo-chat-content > .demo-ai-label {
+        align-self: flex-start;
+    }
+    .demo-chat-file-list {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+    .demo-chat-file-base {
+        display: flex;
+        overflow: hidden;
+        border-radius: 8px;
+        border: 1px solid var(--dxds-color-border-neutral-default-rest);
+        background-color: var(--dxds-color-surface-neutral-default-rest);
+        color: var(--dxds-color-content-neutral-default-rest);
+    }
+    .custom-preview {
+        width: 80px;
+        height: 80px;
+    }
+    .default-preview {
+        align-items: center;
+        flex-direction: row;
+        padding: 3px;
+        gap: 8px;
+        width: 160px;
+    }
+    .demo-chat-file-preview {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+    .demo-chat-file-icon-container {
+        padding: 6px;
+        border-radius: 4px;
+        background: var(--dxds-color-surface-neutral-deep-rest);
+        width: 32px;
+        height: 32px;
+        flex-shrink: 0;
+        display: flex;
+        align-items: center;
+    }
+    .demo-chat-file-icon {
+        width: 1.25rem;
+        height: 1.25rem;
+        background-color: var(--dxds-color-content-neutral-subdued-rest);
+        -webkit-mask-repeat: no-repeat;
+        mask-repeat: no-repeat;
+        -webkit-mask-size: contain;
+        mask-size: contain;
+    }
+    .demo-chat-file-name {
+        text-overflow: ellipsis;
+        white-space: nowrap;
+        overflow: hidden;
+        width: 100%;
+    }
+</style>

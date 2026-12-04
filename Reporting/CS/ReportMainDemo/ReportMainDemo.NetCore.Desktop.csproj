@@ -42,10 +42,11 @@
     <DefineConstants>TRACE;</DefineConstants>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="DevExpress.AIIntegration.WinForms.Reporting" VersionOverride="26.1.6" />
-    <PackageReference Include="DevExpress.Win.BonusSkins" VersionOverride="26.1.6" />
-    <PackageReference Include="DevExpress.Win.Demos" VersionOverride="26.1.6" />
-    <PackageReference Include="DevExpress.Reporting.Demos" VersionOverride="26.1.6" />
+    <PackageReference Include="DevExpress.AIIntegration.WinForms.Reporting" VersionOverride="26.1.7" />
+    <PackageReference Include="DevExpress.Win.BonusSkins" VersionOverride="26.1.7" />
+    <PackageReference Include="DevExpress.Win.Demos" VersionOverride="26.1.7" />
+    <PackageReference Include="DevExpress.Reporting.Demos" VersionOverride="26.1.7" />
+    
     
     
     

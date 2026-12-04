@@ -1,0 +1,24 @@
+﻿@namespace DevExpress.AI.Demos
+@using Microsoft.AspNetCore.Components.Web
+@using DevExpress.AIIntegration.Blazor.Chat
+@using Markdig
+
+<div class="demo-chat-content">
+    @if(Context.Role == ChatMessageRole.Assistant) {
+        <AIGeneratedLabel />
+    }
+    @if(RenderMarkdown) {
+        @((MarkupString)Markdown.ToHtml(Context.Text))
+    } else {
+        <div class="dxbl-chatui-message-text-plain" dir="auto">@Context.Text</div>
+    }
+</div>
+
+<style>
+    .demo-chat-content > .demo-ai-label {
+        margin-bottom: 8px;
+    }
+    .demo-chat-content > p:last-child {
+        margin-bottom: 0;
+    }
+</style>

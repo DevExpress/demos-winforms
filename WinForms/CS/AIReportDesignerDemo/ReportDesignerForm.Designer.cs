@@ -6160,7 +6160,7 @@
             aiReportPrompt5.Text = resources.GetString("aiReportPrompt5.Text");
             aiReportPrompt5.Title = "Shipping Label Report";
             this.behaviorManager1.SetBehaviors(this.reportDesigner1, new DevExpress.Utils.Behaviors.Behavior[] {
-            ((DevExpress.Utils.Behaviors.Behavior)(DevExpress.AIIntegration.WinForms.Reporting.ReportPromptToReportBehavior.Create(typeof(DevExpress.AIIntegration.WinForms.Reporting.XRDesignMdiControllerGenerationBehaviorSource), 3, true, 0F, new DevExpress.AIIntegration.Reporting.AIReportPrompt[] {
+            ((DevExpress.Utils.Behaviors.Behavior)(DevExpress.AIIntegration.WinForms.Reporting.ReportPromptToReportBehavior.Create(typeof(DevExpress.AIIntegration.WinForms.Reporting.XRDesignMdiControllerGenerationBehaviorSource), 3, true, null, new DevExpress.AIIntegration.Reporting.AIReportPrompt[] {
                         aiReportPrompt1,
                         aiReportPrompt2,
                         aiReportPrompt3,

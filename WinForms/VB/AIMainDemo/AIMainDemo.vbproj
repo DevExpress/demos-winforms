@@ -339,7 +339,7 @@
     <Compile Include="Modules\AIChatDemos\AIChatCustomizeAppearanceModule.Designer.vb">
       <DependentUpon>AIChatCustomizeAppearanceModule.vb</DependentUpon>
     </Compile>
-    <Compile Include="Modules\AIChatDemos\AIChatFileAttachmentsMessageTemplate.razor.vb" />
+    <Compile Include="Modules\AIChatDemos\AIChatFileAttachmentsMessageContentTemplate.razor.vb" />
     <Compile Include="Modules\AIChatDemos\AIChatFileAttachmentsModule.vb">
       <SubType>UserControl</SubType>
     </Compile>
@@ -365,6 +365,7 @@
     <Compile Include="Modules\AIChatDemos\AIChatResourcesModule.Designer.vb">
       <DependentUpon>AIChatResourcesModule.vb</DependentUpon>
     </Compile>
+    <Compile Include="Modules\AIChatDemos\MessageContentTemplate.razor.vb" />
     <Compile Include="Modules\AIChatDemos\MessageTemplate.razor.vb" />
     <Compile Include="Modules\Base\AITutorialControl.vb">
       <SubType>UserControl</SubType>
@@ -534,7 +535,9 @@
     <EmbeddedResource Include="Data\TableReport.prnx" />
     <EmbeddedResource Include="Data\PageContent.pdf" />
     <Content Include="Modules\AIChatDemos\MessageTemplate.razor" />
-    <Content Include="Modules\AIChatDemos\AIChatFileAttachmentsMessageTemplate.razor" />
+    <Content Include="Modules\AIChatDemos\AIChatFileAttachmentsMessageContentTemplate.razor" />
+    <Content Include="Modules\AIChatDemos\AIGeneratedLabel.razor" />
+    <Content Include="Modules\AIChatDemos\MessageContentTemplate.razor" />
     <Content Include="Modules\AgentsAPI\EmptyMessageAreaTemplate.razor" />
     <Content Include="Modules\AgentsAPI\WeatherWidgetComponent.razor" />
     <Content Include="Modules\AgentsAPI\WeatherMessageContentTemplate.razor" />
@@ -676,8 +679,8 @@ ONLY NETCORE3-->
   <PackageReference Include="Microsoft.CodeAnalysis" />
   <PackageReference Include="System.Data.SqlClient" />
   <PackageReference Include="Markdig" /> 
+  <PackageReference Include="AGUI.Client" />
   <PackageReference Include="Microsoft.Agents.AI" />
-  <PackageReference Include="Microsoft.Agents.AI.AGUI" />
   <PackageReference Include="Microsoft.Agents.AI.Hosting" />
   <PackageReference Include="Microsoft.Agents.AI.Hosting.AGUI.AspNetCore" />
   <PackageReference Include="Microsoft.Agents.AI.Workflows" />

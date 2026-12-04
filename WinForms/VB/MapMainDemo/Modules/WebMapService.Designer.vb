@@ -45,7 +45,7 @@ Namespace DevExpress.XtraMap.Demos
             ' 
             ' Provider
             ' 
-            Me.Provider.ServerUri = "http://ows.mundialis.de/services/service"
+            Me.Provider.ServerUri = "https://ows.terrestris.de/osm/service"
             AddHandler Me.Provider.ResponseCapabilities, New DevExpress.XtraMap.CapabilitiesRespondedEventHandler(AddressOf Me.OnResponseCapabilities)
             ' 
             ' mapControl1

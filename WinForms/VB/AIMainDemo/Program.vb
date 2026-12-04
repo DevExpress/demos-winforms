@@ -94,7 +94,7 @@ Namespace DevExpress.AI.Demos
             Call Application.EnableVisualStyles()
             Application.SetCompatibleTextRenderingDefault(False)
             Dim azureOpenAIClient As AzureOpenAIClient = New AzureOpenAIClient(AzureOpenAIEndpoint, AzureOpenAIKey, New AzureOpenAIClientOptions() With {.Transport = New PromoteHttpStatusErrorsPipelineTransport()})
-            Dim chatClient = azureOpenAIClient.GetChatClient("demo").AsIChatClient()
+            Dim chatClient = azureOpenAIClient.GetResponsesClient().AsIChatClient("demo")
             Dim embeddingGenerator = azureOpenAIClient.GetEmbeddingClient("text-embedding-3-small").AsIEmbeddingGenerator()
             ' 
             ' For demonstration purposes, we're using a simple InMemoryCollection to store vectors in memory,

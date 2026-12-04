@@ -8,13 +8,14 @@ namespace DevExpress.HTML.Demos {
         public ToolTipViewModule() {
             InitializeComponent();
         }
+        protected override int TakeScreenDelay => 2000;
     }
 
     static class ToolTipPresentationHelper {
         public static void CenterParent(ContainerControl host, HtmlToolTipWindowBase view) {
             host.Resize += delegate { UpdateViewBounds(host, view); };
             view.Shown += delegate { UpdateViewBounds(host, view); };
-            view.FormClosing += delegate (object s, FormClosingEventArgs e) { 
+            view.FormClosing += delegate (object s, FormClosingEventArgs e) {
                 if(e.CloseReason == CloseReason.UserClosing) { e.Cancel = true; }
             };
             view.TopLevel = false;

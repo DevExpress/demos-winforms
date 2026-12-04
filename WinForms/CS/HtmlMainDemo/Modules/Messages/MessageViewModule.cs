@@ -5,5 +5,6 @@ namespace DevExpress.HTML.Demos {
         public MessageViewModule() {
             InitializeComponent();
         }
+        protected override int TakeScreenDelay => 2000;
     }
 }

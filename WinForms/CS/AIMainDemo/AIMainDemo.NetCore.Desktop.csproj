@@ -49,13 +49,13 @@
     <DefineConstants>TRACE;</DefineConstants>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="DevExpress.ExpressApp.Win.All" VersionOverride="26.1.6" />
-    <PackageReference Include="DevExpress.AIIntegration.WinForms.SemanticSearch" VersionOverride="26.1.6" />
-    <PackageReference Include="DevExpress.Win.Demos" VersionOverride="26.1.6" />
-    <PackageReference Include="DevExpress.Mvvm" VersionOverride="26.1.6" />
-    <PackageReference Include="DevExpress.Win.Gantt" VersionOverride="26.1.6" />
-    <PackageReference Include="DevExpress.Reporting.Demos" VersionOverride="26.1.6" />
-    <PackageReference Include="DevExpress.AIIntegration.Agents" VersionOverride="26.1.6" />
+    <PackageReference Include="DevExpress.ExpressApp.Win.All" VersionOverride="26.1.7" />
+    <PackageReference Include="DevExpress.AIIntegration.WinForms.SemanticSearch" VersionOverride="26.1.7" />
+    <PackageReference Include="DevExpress.Win.Demos" VersionOverride="26.1.7" />
+    <PackageReference Include="DevExpress.Mvvm" VersionOverride="26.1.7" />
+    <PackageReference Include="DevExpress.Win.Gantt" VersionOverride="26.1.7" />
+    <PackageReference Include="DevExpress.Reporting.Demos" VersionOverride="26.1.7" />
+    <PackageReference Include="DevExpress.AIIntegration.Agents" VersionOverride="26.1.7" />
     
     
     
@@ -161,7 +161,7 @@
     <Compile Include="Modules\AIChatDemos\AIChatCustomizeAppearanceModule.Designer.cs">
       <DependentUpon>AIChatCustomizeAppearanceModule.cs</DependentUpon>
     </Compile>
-    <Compile Include="Modules\AIChatDemos\AIChatFileAttachmentsMessageTemplate.razor.cs" />
+    <Compile Include="Modules\AIChatDemos\AIChatFileAttachmentsMessageContentTemplate.razor.cs" />
     <Compile Include="Modules\AIChatDemos\AIChatFileAttachmentsModule.cs">
       <SubType>UserControl</SubType>
     </Compile>
@@ -187,6 +187,7 @@
     <Compile Include="Modules\AIChatDemos\AIChatResourcesModule.Designer.cs">
       <DependentUpon>AIChatResourcesModule.cs</DependentUpon>
     </Compile>
+    <Compile Include="Modules\AIChatDemos\MessageContentTemplate.razor.cs" />
     <Compile Include="Modules\AIChatDemos\MessageTemplate.razor.cs" />
     <Compile Include="Modules\Base\AITutorialControl.cs">
       <SubType>UserControl</SubType>
@@ -355,7 +356,9 @@
     <EmbeddedResource Include="Data\TableReport.prnx" />
     <EmbeddedResource Include="Data\PageContent.pdf" />
     <Content Include="Modules\AIChatDemos\MessageTemplate.razor" />
-    <Content Include="Modules\AIChatDemos\AIChatFileAttachmentsMessageTemplate.razor" />
+    <Content Include="Modules\AIChatDemos\AIChatFileAttachmentsMessageContentTemplate.razor" />
+    <Content Include="Modules\AIChatDemos\AIGeneratedLabel.razor" />
+    <Content Include="Modules\AIChatDemos\MessageContentTemplate.razor" />
     <Content Include="Modules\AgentsAPI\EmptyMessageAreaTemplate.razor" />
     <Content Include="Modules\AgentsAPI\WeatherWidgetComponent.razor" />
     <Content Include="Modules\AgentsAPI\WeatherMessageContentTemplate.razor" />
@@ -472,8 +475,8 @@
     <PackageReference Include="Microsoft.CodeAnalysis" />
     <PackageReference Include="System.Data.SqlClient" />
     <PackageReference Include="Markdig" />
+    <PackageReference Include="AGUI.Client" />
     <PackageReference Include="Microsoft.Agents.AI" />
-    <PackageReference Include="Microsoft.Agents.AI.AGUI" />
     <PackageReference Include="Microsoft.Agents.AI.Hosting" />
     <PackageReference Include="Microsoft.Agents.AI.Hosting.AGUI.AspNetCore" />
     <PackageReference Include="Microsoft.Agents.AI.Workflows" />

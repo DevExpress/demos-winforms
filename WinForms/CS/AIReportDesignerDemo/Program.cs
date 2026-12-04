@@ -50,7 +50,9 @@ namespace DevExpress.AI.ReportDesigner.Demo {
             AzureOpenAIClient azureOpenAIClient = new AzureOpenAIClient(AzureOpenAIEndpointUri, AzureOpenAIKeyCredentials, new AzureOpenAIClientOptions() {
                 Transport = new PromoteHttpStatusErrorsPipelineTransport()
             });
-            IChatClient chatClient = azureOpenAIClient.GetChatClient("demo").AsIChatClient();
+            #pragma warning disable OPENAI001
+            IChatClient chatClient = azureOpenAIClient.GetResponsesClient().AsIChatClient("demo");
+            #pragma warning restore OPENAI001
             //
             var container = AIExtensionsContainerDesktop.Default;
             container.RegisterChatClient(chatClient);

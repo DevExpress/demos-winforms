@@ -59,7 +59,7 @@ Namespace DevExpress.DevAV
                 AzureOpenAIClient azureOpenAIClient = new AzureOpenAIClient(AzureOpenAIEndpoint, AzureOpenAIKey, new AzureOpenAIClientOptions() {
                     Transport = new PromoteHttpStatusErrorsPipelineTransport()
                 });
-                var chatClient = azureOpenAIClient.GetChatClient("demo").AsIChatClient();
+                var chatClient = azureOpenAIClient.GetResponsesClient().AsIChatClient("demo");
                 var serviceCollection = new ServiceCollection();
                 serviceCollection.AddSingleton(chatClient);
                 

@@ -3,8 +3,6 @@ Imports DevExpress.XtraDataLayout
 Imports System.ComponentModel.DataAnnotations
 
 #If NET
-using Markdig;
-using Microsoft.AspNetCore.Components;
 using DevExpress.AIIntegration.Blazor.Chat;
 #End If
 Namespace DevExpress.AI.Demos
@@ -16,14 +14,29 @@ Namespace DevExpress.AI.Demos
         public AIChatCustomizeAppearanceModule() {
             InitializeComponent();
             ChatControl.ContentFormat = ResponseContentFormat.Markdown;
-            ChatControl.MarkdownConvert += MarkdownConvert;
             ChatControl.EmptyStateText = Options.EmptyStateText;
             ChatControl.InputBoxNullText = Options.InputBoxNullText;
+            UpdateMessageTemplates();
         }
 
-        void MarkdownConvert(object sender, AIIntegration.Blazor.Chat.WebView.AIChatControlMarkdownConvertEventArgs e) {
-            string html = Markdown.ToHtml(e.MarkdownText);
-            e.HtmlText = (MarkupString)html;
+        void UpdateMessageTemplates() {
+            if(Options.CustomMessageAppearance) {
+                ChatControl.SetMessageContentTemplate(null);
+                ChatControl.SetMessageTemplate((message) => (builder) => {
+                    builder.OpenComponent<MessageTemplate>(0);
+                    builder.AddAttribute(1, "Context", message);
+                    builder.CloseComponent();
+                });
+            }
+            else {
+                ChatControl.SetMessageTemplate(null);
+                ChatControl.SetMessageContentTemplate((message) => (builder) => {
+                    builder.OpenComponent<MessageContentTemplate>(0);
+                    builder.AddAttribute(1, "Context", message);
+                    builder.AddAttribute(2, "RenderMarkdown", Options.RichFormattedResponses);
+                    builder.CloseComponent();
+                });
+            }
         }
 
         protected override Type GetOptionsType() {
@@ -53,19 +66,11 @@ Namespace DevExpress.AI.Demos
                 ChatControl.InputBoxNullText = Options.InputBoxNullText;
             }
             if(e.PropertyName == nameof(Options.CustomMessageAppearance)) {
-                if(Options.CustomMessageAppearance) {
-                    ChatControl.SetMessageTemplate((message) => (builder) => {
-                        builder.OpenComponent<MessageTemplate>(0);
-                        builder.AddAttribute(1, "Context", message);
-                        builder.CloseComponent();
-                    });
-                }
-                else {
-                    ChatControl.SetMessageTemplate(null);
-                }
+                UpdateMessageTemplates();
             }
             if(e.PropertyName == nameof(Options.RichFormattedResponses)) {
                 ChatControl.ContentFormat = Options.RichFormattedResponses ? ResponseContentFormat.Markdown : ResponseContentFormat.PlainText;
+                UpdateMessageTemplates();
             }
         }
 #End If
@@ -136,7 +141,7 @@ Namespace DevExpress.AI.Demos
             End Set
         End Property
 
-        Private emptyStateTextField As String = "AI assistant is ready"
+        Private emptyStateTextField As String = "AI Assistant is ready to answer your questions"
 
         <Display(Name:="Empty State Placeholder Text")>
         Public Property EmptyStateText As String

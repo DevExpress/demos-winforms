@@ -88,7 +88,7 @@ namespace DevExpress.AI.Demos {
             AzureOpenAIClient azureOpenAIClient = new AzureOpenAIClient(AzureOpenAIEndpoint, AzureOpenAIKey, new AzureOpenAIClientOptions() {
                 Transport = new PromoteHttpStatusErrorsPipelineTransport()
             });
-            var chatClient = azureOpenAIClient.GetChatClient("demo").AsIChatClient();
+            var chatClient = azureOpenAIClient.GetResponsesClient().AsIChatClient("demo");
             var embeddingGenerator = azureOpenAIClient.GetEmbeddingClient("text-embedding-3-small")
                 .AsIEmbeddingGenerator();
 

@@ -1,11 +1,11 @@
 ﻿#if NET
+using AGUI.Client;
 using DevExpress.AI.Demos.Agents.Shakespearean;
 using DevExpress.AI.Demos.Agents.TextProcessing;
 using DevExpress.AI.Demos.Agents.ToolApprovals;
 using DevExpress.AIIntegration.Agents;
 using DevExpress.AIIntegration.Chat;
 using Microsoft.Agents.AI;
-using Microsoft.Agents.AI.AGUI;
 using Microsoft.Agents.AI.Workflows;
 using Microsoft.Agents.AI.Workflows.InProc;
 using Microsoft.Extensions.AI;
@@ -128,7 +128,7 @@ namespace DevExpress.AI.Demos.Agents {
             HttpClient httpClient,
             string agUiEndpoint) {
 
-            var aguiChatClient = new AGUIChatClient(httpClient, agUiEndpoint);
+            var aguiChatClient = new AGUIChatClient(new AGUIChatClientOptions(httpClient, agUiEndpoint));
             var agent = aguiChatClient.AsAIAgent(
                 name: "weather-client",
                 description: "AG-UI Weather Client Agent",

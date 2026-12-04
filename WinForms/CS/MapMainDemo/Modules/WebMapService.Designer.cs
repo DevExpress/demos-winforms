@@ -43,7 +43,7 @@
             // 
             // Provider
             // 
-            this.Provider.ServerUri = "http://ows.mundialis.de/services/service";
+            this.Provider.ServerUri = "https://ows.terrestris.de/osm/service";
             this.Provider.ResponseCapabilities += new DevExpress.XtraMap.CapabilitiesRespondedEventHandler(this.OnResponseCapabilities);
             // 
             // mapControl1
