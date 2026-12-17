@@ -3,7 +3,7 @@
   <PropertyGroup>
     <ProjectGuid>{2C5113AD-520E-056B-02FE-BA82CE04817C}</ProjectGuid>
     <EnableDefaultItems>False</EnableDefaultItems>
-    <TargetFramework>net8.0-windows</TargetFramework>
+    <TargetFramework>net10.0-windows</TargetFramework>
     <UseWindowsForms>True</UseWindowsForms>
     <EnableWindowsTargeting>True</EnableWindowsTargeting>
     <Configurations>Debug;Release</Configurations>
@@ -42,10 +42,12 @@
     <DefineConstants>TRACE;</DefineConstants>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="DevExpress.AIIntegration.WinForms.SemanticSearch" VersionOverride="26.1.7" />
-    <PackageReference Include="DevExpress.Reporting.Demos" VersionOverride="26.1.7" />
-    <PackageReference Include="DevExpress.Win.Demos" VersionOverride="26.1.7" />
-    <PackageReference Include="DevExpress.ExpressApp.Win.All" VersionOverride="26.1.7" />
+    <PackageReference Include="DevExpress.AIIntegration.WinForms.SemanticSearch" VersionOverride="26.2.3" />
+    <PackageReference Include="DevExpress.Reporting.Demos" VersionOverride="26.2.3" />
+    <PackageReference Include="DevExpress.Win.Demos" VersionOverride="26.2.3" />
+    <PackageReference Include="DevExpress.ExpressApp.Win.All" VersionOverride="26.2.3" />
+    
+    
     
     
     
@@ -91,7 +93,7 @@
     
     <PackageReference Include="EntityFramework" />
     <PackageReference Include="System.Data.SQLite" />
-    <PackageReference Include="Azure.AI.OpenAI" />
+    <PackageReference Include="OpenAI" />
     <PackageReference Include="Microsoft.Agents.AI.Workflows" />
     <PackageReference Include="Microsoft.Extensions.DependencyInjection" />
     <PackageReference Include="Microsoft.Extensions.AI" />
@@ -109,6 +111,8 @@
   
   <ItemGroup>
     <Compile Include="Helpers\AIExceptionHandler.cs" />
+    <Compile Include="Helpers\AzureOpenAIConnection.cs" />
+    <Compile Include="Helpers\AzureOpenAIConnectionInput.cs" />
     <Compile Include="Helpers\ConnectionHelper.cs" />
     <Compile Include="Program.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
@@ -148,6 +152,18 @@
   </ItemGroup>
   <ItemGroup>
     <EmbeddedResource Include="Resources\AppIcon.ico" />
+    <EmbeddedResource Include="Resources\AITroubleshooterGuide.png">
+      <LogicalName>DevExpress.AI.ReportDesigner.Demo.Resources.AITroubleshooterGuide.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Resources\AIOptimizerGuide.png">
+      <LogicalName>DevExpress.AI.ReportDesigner.Demo.Resources.AIOptimizerGuide.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Resources\AITroubleshooterGuideDark.png">
+      <LogicalName>DevExpress.AI.ReportDesigner.Demo.Resources.AITroubleshooterGuideDark.png</LogicalName>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Resources\AIOptimizerGuideDark.png">
+      <LogicalName>DevExpress.AI.ReportDesigner.Demo.Resources.AIOptimizerGuideDark.png</LogicalName>
+    </EmbeddedResource>
   </ItemGroup>
   <ItemGroup>
     <Content Include="license.txt" />

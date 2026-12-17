@@ -1360,7 +1360,7 @@ namespace DevExpress.DevAV.Modules {
             
             this.showDesignerBarItem.Caption = "Designer";
             this.showDesignerBarItem.Id = 58;
-            this.showDesignerBarItem.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("showDesignerBarItem.ImageOptions.SvgImage")));
+            this.showDesignerBarItem.ImageOptions.ImageUri.Uri = "icon/designer";
             this.showDesignerBarItem.Name = "showDesignerBarItem";
             this.showDesignerBarItem.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.showDesignerBarItem_ItemClick);
             

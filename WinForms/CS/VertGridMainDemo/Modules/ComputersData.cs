@@ -422,8 +422,8 @@ namespace DevExpress.XtraVerticalGrid.Demos {
                 PowReleaseYear = powerSupply.ReleaseYear;
                 PowAverageRating = powerSupply.AverageRating;
                 //
-                Discount = Math.Round(0.1 * rnd.Next(1, 5), 2);
-                ModelPrice = decimal.Round(computer.Price - (computer.Price * (decimal)Discount), 2);
+                Discount = 0.1m * rnd.Next(1, 5);
+                ModelPrice = decimal.Round(computer.Price - (computer.Price * Discount), 2);
                 decimal rating =
                     (decimal)processor.AverageRating * 10.0m +
                     (decimal)videoCard.AverageRating * 9.0m +
@@ -435,7 +435,7 @@ namespace DevExpress.XtraVerticalGrid.Demos {
             }
 
             public int ComputerId { get; private set; }
-            public double Discount { get; private set; }
+            public decimal Discount { get; private set; }
             [DataType(DataType.Currency)]
             public decimal ModelPrice { get; private set; }
             public float AverageRating { get; private set; }

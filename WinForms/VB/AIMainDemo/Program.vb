@@ -1,23 +1,18 @@
 Imports System
-Imports System.ClientModel.Primitives
-Imports System.Collections.Generic
-Imports System.Linq
-Imports System.Net.Http
-Imports System.Threading
 Imports System.Windows.Forms
-Imports Azure.AI.OpenAI
+Imports OpenAI
 Imports DevExpress.AIIntegration
-Imports DevExpress.Data.Utils
 Imports DevExpress.XtraEditors
 Imports Microsoft.Extensions.AI
 Imports Microsoft.Extensions.DependencyInjection
-Imports Microsoft.SemanticKernel.Connectors.InMemory
+Imports CommunityToolkit.VectorData.InMemory
 
 #If NET
 using OpenAI.Responses;
 using DevExpress.AI.Demos.Agents;
-using DevExpress.AI.Demos.Agents.WorkflowInfra;
-using DevExpress.AI.Demos.Agents.Weather;
+using DevExpress.AI.Demos.Agents.WorkflowVisualization;
+using DevExpress.AIIntegration.Agents.Workflows;
+using Microsoft.Agents.AI.Workflows;
 using DevExpress.AI.Demos.Services;
 using DevExpress.AIIntegration.Agents;
 using DevExpress.AIIntegration.Chat;
@@ -37,48 +32,9 @@ Namespace DevExpress.AI.Demos
             Return DXperience.Demos.DemoHelper.DemoAssemblyResolve(e, GetType(Program).Assembly)
         End Function
 
-        'WA for https://github.com/Azure/azure-sdk-for-net/issues/45618
-        Private Class PromoteHttpStatusErrorsPipelineTransport
-            Inherits HttpClientPipelineTransport
-
-            Protected Overrides Function CreateMessageCore() As PipelineMessage
-                Dim message = MyBase.CreateMessageCore()
-                Return New DemoPipelineMessage(message.Request)
-            End Function
-
-            Protected Overrides Sub OnReceivedResponse(ByVal message As PipelineMessage, ByVal httpResponse As HttpResponseMessage)
-                If Not httpResponse.IsSuccessStatusCode Then
-                    If CInt(httpResponse.StatusCode) = 429 Then
-                        Dim seconds As String = httpResponse.Headers.GetValues("Retry-After").FirstOrDefault()
-                        Dim text As String = $"You have reached the demo request limit. Your request will be retried automatically in {seconds} seconds. Thank you for your patience and understanding."
-                        Form.ActiveForm?.Invoke(New Action(Sub()
-                            Dim result = XtraMessageBox.Show(Form.ActiveForm, text, "AI Service Request Limit", MessageBoxButtons.OKCancel, MessageBoxIcon.Warning)
-                            If result = DialogResult.Cancel Then TryCast(message, DemoPipelineMessage)?.Cancel()
-                        End Sub))
-                    Else
-                        Throw New HttpRequestException("HTTP request failed with status code: " & httpResponse.StatusCode)
-                    End If
-                End If
-
-                MyBase.OnReceivedResponse(message, httpResponse)
-            End Sub
-
-            Private Class DemoPipelineMessage
-                Inherits PipelineMessage
-
-                Private ReadOnly cts As CancellationTokenSource = New CancellationTokenSource()
-
-                Public Sub New(ByVal request As PipelineRequest)
-                    MyBase.New(request)
-                    CancellationToken = cts.Token
-                End Sub
-
-                Public Sub Cancel()
-                    cts.Cancel()
-                End Sub
-            End Class
-        End Class
-
+#If NET
+        const string AGUIHttpClientName = "AGUIClient";
+#End If
         <STAThread>
         Sub Main()
             Runtime.ProfileOptimization.SetProfileRoot(AppContext.BaseDirectory)
@@ -93,7 +49,9 @@ Namespace DevExpress.AI.Demos
             WindowsFormsSettings.TrackWindowsAppMode = Utils.DefaultBoolean.True
             Call Application.EnableVisualStyles()
             Application.SetCompatibleTextRenderingDefault(False)
-            Dim azureOpenAIClient As AzureOpenAIClient = New AzureOpenAIClient(AzureOpenAIEndpoint, AzureOpenAIKey, New AzureOpenAIClientOptions() With {.Transport = New PromoteHttpStatusErrorsPipelineTransport()})
+            Call AskIfMissing()
+            Call ExportToProcessEnvironment()
+            Dim azureOpenAIClient As OpenAIClient = CreateClient(New PromoteHttpStatusErrorsPipelineTransport(), New RateLimitRetryPolicy())
             Dim chatClient = azureOpenAIClient.GetResponsesClient().AsIChatClient("demo")
             Dim embeddingGenerator = azureOpenAIClient.GetEmbeddingClient("text-embedding-3-small").AsIEmbeddingGenerator()
             ' 
@@ -128,20 +86,26 @@ Namespace DevExpress.AI.Demos
                         .Build();
             var agentFactory = new AgentFactory(agentChatClient);
 
-            // Shakespearean Poet workflow (non-streaming, buffered)
-            serviceCollection.AddKeyedScoped<IChatResponseProvider>(WorkflowAsAgentModule.ServiceKey, (sp, _) => {
-                return agentFactory.CreateShakespeareanPoetAgenticWorkflow();
-            });
-
-            // Shakespearean Poet workflow (streaming with workflow events)
+            // Shakespearean Poet workflow on the DevExpress workflow response provider: the chat messages go to the first agent.
             serviceCollection.AddKeyedScoped<IChatResponseProvider>(WorkflowResponseStreamingModule.ServiceKey, (sp, _) => {
-                return new WorkflowResponseProvider<string>(agentFactory.CreateShakespeareanPoetWorkflow(), GetLastUserText);
+                return agentFactory.CreateShakespeareanPoetWorkflow().AsWorkflowChatResponseProvider();
             });
 
-            // Text Processing pipeline: Uppercase → Reverse (streaming)
-            serviceCollection.AddKeyedScoped<IChatResponseProvider>(WorkflowWithExecutorsModule.ServiceKey, (sp, _) => {
-                return new WorkflowResponseProvider<string>(AgentFactory.CreateTextProcessingWorkflow(), GetLastUserText);
-            });
+            // Purchase approval workflow on the DevExpress workflow response provider.
+            // A singleton: the provider keeps a run that waits for an answer, so the answer must reach the same instance.
+            // The checkpoints are stored in the request records (PurchaseRequestStore), so a request that waits for an answer
+            // goes on from the same step after the chat is cleared or the application is restarted.
+            // RunUpdated shows the state of each run in the grid. The assistant in front of the workflow answers questions
+            // and starts the workflow when the employee asks to buy something.
+            var purchaseRequests = PurchaseRequestStore.Default;
+            IChatResponseProvider purchaseWorkflow = PurchaseApprovalWorkflow.Create(chatClient, purchaseRequests).AsWorkflowChatResponseProvider(
+                new WorkflowResponseProviderOptions<string> {
+                    InputFactory = GetConversationText,
+                    CheckpointManager = CheckpointManager.CreateJson(purchaseRequests),
+                    RunUpdated = args => PurchaseRunTracking.Apply(purchaseRequests, args),
+                });
+            serviceCollection.AddKeyedSingleton<IChatResponseProvider>(WorkflowVisualizationModule.ServiceKey,
+                new PurchaseAssistant(chatClient, purchaseWorkflow, purchaseRequests));
 
             // Azure OpenAI Responses API with reasoning options
             serviceCollection.AddKeyedScoped<IChatResponseProvider>(ReasoningModule.ServiceKey, (sp, _) => {
@@ -168,27 +132,55 @@ Namespace DevExpress.AI.Demos
                 return agent.AsIChatResponseProvider(session);
             });
 
-            // AG-UI: self-host a Kestrel server with the Weather Agent endpoint
-            var weatherService = new WeatherService();
-            var weatherTools = new WeatherAgentTools(weatherService);
-            var aguiHost = AGUIHost.StartAsync(agentFactory, weatherTools).GetAwaiter().GetResult();
+            // AG-UI: self-host a Kestrel server with the Weather Agent, Orders Agent, and Purchasing Agent (HITL) endpoints
+            var aguiHost = AGUIHost.StartAsync(chatClient).GetAwaiter().GetResult();
             Application.ApplicationExit += (s, e) => aguiHost.Dispose();
 
-            serviceCollection.AddHttpClient("AGUIWeatherClient", client => {
+            serviceCollection.AddHttpClient(AGUIHttpClientName, client => {
                 client.Timeout = TimeSpan.FromSeconds(60);
             });
-            serviceCollection.AddKeyedScoped<IChatResponseProvider>(AGUIIntegrationModule.ServiceKey, (sp, _) => {
+            serviceCollection.AddKeyedScoped<IChatResponseProvider>(AGUIToolRenderingModule.ServiceKey, (sp, _) => {
                 var httpClientFactory = sp.GetRequiredService<IHttpClientFactory>();
-                return AgentFactory.CreateAGUIWeatherResponseProvider(
-                    httpClientFactory.CreateClient("AGUIWeatherClient"),
+                return AgentFactory.CreateAGUIToolRenderingResponseProvider(
+                    httpClientFactory.CreateClient(AGUIHttpClientName),
                     aguiHost.GetWeatherAgentEndpoint());
+            });
+            serviceCollection.AddKeyedTransient<IChatResponseProvider>(AGUIServerToolsModule.ServiceKey, (sp, _) => {
+                var httpClientFactory = sp.GetRequiredService<IHttpClientFactory>();
+                return AgentFactory.CreateAGUIServerToolsResponseProvider(
+                    httpClientFactory.CreateClient(AGUIHttpClientName),
+                    aguiHost.GetOrdersAgentEndpoint());
+            });
+            serviceCollection.AddKeyedScoped<IChatResponseProvider>(AGUIHITLModule.ServiceKey, (sp, _) => {
+                var httpClientFactory = sp.GetRequiredService<IHttpClientFactory>();
+                return AgentFactory.CreateAGUIHITLResponseProvider(
+                    httpClientFactory.CreateClient(AGUIHttpClientName),
+                    aguiHost.GetHITLAgentEndpoint());
             });
 
             // Tool Calling Approval
+            var toolApprovalChatClient = azureOpenAIClient.GetResponsesClient().AsIChatClient("demo-mini")
+                .AsBuilder()
+                .ConfigureOptions(x => {
+                    x.RawRepresentationFactory = _ => new CreateResponseOptions {
+                        ReasoningOptions = new ResponseReasoningOptions() {
+                            ReasoningEffortLevel = ResponseReasoningEffortLevel.Medium,
+                            ReasoningSummaryVerbosity = ResponseReasoningSummaryVerbosity.Detailed
+                        }
+                    };
+                })
+                .UseFunctionInvocation()
+                .Build();
+            var toolApprovalAgent = AgentFactory.CreateToolApprovalAgent(toolApprovalChatClient);
             serviceCollection.AddKeyedTransient<IChatResponseProvider>(AIAgentWithToolApprovalModule.ServiceKey, (sp, _) => {
-                var agent = agentFactory.CreateToolApprovalAgent();
-                var session = agent.CreateSessionAsync().GetAwaiter().GetResult();
-                return agent.AsIChatResponseProvider(session);
+                var session = toolApprovalAgent.CreateSessionAsync().GetAwaiter().GetResult();
+                return toolApprovalAgent.AsIChatResponseProvider(session);
+            });
+
+            // Customize Content Visualizations
+            serviceCollection.AddKeyedTransient<IChatResponseProvider>(AIChatContentVisualizationsModule.ServiceKey, (sp, _) => {
+                var session = toolApprovalAgent.CreateSessionAsync().GetAwaiter().GetResult();
+                return toolApprovalAgent.AsIChatResponseProvider(session);
             });
 #End If
             serviceCollection.AddChatClient(chatClient)
@@ -196,46 +188,19 @@ Namespace DevExpress.AI.Demos
                 x.RegisterAIExceptionHandler(New Helpers.AIExceptionHandler())
                 x.RegisterVectorCollection(collection)
             End Sub)
-            Call Application.Run(New frmMain())
+            Dim mainForm = New frmMain()
+            Owner = mainForm
+            Application.Run(mainForm)
         End Sub
+#If NET
 
-        Private ReadOnly Property AzureOpenAIEndpoint As Uri
-            Get
-                Dim lAzureOpenAIEndpoint As String = GetEnvironmentVariable("AZURE_OPENAI_ENDPOINT", IsDeveloperMode)
-                If String.IsNullOrEmpty(lAzureOpenAIEndpoint) Then lAzureOpenAIEndpoint = "https://api.devexpress.com/demo-openai" 'DevExpress proxy-server
-                Return New Uri(lAzureOpenAIEndpoint)
-            End Get
-        End Property
-
-        Private ReadOnly Property AzureOpenAIKey As ClientModel.ApiKeyCredential
-            Get
-                Dim lAzureOpenAIKey As String = GetEnvironmentVariable("AZURE_OPENAI_API_KEY", IsDeveloperMode)
-                If String.IsNullOrEmpty(lAzureOpenAIKey) Then lAzureOpenAIKey = "DEMO" 'Demo key
-                Return New ClientModel.ApiKeyCredential(lAzureOpenAIKey)
-            End Get
-        End Property
-
-        Private ReadOnly Property IsDeveloperMode As Boolean
-            Get
-                Return String.Equals(AssemblyInfo.Version, $"{AssemblyInfo.VersionShort}.0.0", StringComparison.InvariantCultureIgnoreCase)
-            End Get
-        End Property
-
-        Private Function GetEnvironmentVariable(ByVal variableName As String, ByVal Optional allowSetNewEnvironmentVariable As Boolean = False) As String
-            Dim environmentVariable As String = SafeEnvironment.GetEnvironmentVariable(variableName, EnvironmentVariableTarget.User)
-            If String.IsNullOrEmpty(environmentVariable) AndAlso allowSetNewEnvironmentVariable Then
-                environmentVariable = XtraInputBox.Show($"Please enter {variableName} variable.", variableName, String.Empty)
-                If String.IsNullOrEmpty(environmentVariable) Then Call Application.Exit()
-                SafeEnvironment.SetEnvironmentVariable(variableName, environmentVariable, EnvironmentVariableTarget.User)
-            End If
-
-            Return environmentVariable
-        End Function
-
-        Private Function GetLastUserText(ByVal messages As IEnumerable(Of ChatMessage)) As String
-            Dim userMessage = messages.LastOrDefault(Function(m) m.Role = ChatRole.User)
-            If userMessage Is Nothing OrElse String.IsNullOrWhiteSpace(userMessage.Text) Then Throw New InvalidOperationException("The workflow requires a user text message.")
-            Return userMessage.Text
-        End Function
+        // The purchase workflow reads the whole conversation: the employee may describe the request in several messages.
+        static string GetConversationText(IEnumerable<ChatMessage> messages) {
+            IEnumerable<string> lines = messages
+                .Where(PurchaseAssistant.IsConversation)
+                .Select(message => (message.Role == ChatRole.User ? "Employee: " : "Assistant: ") + message.Text);
+            return string.Join("\n", lines);
+        }
+#End If
     End Module
 End Namespace

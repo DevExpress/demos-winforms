@@ -8,7 +8,7 @@
   <PropertyGroup>
     <ProjectGuid>{5CFBBC9A-5525-0D7D-1F65-4B134EF6B085}</ProjectGuid>
     <EnableDefaultItems>False</EnableDefaultItems>
-    <TargetFramework>net8.0-windows</TargetFramework>
+    <TargetFramework>net10.0-windows</TargetFramework>
     <UseWPF>True</UseWPF>
     <UseWindowsForms>True</UseWindowsForms>
     <EnableWindowsTargeting>True</EnableWindowsTargeting>
@@ -47,10 +47,10 @@
     <DefineConstants>TRACE;</DefineConstants>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="DevExpress.Document.Processor" VersionOverride="26.1.7" />
-    <PackageReference Include="DevExpress.Win.BonusSkins" VersionOverride="26.1.7" />
-    <PackageReference Include="DevExpress.Win.Demos" VersionOverride="26.1.7" />
-    <PackageReference Include="DevExpress.Win.Design" VersionOverride="26.1.7" />
+    <PackageReference Include="DevExpress.Document.Processor" VersionOverride="26.2.3" />
+    <PackageReference Include="DevExpress.Win.BonusSkins" VersionOverride="26.2.3" />
+    <PackageReference Include="DevExpress.Win.Demos" VersionOverride="26.2.3" />
+    <PackageReference Include="DevExpress.Win.Design" VersionOverride="26.2.3" />
     
     
     
@@ -389,6 +389,12 @@
     <Compile Include="Modules\FindFilter.Designer.cs">
       <DependentUpon>FindFilter.cs</DependentUpon>
     </Compile>
+    <Compile Include="Modules\DateTimeOffsetValues.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Modules\DateTimeOffsetValues.Designer.cs">
+      <DependentUpon>DateTimeOffsetValues.cs</DependentUpon>
+    </Compile>
     <Compile Include="Modules\frmProduct.cs">
       <SubType>Form</SubType>
     </Compile>
@@ -692,7 +698,6 @@
     </EmbeddedResource>
     <EmbeddedResource Include="CodeInfo\GaugeEditor.xml" />
     <EmbeddedResource Include="CodeInfo\FilteringUI.xml" />
-    <EmbeddedResource Include="Images\CheckImage.svg" />
     <EmbeddedResource Include="CodeInfo\ExcelFiltering.xml" />
     <EmbeddedResource Include="CodeInfo\DragDrop.xml" />
     <EmbeddedResource Include="CodeInfo\VirtualServerMode.xml" />
@@ -700,26 +705,10 @@
     <EmbeddedResource Include="CodeInfo\DataUpdateRules.xml">
       <SubType>Designer</SubType>
     </EmbeddedResource>
-    <EmbeddedResource Include="Resources\about.svg" />
-    <EmbeddedResource Include="Resources\check.svg" />
-    <EmbeddedResource Include="Resources\close.svg" />
-    <EmbeddedResource Include="Resources\download.svg" />
-    <EmbeddedResource Include="Resources\Beverages.svg" />
-    <EmbeddedResource Include="Resources\condiments.svg" />
-    <EmbeddedResource Include="Resources\confections.svg" />
-    <EmbeddedResource Include="Resources\DairyProduct.svg" />
-    <EmbeddedResource Include="Resources\grains_cereals.svg" />
     <EmbeddedResource Include="Resources\isBlackFridayDiscount.svg" />
     <EmbeddedResource Include="Resources\Actions_Calendar.svg" />
     <Content Include="Resources\Mail.svg" />
     <Content Include="Resources\MailWithAttach.svg" />
-    <EmbeddedResource Include="Resources\starCheck.svg" />
-    <EmbeddedResource Include="Resources\starUncheck.svg" />
-    <EmbeddedResource Include="Resources\uncheck.svg" />
-    <EmbeddedResource Include="Resources\MeatPoultry.svg" />
-    <EmbeddedResource Include="Resources\produce.svg" />
-    <EmbeddedResource Include="Resources\Seafood.svg" />
-    <Content Include="Resources\Settings.svg" />
     <Content Include="Resources\VideosSmall.png" />
     
     <Content Include="dsNWindCategories.xsd">
@@ -732,33 +721,20 @@
     <Content Include="Resources\Medium.png" />
     <Content Include="Resources\List.png" />
     <Content Include="Resources\Content.png" />
-    <Content Include="Resources\CopyLarge.png" />
     <Content Include="Resources\CopyPathSmall.png" />
-    <Content Include="Resources\CopyToLarge.png" />
     <Content Include="Resources\CutSmall.png" />
     <Content Include="Resources\DeleteLarge.png" />
-    <Content Include="Resources\DesktopSmall.png" />
-    <Content Include="Resources\DocumentsSmall.png" />
-    <Content Include="Resources\DownloadsSmall.png" />
     <Content Include="Resources\EditSmall.png" />
     <Content Include="Resources\FavoritesSmall.png" />
-    <Content Include="Resources\HideSelectedItemsLarge.png" />
     <Content Include="Resources\InvertSelectionSmall.png" />
-    <Content Include="Resources\LibrarySmall.bmp" />
-    <Content Include="Resources\MoveToLarge.png" />
     <Content Include="Resources\MusicSmall.png" />
     <Content Include="Resources\NavigationPaneLarge.png" />
-    <Content Include="Resources\NewFolderSmall.png" />
-    <Content Include="Resources\NewItemSmall.png" />
     <Content Include="Resources\OpenSmall.png" />
-    <Content Include="Resources\OptionsLarge.png" />
-    <Content Include="Resources\PasteLarge.png" />
     <Content Include="Resources\PropertiesLarge.bmp" />
     <Content Include="Resources\HelpSmall.png" />
     <Content Include="Resources\properties_32x32.png" />
     <EmbeddedResource Include="CodeInfo\GridEditForm.xml" />
     <EmbeddedResource Include="CodeInfo\WebStyleColumnSelection.xml" />
-    <Content Include="Resources\RecentPlacesSmall.png" />
     <Content Include="Resources\RenameLarge.png" />
     <Content Include="Resources\sale-16x16.png" />
     
@@ -766,12 +742,15 @@
     
     <Content Include="Resources\Small.png" />
     <Content Include="Resources\Tiles.png" />
-    <Content Include="Resources\SelectedAllSmall.png" />
     <Content Include="Resources\SelectedNoneSmall.png" />
     <Content Include="Resources\Unknown-user.png" />
-    <Content Include="Resources\Forward.png" />
-    <Content Include="Resources\ReplyAll.png" />
-    <Content Include="Resources\Reply.png" />
+    <Content Include="Resources\Flags\ae.png" />
+    <Content Include="Resources\Flags\au.png" />
+    <Content Include="Resources\Flags\ca.png" />
+    <Content Include="Resources\Flags\de.png" />
+    <Content Include="Resources\Flags\gb.png" />
+    <Content Include="Resources\Flags\jp.png" />
+    <Content Include="Resources\Flags\us.png" />
     <EmbeddedResource Include="CodeInfo\TableView.xml" />
     <EmbeddedResource Include="CodeInfo\CellMerging.xml" />
     <EmbeddedResource Include="CodeInfo\CardViewControl.xml">
@@ -794,6 +773,7 @@
     <EmbeddedResource Include="CodeInfo\CustomDataSummaries.xml" />
     <EmbeddedResource Include="CodeInfo\CustomDraw.xml" />
     <EmbeddedResource Include="CodeInfo\DataSummaries.xml" />
+    <EmbeddedResource Include="CodeInfo\DateTimeOffsetValues.xml" />
     <EmbeddedResource Include="CodeInfo\FilterControl.xml" />
     <EmbeddedResource Include="CodeInfo\Filtering.xml" />
     <EmbeddedResource Include="CodeInfo\FindFilter.xml" />
@@ -957,6 +937,10 @@
     <EmbeddedResource Include="Modules\FindFilter.resx">
       <SubType>Designer</SubType>
       <DependentUpon>FindFilter.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modules\DateTimeOffsetValues.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>DateTimeOffsetValues.cs</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Modules\frmProduct.resx">
       <SubType>Designer</SubType>

@@ -24,7 +24,6 @@
         /// </summary>
         private void InitializeComponent() {
             this.components = new System.ComponentModel.Container();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(GridEditForm));
             this.layoutControl1 = new DevExpress.XtraLayout.LayoutControl();
             this.gridControl2 = new DevExpress.XtraGrid.GridControl();
             this.dsVehicles1 = new DevExpress.XtraGrid.Demos.dsVehicles();
@@ -334,7 +333,7 @@
             this.colTrademarkID1.Caption = "Trademark";
             this.colTrademarkID1.ColumnEdit = this.repositoryItemGridLookUpEdit1;
             this.colTrademarkID1.FieldName = "TrademarkID";
-            this.colTrademarkID1.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("colTrademarkID1.ImageOptions.SvgImage")));
+            this.colTrademarkID1.ImageOptions.ImageUri.Uri = "icon%20builder/actions_rating";
             this.colTrademarkID1.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.colTrademarkID1.MinWidth = 80;
             this.colTrademarkID1.Name = "colTrademarkID1";
@@ -414,7 +413,7 @@
             this.gbPerfomance.Columns.Add(this.colCylinders);
             this.gbPerfomance.Columns.Add(this.colMPGCity1);
             this.gbPerfomance.Columns.Add(this.colMPGHighway1);
-            this.gbPerfomance.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("gbPerfomance.ImageOptions.SvgImage")));
+            this.gbPerfomance.ImageOptions.ImageUri.Uri = "dashboards/gaugestylehalfcircular";
             this.gbPerfomance.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.gbPerfomance.Name = "gbPerfomance";
             this.gbPerfomance.VisibleIndex = 2;
@@ -573,7 +572,7 @@
             this.colTrademarkID.Caption = "Trademark";
             this.colTrademarkID.ColumnEdit = this.repositoryItemGridLookUpEdit1;
             this.colTrademarkID.FieldName = "TrademarkID";
-            this.colTrademarkID.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("colTrademarkID.ImageOptions.SvgImage")));
+            this.colTrademarkID.ImageOptions.ImageUri.Uri = "icon%20builder/actions_rating";
             this.colTrademarkID.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.colTrademarkID.MinWidth = 80;
             this.colTrademarkID.Name = "colTrademarkID";

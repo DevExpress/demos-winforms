@@ -375,21 +375,21 @@
             // 
             // vhName
             // 
-            this.vhName.Properties.IndeterminateState.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("vhName.Properties.IndeterminateState.ImageOptions.SvgImage")));
+            this.vhName.Properties.IndeterminateState.ImageOptions.ImageUri.Uri = "icon%20builder/actions_info";
             this.vhName.Properties.IndeterminateState.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.vhName.Properties.IndeterminateState.Text = "Required!";
             this.vhName.TargetElement = this.teName;
             // 
             // vhUserName
             // 
-            this.vhUserName.Properties.IndeterminateState.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("vhUserName.Properties.IndeterminateState.ImageOptions.SvgImage")));
+            this.vhUserName.Properties.IndeterminateState.ImageOptions.ImageUri.Uri = "icon%20builder/actions_info";
             this.vhUserName.Properties.IndeterminateState.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.vhUserName.Properties.IndeterminateState.Text = "Required!";
             this.vhUserName.TargetElement = this.teUserName;
             // 
             // vhPassword
             // 
-            this.vhPassword.Properties.IndeterminateState.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("vhPassword.Properties.IndeterminateState.ImageOptions.SvgImage")));
+            this.vhPassword.Properties.IndeterminateState.ImageOptions.ImageUri.Uri = "icon%20builder/actions_info";
             this.vhPassword.Properties.IndeterminateState.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.vhPassword.Properties.IndeterminateState.Text = "Required!";
             this.vhPassword.TargetElement = this.tePassword;
@@ -401,7 +401,7 @@
             // 
             // vhEMail
             // 
-            this.vhEMail.Properties.IndeterminateState.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("vhEMail.Properties.IndeterminateState.ImageOptions.SvgImage")));
+            this.vhEMail.Properties.IndeterminateState.ImageOptions.ImageUri.Uri = "icon%20builder/actions_info";
             this.vhEMail.Properties.IndeterminateState.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.vhEMail.Properties.IndeterminateState.Text = "Required!";
             this.vhEMail.TargetElement = this.teEMail;

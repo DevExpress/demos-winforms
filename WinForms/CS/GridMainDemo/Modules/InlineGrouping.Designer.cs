@@ -30,7 +30,6 @@
         {
             DevExpress.XtraGrid.GridFormatRule gridFormatRule1 = new DevExpress.XtraGrid.GridFormatRule();
             DevExpress.XtraEditors.FormatConditionRuleValue formatConditionRuleValue1 = new DevExpress.XtraEditors.FormatConditionRuleValue();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(InlineGrouping));
             this.colInStock = new DevExpress.XtraGrid.Columns.GridColumn();
             this.navigationPane1 = new DevExpress.XtraBars.Navigation.TabPane();
             this.navigationPage1 = new DevExpress.XtraBars.Navigation.TabNavigationPage();
@@ -339,7 +338,7 @@
             // 
             this.colTrademarkImage.FieldName = "TrademarkImage";
             this.colTrademarkImage.ImageOptions.Alignment = System.Drawing.StringAlignment.Center;
-            this.colTrademarkImage.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("colTrademarkImage.ImageOptions.SvgImage")));
+            this.colTrademarkImage.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_coltrademarkimage";
             this.colTrademarkImage.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.colTrademarkImage.Name = "colTrademarkImage";
             this.colTrademarkImage.OptionsColumn.AllowFocus = false;

@@ -491,16 +491,16 @@ namespace DevExpress.XtraEditors.Demos {
             // 
             // svgImageCollection1
             // 
-            this.svgImageCollection1.Add("shorttime", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.shorttime"))));
-            this.svgImageCollection1.Add("Design", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Design"))));
-            this.svgImageCollection1.Add("Mail", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Mail"))));
-            this.svgImageCollection1.Add("Pie", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Pie"))));
-            this.svgImageCollection1.Add("Actions_32x32_Home", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Actions_32x32_Home"))));
-            this.svgImageCollection1.Add("Tag", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Tag"))));
-            this.svgImageCollection1.Add("PersonalID", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.PersonalID"))));
-            this.svgImageCollection1.Add("Database", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Database"))));
-            this.svgImageCollection1.Add("task", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.task"))));
-            this.svgImageCollection1.Add("Video", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Video"))));
+            this.svgImageCollection1.Add("shorttime", "windemoicons/windemo_shorttime");
+            this.svgImageCollection1.Add("Design", "windemoicons/windemo_design");
+            this.svgImageCollection1.Add("Mail", "windemoicons/windemo_contactus");
+            this.svgImageCollection1.Add("Pie", "business%20objects/bo_dashboard");
+            this.svgImageCollection1.Add("Actions_32x32_Home", "business%20objects/bo_address");
+            this.svgImageCollection1.Add("Tag", "windemoicons/windemo_tag");
+            this.svgImageCollection1.Add("PersonalID", "icon%20builder/security_personalid");
+            this.svgImageCollection1.Add("Database", "icon%20builder/actions_database");
+            this.svgImageCollection1.Add("task", "windemoicons/windemo_task");
+            this.svgImageCollection1.Add("Video", "windemoicons/windemo_video");
             // 
             // repositoryItemMRUEdit
             // 

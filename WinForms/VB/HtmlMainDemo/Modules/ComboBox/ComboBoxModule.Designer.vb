@@ -44,7 +44,7 @@ Namespace DevExpress.HTML.Demos
             ' 
             Me.sidePanel1.Controls.Add(Me.comboBoxTemplateViewer1)
             Me.sidePanel1.Dock = System.Windows.Forms.DockStyle.Right
-            Me.sidePanel1.Location = New System.Drawing.Point(410, 0)
+            Me.sidePanel1.Location = New System.Drawing.Point(318, 0)
             Me.sidePanel1.Name = "sidePanel1"
             Me.sidePanel1.Size = New System.Drawing.Size(642, 494)
             Me.sidePanel1.TabIndex = 0
@@ -66,7 +66,7 @@ Namespace DevExpress.HTML.Demos
             Me.tablePanel1.Location = New System.Drawing.Point(0, 0)
             Me.tablePanel1.Name = "tablePanel1"
             Me.tablePanel1.Rows.AddRange(New DevExpress.Utils.Layout.TablePanelRow() {New DevExpress.Utils.Layout.TablePanelRow(DevExpress.Utils.Layout.TablePanelEntityStyle.Relative, 1F), New DevExpress.Utils.Layout.TablePanelRow(DevExpress.Utils.Layout.TablePanelEntityStyle.Absolute, 200F), New DevExpress.Utils.Layout.TablePanelRow(DevExpress.Utils.Layout.TablePanelEntityStyle.Relative, 3F)})
-            Me.tablePanel1.Size = New System.Drawing.Size(410, 494)
+            Me.tablePanel1.Size = New System.Drawing.Size(318, 494)
             Me.tablePanel1.TabIndex = 1
             ' 
             ' groupControl1
@@ -74,7 +74,7 @@ Namespace DevExpress.HTML.Demos
             Me.tablePanel1.SetColumn(Me.groupControl1, 1)
             Me.groupControl1.Controls.Add(Me.comboBoxEdit1)
             Me.groupControl1.Dock = System.Windows.Forms.DockStyle.Fill
-            Me.groupControl1.Location = New System.Drawing.Point(58, 77)
+            Me.groupControl1.Location = New System.Drawing.Point(12, 77)
             Me.groupControl1.Name = "groupControl1"
             Me.groupControl1.Padding = New System.Windows.Forms.Padding(10, 70, 10, 15)
             Me.tablePanel1.SetRow(Me.groupControl1, 1)
@@ -109,7 +109,7 @@ Namespace DevExpress.HTML.Demos
             Me.Controls.Add(Me.tablePanel1)
             Me.Controls.Add(Me.sidePanel1)
             Me.Name = "ComboBoxModule"
-            Me.Size = New System.Drawing.Size(1052, 494)
+            Me.Size = New System.Drawing.Size(960, 494)
             Me.sidePanel1.ResumeLayout(False)
             CType((Me.tablePanel1), System.ComponentModel.ISupportInitialize).EndInit()
             Me.tablePanel1.ResumeLayout(False)

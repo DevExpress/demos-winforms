@@ -1,5 +1,4 @@
 Imports DevExpress.DXperience.Demos
-Imports System
 
 Namespace DevExpress.ApplicationUI.Demos
 
@@ -26,10 +25,10 @@ Namespace DevExpress.ApplicationUI.Demos
             Dim delta As Integer = TutorialConstants.Random.Next(-5, 5)
             Dim data As StockData = New StockData()
             data.Date = Date.FromOADate(BeginDate + index)
-            data.HighPrice = TutorialConstants.Random.Next(20 + delta, 30 + delta) + CDec(Math.Round(TutorialConstants.Random.NextDouble(), 2))
-            data.LowPrice = TutorialConstants.Random.Next(10 + delta, 18 + delta) + CDec(Math.Round(TutorialConstants.Random.NextDouble(), 2))
-            data.OpenPrice = TutorialConstants.Random.Next(20 + delta, 25 + delta) + CDec(Math.Round(TutorialConstants.Random.NextDouble(), 2))
-            data.ClosePrice = TutorialConstants.Random.Next(15 + delta, 20 + delta) + CDec(Math.Round(TutorialConstants.Random.NextDouble(), 2))
+            data.HighPrice = TutorialConstants.Random.Next(20 + delta, 30 + delta) + TutorialConstants.Random.Next(0, 100) / 100D
+            data.LowPrice = TutorialConstants.Random.Next(10 + delta, 18 + delta) + TutorialConstants.Random.Next(0, 100) / 100D
+            data.OpenPrice = TutorialConstants.Random.Next(20 + delta, 25 + delta) + TutorialConstants.Random.Next(0, 100) / 100D
+            data.ClosePrice = TutorialConstants.Random.Next(15 + delta, 20 + delta) + TutorialConstants.Random.Next(0, 100) / 100D
             data.Volumne = TutorialConstants.Random.Next(10000, 18000)
             Return data
         End Function

@@ -25,19 +25,37 @@ Namespace DevExpress.XtraPivotGrid.Demos.Modules
             End Set
         End Property
 
+        Const DuplicateBonusNameMessage As String = "A field with this name already exists. Specify a different name."
+
+        Private Shared Function GetBonusFieldName(ByVal bonusName As String) As String
+            Return "field_" & bonusName
+        End Function
+
+        Private Function IsBonusNameUnique(ByVal bonusName As String) As Boolean
+            Dim fieldName As String = GetBonusFieldName(bonusName)
+            For Each field As PivotGridField In PivotGrid.Fields
+                If Equals(field.Name, fieldName) OrElse String.Equals(field.GetCaption(), bonusName, StringComparison.CurrentCultureIgnoreCase) Then Return False
+            Next
+
+            Return True
+        End Function
+
+        Private Function ValidateBonusName(ByVal bonusName As String) As Boolean
+            Dim isEmpty As Boolean = String.IsNullOrWhiteSpace(bonusName)
+            Dim isUnique As Boolean = isEmpty OrElse IsBonusNameUnique(bonusName)
+            teBonusName.ErrorText = If(isUnique, String.Empty, DuplicateBonusNameMessage)
+            buttonOK.Enabled = Not isEmpty AndAlso isUnique
+            beExpression.Enabled = Not isEmpty AndAlso isUnique
+            Return Not isEmpty AndAlso isUnique
+        End Function
+
         Private Sub teBonusName_EditValueChanging(ByVal sender As Object, ByVal e As XtraEditors.Controls.ChangingEventArgs)
-            If String.IsNullOrEmpty(teBonusName.Text) Then
-                buttonOK.Enabled = False
-                beExpression.Enabled = False
-            Else
-                buttonOK.Enabled = True
-                beExpression.Enabled = True
-            End If
+            ValidateBonusName(TryCast(e.NewValue, String))
         End Sub
 
         Private Function GetNewInvisibleBonusField() As PivotGridField
             Dim newBonusField As PivotGridField = New PivotGridField("", PivotArea.DataArea)
-            newBonusField.Name = "field_" & teBonusName.Text
+            newBonusField.Name = GetBonusFieldName(teBonusName.Text)
             newBonusField.Caption = teBonusName.Text
             newBonusField.Visible = False
             newBonusField.DataBinding = New ExpressionDataBinding(beExpression.Text)
@@ -46,6 +64,7 @@ Namespace DevExpress.XtraPivotGrid.Demos.Modules
         End Function
 
         Private Sub beExpression_ButtonClick(ByVal sender As Object, ByVal e As XtraEditors.Controls.ButtonPressedEventArgs)
+            If Not ValidateBonusName(teBonusName.Text) Then Return
             Dim newBonus As PivotGridField = GetNewInvisibleBonusField()
             PivotGrid.Fields.Add(newBonus)
             PivotGrid.ShowExpressionEditor(newBonus)
@@ -54,6 +73,7 @@ Namespace DevExpress.XtraPivotGrid.Demos.Modules
         End Sub
 
         Private Sub buttonOK_Click(ByVal sender As Object, ByVal e As EventArgs)
+            If Not ValidateBonusName(teBonusName.Text) Then Return
             Dim newBonus As PivotGridField = GetNewInvisibleBonusField()
             newBonus.Visible = True
             newBonus.AreaIndex = PivotGrid.GetFieldsByArea(PivotArea.DataArea).Count

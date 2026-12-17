@@ -16,7 +16,6 @@ namespace DevExpress.XtraEditors.Demos {
         /// </summary>
         private void InitializeComponent() {
             this.components = new System.ComponentModel.Container();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ModuleDropDownButton));
             this.icbDropDownStyle = new DevExpress.XtraEditors.ImageComboBoxEdit();
             this.layoutControl1 = new DevExpress.XtraLayout.LayoutControl();
             this.sampleDropDownButton = new DevExpress.XtraEditors.DropDownButton();
@@ -225,21 +224,21 @@ namespace DevExpress.XtraEditors.Demos {
             // 
             // svgImageCollection2
             // 
-            this.svgImageCollection2.Add("Copy", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection2.Copy"))));
-            this.svgImageCollection2.Add("Paste", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection2.Paste"))));
-            this.svgImageCollection2.Add("Delete", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection2.Delete"))));
-            this.svgImageCollection2.Add("Open", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection2.Open"))));
-            this.svgImageCollection2.Add("Save", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection2.Save"))));
+            this.svgImageCollection2.Add("Copy", "dashboards/duplicate");
+            this.svgImageCollection2.Add("Paste", "edit/paste");
+            this.svgImageCollection2.Add("Delete", "outlook%20inspired/delete");
+            this.svgImageCollection2.Add("Open", "windemoicons/editorsmaindemo/editorsmaindemo_folder");
+            this.svgImageCollection2.Add("Save", "outlook%20inspired/save");
             // 
             // svgImageCollection1
             // 
-            this.svgImageCollection1.Add("Address", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Address"))));
-            this.svgImageCollection1.Add("Contact", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Contact"))));
-            this.svgImageCollection1.Add("Contract", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Contract"))));
-            this.svgImageCollection1.Add("Customer", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Customer"))));
-            this.svgImageCollection1.Add("Employeer", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Employeer"))));
-            this.svgImageCollection1.Add("Report", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Report"))));
-            this.svgImageCollection1.Add("User", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.User"))));
+            this.svgImageCollection1.Add("Address", "business%20objects/bo_address");
+            this.svgImageCollection1.Add("Contact", "icon%20builder/security_personalid");
+            this.svgImageCollection1.Add("Contract", "windemoicons/editorsmaindemo/editorsmaindemo_contract");
+            this.svgImageCollection1.Add("Customer", "icon%20builder/actions_user");
+            this.svgImageCollection1.Add("Employeer", "windemoicons/windemo_employeer");
+            this.svgImageCollection1.Add("Report", "icon%20builder/business_report");
+            this.svgImageCollection1.Add("User", "windemoicons/editorsmaindemo/editorsmaindemo_user");
             // 
             // icbImageLocation
             // 
@@ -318,7 +317,7 @@ namespace DevExpress.XtraEditors.Demos {
             // 
             // layoutControlGroup2
             // 
-            this.layoutControlGroup2.CaptionImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("layoutControlGroup2.CaptionImageOptions.SvgImage")));
+            this.layoutControlGroup2.CaptionImageOptions.ImageUri.Uri = "windemoicons/windemo_order_id";
             this.layoutControlGroup2.CaptionImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.layoutControlGroup2.Items.AddRange(new DevExpress.XtraLayout.BaseLayoutItem[] {
             this.layoutControlItem1,

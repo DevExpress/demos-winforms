@@ -1,3 +1,4 @@
+Imports System.ComponentModel
 Imports DevExpress.XtraScheduler.Reporting
 
 Namespace DevExpress.XtraScheduler.Demos.Reporting.MonthlyStyle
@@ -12,6 +13,7 @@ Namespace DevExpress.XtraScheduler.Demos.Reporting.MonthlyStyle
             InitializeComponent()
         End Sub
 
+        <DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)>
         Public Property PrintExactlyOneMonth As Boolean
             Get
                 Return reportMonthView1.ExactlyOneMonth
@@ -22,6 +24,7 @@ Namespace DevExpress.XtraScheduler.Demos.Reporting.MonthlyStyle
             End Set
         End Property
 
+        <DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)>
         Public Property VisibleResourceCount As Integer
             Get
                 Return reportMonthView1.VisibleResourceCount
@@ -32,6 +35,7 @@ Namespace DevExpress.XtraScheduler.Demos.Reporting.MonthlyStyle
             End Set
         End Property
 
+        <DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)>
         Public Property DontPrintWeekends As Boolean
             Get
                 Return horizontalWeek1.VisibleWeekDays.Equals(WeekDays.WorkDays)
@@ -46,6 +50,7 @@ Namespace DevExpress.XtraScheduler.Demos.Reporting.MonthlyStyle
             End Set
         End Property
 
+        <DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)>
         Public Property CompressWeekend As Boolean
             Get
                 Return horizontalWeek1.CompressWeekend
@@ -56,6 +61,7 @@ Namespace DevExpress.XtraScheduler.Demos.Reporting.MonthlyStyle
             End Set
         End Property
 
+        <DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)>
         Public Property ColumnCount As Integer
             Get
                 Return reportMonthView1.VisibleWeekDayColumnCount

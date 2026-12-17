@@ -71,7 +71,7 @@ Namespace DevExpress.XtraScheduler.Demos
             Me.btnExportViaReporting.Appearance.TextOptions.WordWrap = DevExpress.Utils.WordWrap.Wrap
             Me.btnExportViaReporting.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Export.svg"
             Me.btnExportViaReporting.ImageOptions.Location = DevExpress.XtraEditors.ImageLocation.TopCenter
-            Me.btnExportViaReporting.ImageOptions.SvgImage = Global.DevExpress.XtraScheduler.Demos.Properties.Resources.Export
+            Me.btnExportViaReporting.ImageOptions.ImageUri.Uri = "windemoicons/scheduleroutlookdemo/scheduleroutlookdemo_export"
             Me.btnExportViaReporting.Location = New System.Drawing.Point(40, 184)
             Me.btnExportViaReporting.MaximumSize = New System.Drawing.Size(75, 75)
             Me.btnExportViaReporting.MinimumSize = New System.Drawing.Size(75, 75)

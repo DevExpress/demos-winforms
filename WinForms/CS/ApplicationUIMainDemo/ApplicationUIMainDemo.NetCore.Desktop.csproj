@@ -8,7 +8,7 @@
   <PropertyGroup>
     <ProjectGuid>{752966B9-6AF7-0AB0-09EC-4994A52F85EF}</ProjectGuid>
     <EnableDefaultItems>False</EnableDefaultItems>
-    <TargetFramework>net8.0-windows</TargetFramework>
+    <TargetFramework>net10.0-windows</TargetFramework>
     <UseWPF>True</UseWPF>
     <UseWindowsForms>True</UseWindowsForms>
     <EnableWindowsTargeting>True</EnableWindowsTargeting>
@@ -44,9 +44,9 @@
     <DefineConstants>TRACE;</DefineConstants>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="DevExpress.Win.BonusSkins" VersionOverride="26.1.7" />
-    <PackageReference Include="DevExpress.Win.Demos" VersionOverride="26.1.7" />
-    <PackageReference Include="DevExpress.Win.Design" VersionOverride="26.1.7" />
+    <PackageReference Include="DevExpress.Win.BonusSkins" VersionOverride="26.2.3" />
+    <PackageReference Include="DevExpress.Win.Demos" VersionOverride="26.2.3" />
+    <PackageReference Include="DevExpress.Win.Design" VersionOverride="26.2.3" />
     
     
     
@@ -605,17 +605,6 @@
   </ItemGroup>
   <ItemGroup>
     <Content Include="Images\Home.png" />
-    <EmbeddedResource Include="Resources\Settings.svg" />
-    <EmbeddedResource Include="Resources\Document4.svg" />
-    <EmbeddedResource Include="Resources\redo.svg" />
-    <EmbeddedResource Include="Resources\undo.svg" />
-    <EmbeddedResource Include="Resources\pastespecial.svg" />
-    <EmbeddedResource Include="Resources\copy.svg" />
-    <EmbeddedResource Include="Resources\cut.svg" />
-    <EmbeddedResource Include="Resources\print.svg" />
-    <EmbeddedResource Include="Resources\save.svg" />
-    <EmbeddedResource Include="Resources\open.svg" />
-    <EmbeddedResource Include="Resources\new.svg" />
     <EmbeddedResource Include="Images\navigationButton.png" />
     <EmbeddedResource Include="Images\salesInCalifornia.png" />
     <EmbeddedResource Include="Images\salesInCaliforniaTile.png" />

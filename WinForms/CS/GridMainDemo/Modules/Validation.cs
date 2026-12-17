@@ -46,7 +46,10 @@ namespace DevExpress.XtraGrid.Demos {
         string tblLookUp = "Products";
         protected override DataSet InitNWindXMLData(string dataFileName) {
             DataSet ds = new DataSet();
-            ds.ReadXml(dataFileName);
+            // The file declares Discount as float. Load it as decimal to keep money calculations exact.
+            ds.ReadXmlSchema(dataFileName);
+            ds.Tables[tblGrid].Columns["Discount"].DataType = typeof(decimal);
+            ds.ReadXml(dataFileName, XmlReadMode.IgnoreSchema);
             gridControl1.DataSource = ds.Tables[tblGrid];
             repositoryItemLookUpEdit1.DataSource = ds.Tables[tblLookUp];
             return ds;
@@ -58,7 +61,7 @@ namespace DevExpress.XtraGrid.Demos {
 			validationControl2.spinEdit1.EditValue = 40;
 			validationControl3.imageComboBoxEdit1.SelectedIndex = 1;
 			validationControl3.imageComboBoxEdit2.SelectedIndex = 2;
-			validationControl3.spinEdit2.EditValue = 0.2;
+			validationControl3.spinEdit2.EditValue = 0.2m;
 		}
 		#endregion
 		#region Validation rule
@@ -90,9 +93,9 @@ namespace DevExpress.XtraGrid.Demos {
 		}
 
 		private void gridView1_ValidateRow(object sender, DevExpress.XtraGrid.Views.Base.ValidateRowEventArgs e) {
-			float val = Convert.ToSingle(gridView1.GetRowCellValue(e.RowHandle, gridColumn3)) * 
+			decimal val = Convert.ToDecimal(gridView1.GetRowCellValue(e.RowHandle, gridColumn3)) *
 				Convert.ToInt16(gridView1.GetRowCellValue(e.RowHandle, gridColumn4)) *
-				(1 - Convert.ToSingle(gridView1.GetRowCellValue(e.RowHandle, gridColumn5))); //Total Sum
+				(1 - Convert.ToDecimal(gridView1.GetRowCellValue(e.RowHandle, gridColumn5))); //Total Sum
 			if(val < 0) {
 				e.ErrorText = string.Format("{0}\r\n", Properties.Resources.SubTotalGreaterEqual);
 				e.Valid = false;

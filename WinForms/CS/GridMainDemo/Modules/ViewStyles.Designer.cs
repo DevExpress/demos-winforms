@@ -436,7 +436,7 @@
             // 
             this.bgcDescription.ColumnEdit = this.repositoryItemMemoEdit1;
             this.bgcDescription.FieldName = "Description";
-            this.bgcDescription.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("bgcDescription.ImageOptions.SvgImage")));
+            this.bgcDescription.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_bgcdescription";
             this.bgcDescription.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.bgcDescription.Name = "bgcDescription";
             this.bgcDescription.OptionsFilter.AllowFilter = false;
@@ -459,7 +459,7 @@
             this.gbPerfomance.Columns.Add(this.bgcCylinders);
             this.gbPerfomance.Columns.Add(this.bgcTransmissionType);
             this.gbPerfomance.Columns.Add(this.bgcTransmissionSpeeds);
-            this.gbPerfomance.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("gbPerfomance.ImageOptions.SvgImage")));
+            this.gbPerfomance.ImageOptions.ImageUri.Uri = "icon%20builder/business_barchart";
             this.gbPerfomance.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.gbPerfomance.VisibleIndex = 1;
             // 
@@ -760,7 +760,7 @@
             // 
             this.gcImage.FieldName = "Photo";
             resources.ApplyResources(this.gcImage, "gcImage");
-            this.gcImage.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("gcImage.ImageOptions.SvgImage")));
+            this.gcImage.ImageOptions.ImageUri.Uri = "dashboards/images";
             this.gcImage.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.gcImage.Name = "gcImage";
             this.gcImage.OptionsColumn.AllowFocus = false;
@@ -904,7 +904,7 @@
             // 
             resources.ApplyResources(this.bcLogo, "bcLogo");
             this.bcLogo.FieldName = "TrademarkImage";
-            this.bcLogo.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("bcLogo.ImageOptions.SvgImage")));
+            this.bcLogo.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_bclogo";
             this.bcLogo.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.bcLogo.Name = "bcLogo";
             this.bcLogo.OptionsColumn.AllowFocus = false;
@@ -1036,7 +1036,7 @@
             resources.ApplyResources(this.gridBand5, "gridBand5");
             this.gridBand5.Columns.Add(this.bcPhoto);
             this.gridBand5.Columns.Add(this.bcDescription);
-            this.gridBand5.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("gridBand5.ImageOptions.SvgImage")));
+            this.gridBand5.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_bgcdescription";
             this.gridBand5.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.gridBand5.VisibleIndex = 2;
             // 

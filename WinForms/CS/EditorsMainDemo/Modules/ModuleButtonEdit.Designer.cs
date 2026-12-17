@@ -21,7 +21,6 @@ namespace DevExpress.XtraEditors.Demos {
             DevExpress.Utils.SerializableAppearanceObject serializableAppearanceObject3 = new DevExpress.Utils.SerializableAppearanceObject();
             DevExpress.Utils.SerializableAppearanceObject serializableAppearanceObject4 = new DevExpress.Utils.SerializableAppearanceObject();
             DevExpress.XtraEditors.Controls.EditorButtonImageOptions editorButtonImageOptions2 = new DevExpress.XtraEditors.Controls.EditorButtonImageOptions();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ModuleButtonEdit));
             DevExpress.Utils.SerializableAppearanceObject serializableAppearanceObject5 = new DevExpress.Utils.SerializableAppearanceObject();
             DevExpress.Utils.SerializableAppearanceObject serializableAppearanceObject6 = new DevExpress.Utils.SerializableAppearanceObject();
             DevExpress.Utils.SerializableAppearanceObject serializableAppearanceObject7 = new DevExpress.Utils.SerializableAppearanceObject();
@@ -360,8 +359,8 @@ namespace DevExpress.XtraEditors.Demos {
             this.buttonEdit5.Location = new System.Drawing.Point(35, 286);
             this.buttonEdit5.Name = "buttonEdit5";
             editorButtonImageOptions2.EnableTransparency = false;
+            editorButtonImageOptions2.ImageUri.Uri = "windemoicons/windemo_order_id";
             editorButtonImageOptions2.Location = DevExpress.XtraEditors.ImageLocation.MiddleRight;
-            editorButtonImageOptions2.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("editorButtonImageOptions2.SvgImage")));
             editorButtonImageOptions2.SvgImageSize = new System.Drawing.Size(16, 16);
             this.buttonEdit5.Properties.Buttons.AddRange(new DevExpress.XtraEditors.Controls.EditorButton[] {
             new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Glyph, "Clear Event Log", -1, true, true, false, editorButtonImageOptions2, new DevExpress.Utils.KeyShortcut(System.Windows.Forms.Keys.None), serializableAppearanceObject5, serializableAppearanceObject6, serializableAppearanceObject7, serializableAppearanceObject8, "", null, null, DevExpress.Utils.ToolTipAnchor.Default)});
@@ -377,16 +376,16 @@ namespace DevExpress.XtraEditors.Demos {
             this.buttonEdit4.Location = new System.Drawing.Point(35, 144);
             this.buttonEdit4.Name = "buttonEdit4";
             editorButtonImageOptions3.EnableTransparency = false;
-            editorButtonImageOptions3.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("editorButtonImageOptions3.SvgImage")));
+            editorButtonImageOptions3.ImageUri.Uri = "business%20objects/bo_address";
             editorButtonImageOptions3.SvgImageSize = new System.Drawing.Size(16, 16);
             editorButtonImageOptions4.EnableTransparency = false;
-            editorButtonImageOptions4.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("editorButtonImageOptions4.SvgImage")));
+            editorButtonImageOptions4.ImageUri.Uri = "dashboards/imageload";
             editorButtonImageOptions4.SvgImageSize = new System.Drawing.Size(16, 16);
             editorButtonImageOptions5.EnableTransparency = false;
-            editorButtonImageOptions5.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("editorButtonImageOptions5.SvgImage")));
+            editorButtonImageOptions5.ImageUri.Uri = "navigation/backward";
             editorButtonImageOptions5.SvgImageSize = new System.Drawing.Size(16, 16);
             editorButtonImageOptions6.EnableTransparency = false;
-            editorButtonImageOptions6.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("editorButtonImageOptions6.SvgImage")));
+            editorButtonImageOptions6.ImageUri.Uri = "navigation/forward";
             editorButtonImageOptions6.SvgImageSize = new System.Drawing.Size(16, 16);
             this.buttonEdit4.Properties.Buttons.AddRange(new DevExpress.XtraEditors.Controls.EditorButton[] {
             new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Glyph, "", -1, true, true, false, editorButtonImageOptions3, new DevExpress.Utils.KeyShortcut(System.Windows.Forms.Keys.None), serializableAppearanceObject9, serializableAppearanceObject10, serializableAppearanceObject11, serializableAppearanceObject12, "Home", "Home button", null, DevExpress.Utils.ToolTipAnchor.Default),
@@ -406,8 +405,8 @@ namespace DevExpress.XtraEditors.Demos {
             this.buttonEdit3.Location = new System.Drawing.Point(35, 112);
             this.buttonEdit3.Name = "buttonEdit3";
             editorButtonImageOptions7.EnableTransparency = false;
+            editorButtonImageOptions7.ImageUri.Uri = "dashboards/open";
             editorButtonImageOptions7.Location = DevExpress.XtraEditors.ImageLocation.MiddleLeft;
-            editorButtonImageOptions7.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("editorButtonImageOptions7.SvgImage")));
             editorButtonImageOptions7.SvgImageSize = new System.Drawing.Size(16, 16);
             editorButtonImageOptions8.EnableTransparency = false;
             editorButtonImageOptions8.Location = DevExpress.XtraEditors.ImageLocation.MiddleLeft;

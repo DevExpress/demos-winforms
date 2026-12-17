@@ -1,7 +1,7 @@
 Imports System
+Imports DevExpress.IconLibrary
 Imports System.ComponentModel
 Imports System.Drawing
-Imports DevExpress.Utils.Svg
 Imports DevExpress.XtraEditors
 Imports DevExpress.XtraPrinting.Preview
 
@@ -15,9 +15,9 @@ Namespace DevExpress.DevAV
             printPreviewBarItemWholePage.Glyph = Nothing
             printPreviewBarItemScale.Glyph = Nothing
             printPreviewBarItemMultiplePages.Glyph = Nothing
-            printPreviewBarItemWholePage.ImageOptions.SvgImage = SvgImage.FromResources("DevExpress.DevAV.Resources.Fluent.Controls.OverviewControl.scale-fluent-light-blue-16.svg", GetType(MainForm).Assembly)
-            printPreviewBarItemMultiplePages.ImageOptions.SvgImage = SvgImage.FromResources("DevExpress.DevAV.Resources.Fluent.Controls.OverviewControl.page-multiple-fluent-light-blue-16.svg", GetType(MainForm).Assembly)
-            printPreviewBarItemScale.ImageOptions.SvgImage = SvgImage.FromResources("DevExpress.DevAV.Resources.Fluent.Controls.OverviewControl.expand-fluent-light-yellow-16.svg", GetType(MainForm).Assembly)
+            printPreviewBarItemWholePage.ImageOptions.ImageUri.Uri = Icons.Scale
+            printPreviewBarItemMultiplePages.ImageOptions.ImageUri.Uri = Icons.DocumentCopy
+            printPreviewBarItemScale.ImageOptions.ImageUri.Uri = Icons.ExpandView
         End Sub
 
         Public ReadOnly Property DocumentViewer As DocumentViewer

@@ -38,6 +38,14 @@ Namespace DevExpress.XtraLayout.Demos
             Call LicenseInfo.SetToolTipController(Me, layoutGridControl)
         End Sub
 
+        Protected Overrides Sub OnLookAndFeelChanged()
+            MyBase.OnLookAndFeelChanged()
+            If svgBitmap IsNot Nothing Then
+                svgBitmap = SvgBitmap.Create(svgImageCollection1("Warning"))
+                emptySpaceItem8.Invalidate()
+            End If
+        End Sub
+
         Private Sub InitAllColorPickEdits(ByVal subscribe As Boolean)
             InitColorPickEdit(DXSkinColors.FillColors.Danger, 0, colorPickEdit1, subscribe)
             InitColorPickEdit(DXSkinColors.FillColors.Primary, 1, colorPickEdit2, subscribe)

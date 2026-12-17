@@ -155,15 +155,15 @@ Namespace DevExpress.XtraDialogs.Demos
         Private Sub CreateVirtualHierarchy(ByVal models As List(Of VehiclesData.Model), ByVal nodes As NodesCollection)
             Dim fromDataBaseNode = New VirtualFolderNode("(DevAVDb)\Vehicles (SQL Server)")
             fromDataBaseNode.AutoExpand = False
-            fromDataBaseNode.ImageOptions.SvgImage = Properties.Resources.database
+            fromDataBaseNode.ImageOptions.ImageUri.Uri = "icon%20builder/actions_database"
             Dim fromWebAPINode = New VirtualFolderNode("https:\\api.devav.com\getVehicles (Web API)")
             fromWebAPINode.AutoExpand = True
-            fromWebAPINode.ImageOptions.SvgImage = Properties.Resources.network
+            fromWebAPINode.ImageOptions.ImageUri.Uri = "business%20objects/bo_category"
             For Each model In models
                 Dim trademarkNode As VirtualFolderNode = Nothing
                 If Not trademarkNodes.TryGetValue(model.TrademarkName, trademarkNode) Then
                     trademarkNode = New VirtualFolderNode(model.TrademarkName)
-                    trademarkNode.ImageOptions.SvgImage = Properties.Resources.folder
+                    trademarkNode.ImageOptions.ImageUri.Uri = "icon%20builder/actions_folderclose"
                     trademarkNode.TypeName = "Trademark"
                     trademarkNode.Tag = model.Trademarks(model.Trademark - 1)
                     fromDataBaseNode.Nodes.Add(trademarkNode)
@@ -173,7 +173,7 @@ Namespace DevExpress.XtraDialogs.Demos
                 Dim styleNode As VirtualFolderNode = Nothing
                 If Not stylesNodes.TryGetValue(model.BodyStyleName, styleNode) Then
                     styleNode = New VirtualFolderNode(model.BodyStyleName)
-                    styleNode.ImageOptions.SvgImage = Properties.Resources.folder
+                    styleNode.ImageOptions.ImageUri.Uri = "icon%20builder/actions_folderclose"
                     styleNode.TypeName = "Category"
                     styleNode.Tag = model.BodyStyles(model.BodyStyle - 1)
                     fromWebAPINode.Nodes.Add(styleNode)
@@ -181,7 +181,7 @@ Namespace DevExpress.XtraDialogs.Demos
                 End If
 
                 Dim carNode = New VirtualItemNode(model.Name & ".car")
-                carNode.ImageOptions.SvgImage = Properties.Resources.car
+                carNode.ImageOptions.ImageUri.Uri = "icon%20builder/travel_car"
                 carNode.TypeName = "Car"
                 carNode.Tag = model
                 trademarkNode.Nodes.Add(carNode)

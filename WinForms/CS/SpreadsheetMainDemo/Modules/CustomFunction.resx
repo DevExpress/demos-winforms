@@ -128,7 +128,7 @@
     <value>ribbonControl1</value>
   </data>
   <data name="&gt;&gt;ribbonControl1.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.Ribbon.RibbonControl, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.Ribbon.RibbonControl, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;ribbonControl1.Parent" xml:space="preserve">
     <value>$this</value>
@@ -154,7 +154,7 @@
     <value>spreadsheetControl1</value>
   </data>
   <data name="&gt;&gt;spreadsheetControl1.Type" xml:space="preserve">
-    <value>DevExpress.XtraSpreadsheet.SpreadsheetControl, DevExpress.XtraSpreadsheet.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraSpreadsheet.SpreadsheetControl, DevExpress.XtraSpreadsheet.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;spreadsheetControl1.Parent" xml:space="preserve">
     <value>$this</value>
@@ -181,7 +181,7 @@
     <value>spreadsheetFormulaBarControl1</value>
   </data>
   <data name="&gt;&gt;spreadsheetFormulaBarControl1.Type" xml:space="preserve">
-    <value>DevExpress.XtraSpreadsheet.SpreadsheetFormulaBarControl, DevExpress.XtraSpreadsheet.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraSpreadsheet.SpreadsheetFormulaBarControl, DevExpress.XtraSpreadsheet.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;spreadsheetFormulaBarControl1.Parent" xml:space="preserve">
     <value>splitContainerControl1.Panel2</value>
@@ -198,8 +198,8 @@
   <data name="spreadsheetNameBoxControl1.Location" type="System.Drawing.Point, System.Drawing">
     <value>0, 0</value>
   </data>
-  <assembly alias="DevExpress.Utils.v26.1" name="DevExpress.Utils.v26.1, Culture=neutral"></assembly>
-  <data name="spreadsheetNameBoxControl1.Properties.Buttons" type="DevExpress.XtraEditors.Controls.ButtonPredefines, DevExpress.Utils.v26.1">
+  <assembly alias="DevExpress.Utils.v26.2" name="DevExpress.Utils.v26.2, Culture=neutral"></assembly>
+  <data name="spreadsheetNameBoxControl1.Properties.Buttons" type="DevExpress.XtraEditors.Controls.ButtonPredefines, DevExpress.Utils.v26.2">
     <value>Combo</value>
   </data>
   <data name="spreadsheetNameBoxControl1.Size" type="System.Drawing.Size, System.Drawing">
@@ -212,7 +212,7 @@
     <value>spreadsheetNameBoxControl1</value>
   </data>
   <data name="&gt;&gt;spreadsheetNameBoxControl1.Type" xml:space="preserve">
-    <value>DevExpress.XtraSpreadsheet.SpreadsheetNameBoxControl, DevExpress.XtraSpreadsheet.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraSpreadsheet.SpreadsheetNameBoxControl, DevExpress.XtraSpreadsheet.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;spreadsheetNameBoxControl1.Parent" xml:space="preserve">
     <value>splitContainerControl1.Panel1</value>
@@ -236,7 +236,7 @@
     <value>splitContainerControl1</value>
   </data>
   <data name="&gt;&gt;splitContainerControl1.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.SplitContainerControl, DevExpress.Utils.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.SplitContainerControl, DevExpress.Utils.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;splitContainerControl1.Parent" xml:space="preserve">
     <value>$this</value>
@@ -263,7 +263,7 @@
     <value>splitterControl1</value>
   </data>
   <data name="&gt;&gt;splitterControl1.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.SplitterControl, DevExpress.Utils.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.SplitterControl, DevExpress.Utils.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;splitterControl1.Parent" xml:space="preserve">
     <value>$this</value>
@@ -284,37 +284,37 @@
     <value>spreadsheetBarController1</value>
   </data>
   <data name="&gt;&gt;spreadsheetBarController1.Type" xml:space="preserve">
-    <value>DevExpress.XtraSpreadsheet.UI.SpreadsheetBarController, DevExpress.XtraSpreadsheet.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraSpreadsheet.UI.SpreadsheetBarController, DevExpress.XtraSpreadsheet.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;spreadsheetCommandBarButtonItem107.Name" xml:space="preserve">
     <value>spreadsheetCommandBarButtonItem107</value>
   </data>
   <data name="&gt;&gt;spreadsheetCommandBarButtonItem107.Type" xml:space="preserve">
-    <value>DevExpress.XtraSpreadsheet.UI.SpreadsheetCommandBarButtonItem, DevExpress.XtraSpreadsheet.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraSpreadsheet.UI.SpreadsheetCommandBarButtonItem, DevExpress.XtraSpreadsheet.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;spreadsheetCommandBarButtonItem108.Name" xml:space="preserve">
     <value>spreadsheetCommandBarButtonItem108</value>
   </data>
   <data name="&gt;&gt;spreadsheetCommandBarButtonItem108.Type" xml:space="preserve">
-    <value>DevExpress.XtraSpreadsheet.UI.SpreadsheetCommandBarButtonItem, DevExpress.XtraSpreadsheet.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraSpreadsheet.UI.SpreadsheetCommandBarButtonItem, DevExpress.XtraSpreadsheet.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;spreadsheetCommandBarButtonItem109.Name" xml:space="preserve">
     <value>spreadsheetCommandBarButtonItem109</value>
   </data>
   <data name="&gt;&gt;spreadsheetCommandBarButtonItem109.Type" xml:space="preserve">
-    <value>DevExpress.XtraSpreadsheet.UI.SpreadsheetCommandBarButtonItem, DevExpress.XtraSpreadsheet.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraSpreadsheet.UI.SpreadsheetCommandBarButtonItem, DevExpress.XtraSpreadsheet.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;spreadsheetCommandBarButtonItem110.Name" xml:space="preserve">
     <value>spreadsheetCommandBarButtonItem110</value>
   </data>
   <data name="&gt;&gt;spreadsheetCommandBarButtonItem110.Type" xml:space="preserve">
-    <value>DevExpress.XtraSpreadsheet.UI.SpreadsheetCommandBarButtonItem, DevExpress.XtraSpreadsheet.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraSpreadsheet.UI.SpreadsheetCommandBarButtonItem, DevExpress.XtraSpreadsheet.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;spreadsheetCommandBarButtonItem111.Name" xml:space="preserve">
     <value>spreadsheetCommandBarButtonItem111</value>
   </data>
   <data name="&gt;&gt;spreadsheetCommandBarButtonItem111.Type" xml:space="preserve">
-    <value>DevExpress.XtraSpreadsheet.UI.SpreadsheetCommandBarButtonItem, DevExpress.XtraSpreadsheet.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraSpreadsheet.UI.SpreadsheetCommandBarButtonItem, DevExpress.XtraSpreadsheet.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;$this.Name" xml:space="preserve">
     <value>CustomFunctionModule</value>

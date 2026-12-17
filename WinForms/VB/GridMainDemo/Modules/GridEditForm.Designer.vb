@@ -26,7 +26,6 @@ Namespace DevExpress.XtraGrid.Demos
         ''' </summary>
         Private Sub InitializeComponent()
             Me.components = New System.ComponentModel.Container()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.XtraGrid.Demos.GridEditForm))
             Me.layoutControl1 = New DevExpress.XtraLayout.LayoutControl()
             Me.gridControl2 = New DevExpress.XtraGrid.GridControl()
             Me.dsVehicles1 = New DevExpress.XtraGrid.Demos.dsVehicles()
@@ -287,7 +286,7 @@ Namespace DevExpress.XtraGrid.Demos
             Me.colTrademarkID1.Caption = "Trademark"
             Me.colTrademarkID1.ColumnEdit = Me.repositoryItemGridLookUpEdit1
             Me.colTrademarkID1.FieldName = "TrademarkID"
-            Me.colTrademarkID1.ImageOptions.SvgImage = CType((resources.GetObject("colTrademarkID1.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.colTrademarkID1.ImageOptions.ImageUri.Uri = "icon%20builder/actions_rating"
             Me.colTrademarkID1.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.colTrademarkID1.MinWidth = 80
             Me.colTrademarkID1.Name = "colTrademarkID1"
@@ -365,7 +364,7 @@ Namespace DevExpress.XtraGrid.Demos
             Me.gbPerfomance.Columns.Add(Me.colCylinders)
             Me.gbPerfomance.Columns.Add(Me.colMPGCity1)
             Me.gbPerfomance.Columns.Add(Me.colMPGHighway1)
-            Me.gbPerfomance.ImageOptions.SvgImage = CType((resources.GetObject("gbPerfomance.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.gbPerfomance.ImageOptions.ImageUri.Uri = "dashboards/gaugestylehalfcircular"
             Me.gbPerfomance.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.gbPerfomance.Name = "gbPerfomance"
             Me.gbPerfomance.VisibleIndex = 2
@@ -513,7 +512,7 @@ Namespace DevExpress.XtraGrid.Demos
             Me.colTrademarkID.Caption = "Trademark"
             Me.colTrademarkID.ColumnEdit = Me.repositoryItemGridLookUpEdit1
             Me.colTrademarkID.FieldName = "TrademarkID"
-            Me.colTrademarkID.ImageOptions.SvgImage = CType((resources.GetObject("colTrademarkID.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.colTrademarkID.ImageOptions.ImageUri.Uri = "icon%20builder/actions_rating"
             Me.colTrademarkID.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.colTrademarkID.MinWidth = 80
             Me.colTrademarkID.Name = "colTrademarkID"

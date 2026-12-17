@@ -49,13 +49,14 @@ Namespace DevExpress.ApplicationUI.Demos
             AddDocument()
         End Sub
 
+        Private Shared ReadOnly documentImageUris As String() = {"windemoicons/windemo_document4", "icon%20builder/security_lock", "windemoicons/windemo_contactus", "windemoicons/windemo_document2"}
+
         Private i As Integer = 0
 
         Private Sub AddDocument()
             Dim child As XtraUserControl = New XtraUserControl()
             Dim settings As DocumentSettings = New DocumentSettings()
             settings.Caption = "Document" & Math.Min(Threading.Interlocked.Increment(i), i - 1).ToString()
-            settings.Image = svgImageCollection1.GetImage(i Mod (svgImageCollection1.Count - 1))
             Utils.Base.BasePropertiesProvider.Attach(child, settings)
             child.Padding = New Padding(16)
             Dim label As LabelControl = New LabelControl()
@@ -63,7 +64,8 @@ Namespace DevExpress.ApplicationUI.Demos
             label.AutoSizeMode = LabelAutoSizeMode.Vertical
             label.Parent = child
             label.Dock = DockStyle.Fill
-            tabbedView.AddDocument(child)
+            Dim document = tabbedView.AddDocument(child)
+            document.ImageOptions.ImageUri.Uri = documentImageUris(i Mod documentImageUris.Length)
             EnableColoredTabs()
         End Sub
 

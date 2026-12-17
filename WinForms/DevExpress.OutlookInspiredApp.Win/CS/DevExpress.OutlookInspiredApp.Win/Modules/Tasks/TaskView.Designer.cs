@@ -426,7 +426,6 @@ namespace DevExpress.DevAV.Modules {
             tileViewItemElement7.Appearance.Normal.Options.UseFont = true;
             tileViewItemElement7.Appearance.Normal.Options.UseForeColor = true;
             tileViewItemElement7.ColumnIndex = 2;
-            tileViewItemElement7.ImageOptions.Image = global::DevExpress.DevAV.Properties.Resources.icon_about_16;
             tileViewItemElement7.ImageOptions.ImageAlignment = DevExpress.XtraEditors.TileItemContentAlignment.MiddleRight;
             tileViewItemElement7.ImageOptions.ImageToTextAlignment = DevExpress.XtraEditors.TileControlImageToTextAlignment.Top;
             tileViewItemElement7.Name = "RaiseImage";
@@ -439,7 +438,6 @@ namespace DevExpress.DevAV.Modules {
             tileViewItemElement8.Appearance.Normal.Options.UseFont = true;
             tileViewItemElement8.Appearance.Normal.Options.UseForeColor = true;
             tileViewItemElement8.ColumnIndex = 3;
-            tileViewItemElement8.ImageOptions.Image = global::DevExpress.DevAV.Properties.Resources.icon_about_16;
             tileViewItemElement8.ImageOptions.ImageAlignment = DevExpress.XtraEditors.TileItemContentAlignment.MiddleLeft;
             tileViewItemElement8.ImageOptions.ImageToTextAlignment = DevExpress.XtraEditors.TileControlImageToTextAlignment.Top;
             tileViewItemElement8.Name = "BonusImage";
@@ -567,7 +565,6 @@ namespace DevExpress.DevAV.Modules {
             this.tvTasks.TileSpans.Add(tableSpan7);
             this.tvTasks.TileSpans.Add(tableSpan8);
             tileViewItemElement9.ColumnIndex = 2;
-            tileViewItemElement9.ImageOptions.Image = global::DevExpress.DevAV.Properties.Resources.MediumPriority;
             tileViewItemElement9.ImageOptions.ImageAlignment = DevExpress.XtraEditors.TileItemContentAlignment.MiddleRight;
             tileViewItemElement9.Name = "PriorityImage";
             tileViewItemElement9.Text = "";
@@ -737,10 +734,10 @@ namespace DevExpress.DevAV.Modules {
             
             
             
-            this.images.Add("glyph_message", "image://svgimages/outlook inspired/glyph_message.svg");
-            this.images.Add("glyph_phone", "image://svgimages/outlook inspired/glyph_phone.svg");
-            this.images.Add("electronics_video", "image://svgimages/icon builder/electronics_video.svg");
-            this.images.Add("glyph_mail", "image://svgimages/outlook inspired/glyph_mail.svg");
+            this.images.Add("glyph_message", "icon/comment;Neutral");
+            this.images.Add("glyph_phone", "icon/phone_call;Neutral");
+            this.images.Add("electronics_video", "icon/video_camera;Neutral");
+            this.images.Add("glyph_mail", "icon/mail;Neutral");
             
             
             

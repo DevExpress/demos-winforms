@@ -72,8 +72,7 @@ Namespace DevExpress.DevAV
             Me.settingsPanel.Size = New System.Drawing.Size(228, 242)
             Me.settingsPanel.TabIndex = 4
             Me.btnPrint.Enabled = False
-            Me.btnPrint.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.btnPrint.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.icon-print-42x40.png"
+            Me.btnPrint.ImageOptions.ImageUri.Uri = "icon/printer"
             Me.btnPrint.ImageLocation = DevExpress.XtraEditors.ImageLocation.TopCenter
             Me.btnPrint.Location = New System.Drawing.Point(40, 89)
             Me.btnPrint.MaximumSize = New System.Drawing.Size(75, 75)

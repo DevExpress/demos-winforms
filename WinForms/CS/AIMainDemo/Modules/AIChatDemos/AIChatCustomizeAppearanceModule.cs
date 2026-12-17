@@ -76,7 +76,7 @@ namespace DevExpress.AI.Demos {
     }
 
     public class AIChatOverviewModuleOptions : AIChatModuleOptionsBase {
-        bool showHeader = true;
+        bool showHeader = false;
         public bool ShowHeader {
             get { return showHeader; }
             set {

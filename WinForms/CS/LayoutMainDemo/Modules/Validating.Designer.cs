@@ -19,7 +19,6 @@
         /// </summary>                                                                                       
         private void InitializeComponent() {
             this.components = new System.ComponentModel.Container();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Validating));
             this.dsCategories1 = new DevExpress.XtraLayout.Demos.dsCategories();
             this.layoutControl1 = new DevExpress.XtraLayout.LayoutControl();
             this.subTotalTextEdit = new DevExpress.XtraEditors.TextEdit();
@@ -409,7 +408,7 @@
             // 
             // layoutControlGroup3
             // 
-            this.layoutControlGroup3.CaptionImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("layoutControlGroup3.CaptionImageOptions.SvgImage")));
+            this.layoutControlGroup3.CaptionImageOptions.ImageUri.Uri = "windemoicons/layoutmaindemo/layoutmaindemo_product";
             this.layoutControlGroup3.CaptionImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.layoutControlGroup3.CustomizationFormText = "Products";
             this.layoutControlGroup3.ExpandButtonVisible = true;
@@ -529,9 +528,7 @@
             // 
             // layoutControlGroup4
             // 
-            this.layoutControlGroup4.CaptionImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("layoutControlGroup4.CaptionImageOptions.Image")));
-            this.layoutControlGroup4.CaptionImageOptions.ImageIndex = 7;
-            this.layoutControlGroup4.CaptionImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("layoutControlGroup4.CaptionImageOptions.SvgImage")));
+            this.layoutControlGroup4.CaptionImageOptions.ImageUri.Uri = "windemoicons/layoutmaindemo/layoutmaindemo_orderdetails";
             this.layoutControlGroup4.CaptionImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.layoutControlGroup4.CustomizationFormText = "Order Details";
             this.layoutControlGroup4.ExpandButtonVisible = true;

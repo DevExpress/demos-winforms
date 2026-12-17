@@ -34,7 +34,6 @@ namespace DevExpress.XtraMap.Demos {
             DevExpress.XtraEditors.Repository.TrackBarLabel trackBarLabel10 = new DevExpress.XtraEditors.Repository.TrackBarLabel();
             DevExpress.XtraEditors.Repository.TrackBarLabel trackBarLabel11 = new DevExpress.XtraEditors.Repository.TrackBarLabel();
             DevExpress.XtraEditors.Repository.TrackBarLabel trackBarLabel12 = new DevExpress.XtraEditors.Repository.TrackBarLabel();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Clustering));
             this.ItemsLayer = new DevExpress.XtraMap.VectorItemsLayer();
             this.ListSourceDataAdapter = new DevExpress.XtraMap.ListSourceDataAdapter();
             this.TilesLayer = new DevExpress.XtraMap.ImageLayer();
@@ -172,7 +171,7 @@ namespace DevExpress.XtraMap.Demos {
             this.chkClusteringByAttr.CheckStyle = DevExpress.XtraBars.BarCheckStyles.Radio;
             this.chkClusteringByAttr.GroupIndex = 4;
             this.chkClusteringByAttr.Id = 7;
-            this.chkClusteringByAttr.ImageOptions.SvgImage = global::DevExpress.XtraMap.Demos.Properties.Resources.Attribute;
+            this.chkClusteringByAttr.ImageOptions.ImageUri.Uri = "windemoicons/mapmaindemo/mapmaindemo_attribute";
             this.chkClusteringByAttr.Name = "chkClusteringByAttr";
             this.chkClusteringByAttr.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.Large;
             this.chkClusteringByAttr.CheckedChanged += new DevExpress.XtraBars.ItemClickEventHandler(this.OnRibbonItemClick);
@@ -185,7 +184,7 @@ namespace DevExpress.XtraMap.Demos {
             this.chkMarkerClustering.CheckStyle = DevExpress.XtraBars.BarCheckStyles.Radio;
             this.chkMarkerClustering.GroupIndex = 2;
             this.chkMarkerClustering.Id = 8;
-            this.chkMarkerClustering.ImageOptions.SvgImage = global::DevExpress.XtraMap.Demos.Properties.Resources.Marker;
+            this.chkMarkerClustering.ImageOptions.ImageUri.Uri = "windemoicons/mapmaindemo/mapmaindemo_marker";
             this.chkMarkerClustering.Name = "chkMarkerClustering";
             this.chkMarkerClustering.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.Large;
             this.chkMarkerClustering.CheckedChanged += new DevExpress.XtraBars.ItemClickEventHandler(this.OnRibbonItemClick);
@@ -196,7 +195,7 @@ namespace DevExpress.XtraMap.Demos {
             this.chkDistanceBasedClustering.CheckStyle = DevExpress.XtraBars.BarCheckStyles.Radio;
             this.chkDistanceBasedClustering.GroupIndex = 2;
             this.chkDistanceBasedClustering.Id = 9;
-            this.chkDistanceBasedClustering.ImageOptions.SvgImage = global::DevExpress.XtraMap.Demos.Properties.Resources.Distance_based;
+            this.chkDistanceBasedClustering.ImageOptions.ImageUri.Uri = "windemoicons/mapmaindemo/mapmaindemo_distance-based";
             this.chkDistanceBasedClustering.Name = "chkDistanceBasedClustering";
             this.chkDistanceBasedClustering.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.Large;
             this.chkDistanceBasedClustering.CheckedChanged += new DevExpress.XtraBars.ItemClickEventHandler(this.OnRibbonItemClick);
@@ -207,7 +206,7 @@ namespace DevExpress.XtraMap.Demos {
             this.chkWithoutClustering.CheckStyle = DevExpress.XtraBars.BarCheckStyles.Radio;
             this.chkWithoutClustering.GroupIndex = 2;
             this.chkWithoutClustering.Id = 10;
-            this.chkWithoutClustering.ImageOptions.SvgImage = global::DevExpress.XtraMap.Demos.Properties.Resources.None;
+            this.chkWithoutClustering.ImageOptions.ImageUri.Uri = "windemoicons/mapmaindemo/mapmaindemo_none";
             this.chkWithoutClustering.Name = "chkWithoutClustering";
             this.chkWithoutClustering.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.Large;
             this.chkWithoutClustering.CheckedChanged += new DevExpress.XtraBars.ItemClickEventHandler(this.OnRibbonItemClick);
@@ -220,7 +219,7 @@ namespace DevExpress.XtraMap.Demos {
             this.chkCustomFactory.CheckStyle = DevExpress.XtraBars.BarCheckStyles.Radio;
             this.chkCustomFactory.GroupIndex = 3;
             this.chkCustomFactory.Id = 12;
-            this.chkCustomFactory.ImageOptions.SvgImage = global::DevExpress.XtraMap.Demos.Properties.Resources.Custom_callout;
+            this.chkCustomFactory.ImageOptions.ImageUri.Uri = "windemoicons/mapmaindemo/mapmaindemo_custom%20callout";
             this.chkCustomFactory.Name = "chkCustomFactory";
             this.chkCustomFactory.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.Large;
             this.chkCustomFactory.CheckedChanged += new DevExpress.XtraBars.ItemClickEventHandler(this.OnRibbonItemClick);
@@ -231,7 +230,7 @@ namespace DevExpress.XtraMap.Demos {
             this.chkWitoutFactory.CheckStyle = DevExpress.XtraBars.BarCheckStyles.Radio;
             this.chkWitoutFactory.GroupIndex = 3;
             this.chkWitoutFactory.Id = 19;
-            this.chkWitoutFactory.ImageOptions.SvgImage = global::DevExpress.XtraMap.Demos.Properties.Resources.Default;
+            this.chkWitoutFactory.ImageOptions.ImageUri.Uri = "windemoicons/mapmaindemo/mapmaindemo_default";
             this.chkWitoutFactory.Name = "chkWitoutFactory";
             this.chkWitoutFactory.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.Large;
             this.chkWitoutFactory.CheckedChanged += new DevExpress.XtraBars.ItemClickEventHandler(this.OnRibbonItemClick);
@@ -244,7 +243,7 @@ namespace DevExpress.XtraMap.Demos {
             this.chkClusteringWitoutAttribute.CheckStyle = DevExpress.XtraBars.BarCheckStyles.Radio;
             this.chkClusteringWitoutAttribute.GroupIndex = 4;
             this.chkClusteringWitoutAttribute.Id = 20;
-            this.chkClusteringWitoutAttribute.ImageOptions.SvgImage = global::DevExpress.XtraMap.Demos.Properties.Resources.None;
+            this.chkClusteringWitoutAttribute.ImageOptions.ImageUri.Uri = "windemoicons/mapmaindemo/mapmaindemo_none";
             this.chkClusteringWitoutAttribute.Name = "chkClusteringWitoutAttribute";
             this.chkClusteringWitoutAttribute.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.Large;
             this.chkClusteringWitoutAttribute.CheckedChanged += new DevExpress.XtraBars.ItemClickEventHandler(this.OnRibbonItemClick);

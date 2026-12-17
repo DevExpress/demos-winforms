@@ -26,7 +26,6 @@ Namespace DevExpress.ApplicationUI.Demos.VisualEffects
         ''' </summary>
         Private Sub InitializeComponent()
             Me.components = New System.ComponentModel.Container()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.ApplicationUI.Demos.VisualEffects.ModuleGuides))
             Me.normalBackColorRepositoryItem = New DevExpress.XtraEditors.Repository.RepositoryItemColorEdit()
             Me.adornerUIManager = New DevExpress.Utils.VisualEffects.AdornerUIManager(Me.components)
             Me.guide1 = New DevExpress.Utils.VisualEffects.Guide()
@@ -134,7 +133,7 @@ Namespace DevExpress.ApplicationUI.Demos.VisualEffects
             ' 
             Me.styleNavigationPage.Caption = "Style changed"
             Me.styleNavigationPage.Controls.Add(Me.appearanceAccordionControl)
-            Me.styleNavigationPage.ImageOptions.SvgImage = CType((resources.GetObject("styleNavigationPage.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.styleNavigationPage.ImageOptions.ImageUri.Uri = "diagramicons/brush"
             Me.styleNavigationPage.ImageOptions.SvgImageSize = New System.Drawing.Size(24, 24)
             Me.styleNavigationPage.Name = "styleNavigationPage"
             Me.styleNavigationPage.Size = New System.Drawing.Size(241, 121)
@@ -209,7 +208,7 @@ Namespace DevExpress.ApplicationUI.Demos.VisualEffects
             ' 
             Me.settingsNavigationPage.Caption = "Text changed"
             Me.settingsNavigationPage.Controls.Add(Me.textAccordionControl)
-            Me.settingsNavigationPage.ImageOptions.SvgImage = CType((resources.GetObject("settingsNavigationPage.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.settingsNavigationPage.ImageOptions.ImageUri.Uri = "dashboards/scatterchartlabeloptions"
             Me.settingsNavigationPage.ImageOptions.SvgImageSize = New System.Drawing.Size(24, 24)
             Me.settingsNavigationPage.Name = "settingsNavigationPage"
             Me.settingsNavigationPage.Size = New System.Drawing.Size(259, 134)

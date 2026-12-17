@@ -188,20 +188,20 @@ Namespace DevExpress.XtraGrid.Demos
             Me.tileView1.ContextButtonOptions.TopPanelPadding = New System.Windows.Forms.Padding(5, 10, 12, 5)
             contextButton1.AlignmentOptions.Position = DevExpress.Utils.ContextItemPosition.Far
             contextButton1.Id = New System.Guid("46c5197d-a771-45bb-9de8-afed5491a3c5")
-            contextButton1.ImageOptionsCollection.ItemNormal.SvgImage = CType((resources.GetObject("resource.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            contextButton1.ImageOptionsCollection.ItemNormal.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_contextbutton1_2"
             contextButton1.Name = "cbExclamation"
             contextButton1.Visibility = DevExpress.Utils.ContextItemVisibility.Visible
             contextButton2.AlignmentOptions.Position = DevExpress.Utils.ContextItemPosition.Far
             contextButton2.Id = New System.Guid("b5ddbc13-0cf7-4468-afe5-8d6d6df06d77")
-            contextButton2.ImageOptionsCollection.ItemNormal.SvgImage = CType((resources.GetObject("resource.SvgImage1")), DevExpress.Utils.Svg.SvgImage)
+            contextButton2.ImageOptionsCollection.ItemNormal.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_contextbutton2"
             contextButton2.Name = "cbEdit"
             contextButton3.AlignmentOptions.Position = DevExpress.Utils.ContextItemPosition.Far
             contextButton3.Id = New System.Guid("07c1aaac-55bd-4ebc-b850-93a79dede0db")
-            contextButton3.ImageOptionsCollection.ItemNormal.SvgImage = CType((resources.GetObject("resource.SvgImage2")), DevExpress.Utils.Svg.SvgImage)
+            contextButton3.ImageOptionsCollection.ItemNormal.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_contextbutton3"
             contextButton3.Name = "cbRemove"
             contextButton4.AlignmentOptions.Position = DevExpress.Utils.ContextItemPosition.Far
             contextButton4.Id = New System.Guid("83ef3e55-2c44-470e-acca-c4d796b1ecbd")
-            contextButton4.ImageOptionsCollection.ItemNormal.SvgImage = CType((resources.GetObject("resource.SvgImage3")), DevExpress.Utils.Svg.SvgImage)
+            contextButton4.ImageOptionsCollection.ItemNormal.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_contextbutton4"
             contextButton4.Name = "cbShow"
             Me.tileView1.ContextButtons.Add(contextButton1)
             Me.tileView1.ContextButtons.Add(contextButton2)

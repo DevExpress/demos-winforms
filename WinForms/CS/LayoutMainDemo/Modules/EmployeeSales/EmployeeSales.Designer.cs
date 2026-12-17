@@ -27,7 +27,6 @@
             DevExpress.XtraGrid.GridFormatRule gridFormatRule1 = new DevExpress.XtraGrid.GridFormatRule();
             DevExpress.XtraEditors.FormatConditionRule3ColorScale formatConditionRule3ColorScale1 = new DevExpress.XtraEditors.FormatConditionRule3ColorScale();
             DevExpress.Sparkline.LineSparklineView lineSparklineView1 = new DevExpress.Sparkline.LineSparklineView();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(EmployeeSales));
             DevExpress.XtraEditors.ButtonsPanelControl.ButtonImageOptions buttonImageOptions1 = new DevExpress.XtraEditors.ButtonsPanelControl.ButtonImageOptions();
             this.dsOrder = new DevExpress.XtraLayout.Demos.dsOrder();
             this.bandGridControl = new DevExpress.XtraGrid.GridControl();
@@ -382,8 +381,7 @@
             this.repositoryItemHypertextLabel1.BorderStyle = DevExpress.XtraEditors.Controls.BorderStyles.NoBorder;
             this.repositoryItemHypertextLabel1.ButtonsStyle = DevExpress.XtraEditors.Controls.BorderStyles.NoBorder;
             this.repositoryItemHypertextLabel1.ContextImageOptions.Alignment = DevExpress.XtraEditors.ContextImageAlignment.Far;
-            this.repositoryItemHypertextLabel1.ContextImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("repositoryItemHypertextLabel1.ContextImageOptions.SvgImage")));
-            this.repositoryItemHypertextLabel1.ContextImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
+            this.repositoryItemHypertextLabel1.ContextImageOptions.ImageUri.Uri = "icon%20builder/actions_edit";
             this.repositoryItemHypertextLabel1.Name = "repositoryItemHypertextLabel1";
             this.repositoryItemHypertextLabel1.Click += new System.EventHandler(this.repositoryItemHypertextLabel1_Click);
             // 
@@ -636,7 +634,7 @@
             // 
             // layoutControlGroup2
             // 
-            buttonImageOptions1.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("buttonImageOptions1.SvgImage")));
+            buttonImageOptions1.ImageUri.Uri = "dashboards/gridresetcolumnwidths";
             buttonImageOptions1.SvgImageSize = new System.Drawing.Size(16, 16);
             this.layoutControlGroup2.CustomHeaderButtons.AddRange(new DevExpress.XtraEditors.ButtonPanel.IBaseButton[] {
             new DevExpress.XtraEditors.ButtonsPanelControl.GroupBoxButton("Reset", false, buttonImageOptions1, DevExpress.XtraBars.Docking2010.ButtonStyle.PushButton, "Reset", -1, true, null, true, false, true, null, -1)});

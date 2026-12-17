@@ -55,8 +55,7 @@ namespace DevExpress.DevAV.Modules {
             
             
             this.btnNew.Dock = System.Windows.Forms.DockStyle.Top;
-            this.btnNew.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.btnNew.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.NewProduct.svg?Size=16x16";
+            this.btnNew.ImageOptions.ImageUri.Uri = "icon/box_add;Size16";
             this.btnNew.ImageOptions.Location = DevExpress.XtraEditors.ImageLocation.MiddleCenter;
             this.btnNew.Location = new System.Drawing.Point(0, 0);
             this.btnNew.MaximumSize = new System.Drawing.Size(50, 28);

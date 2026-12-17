@@ -5,7 +5,6 @@ Imports DevExpress.DevAV.Presenters
 Imports DevExpress.DevAV.ViewModels
 Imports DevExpress.XtraBars.Docking2010
 Imports System.Drawing
-Imports DevExpress.DevAV.Common.Utils
 
 Namespace DevExpress.DevAV.Modules
 
@@ -23,7 +22,6 @@ Namespace DevExpress.DevAV.Modules
             BindEditors()
             UpdateColors()
             AddHandler LookAndFeel.StyleChanged, AddressOf LookAndFeel_StyleChanged
-            SwapFluentIcons(Me)
         End Sub
 
         Protected Overrides Sub OnDisposing()

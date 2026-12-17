@@ -64,10 +64,10 @@ Namespace DevExpress.HTML.Demos
             ' 
             Me.codeViewerPanel.Controls.Add(Me.templateViewer)
             Me.codeViewerPanel.Dock = System.Windows.Forms.DockStyle.Right
-            Me.codeViewerPanel.Location = New System.Drawing.Point(582, 0)
+            Me.codeViewerPanel.Location = New System.Drawing.Point(446, 0)
             Me.codeViewerPanel.Margin = New System.Windows.Forms.Padding(0)
             Me.codeViewerPanel.Name = "codeViewerPanel"
-            Me.codeViewerPanel.Size = New System.Drawing.Size(495, 612)
+            Me.codeViewerPanel.Size = New System.Drawing.Size(495, 575)
             Me.codeViewerPanel.TabIndex = 1
             Me.codeViewerPanel.Text = "sidePanel1"
             ' 
@@ -77,7 +77,7 @@ Namespace DevExpress.HTML.Demos
             Me.templateViewer.Location = New System.Drawing.Point(1, 0)
             Me.templateViewer.Margin = New System.Windows.Forms.Padding(6)
             Me.templateViewer.Name = "templateViewer"
-            Me.templateViewer.Size = New System.Drawing.Size(494, 612)
+            Me.templateViewer.Size = New System.Drawing.Size(494, 575)
             Me.templateViewer.TabIndex = 0
             ' 
             ' alertControl1
@@ -123,7 +123,7 @@ Namespace DevExpress.HTML.Demos
             ' 
             Me.buttonPanel.SetColumn(Me.showAlertButton, 1)
             Me.showAlertButton.Dock = System.Windows.Forms.DockStyle.Fill
-            Me.showAlertButton.Location = New System.Drawing.Point(184, 2)
+            Me.showAlertButton.Location = New System.Drawing.Point(116, 2)
             Me.showAlertButton.Margin = New System.Windows.Forms.Padding(2)
             Me.showAlertButton.Name = "showAlertButton"
             Me.buttonPanel.SetRow(Me.showAlertButton, 0)
@@ -144,29 +144,29 @@ Namespace DevExpress.HTML.Demos
             Me.mainPanel.Margin = New System.Windows.Forms.Padding(2)
             Me.mainPanel.Name = "mainPanel"
             Me.mainPanel.Rows.AddRange(New DevExpress.Utils.Layout.TablePanelRow() {New DevExpress.Utils.Layout.TablePanelRow(DevExpress.Utils.Layout.TablePanelEntityStyle.Relative, 10F), New DevExpress.Utils.Layout.TablePanelRow(DevExpress.Utils.Layout.TablePanelEntityStyle.Relative, 100F), New DevExpress.Utils.Layout.TablePanelRow(DevExpress.Utils.Layout.TablePanelEntityStyle.Relative, 36F), New DevExpress.Utils.Layout.TablePanelRow(DevExpress.Utils.Layout.TablePanelEntityStyle.AutoSize, 26F), New DevExpress.Utils.Layout.TablePanelRow(DevExpress.Utils.Layout.TablePanelEntityStyle.Absolute, 177F)})
-            Me.mainPanel.Size = New System.Drawing.Size(582, 612)
+            Me.mainPanel.Size = New System.Drawing.Size(446, 575)
             Me.mainPanel.TabIndex = 6
             ' 
             ' propertiesSeparator
             ' 
             Me.mainPanel.SetColumn(Me.propertiesSeparator, 0)
-            Me.propertiesSeparator.Location = New System.Drawing.Point(0, 434)
+            Me.propertiesSeparator.Location = New System.Drawing.Point(0, 396)
             Me.propertiesSeparator.Margin = New System.Windows.Forms.Padding(0)
             Me.propertiesSeparator.Name = "propertiesSeparator"
             Me.propertiesSeparator.Padding = New System.Windows.Forms.Padding(0)
             Me.mainPanel.SetRow(Me.propertiesSeparator, 3)
-            Me.propertiesSeparator.Size = New System.Drawing.Size(582, 2)
+            Me.propertiesSeparator.Size = New System.Drawing.Size(446, 2)
             Me.propertiesSeparator.TabIndex = 11
             ' 
             ' htmlPreview
             ' 
             Me.mainPanel.SetColumn(Me.htmlPreview, 0)
             Me.htmlPreview.Dock = System.Windows.Forms.DockStyle.Fill
-            Me.htmlPreview.Location = New System.Drawing.Point(2, 32)
+            Me.htmlPreview.Location = New System.Drawing.Point(2, 29)
             Me.htmlPreview.Margin = New System.Windows.Forms.Padding(2)
             Me.htmlPreview.Name = "htmlPreview"
             Me.mainPanel.SetRow(Me.htmlPreview, 1)
-            Me.htmlPreview.Size = New System.Drawing.Size(578, 293)
+            Me.htmlPreview.Size = New System.Drawing.Size(442, 267)
             Me.htmlPreview.TabIndex = 10
             ' 
             ' buttonPanel
@@ -175,12 +175,12 @@ Namespace DevExpress.HTML.Demos
             Me.buttonPanel.Columns.AddRange(New DevExpress.Utils.Layout.TablePanelColumn() {New DevExpress.Utils.Layout.TablePanelColumn(DevExpress.Utils.Layout.TablePanelEntityStyle.Relative, 26F), New DevExpress.Utils.Layout.TablePanelColumn(DevExpress.Utils.Layout.TablePanelEntityStyle.AutoSize, 400F), New DevExpress.Utils.Layout.TablePanelColumn(DevExpress.Utils.Layout.TablePanelEntityStyle.Relative, 26F)})
             Me.buttonPanel.Controls.Add(Me.showAlertButton)
             Me.buttonPanel.Dock = System.Windows.Forms.DockStyle.Fill
-            Me.buttonPanel.Location = New System.Drawing.Point(2, 327)
+            Me.buttonPanel.Location = New System.Drawing.Point(2, 298)
             Me.buttonPanel.Margin = New System.Windows.Forms.Padding(2, 0, 2, 2)
             Me.buttonPanel.Name = "buttonPanel"
             Me.mainPanel.SetRow(Me.buttonPanel, 2)
             Me.buttonPanel.Rows.AddRange(New DevExpress.Utils.Layout.TablePanelRow() {New DevExpress.Utils.Layout.TablePanelRow(DevExpress.Utils.Layout.TablePanelEntityStyle.AutoSize, 40F), New DevExpress.Utils.Layout.TablePanelRow(DevExpress.Utils.Layout.TablePanelEntityStyle.Relative, 50F)})
-            Me.buttonPanel.Size = New System.Drawing.Size(578, 105)
+            Me.buttonPanel.Size = New System.Drawing.Size(442, 96)
             Me.buttonPanel.TabIndex = 9
             ' 
             ' propertiesPanel
@@ -190,22 +190,22 @@ Namespace DevExpress.HTML.Demos
             Me.propertiesPanel.Controls.Add(Me.alertInfoProperties)
             Me.propertiesPanel.Controls.Add(Me.alertControlProperties)
             Me.propertiesPanel.Dock = System.Windows.Forms.DockStyle.Fill
-            Me.propertiesPanel.Location = New System.Drawing.Point(2, 438)
+            Me.propertiesPanel.Location = New System.Drawing.Point(2, 400)
             Me.propertiesPanel.Margin = New System.Windows.Forms.Padding(2)
             Me.propertiesPanel.Name = "propertiesPanel"
             Me.mainPanel.SetRow(Me.propertiesPanel, 4)
             Me.propertiesPanel.Rows.AddRange(New DevExpress.Utils.Layout.TablePanelRow() {New DevExpress.Utils.Layout.TablePanelRow(DevExpress.Utils.Layout.TablePanelEntityStyle.AutoSize, 26F)})
-            Me.propertiesPanel.Size = New System.Drawing.Size(578, 172)
+            Me.propertiesPanel.Size = New System.Drawing.Size(442, 173)
             Me.propertiesPanel.TabIndex = 8
             ' 
             ' alertInfoProperties
             ' 
             Me.propertiesPanel.SetColumn(Me.alertInfoProperties, 1)
             Me.alertInfoProperties.Dock = System.Windows.Forms.DockStyle.Fill
-            Me.alertInfoProperties.Location = New System.Drawing.Point(292, 3)
+            Me.alertInfoProperties.Location = New System.Drawing.Point(224, 3)
             Me.alertInfoProperties.Name = "alertInfoProperties"
             Me.propertiesPanel.SetRow(Me.alertInfoProperties, 0)
-            Me.alertInfoProperties.Size = New System.Drawing.Size(283, 166)
+            Me.alertInfoProperties.Size = New System.Drawing.Size(215, 167)
             Me.alertInfoProperties.TabIndex = 0
             ' 
             ' alertControlProperties
@@ -215,7 +215,7 @@ Namespace DevExpress.HTML.Demos
             Me.alertControlProperties.Location = New System.Drawing.Point(3, 3)
             Me.alertControlProperties.Name = "alertControlProperties"
             Me.propertiesPanel.SetRow(Me.alertControlProperties, 0)
-            Me.alertControlProperties.Size = New System.Drawing.Size(283, 166)
+            Me.alertControlProperties.Size = New System.Drawing.Size(215, 167)
             Me.alertControlProperties.TabIndex = 0
             ' 
             ' AlertControlModule
@@ -227,7 +227,7 @@ Namespace DevExpress.HTML.Demos
             Me.Controls.Add(Me.codeViewerPanel)
             Me.Margin = New System.Windows.Forms.Padding(4)
             Me.Name = "AlertControlModule"
-            Me.Size = New System.Drawing.Size(1077, 612)
+            Me.Size = New System.Drawing.Size(941, 575)
             Me.codeViewerPanel.ResumeLayout(False)
             CType((Me.svgImageCollection2), System.ComponentModel.ISupportInitialize).EndInit()
             CType((Me.mainPanel), System.ComponentModel.ISupportInitialize).EndInit()

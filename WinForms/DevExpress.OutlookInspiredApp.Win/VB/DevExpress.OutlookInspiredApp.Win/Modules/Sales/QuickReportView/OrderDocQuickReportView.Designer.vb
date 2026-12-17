@@ -349,7 +349,7 @@ Namespace DevExpress.DevAV.Modules
             Me.roundedSkinPanel1.SuspendLayout()
             Me.SuspendLayout()
             Me.stylesRibbonPageGroup1.CaptionButtonVisible = DevExpress.Utils.DefaultBoolean.[True]
-            Me.stylesRibbonPageGroup1.ImageOptions.Image = CType((resources.GetObject("stylesRibbonPageGroup1.ImageOptions.Image")), System.Drawing.Image)
+            Me.stylesRibbonPageGroup1.ImageOptions.ImageUri.Uri = "icon/text_style"
             Me.stylesRibbonPageGroup1.ItemLinks.Add(Me.galleryChangeStyleItem1)
             Me.stylesRibbonPageGroup1.Name = "stylesRibbonPageGroup1"
             Me.galleryChangeStyleItem1.Gallery.ColumnCount = 10
@@ -1027,7 +1027,7 @@ Namespace DevExpress.DevAV.Modules
             Me.tableCellSizeRibbonPageGroup1.ItemLinks.Add(Me.toggleTableAutoFitItem1, "F")
             Me.tableCellSizeRibbonPageGroup1.Name = "tableCellSizeRibbonPageGroup1"
             Me.tableAlignmentRibbonPageGroup1.CaptionButtonVisible = DevExpress.Utils.DefaultBoolean.[False]
-            Me.tableAlignmentRibbonPageGroup1.ImageOptions.Image = CType((resources.GetObject("tableAlignmentRibbonPageGroup1.ImageOptions.Image")), System.Drawing.Image)
+            Me.tableAlignmentRibbonPageGroup1.ImageOptions.ImageUri.Uri = "icon/text_align_left"
             Me.tableAlignmentRibbonPageGroup1.ItemLinks.Add(Me.toggleTableCellsTopLeftAlignmentItem1, "TL")
             Me.tableAlignmentRibbonPageGroup1.ItemLinks.Add(Me.toggleTableCellsMiddleLeftAlignmentItem1, "CL")
             Me.tableAlignmentRibbonPageGroup1.ItemLinks.Add(Me.toggleTableCellsBottomLeftAlignmentItem1, "BL")
@@ -1129,7 +1129,7 @@ Namespace DevExpress.DevAV.Modules
             Me.headerFooterRibbonPageGroup1.ItemLinks.Add(Me.insertPageCountItem1)
             Me.headerFooterRibbonPageGroup1.Name = "headerFooterRibbonPageGroup1"
             Me.textRibbonPageGroup1.CaptionButtonVisible = DevExpress.Utils.DefaultBoolean.[False]
-            Me.textRibbonPageGroup1.ImageOptions.Image = CType((resources.GetObject("textRibbonPageGroup1.ImageOptions.Image")), System.Drawing.Image)
+            Me.textRibbonPageGroup1.ImageOptions.ImageUri.Uri = "icon/document_page_text"
             Me.textRibbonPageGroup1.ItemLinks.Add(Me.insertTextBoxItem1, "X")
             Me.textRibbonPageGroup1.Name = "textRibbonPageGroup1"
             Me.symbolsRibbonPageGroup1.AllowTextClipping = False

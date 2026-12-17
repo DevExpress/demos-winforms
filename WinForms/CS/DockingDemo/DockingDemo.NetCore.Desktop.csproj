@@ -3,7 +3,7 @@
   <PropertyGroup>
     <ProjectGuid>{1E821CBA-1EB0-0516-2EE0-1BF1E7D7CD59}</ProjectGuid>
     <EnableDefaultItems>False</EnableDefaultItems>
-    <TargetFramework>net8.0-windows</TargetFramework>
+    <TargetFramework>net10.0-windows</TargetFramework>
     <UseWPF>True</UseWPF>
     <UseWindowsForms>True</UseWindowsForms>
     <EnableWindowsTargeting>True</EnableWindowsTargeting>
@@ -45,8 +45,8 @@
     
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="DevExpress.Win.Demos" VersionOverride="26.1.7" />
-    <PackageReference Include="DevExpress.Win.BonusSkins" VersionOverride="26.1.7" />
+    <PackageReference Include="DevExpress.Win.Demos" VersionOverride="26.2.3" />
+    <PackageReference Include="DevExpress.Win.BonusSkins" VersionOverride="26.2.3" />
     
     
     

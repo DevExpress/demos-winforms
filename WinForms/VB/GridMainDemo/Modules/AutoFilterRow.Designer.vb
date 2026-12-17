@@ -163,13 +163,13 @@ Namespace DevExpress.XtraGrid.Demos
             ' 
             ' svgImageCollection1
             ' 
-            Me.svgImageCollection1.Add("new", CType((resources.GetObject("svgImageCollection1.new")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("fixed", CType((resources.GetObject("svgImageCollection1.fixed")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("rejected", CType((resources.GetObject("svgImageCollection1.rejected")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("postponed", CType((resources.GetObject("svgImageCollection1.postponed")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("low", CType((resources.GetObject("svgImageCollection1.low")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("medium", CType((resources.GetObject("svgImageCollection1.medium")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("high", CType((resources.GetObject("svgImageCollection1.high")), DevExpress.Utils.Svg.SvgImage))
+            Me.svgImageCollection1.Add("new", "windemoicons/windemo_new")
+            Me.svgImageCollection1.Add("fixed", "windemoicons/gridmaindemo/gridmaindemo_fixed")
+            Me.svgImageCollection1.Add("rejected", "windemoicons/gridmaindemo/gridmaindemo_rejected")
+            Me.svgImageCollection1.Add("postponed", "windemoicons/gridmaindemo/gridmaindemo_postponed")
+            Me.svgImageCollection1.Add("low", "windemoicons/gridmaindemo/gridmaindemo_low")
+            Me.svgImageCollection1.Add("medium", "windemoicons/gridmaindemo/gridmaindemo_medium")
+            Me.svgImageCollection1.Add("high", "windemoicons/gridmaindemo/gridmaindemo_high")
             ' 
             ' colStatus
             ' 

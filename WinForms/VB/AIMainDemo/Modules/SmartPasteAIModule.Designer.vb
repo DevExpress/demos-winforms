@@ -35,6 +35,7 @@ Namespace DevExpress.AI.Demos
             Dim rowDefinition1 As DevExpress.XtraLayout.RowDefinition = New DevExpress.XtraLayout.RowDefinition()
             Dim rowDefinition2 As DevExpress.XtraLayout.RowDefinition = New DevExpress.XtraLayout.RowDefinition()
             Dim rowDefinition3 As DevExpress.XtraLayout.RowDefinition = New DevExpress.XtraLayout.RowDefinition()
+            Dim rowDefinition4 As DevExpress.XtraLayout.RowDefinition = New DevExpress.XtraLayout.RowDefinition()
             Me.roundedSkinPanel1 = New DevExpress.XtraEditors.RoundedSkinPanel()
             Me.panelControl1 = New DevExpress.XtraEditors.PanelControl()
             Me.tabPane1 = New DevExpress.XtraBars.Navigation.TabPane()
@@ -56,6 +57,7 @@ Namespace DevExpress.AI.Demos
             Me.radioGroup1 = New DevExpress.XtraEditors.TextEdit()
             Me.emailEdit1 = New DevExpress.XtraEditors.TextEdit()
             Me.simpleButtonPaste = New DevExpress.XtraEditors.SimpleButton()
+            Me.dateEdit1 = New DevExpress.XtraEditors.DateEdit()
             Me.Root = New DevExpress.XtraLayout.LayoutControlGroup()
             Me.layoutControlGroup3 = New DevExpress.XtraLayout.LayoutControlGroup()
             Me.pasteButtonGroup = New DevExpress.XtraLayout.LayoutControlGroup()
@@ -90,16 +92,15 @@ Namespace DevExpress.AI.Demos
             Me.layoutControl2 = New DevExpress.XtraLayout.LayoutControl()
             Me.labelControl3 = New DevExpress.XtraEditors.LabelControl()
             Me.simpleButtonCopyGrid = New DevExpress.XtraEditors.SimpleButton()
+            Me.checkEditValueParser = New DevExpress.XtraEditors.CheckEdit()
             Me.layoutControlGroup4 = New DevExpress.XtraLayout.LayoutControlGroup()
             Me.layoutControlItem15 = New DevExpress.XtraLayout.LayoutControlItem()
             Me.layoutControlItem16 = New DevExpress.XtraLayout.LayoutControlItem()
+            Me.layoutControlItem17 = New DevExpress.XtraLayout.LayoutControlItem()
             Me.behaviorManager1 = New DevExpress.Utils.Behaviors.BehaviorManager(Me.components)
             Me.layoutControl3 = New DevExpress.XtraLayout.LayoutControl()
-            Me.ucDisclaimerPanel1 = New DevExpress.AI.Demos.ucDisclaimerPanel()
             Me.layoutControlGroup5 = New DevExpress.XtraLayout.LayoutControlGroup()
             Me.lciRoundedSkinPanel1 = New DevExpress.XtraLayout.LayoutControlItem()
-            Me.lciUcDisclaimerPanel1 = New DevExpress.XtraLayout.LayoutControlItem()
-            Me.dateEdit1 = New DevExpress.XtraEditors.DateEdit()
             CType((Me.roundedSkinPanel1), System.ComponentModel.ISupportInitialize).BeginInit()
             Me.roundedSkinPanel1.SuspendLayout()
             CType((Me.panelControl1), System.ComponentModel.ISupportInitialize).BeginInit()
@@ -123,6 +124,8 @@ Namespace DevExpress.AI.Demos
             CType((Me.textEdit1.Properties), System.ComponentModel.ISupportInitialize).BeginInit()
             CType((Me.radioGroup1.Properties), System.ComponentModel.ISupportInitialize).BeginInit()
             CType((Me.emailEdit1.Properties), System.ComponentModel.ISupportInitialize).BeginInit()
+            CType((Me.dateEdit1.Properties), System.ComponentModel.ISupportInitialize).BeginInit()
+            CType((Me.dateEdit1.Properties.CalendarTimeProperties), System.ComponentModel.ISupportInitialize).BeginInit()
             CType((Me.Root), System.ComponentModel.ISupportInitialize).BeginInit()
             CType((Me.layoutControlGroup3), System.ComponentModel.ISupportInitialize).BeginInit()
             CType((Me.pasteButtonGroup), System.ComponentModel.ISupportInitialize).BeginInit()
@@ -156,25 +159,24 @@ Namespace DevExpress.AI.Demos
             Me.sidePanel2.SuspendLayout()
             CType((Me.layoutControl2), System.ComponentModel.ISupportInitialize).BeginInit()
             Me.layoutControl2.SuspendLayout()
+            CType((Me.checkEditValueParser.Properties), System.ComponentModel.ISupportInitialize).BeginInit()
             CType((Me.layoutControlGroup4), System.ComponentModel.ISupportInitialize).BeginInit()
             CType((Me.layoutControlItem15), System.ComponentModel.ISupportInitialize).BeginInit()
             CType((Me.layoutControlItem16), System.ComponentModel.ISupportInitialize).BeginInit()
+            CType((Me.layoutControlItem17), System.ComponentModel.ISupportInitialize).BeginInit()
             CType((Me.behaviorManager1), System.ComponentModel.ISupportInitialize).BeginInit()
             CType((Me.layoutControl3), System.ComponentModel.ISupportInitialize).BeginInit()
             Me.layoutControl3.SuspendLayout()
             CType((Me.layoutControlGroup5), System.ComponentModel.ISupportInitialize).BeginInit()
             CType((Me.lciRoundedSkinPanel1), System.ComponentModel.ISupportInitialize).BeginInit()
-            CType((Me.lciUcDisclaimerPanel1), System.ComponentModel.ISupportInitialize).BeginInit()
-            CType((Me.dateEdit1.Properties), System.ComponentModel.ISupportInitialize).BeginInit()
-            CType((Me.dateEdit1.Properties.CalendarTimeProperties), System.ComponentModel.ISupportInitialize).BeginInit()
             Me.SuspendLayout()
             ' 
             ' roundedSkinPanel1
             ' 
             Me.roundedSkinPanel1.Controls.Add(Me.panelControl1)
-            Me.roundedSkinPanel1.Location = New System.Drawing.Point(0, 103)
+            Me.roundedSkinPanel1.Location = New System.Drawing.Point(0, 84)
             Me.roundedSkinPanel1.Name = "roundedSkinPanel1"
-            Me.roundedSkinPanel1.Size = New System.Drawing.Size(992, 418)
+            Me.roundedSkinPanel1.Size = New System.Drawing.Size(992, 437)
             Me.roundedSkinPanel1.TabIndex = 3
             ' 
             ' panelControl1
@@ -183,10 +185,10 @@ Namespace DevExpress.AI.Demos
             Me.panelControl1.Controls.Add(Me.tabPane1)
             Me.panelControl1.Controls.Add(Me.sidePanel1)
             Me.panelControl1.Dock = System.Windows.Forms.DockStyle.Fill
-            Me.panelControl1.Location = New System.Drawing.Point(17, 17)
+            Me.panelControl1.Location = New System.Drawing.Point(9, 9)
             Me.panelControl1.MinimumSize = New System.Drawing.Size(32, 32)
             Me.panelControl1.Name = "panelControl1"
-            Me.panelControl1.Size = New System.Drawing.Size(958, 384)
+            Me.panelControl1.Size = New System.Drawing.Size(974, 419)
             Me.panelControl1.TabIndex = 3
             ' 
             ' tabPane1
@@ -195,13 +197,13 @@ Namespace DevExpress.AI.Demos
             Me.tabPane1.Controls.Add(Me.layoutTabNavigationPage)
             Me.tabPane1.Controls.Add(Me.schedulerControlTabNavigationPage)
             Me.tabPane1.Dock = System.Windows.Forms.DockStyle.Fill
-            Me.tabPane1.Location = New System.Drawing.Point(300, 0)
+            Me.tabPane1.Location = New System.Drawing.Point(335, 0)
             Me.tabPane1.MinimumSize = New System.Drawing.Size(32, 32)
             Me.tabPane1.Name = "tabPane1"
             Me.tabPane1.Pages.AddRange(New DevExpress.XtraBars.Navigation.NavigationPageBase() {Me.layoutTabNavigationPage, Me.gridTabNavigationPage, Me.schedulerControlTabNavigationPage})
-            Me.tabPane1.RegularSize = New System.Drawing.Size(658, 384)
+            Me.tabPane1.RegularSize = New System.Drawing.Size(639, 419)
             Me.tabPane1.SelectedPage = Me.layoutTabNavigationPage
-            Me.tabPane1.Size = New System.Drawing.Size(658, 384)
+            Me.tabPane1.Size = New System.Drawing.Size(639, 419)
             Me.tabPane1.TabIndex = 2
             Me.tabPane1.Text = "SchedulerControl"
             AddHandler Me.tabPane1.SelectedPageIndexChanged, New System.EventHandler(AddressOf Me.tabPane1_SelectedPageIndexChanged)
@@ -239,7 +241,7 @@ Namespace DevExpress.AI.Demos
             Me.layoutTabNavigationPage.Caption = "LayoutControl"
             Me.layoutTabNavigationPage.Controls.Add(Me.layoutControl1)
             Me.layoutTabNavigationPage.Name = "layoutTabNavigationPage"
-            Me.layoutTabNavigationPage.Size = New System.Drawing.Size(658, 343)
+            Me.layoutTabNavigationPage.Size = New System.Drawing.Size(639, 378)
             ' 
             ' layoutControl1
             ' 
@@ -264,7 +266,7 @@ Namespace DevExpress.AI.Demos
             Me.layoutControl1.Name = "layoutControl1"
             Me.layoutControl1.OptionsCustomizationForm.DesignTimeCustomizationFormPositionAndSize = New System.Drawing.Rectangle(909, 302, 922, 730)
             Me.layoutControl1.Root = Me.Root
-            Me.layoutControl1.Size = New System.Drawing.Size(658, 343)
+            Me.layoutControl1.Size = New System.Drawing.Size(639, 378)
             Me.layoutControl1.TabIndex = 0
             Me.layoutControl1.Text = "layoutControl1"
             ' 
@@ -273,7 +275,7 @@ Namespace DevExpress.AI.Demos
             Me.labelControl2.Appearance.Options.UseTextOptions = True
             Me.labelControl2.Appearance.TextOptions.WordWrap = DevExpress.Utils.WordWrap.Wrap
             Me.labelControl2.AutoSizeMode = DevExpress.XtraEditors.LabelAutoSizeMode.Vertical
-            Me.labelControl2.Location = New System.Drawing.Point(92, 16)
+            Me.labelControl2.Location = New System.Drawing.Point(90, 16)
             Me.labelControl2.Name = "labelControl2"
             Me.labelControl2.Size = New System.Drawing.Size(221, 26)
             Me.labelControl2.StyleController = Me.layoutControl1
@@ -282,7 +284,7 @@ Namespace DevExpress.AI.Demos
             ' 
             ' textEdit111
             ' 
-            Me.textEdit111.Location = New System.Drawing.Point(238, 155)
+            Me.textEdit111.Location = New System.Drawing.Point(236, 155)
             Me.textEdit111.Name = "textEdit111"
             Me.textEdit111.Size = New System.Drawing.Size(64, 28)
             Me.textEdit111.StyleController = Me.layoutControl1
@@ -290,39 +292,39 @@ Namespace DevExpress.AI.Demos
             ' 
             ' textEdit112
             ' 
-            Me.textEdit112.Location = New System.Drawing.Point(438, 155)
+            Me.textEdit112.Location = New System.Drawing.Point(436, 155)
             Me.textEdit112.Name = "textEdit112"
-            Me.textEdit112.Size = New System.Drawing.Size(95, 28)
+            Me.textEdit112.Size = New System.Drawing.Size(97, 28)
             Me.textEdit112.StyleController = Me.layoutControl1
             Me.textEdit112.TabIndex = 5
             ' 
             ' textEdit1121
             ' 
-            Me.textEdit1121.Location = New System.Drawing.Point(238, 189)
+            Me.textEdit1121.Location = New System.Drawing.Point(236, 189)
             Me.textEdit1121.Name = "textEdit1121"
-            Me.textEdit1121.Size = New System.Drawing.Size(295, 28)
+            Me.textEdit1121.Size = New System.Drawing.Size(297, 28)
             Me.textEdit1121.StyleController = Me.layoutControl1
             Me.textEdit1121.TabIndex = 6
             ' 
             ' textEdit11
             ' 
-            Me.textEdit11.Location = New System.Drawing.Point(238, 310)
+            Me.textEdit11.Location = New System.Drawing.Point(236, 310)
             Me.textEdit11.Name = "textEdit11"
-            Me.textEdit11.Size = New System.Drawing.Size(295, 28)
+            Me.textEdit11.Size = New System.Drawing.Size(297, 28)
             Me.textEdit11.StyleController = Me.layoutControl1
             Me.textEdit11.TabIndex = 10
             ' 
             ' textEdit21
             ' 
-            Me.textEdit21.Location = New System.Drawing.Point(238, 344)
+            Me.textEdit21.Location = New System.Drawing.Point(236, 344)
             Me.textEdit21.Name = "textEdit21"
-            Me.textEdit21.Size = New System.Drawing.Size(295, 28)
+            Me.textEdit21.Size = New System.Drawing.Size(297, 28)
             Me.textEdit21.StyleController = Me.layoutControl1
             Me.textEdit21.TabIndex = 11
             ' 
             ' textEdit41
             ' 
-            Me.textEdit41.Location = New System.Drawing.Point(238, 412)
+            Me.textEdit41.Location = New System.Drawing.Point(236, 412)
             Me.textEdit41.Name = "textEdit41"
             Me.textEdit41.Size = New System.Drawing.Size(64, 28)
             Me.textEdit41.StyleController = Me.layoutControl1
@@ -330,51 +332,51 @@ Namespace DevExpress.AI.Demos
             ' 
             ' textEdit31
             ' 
-            Me.textEdit31.Location = New System.Drawing.Point(238, 378)
+            Me.textEdit31.Location = New System.Drawing.Point(236, 378)
             Me.textEdit31.Name = "textEdit31"
-            Me.textEdit31.Size = New System.Drawing.Size(295, 28)
+            Me.textEdit31.Size = New System.Drawing.Size(297, 28)
             Me.textEdit31.StyleController = Me.layoutControl1
             Me.textEdit31.TabIndex = 13
             ' 
             ' textEdit5
             ' 
-            Me.textEdit5.Location = New System.Drawing.Point(438, 412)
+            Me.textEdit5.Location = New System.Drawing.Point(436, 412)
             Me.textEdit5.Name = "textEdit5"
-            Me.textEdit5.Size = New System.Drawing.Size(95, 28)
+            Me.textEdit5.Size = New System.Drawing.Size(97, 28)
             Me.textEdit5.StyleController = Me.layoutControl1
             Me.textEdit5.TabIndex = 14
             ' 
             ' textEdit1
             ' 
-            Me.textEdit1.Location = New System.Drawing.Point(469, 16)
+            Me.textEdit1.Location = New System.Drawing.Point(467, 16)
             Me.textEdit1.Name = "textEdit1"
-            Me.textEdit1.Size = New System.Drawing.Size(80, 28)
+            Me.textEdit1.Size = New System.Drawing.Size(82, 28)
             Me.textEdit1.StyleController = Me.layoutControl1
             Me.textEdit1.TabIndex = 15
             ' 
             ' radioGroup1
             ' 
-            Me.radioGroup1.Location = New System.Drawing.Point(469, 84)
+            Me.radioGroup1.Location = New System.Drawing.Point(467, 84)
             Me.radioGroup1.Name = "radioGroup1"
-            Me.radioGroup1.Size = New System.Drawing.Size(80, 28)
+            Me.radioGroup1.Size = New System.Drawing.Size(82, 28)
             Me.radioGroup1.StyleController = Me.layoutControl1
             Me.radioGroup1.TabIndex = 16
             ' 
             ' emailEdit1
             ' 
             Me.emailEdit1.EditValue = ""
-            Me.emailEdit1.Location = New System.Drawing.Point(238, 223)
+            Me.emailEdit1.Location = New System.Drawing.Point(236, 223)
             Me.emailEdit1.MaximumSize = New System.Drawing.Size(400, 0)
             Me.emailEdit1.MinimumSize = New System.Drawing.Size(250, 0)
             Me.emailEdit1.Name = "emailEdit1"
-            Me.emailEdit1.Size = New System.Drawing.Size(295, 28)
+            Me.emailEdit1.Size = New System.Drawing.Size(297, 28)
             Me.emailEdit1.StyleController = Me.layoutControl1
             Me.emailEdit1.TabIndex = 7
             ' 
             ' simpleButtonPaste
             ' 
             Me.simpleButtonPaste.AutoWidthInLayoutControl = True
-            Me.simpleButtonPaste.Location = New System.Drawing.Point(92, 48)
+            Me.simpleButtonPaste.Location = New System.Drawing.Point(90, 48)
             Me.simpleButtonPaste.Name = "simpleButtonPaste"
             Me.simpleButtonPaste.Padding = New System.Windows.Forms.Padding(20, 0, 20, 0)
             Me.simpleButtonPaste.Size = New System.Drawing.Size(171, 28)
@@ -383,22 +385,39 @@ Namespace DevExpress.AI.Demos
             Me.simpleButtonPaste.Text = "AI-powered Smart Paste"
             AddHandler Me.simpleButtonPaste.Click, New System.EventHandler(AddressOf Me.simpleButtonPaste_Click)
             ' 
+            ' dateEdit1
+            ' 
+            Me.dateEdit1.EditValue = Nothing
+            Me.dateEdit1.Location = New System.Drawing.Point(467, 50)
+            Me.dateEdit1.Name = "dateEdit1"
+            Me.dateEdit1.Properties.CalendarTimeProperties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)})
+            Me.dateEdit1.Properties.DisplayFormat.FormatString = ""
+            Me.dateEdit1.Properties.DisplayFormat.FormatType = DevExpress.Utils.FormatType.DateTime
+            Me.dateEdit1.Properties.EditFormat.FormatString = ""
+            Me.dateEdit1.Properties.EditFormat.FormatType = DevExpress.Utils.FormatType.DateTime
+            Me.dateEdit1.Properties.MaskSettings.[Set]("mask", "d")
+            Me.dateEdit1.Properties.MaskSettings.[Set]("MaskManagerType", GetType(DevExpress.Data.Mask.DateOnlyMaskManager))
+            Me.dateEdit1.Properties.MaskSettings.[Set]("MaskManagerSignature", "allowNull=False")
+            Me.dateEdit1.Size = New System.Drawing.Size(82, 28)
+            Me.dateEdit1.StyleController = Me.layoutControl1
+            Me.dateEdit1.TabIndex = 17
+            ' 
             ' Root
             ' 
             Me.Root.EnableIndentsWithoutBorders = DevExpress.Utils.DefaultBoolean.[True]
             Me.Root.GroupBordersVisible = False
             Me.Root.Items.AddRange(New DevExpress.XtraLayout.BaseLayoutItem() {Me.layoutControlGroup3, Me.emptySpaceItem5, Me.emptySpaceItem6})
             Me.Root.Name = "Root"
-            Me.Root.Size = New System.Drawing.Size(641, 482)
+            Me.Root.Size = New System.Drawing.Size(622, 482)
             Me.Root.TextVisible = False
             ' 
             ' layoutControlGroup3
             ' 
             Me.layoutControlGroup3.GroupBordersVisible = False
             Me.layoutControlGroup3.Items.AddRange(New DevExpress.XtraLayout.BaseLayoutItem() {Me.pasteButtonGroup, Me.topLayoutGroup, Me.layoutControlGroup1, Me.layoutControlGroup2, Me.emptySpaceItem2})
-            Me.layoutControlGroup3.Location = New System.Drawing.Point(76, 0)
+            Me.layoutControlGroup3.Location = New System.Drawing.Point(74, 0)
             Me.layoutControlGroup3.Name = "layoutControlGroup3"
-            Me.layoutControlGroup3.Size = New System.Drawing.Size(463, 456)
+            Me.layoutControlGroup3.Size = New System.Drawing.Size(465, 456)
             ' 
             ' pasteButtonGroup
             ' 
@@ -439,7 +458,7 @@ Namespace DevExpress.AI.Demos
             Me.topLayoutGroup.Items.AddRange(New DevExpress.XtraLayout.BaseLayoutItem() {Me.layoutControlItem12, Me.layoutControlItem14, Me.layoutControlItem13, Me.emptySpaceItem1})
             Me.topLayoutGroup.Location = New System.Drawing.Point(227, 0)
             Me.topLayoutGroup.Name = "topLayoutGroup"
-            Me.topLayoutGroup.Size = New System.Drawing.Size(236, 102)
+            Me.topLayoutGroup.Size = New System.Drawing.Size(238, 102)
             Me.topLayoutGroup.TextVisible = False
             ' 
             ' layoutControlItem12
@@ -447,7 +466,7 @@ Namespace DevExpress.AI.Demos
             Me.layoutControlItem12.Control = Me.textEdit1
             Me.layoutControlItem12.Location = New System.Drawing.Point(20, 0)
             Me.layoutControlItem12.Name = "layoutControlItem12"
-            Me.layoutControlItem12.Size = New System.Drawing.Size(216, 34)
+            Me.layoutControlItem12.Size = New System.Drawing.Size(218, 34)
             Me.layoutControlItem12.Text = "Amount Due"
             Me.layoutControlItem12.TextSize = New System.Drawing.Size(114, 13)
             ' 
@@ -456,7 +475,7 @@ Namespace DevExpress.AI.Demos
             Me.layoutControlItem14.Control = Me.dateEdit1
             Me.layoutControlItem14.Location = New System.Drawing.Point(20, 34)
             Me.layoutControlItem14.Name = "layoutControlItem14"
-            Me.layoutControlItem14.Size = New System.Drawing.Size(216, 34)
+            Me.layoutControlItem14.Size = New System.Drawing.Size(218, 34)
             Me.layoutControlItem14.Text = "Statement Date"
             Me.layoutControlItem14.TextSize = New System.Drawing.Size(114, 13)
             ' 
@@ -465,7 +484,7 @@ Namespace DevExpress.AI.Demos
             Me.layoutControlItem13.Control = Me.radioGroup1
             Me.layoutControlItem13.Location = New System.Drawing.Point(20, 68)
             Me.layoutControlItem13.Name = "layoutControlItem13"
-            Me.layoutControlItem13.Size = New System.Drawing.Size(216, 34)
+            Me.layoutControlItem13.Size = New System.Drawing.Size(218, 34)
             Me.layoutControlItem13.Text = "Account Number"
             Me.layoutControlItem13.TextSize = New System.Drawing.Size(114, 13)
             ' 
@@ -485,7 +504,7 @@ Namespace DevExpress.AI.Demos
             Me.layoutControlGroup1.Items.AddRange(New DevExpress.XtraLayout.BaseLayoutItem() {Me.layoutControlItem6, Me.layoutControlItem8, Me.layoutControlItem10, Me.layoutControlItem7})
             Me.layoutControlGroup1.Location = New System.Drawing.Point(0, 102)
             Me.layoutControlGroup1.Name = "layoutControlGroup1"
-            Me.layoutControlGroup1.Size = New System.Drawing.Size(463, 155)
+            Me.layoutControlGroup1.Size = New System.Drawing.Size(465, 155)
             Me.layoutControlGroup1.Text = "<b>Billing Information</b>"
             ' 
             ' layoutControlItem6
@@ -508,7 +527,7 @@ Namespace DevExpress.AI.Demos
             Me.layoutControlItem8.CustomizationFormText = "Phone Number"
             Me.layoutControlItem8.Location = New System.Drawing.Point(0, 34)
             Me.layoutControlItem8.Name = "layoutControlItem8"
-            Me.layoutControlItem8.Size = New System.Drawing.Size(431, 34)
+            Me.layoutControlItem8.Size = New System.Drawing.Size(433, 34)
             Me.layoutControlItem8.Text = "Phone Number"
             Me.layoutControlItem8.TextSize = New System.Drawing.Size(114, 13)
             ' 
@@ -517,7 +536,7 @@ Namespace DevExpress.AI.Demos
             Me.layoutControlItem10.Control = Me.emailEdit1
             Me.layoutControlItem10.Location = New System.Drawing.Point(0, 68)
             Me.layoutControlItem10.Name = "layoutControlItem10"
-            Me.layoutControlItem10.Size = New System.Drawing.Size(431, 34)
+            Me.layoutControlItem10.Size = New System.Drawing.Size(433, 34)
             Me.layoutControlItem10.Text = "Email"
             Me.layoutControlItem10.TextSize = New System.Drawing.Size(114, 13)
             ' 
@@ -529,7 +548,7 @@ Namespace DevExpress.AI.Demos
             Me.layoutControlItem7.CustomizationFormText = "Last Name:"
             Me.layoutControlItem7.Location = New System.Drawing.Point(200, 0)
             Me.layoutControlItem7.Name = "layoutControlItem7"
-            Me.layoutControlItem7.Size = New System.Drawing.Size(231, 34)
+            Me.layoutControlItem7.Size = New System.Drawing.Size(233, 34)
             Me.layoutControlItem7.Text = "Last Name"
             Me.layoutControlItem7.TextSize = New System.Drawing.Size(114, 13)
             ' 
@@ -540,7 +559,7 @@ Namespace DevExpress.AI.Demos
             Me.layoutControlGroup2.Items.AddRange(New DevExpress.XtraLayout.BaseLayoutItem() {Me.layoutControlItem1, Me.layoutControlItem2, Me.layoutControlItem3, Me.layoutControlItem5, Me.layoutControlItem4})
             Me.layoutControlGroup2.Location = New System.Drawing.Point(0, 257)
             Me.layoutControlGroup2.Name = "layoutControlGroup2"
-            Me.layoutControlGroup2.Size = New System.Drawing.Size(463, 189)
+            Me.layoutControlGroup2.Size = New System.Drawing.Size(465, 189)
             Me.layoutControlGroup2.Text = "<b>Billing Address</b>"
             ' 
             ' layoutControlItem1
@@ -551,7 +570,7 @@ Namespace DevExpress.AI.Demos
             Me.layoutControlItem1.CustomizationFormText = "Address line 1"
             Me.layoutControlItem1.Location = New System.Drawing.Point(0, 0)
             Me.layoutControlItem1.Name = "layoutControlItem1"
-            Me.layoutControlItem1.Size = New System.Drawing.Size(431, 34)
+            Me.layoutControlItem1.Size = New System.Drawing.Size(433, 34)
             Me.layoutControlItem1.Text = "Line 1"
             Me.layoutControlItem1.TextSize = New System.Drawing.Size(114, 13)
             ' 
@@ -563,7 +582,7 @@ Namespace DevExpress.AI.Demos
             Me.layoutControlItem2.CustomizationFormText = "Address line 2:"
             Me.layoutControlItem2.Location = New System.Drawing.Point(0, 34)
             Me.layoutControlItem2.Name = "layoutControlItem2"
-            Me.layoutControlItem2.Size = New System.Drawing.Size(431, 34)
+            Me.layoutControlItem2.Size = New System.Drawing.Size(433, 34)
             Me.layoutControlItem2.Text = "Line 2"
             Me.layoutControlItem2.TextSize = New System.Drawing.Size(114, 13)
             ' 
@@ -575,7 +594,7 @@ Namespace DevExpress.AI.Demos
             Me.layoutControlItem3.CustomizationFormText = "City:"
             Me.layoutControlItem3.Location = New System.Drawing.Point(0, 68)
             Me.layoutControlItem3.Name = "layoutControlItem3"
-            Me.layoutControlItem3.Size = New System.Drawing.Size(431, 34)
+            Me.layoutControlItem3.Size = New System.Drawing.Size(433, 34)
             Me.layoutControlItem3.Text = "City"
             Me.layoutControlItem3.TextSize = New System.Drawing.Size(114, 13)
             ' 
@@ -587,7 +606,7 @@ Namespace DevExpress.AI.Demos
             Me.layoutControlItem5.CustomizationFormText = "ZIP"
             Me.layoutControlItem5.Location = New System.Drawing.Point(200, 102)
             Me.layoutControlItem5.Name = "layoutControlItem5"
-            Me.layoutControlItem5.Size = New System.Drawing.Size(231, 34)
+            Me.layoutControlItem5.Size = New System.Drawing.Size(233, 34)
             Me.layoutControlItem5.Text = "ZIP"
             Me.layoutControlItem5.TextSize = New System.Drawing.Size(114, 13)
             ' 
@@ -607,19 +626,19 @@ Namespace DevExpress.AI.Demos
             ' 
             Me.emptySpaceItem2.Location = New System.Drawing.Point(0, 446)
             Me.emptySpaceItem2.Name = "emptySpaceItem2"
-            Me.emptySpaceItem2.Size = New System.Drawing.Size(463, 10)
+            Me.emptySpaceItem2.Size = New System.Drawing.Size(465, 10)
             ' 
             ' emptySpaceItem5
             ' 
             Me.emptySpaceItem5.Location = New System.Drawing.Point(0, 0)
             Me.emptySpaceItem5.Name = "emptySpaceItem5"
-            Me.emptySpaceItem5.Size = New System.Drawing.Size(76, 456)
+            Me.emptySpaceItem5.Size = New System.Drawing.Size(74, 456)
             ' 
             ' emptySpaceItem6
             ' 
             Me.emptySpaceItem6.Location = New System.Drawing.Point(539, 0)
             Me.emptySpaceItem6.Name = "emptySpaceItem6"
-            Me.emptySpaceItem6.Size = New System.Drawing.Size(76, 456)
+            Me.emptySpaceItem6.Size = New System.Drawing.Size(57, 456)
             ' 
             ' schedulerControlTabNavigationPage
             ' 
@@ -675,19 +694,19 @@ Namespace DevExpress.AI.Demos
             Me.sidePanel1.MaximumSize = New System.Drawing.Size(500, 0)
             Me.sidePanel1.MinimumSize = New System.Drawing.Size(300, 0)
             Me.sidePanel1.Name = "sidePanel1"
-            Me.sidePanel1.Size = New System.Drawing.Size(300, 384)
+            Me.sidePanel1.Size = New System.Drawing.Size(335, 419)
             Me.sidePanel1.TabIndex = 0
             Me.sidePanel1.Text = "sidePanel1"
             ' 
             ' memoEdit1
             ' 
             Me.memoEdit1.Dock = System.Windows.Forms.DockStyle.Fill
-            Me.memoEdit1.Location = New System.Drawing.Point(0, 106)
+            Me.memoEdit1.Location = New System.Drawing.Point(0, 119)
             Me.memoEdit1.Name = "memoEdit1"
             Me.memoEdit1.Properties.BorderStyle = DevExpress.XtraEditors.Controls.BorderStyles.NoBorder
             Me.memoEdit1.Properties.[ReadOnly] = True
             Me.memoEdit1.Properties.UseReadOnlyAppearance = False
-            Me.memoEdit1.Size = New System.Drawing.Size(299, 278)
+            Me.memoEdit1.Size = New System.Drawing.Size(334, 300)
             Me.memoEdit1.TabIndex = 0
             ' 
             ' sidePanel2
@@ -696,7 +715,7 @@ Namespace DevExpress.AI.Demos
             Me.sidePanel2.Dock = System.Windows.Forms.DockStyle.Top
             Me.sidePanel2.Location = New System.Drawing.Point(0, 0)
             Me.sidePanel2.Name = "sidePanel2"
-            Me.sidePanel2.Size = New System.Drawing.Size(299, 106)
+            Me.sidePanel2.Size = New System.Drawing.Size(334, 119)
             Me.sidePanel2.TabIndex = 5
             Me.sidePanel2.Text = "sidePanel2"
             ' 
@@ -705,12 +724,13 @@ Namespace DevExpress.AI.Demos
             Me.layoutControl2.AllowCustomization = False
             Me.layoutControl2.Controls.Add(Me.labelControl3)
             Me.layoutControl2.Controls.Add(Me.simpleButtonCopyGrid)
+            Me.layoutControl2.Controls.Add(Me.checkEditValueParser)
             Me.layoutControl2.Dock = System.Windows.Forms.DockStyle.Top
             Me.layoutControl2.Location = New System.Drawing.Point(0, 0)
             Me.layoutControl2.Name = "layoutControl2"
             Me.layoutControl2.OptionsCustomizationForm.DesignTimeCustomizationFormPositionAndSize = New System.Drawing.Rectangle(639, 0, 807, 791)
             Me.layoutControl2.Root = Me.layoutControlGroup4
-            Me.layoutControl2.Size = New System.Drawing.Size(299, 98)
+            Me.layoutControl2.Size = New System.Drawing.Size(334, 132)
             Me.layoutControl2.TabIndex = 4
             Me.layoutControl2.Text = "layoutControl2"
             ' 
@@ -724,7 +744,7 @@ Namespace DevExpress.AI.Demos
             Me.labelControl3.LineOrientation = DevExpress.XtraEditors.LabelLineOrientation.Horizontal
             Me.labelControl3.Location = New System.Drawing.Point(16, 16)
             Me.labelControl3.Name = "labelControl3"
-            Me.labelControl3.Size = New System.Drawing.Size(267, 26)
+            Me.labelControl3.Size = New System.Drawing.Size(302, 26)
             Me.labelControl3.StyleController = Me.layoutControl2
             Me.labelControl3.TabIndex = 0
             Me.labelControl3.Text = "Step 1: Copy Memo Editor text (you can modify memo text as desired)."
@@ -735,7 +755,7 @@ Namespace DevExpress.AI.Demos
             Me.simpleButtonCopyGrid.Appearance.BackColor = DevExpress.LookAndFeel.DXSkinColors.FillColors.Question
             Me.simpleButtonCopyGrid.Appearance.Options.UseBackColor = True
             Me.simpleButtonCopyGrid.AutoWidthInLayoutControl = True
-            Me.simpleButtonCopyGrid.Location = New System.Drawing.Point(100, 54)
+            Me.simpleButtonCopyGrid.Location = New System.Drawing.Point(117, 56)
             Me.simpleButtonCopyGrid.Name = "simpleButtonCopyGrid"
             Me.simpleButtonCopyGrid.Padding = New System.Windows.Forms.Padding(20, 0, 20, 0)
             Me.simpleButtonCopyGrid.Size = New System.Drawing.Size(98, 28)
@@ -744,28 +764,41 @@ Namespace DevExpress.AI.Demos
             Me.simpleButtonCopyGrid.Text = "Copy Text"
             AddHandler Me.simpleButtonCopyGrid.Click, New System.EventHandler(AddressOf Me.simpleButtonCopy_Click)
             ' 
+            ' checkEditValueParser
+            ' 
+            Me.checkEditValueParser.EditValue = True
+            Me.checkEditValueParser.Location = New System.Drawing.Point(35, 90)
+            Me.checkEditValueParser.Name = "checkEditValueParser"
+            Me.checkEditValueParser.Properties.Caption = "Use custom SmartPaste value parser"
+            Me.checkEditValueParser.Size = New System.Drawing.Size(263, 22)
+            Me.checkEditValueParser.StyleController = Me.layoutControl2
+            Me.checkEditValueParser.TabIndex = 2
+            AddHandler Me.checkEditValueParser.CheckedChanged, New System.EventHandler(AddressOf Me.checkEditValueParser_CheckedChanged)
+            ' 
             ' layoutControlGroup4
             ' 
             Me.layoutControlGroup4.EnableIndentsWithoutBorders = DevExpress.Utils.DefaultBoolean.[True]
             Me.layoutControlGroup4.GroupBordersVisible = False
-            Me.layoutControlGroup4.Items.AddRange(New DevExpress.XtraLayout.BaseLayoutItem() {Me.layoutControlItem15, Me.layoutControlItem16})
+            Me.layoutControlGroup4.Items.AddRange(New DevExpress.XtraLayout.BaseLayoutItem() {Me.layoutControlItem15, Me.layoutControlItem16, Me.layoutControlItem17})
             Me.layoutControlGroup4.LayoutMode = DevExpress.XtraLayout.Utils.LayoutMode.Table
             Me.layoutControlGroup4.Name = "Root"
             columnDefinition1.SizeType = System.Windows.Forms.SizeType.Percent
             columnDefinition1.Width = 50R
             columnDefinition2.SizeType = System.Windows.Forms.SizeType.AutoSize
-            columnDefinition2.Width = 104R
+            columnDefinition2.Width = 269R
             columnDefinition3.SizeType = System.Windows.Forms.SizeType.Percent
             columnDefinition3.Width = 50R
             Me.layoutControlGroup4.OptionsTableLayoutGroup.ColumnDefinitions.AddRange(New DevExpress.XtraLayout.ColumnDefinition() {columnDefinition1, columnDefinition2, columnDefinition3})
             rowDefinition1.Height = 32R
             rowDefinition1.SizeType = System.Windows.Forms.SizeType.AutoSize
-            rowDefinition2.Height = 100R
-            rowDefinition2.SizeType = System.Windows.Forms.SizeType.Percent
-            rowDefinition3.Height = 34R
+            rowDefinition2.Height = 42R
+            rowDefinition2.SizeType = System.Windows.Forms.SizeType.AutoSize
+            rowDefinition3.Height = 28R
             rowDefinition3.SizeType = System.Windows.Forms.SizeType.AutoSize
-            Me.layoutControlGroup4.OptionsTableLayoutGroup.RowDefinitions.AddRange(New DevExpress.XtraLayout.RowDefinition() {rowDefinition1, rowDefinition2, rowDefinition3})
-            Me.layoutControlGroup4.Size = New System.Drawing.Size(299, 98)
+            rowDefinition4.Height = 100R
+            rowDefinition4.SizeType = System.Windows.Forms.SizeType.Percent
+            Me.layoutControlGroup4.OptionsTableLayoutGroup.RowDefinitions.AddRange(New DevExpress.XtraLayout.RowDefinition() {rowDefinition1, rowDefinition2, rowDefinition3, rowDefinition4})
+            Me.layoutControlGroup4.Size = New System.Drawing.Size(334, 132)
             Me.layoutControlGroup4.TextVisible = False
             ' 
             ' layoutControlItem15
@@ -774,7 +807,7 @@ Namespace DevExpress.AI.Demos
             Me.layoutControlItem15.Location = New System.Drawing.Point(0, 0)
             Me.layoutControlItem15.Name = "layoutControlItem15"
             Me.layoutControlItem15.OptionsTableLayoutItem.ColumnSpan = 3
-            Me.layoutControlItem15.Size = New System.Drawing.Size(273, 32)
+            Me.layoutControlItem15.Size = New System.Drawing.Size(308, 32)
             Me.layoutControlItem15.TextVisible = False
             ' 
             ' layoutControlItem16
@@ -782,17 +815,29 @@ Namespace DevExpress.AI.Demos
             Me.layoutControlItem16.ContentHorzAlignment = DevExpress.Utils.HorzAlignment.Center
             Me.layoutControlItem16.ContentVertAlignment = DevExpress.Utils.VertAlignment.Center
             Me.layoutControlItem16.Control = Me.simpleButtonCopyGrid
-            Me.layoutControlItem16.Location = New System.Drawing.Point(84, 38)
+            Me.layoutControlItem16.Location = New System.Drawing.Point(19, 32)
             Me.layoutControlItem16.Name = "layoutControlItem16"
             Me.layoutControlItem16.OptionsTableLayoutItem.ColumnIndex = 1
-            Me.layoutControlItem16.OptionsTableLayoutItem.RowIndex = 2
-            Me.layoutControlItem16.Size = New System.Drawing.Size(104, 34)
+            Me.layoutControlItem16.OptionsTableLayoutItem.RowIndex = 1
+            Me.layoutControlItem16.Size = New System.Drawing.Size(269, 42)
+            Me.layoutControlItem16.Spacing = New DevExpress.XtraLayout.Utils.Padding(0, 0, 8, 0)
             Me.layoutControlItem16.TextVisible = False
+            ' 
+            ' layoutControlItem17
+            ' 
+            Me.layoutControlItem17.ContentHorzAlignment = DevExpress.Utils.HorzAlignment.Center
+            Me.layoutControlItem17.ContentVertAlignment = DevExpress.Utils.VertAlignment.Center
+            Me.layoutControlItem17.Control = Me.checkEditValueParser
+            Me.layoutControlItem17.Location = New System.Drawing.Point(19, 74)
+            Me.layoutControlItem17.Name = "layoutControlItem17"
+            Me.layoutControlItem17.OptionsTableLayoutItem.ColumnIndex = 1
+            Me.layoutControlItem17.OptionsTableLayoutItem.RowIndex = 2
+            Me.layoutControlItem17.Size = New System.Drawing.Size(269, 28)
+            Me.layoutControlItem17.TextVisible = False
             ' 
             ' layoutControl3
             ' 
             Me.layoutControl3.AllowCustomization = False
-            Me.layoutControl3.Controls.Add(Me.ucDisclaimerPanel1)
             Me.layoutControl3.Controls.Add(Me.roundedSkinPanel1)
             Me.layoutControl3.Dock = System.Windows.Forms.DockStyle.Fill
             Me.layoutControl3.Location = New System.Drawing.Point(0, 0)
@@ -803,19 +848,11 @@ Namespace DevExpress.AI.Demos
             Me.layoutControl3.TabIndex = 4
             Me.layoutControl3.Text = "layoutControl3"
             ' 
-            ' ucDisclaimerPanel1
-            ' 
-            Me.ucDisclaimerPanel1.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink
-            Me.ucDisclaimerPanel1.Location = New System.Drawing.Point(0, 0)
-            Me.ucDisclaimerPanel1.Name = "ucDisclaimerPanel1"
-            Me.ucDisclaimerPanel1.Size = New System.Drawing.Size(992, 103)
-            Me.ucDisclaimerPanel1.TabIndex = 7
-            ' 
             ' layoutControlGroup5
             ' 
             Me.layoutControlGroup5.EnableIndentsWithoutBorders = DevExpress.Utils.DefaultBoolean.[False]
             Me.layoutControlGroup5.GroupBordersVisible = False
-            Me.layoutControlGroup5.Items.AddRange(New DevExpress.XtraLayout.BaseLayoutItem() {Me.lciRoundedSkinPanel1, Me.lciUcDisclaimerPanel1})
+            Me.layoutControlGroup5.Items.AddRange(New DevExpress.XtraLayout.BaseLayoutItem() {Me.lciRoundedSkinPanel1})
             Me.layoutControlGroup5.Name = "Root"
             Me.layoutControlGroup5.Size = New System.Drawing.Size(992, 521)
             Me.layoutControlGroup5.TextVisible = False
@@ -823,35 +860,11 @@ Namespace DevExpress.AI.Demos
             ' lciRoundedSkinPanel1
             ' 
             Me.lciRoundedSkinPanel1.Control = Me.roundedSkinPanel1
-            Me.lciRoundedSkinPanel1.Location = New System.Drawing.Point(0, 103)
+            Me.lciRoundedSkinPanel1.Location = New System.Drawing.Point(0, 0)
             Me.lciRoundedSkinPanel1.Name = "lciRoundedSkinPanel1"
             Me.lciRoundedSkinPanel1.Padding = New DevExpress.XtraLayout.Utils.Padding(0, 0, 0, 0)
-            Me.lciRoundedSkinPanel1.Size = New System.Drawing.Size(992, 418)
+            Me.lciRoundedSkinPanel1.Size = New System.Drawing.Size(992, 521)
             Me.lciRoundedSkinPanel1.TextVisible = False
-            ' 
-            ' lciUcDisclaimerPanel1
-            ' 
-            Me.lciUcDisclaimerPanel1.Control = Me.ucDisclaimerPanel1
-            Me.lciUcDisclaimerPanel1.Location = New System.Drawing.Point(0, 0)
-            Me.lciUcDisclaimerPanel1.Name = "lciUcDisclaimerPanel1"
-            Me.lciUcDisclaimerPanel1.Padding = New DevExpress.XtraLayout.Utils.Padding(0, 0, 0, 0)
-            Me.lciUcDisclaimerPanel1.Size = New System.Drawing.Size(992, 103)
-            Me.lciUcDisclaimerPanel1.TextVisible = False
-            ' 
-            ' dateEdit1
-            ' 
-            Me.dateEdit1.EditValue = Nothing
-            Me.dateEdit1.Location = New System.Drawing.Point(469, 50)
-            Me.dateEdit1.Name = "dateEdit1"
-            Me.dateEdit1.Properties.CalendarTimeProperties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)})
-            Me.dateEdit1.Properties.DisplayFormat.FormatString = ""
-            Me.dateEdit1.Properties.EditFormat.FormatString = ""
-            Me.dateEdit1.Properties.MaskSettings.[Set]("mask", "d")
-            Me.dateEdit1.Properties.MaskSettings.[Set]("MaskManagerType", GetType(DevExpress.Data.Mask.DateOnlyMaskManager))
-            Me.dateEdit1.Properties.MaskSettings.[Set]("MaskManagerSignature", "allowNull=False")
-            Me.dateEdit1.Size = New System.Drawing.Size(80, 28)
-            Me.dateEdit1.StyleController = Me.layoutControl1
-            Me.dateEdit1.TabIndex = 17
             ' 
             ' SmartPasteAIModule
             ' 
@@ -885,6 +898,8 @@ Namespace DevExpress.AI.Demos
             CType((Me.textEdit1.Properties), System.ComponentModel.ISupportInitialize).EndInit()
             CType((Me.radioGroup1.Properties), System.ComponentModel.ISupportInitialize).EndInit()
             CType((Me.emailEdit1.Properties), System.ComponentModel.ISupportInitialize).EndInit()
+            CType((Me.dateEdit1.Properties.CalendarTimeProperties), System.ComponentModel.ISupportInitialize).EndInit()
+            CType((Me.dateEdit1.Properties), System.ComponentModel.ISupportInitialize).EndInit()
             CType((Me.Root), System.ComponentModel.ISupportInitialize).EndInit()
             CType((Me.layoutControlGroup3), System.ComponentModel.ISupportInitialize).EndInit()
             CType((Me.pasteButtonGroup), System.ComponentModel.ISupportInitialize).EndInit()
@@ -918,17 +933,16 @@ Namespace DevExpress.AI.Demos
             Me.sidePanel2.ResumeLayout(False)
             CType((Me.layoutControl2), System.ComponentModel.ISupportInitialize).EndInit()
             Me.layoutControl2.ResumeLayout(False)
+            CType((Me.checkEditValueParser.Properties), System.ComponentModel.ISupportInitialize).EndInit()
             CType((Me.layoutControlGroup4), System.ComponentModel.ISupportInitialize).EndInit()
             CType((Me.layoutControlItem15), System.ComponentModel.ISupportInitialize).EndInit()
             CType((Me.layoutControlItem16), System.ComponentModel.ISupportInitialize).EndInit()
+            CType((Me.layoutControlItem17), System.ComponentModel.ISupportInitialize).EndInit()
             CType((Me.behaviorManager1), System.ComponentModel.ISupportInitialize).EndInit()
             CType((Me.layoutControl3), System.ComponentModel.ISupportInitialize).EndInit()
             Me.layoutControl3.ResumeLayout(False)
             CType((Me.layoutControlGroup5), System.ComponentModel.ISupportInitialize).EndInit()
             CType((Me.lciRoundedSkinPanel1), System.ComponentModel.ISupportInitialize).EndInit()
-            CType((Me.lciUcDisclaimerPanel1), System.ComponentModel.ISupportInitialize).EndInit()
-            CType((Me.dateEdit1.Properties.CalendarTimeProperties), System.ComponentModel.ISupportInitialize).EndInit()
-            CType((Me.dateEdit1.Properties), System.ComponentModel.ISupportInitialize).EndInit()
             Me.ResumeLayout(False)
         End Sub
 
@@ -1049,10 +1063,6 @@ Namespace DevExpress.AI.Demos
 
         Private lciRoundedSkinPanel1 As DevExpress.XtraLayout.LayoutControlItem
 
-        Private ucDisclaimerPanel1 As DevExpress.AI.Demos.ucDisclaimerPanel
-
-        Private lciUcDisclaimerPanel1 As DevExpress.XtraLayout.LayoutControlItem
-
         Private panelControl1 As DevExpress.XtraEditors.PanelControl
 
         Private schedulerControlTabNavigationPage As DevExpress.XtraBars.Navigation.TabNavigationPage
@@ -1062,5 +1072,9 @@ Namespace DevExpress.AI.Demos
         Private schedulerDataStorage1 As DevExpress.XtraScheduler.SchedulerDataStorage
 
         Private dateEdit1 As DevExpress.XtraEditors.DateEdit
+
+        Private checkEditValueParser As DevExpress.XtraEditors.CheckEdit
+
+        Private layoutControlItem17 As DevExpress.XtraLayout.LayoutControlItem
     End Class
 End Namespace

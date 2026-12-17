@@ -1,24 +1,23 @@
 ﻿using System;
-using System.ClientModel.Primitives;
 using System.Collections.Generic;
 using System.Linq;
 using System.Net.Http;
-using System.Threading;
 using System.Windows.Forms;
-using Azure.AI.OpenAI;
+using OpenAI;
 using DevExpress.AIIntegration;
 using DevExpress.Data.Utils;
 using DevExpress.XtraEditors;
 using Microsoft.Extensions.AI;
 using Microsoft.Extensions.DependencyInjection;
-using Microsoft.SemanticKernel.Connectors.InMemory;
+using CommunityToolkit.VectorData.InMemory;
 
 
 #if NET
 using OpenAI.Responses;
 using DevExpress.AI.Demos.Agents;
-using DevExpress.AI.Demos.Agents.WorkflowInfra;
-using DevExpress.AI.Demos.Agents.Weather;
+using DevExpress.AI.Demos.Agents.WorkflowVisualization;
+using DevExpress.AIIntegration.Agents.Workflows;
+using Microsoft.Agents.AI.Workflows;
 using DevExpress.AI.Demos.Services;
 using DevExpress.AIIntegration.Agents;
 using DevExpress.AIIntegration.Chat;
@@ -37,39 +36,9 @@ namespace DevExpress.AI.Demos {
             return DXperience.Demos.DemoHelper.DemoAssemblyResolve(e, typeof(Program).Assembly);
         }
 
-        //WA for https://github.com/Azure/azure-sdk-for-net/issues/45618
-        class PromoteHttpStatusErrorsPipelineTransport : HttpClientPipelineTransport {
-            protected override PipelineMessage CreateMessageCore() {
-                var message = base.CreateMessageCore();
-                return new DemoPipelineMessage(message.Request);
-            }
-            protected override void OnReceivedResponse(PipelineMessage message, HttpResponseMessage httpResponse) {
-                if(!httpResponse.IsSuccessStatusCode) {
-                    if((int)httpResponse.StatusCode == 429) {
-                        string seconds = httpResponse.Headers.GetValues("Retry-After").FirstOrDefault();
-                        string text = $"You have reached the demo request limit. Your request will be retried automatically in {seconds} seconds. Thank you for your patience and understanding.";
-
-                        Form.ActiveForm?.Invoke(new Action(() => {
-                            var result = XtraMessageBox.Show(Form.ActiveForm, text, "AI Service Request Limit", MessageBoxButtons.OKCancel, MessageBoxIcon.Warning);
-                            if(result == DialogResult.Cancel)
-                                (message as DemoPipelineMessage)?.Cancel();
-                        }));
-                    }
-                    else {
-                        throw new HttpRequestException("HTTP request failed with status code: " + httpResponse.StatusCode);
-                    }
-                }
-                base.OnReceivedResponse(message, httpResponse);
-            }
-
-            class DemoPipelineMessage : PipelineMessage {
-                readonly CancellationTokenSource cts = new CancellationTokenSource();
-                public DemoPipelineMessage(PipelineRequest request) : base(request) {
-                    CancellationToken = cts.Token;
-                }
-                public void Cancel() => cts.Cancel();
-            }
-        }
+#if NET
+        const string AGUIHttpClientName = "AGUIClient";
+#endif
 
         [STAThread]
         static void Main() {
@@ -85,9 +54,9 @@ namespace DevExpress.AI.Demos {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
 
-            AzureOpenAIClient azureOpenAIClient = new AzureOpenAIClient(AzureOpenAIEndpoint, AzureOpenAIKey, new AzureOpenAIClientOptions() {
-                Transport = new PromoteHttpStatusErrorsPipelineTransport()
-            });
+            AzureOpenAIConnectionInput.AskIfMissing();
+            AzureOpenAIConnection.ExportToProcessEnvironment();
+            OpenAIClient azureOpenAIClient = AzureOpenAIConnection.CreateClient(new PromoteHttpStatusErrorsPipelineTransport(), new RateLimitRetryPolicy());
             var chatClient = azureOpenAIClient.GetResponsesClient().AsIChatClient("demo");
             var embeddingGenerator = azureOpenAIClient.GetEmbeddingClient("text-embedding-3-small")
                 .AsIEmbeddingGenerator();
@@ -126,20 +95,26 @@ namespace DevExpress.AI.Demos {
                         .Build();
             var agentFactory = new AgentFactory(agentChatClient);
 
-            // Shakespearean Poet workflow (non-streaming, buffered)
-            serviceCollection.AddKeyedScoped<IChatResponseProvider>(WorkflowAsAgentModule.ServiceKey, (sp, _) => {
-                return agentFactory.CreateShakespeareanPoetAgenticWorkflow();
-            });
-
-            // Shakespearean Poet workflow (streaming with workflow events)
+            // Shakespearean Poet workflow on the DevExpress workflow response provider: the chat messages go to the first agent.
             serviceCollection.AddKeyedScoped<IChatResponseProvider>(WorkflowResponseStreamingModule.ServiceKey, (sp, _) => {
-                return new WorkflowResponseProvider<string>(agentFactory.CreateShakespeareanPoetWorkflow(), GetLastUserText);
+                return agentFactory.CreateShakespeareanPoetWorkflow().AsWorkflowChatResponseProvider();
             });
 
-            // Text Processing pipeline: Uppercase → Reverse (streaming)
-            serviceCollection.AddKeyedScoped<IChatResponseProvider>(WorkflowWithExecutorsModule.ServiceKey, (sp, _) => {
-                return new WorkflowResponseProvider<string>(AgentFactory.CreateTextProcessingWorkflow(), GetLastUserText);
-            });
+            // Purchase approval workflow on the DevExpress workflow response provider.
+            // A singleton: the provider keeps a run that waits for an answer, so the answer must reach the same instance.
+            // The checkpoints are stored in the request records (PurchaseRequestStore), so a request that waits for an answer
+            // goes on from the same step after the chat is cleared or the application is restarted.
+            // RunUpdated shows the state of each run in the grid. The assistant in front of the workflow answers questions
+            // and starts the workflow when the employee asks to buy something.
+            var purchaseRequests = PurchaseRequestStore.Default;
+            IChatResponseProvider purchaseWorkflow = PurchaseApprovalWorkflow.Create(chatClient, purchaseRequests).AsWorkflowChatResponseProvider(
+                new WorkflowResponseProviderOptions<string> {
+                    InputFactory = GetConversationText,
+                    CheckpointManager = CheckpointManager.CreateJson(purchaseRequests),
+                    RunUpdated = args => PurchaseRunTracking.Apply(purchaseRequests, args),
+                });
+            serviceCollection.AddKeyedSingleton<IChatResponseProvider>(WorkflowVisualizationModule.ServiceKey,
+                new PurchaseAssistant(chatClient, purchaseWorkflow, purchaseRequests));
 
             // Azure OpenAI Responses API with reasoning options
             serviceCollection.AddKeyedScoped<IChatResponseProvider>(ReasoningModule.ServiceKey, (sp, _) => {
@@ -166,27 +141,55 @@ namespace DevExpress.AI.Demos {
                 return agent.AsIChatResponseProvider(session);
             });
 
-            // AG-UI: self-host a Kestrel server with the Weather Agent endpoint
-            var weatherService = new WeatherService();
-            var weatherTools = new WeatherAgentTools(weatherService);
-            var aguiHost = AGUIHost.StartAsync(agentFactory, weatherTools).GetAwaiter().GetResult();
+            // AG-UI: self-host a Kestrel server with the Weather Agent, Orders Agent, and Purchasing Agent (HITL) endpoints
+            var aguiHost = AGUIHost.StartAsync(chatClient).GetAwaiter().GetResult();
             Application.ApplicationExit += (s, e) => aguiHost.Dispose();
 
-            serviceCollection.AddHttpClient("AGUIWeatherClient", client => {
+            serviceCollection.AddHttpClient(AGUIHttpClientName, client => {
                 client.Timeout = TimeSpan.FromSeconds(60);
             });
-            serviceCollection.AddKeyedScoped<IChatResponseProvider>(AGUIIntegrationModule.ServiceKey, (sp, _) => {
+            serviceCollection.AddKeyedScoped<IChatResponseProvider>(AGUIToolRenderingModule.ServiceKey, (sp, _) => {
                 var httpClientFactory = sp.GetRequiredService<IHttpClientFactory>();
-                return AgentFactory.CreateAGUIWeatherResponseProvider(
-                    httpClientFactory.CreateClient("AGUIWeatherClient"),
+                return AgentFactory.CreateAGUIToolRenderingResponseProvider(
+                    httpClientFactory.CreateClient(AGUIHttpClientName),
                     aguiHost.GetWeatherAgentEndpoint());
+            });
+            serviceCollection.AddKeyedTransient<IChatResponseProvider>(AGUIServerToolsModule.ServiceKey, (sp, _) => {
+                var httpClientFactory = sp.GetRequiredService<IHttpClientFactory>();
+                return AgentFactory.CreateAGUIServerToolsResponseProvider(
+                    httpClientFactory.CreateClient(AGUIHttpClientName),
+                    aguiHost.GetOrdersAgentEndpoint());
+            });
+            serviceCollection.AddKeyedScoped<IChatResponseProvider>(AGUIHITLModule.ServiceKey, (sp, _) => {
+                var httpClientFactory = sp.GetRequiredService<IHttpClientFactory>();
+                return AgentFactory.CreateAGUIHITLResponseProvider(
+                    httpClientFactory.CreateClient(AGUIHttpClientName),
+                    aguiHost.GetHITLAgentEndpoint());
             });
 
             // Tool Calling Approval
+            var toolApprovalChatClient = azureOpenAIClient.GetResponsesClient().AsIChatClient("demo-mini")
+                .AsBuilder()
+                .ConfigureOptions(x => {
+                    x.RawRepresentationFactory = _ => new CreateResponseOptions {
+                        ReasoningOptions = new ResponseReasoningOptions() {
+                            ReasoningEffortLevel = ResponseReasoningEffortLevel.Medium,
+                            ReasoningSummaryVerbosity = ResponseReasoningSummaryVerbosity.Detailed
+                        }
+                    };
+                })
+                .UseFunctionInvocation()
+                .Build();
+            var toolApprovalAgent = AgentFactory.CreateToolApprovalAgent(toolApprovalChatClient);
             serviceCollection.AddKeyedTransient<IChatResponseProvider>(AIAgentWithToolApprovalModule.ServiceKey, (sp, _) => {
-                var agent = agentFactory.CreateToolApprovalAgent();
-                var session = agent.CreateSessionAsync().GetAwaiter().GetResult();
-                return agent.AsIChatResponseProvider(session);
+                var session = toolApprovalAgent.CreateSessionAsync().GetAwaiter().GetResult();
+                return toolApprovalAgent.AsIChatResponseProvider(session);
+            });
+
+            // Customize Content Visualizations
+            serviceCollection.AddKeyedTransient<IChatResponseProvider>(AIChatContentVisualizationsModule.ServiceKey, (sp, _) => {
+                var session = toolApprovalAgent.CreateSessionAsync().GetAwaiter().GetResult();
+                return toolApprovalAgent.AsIChatResponseProvider(session);
             });
 #endif
             serviceCollection.AddChatClient(chatClient);
@@ -195,47 +198,20 @@ namespace DevExpress.AI.Demos {
                 x.RegisterVectorCollection(collection);
             });
 
-            Application.Run(new frmMain());
+            var mainForm = new frmMain();
+            RateLimitMessage.Owner = mainForm;
+            Application.Run(mainForm);
         }
+#if NET
 
-        static Uri AzureOpenAIEndpoint {
-            get {
-                string azureOpenAIEndpoint = GetEnvironmentVariable("AZURE_OPENAI_ENDPOINT", IsDeveloperMode);
-                if(string.IsNullOrEmpty(azureOpenAIEndpoint))
-                    azureOpenAIEndpoint = "https://api.devexpress.com/demo-openai";//DevExpress proxy-server
-                return new Uri(azureOpenAIEndpoint);
-            }
+        // The purchase workflow reads the whole conversation: the employee may describe the request in several messages.
+        static string GetConversationText(IEnumerable<ChatMessage> messages) {
+            IEnumerable<string> lines = messages
+                .Where(PurchaseAssistant.IsConversation)
+                .Select(message => (message.Role == ChatRole.User ? "Employee: " : "Assistant: ") + message.Text);
+            return string.Join("\n", lines);
         }
-        static System.ClientModel.ApiKeyCredential AzureOpenAIKey {
-            get {
-                string azureOpenAIKey = GetEnvironmentVariable("AZURE_OPENAI_API_KEY", IsDeveloperMode);
-                if(string.IsNullOrEmpty(azureOpenAIKey))
-                    azureOpenAIKey = "DEMO";//Demo key
-                return new System.ClientModel.ApiKeyCredential(azureOpenAIKey);
-            }
-        }
-        static bool IsDeveloperMode {
-            get {
-                return string.Equals(AssemblyInfo.Version, $"{AssemblyInfo.VersionShort}.0.0", StringComparison.InvariantCultureIgnoreCase);
-            }
-        }
-        static string GetEnvironmentVariable(string variableName, bool allowSetNewEnvironmentVariable = false) {
-            string environmentVariable = SafeEnvironment.GetEnvironmentVariable(variableName, EnvironmentVariableTarget.User);
-            if(string.IsNullOrEmpty(environmentVariable) && allowSetNewEnvironmentVariable) {
-                environmentVariable = XtraInputBox.Show($"Please enter {variableName} variable.", variableName, string.Empty);
-                if(string.IsNullOrEmpty(environmentVariable))
-                    Application.Exit();
-                SafeEnvironment.SetEnvironmentVariable(variableName, environmentVariable, EnvironmentVariableTarget.User);
-            }
-            return environmentVariable;
-        }
-
-        static string GetLastUserText(IEnumerable<ChatMessage> messages) {
-            var userMessage = messages.LastOrDefault(m => m.Role == ChatRole.User);
-            if(userMessage is null || string.IsNullOrWhiteSpace(userMessage.Text))
-                throw new InvalidOperationException("The workflow requires a user text message.");
-            return userMessage.Text;
-        }
+#endif
     }
 
 }

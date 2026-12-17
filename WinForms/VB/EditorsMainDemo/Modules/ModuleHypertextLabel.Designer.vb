@@ -30,7 +30,6 @@ Namespace DevExpress.XtraEditors.Demos
             Dim buttonImageOptions2 As DevExpress.XtraEditors.ButtonsPanelControl.ButtonImageOptions = New DevExpress.XtraEditors.ButtonsPanelControl.ButtonImageOptions()
             Dim buttonImageOptions3 As DevExpress.XtraEditors.ButtonsPanelControl.ButtonImageOptions = New DevExpress.XtraEditors.ButtonsPanelControl.ButtonImageOptions()
             Dim buttonImageOptions4 As DevExpress.XtraEditors.ButtonsPanelControl.ButtonImageOptions = New DevExpress.XtraEditors.ButtonsPanelControl.ButtonImageOptions()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.XtraEditors.Demos.ModuleHypertextLabel))
             Me.dataLayoutControl1 = New DevExpress.XtraDataLayout.DataLayoutControl()
             Me.memoEdit1 = New DevExpress.XtraEditors.MemoEdit()
             Me.textAlignmentICB = New DevExpress.XtraEditors.ImageComboBoxEdit()
@@ -222,7 +221,7 @@ Namespace DevExpress.XtraEditors.Demos
             ' 
             ' htmlPatternLCG
             ' 
-            buttonImageOptions4.SvgImage = CType((resources.GetObject("buttonImageOptions4.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            buttonImageOptions4.ImageUri.Uri = "windemoicons/windemo_buttonimageoptions4"
             buttonImageOptions4.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.htmlPatternLCG.CustomHeaderButtons.AddRange(New DevExpress.XtraEditors.ButtonPanel.IBaseButton() {New DevExpress.XtraEditors.ButtonsPanelControl.GroupBoxButton("Compact", True, buttonImageOptions1, DevExpress.XtraBars.Docking2010.ButtonStyle.CheckButton, "", -1, True, Nothing, True, False, True, Nothing, 1), New DevExpress.XtraEditors.ButtonsPanelControl.GroupBoxButton("Default", True, buttonImageOptions2, DevExpress.XtraBars.Docking2010.ButtonStyle.CheckButton, "", -1, True, Nothing, True, True, True, Nothing, 1), New DevExpress.XtraEditors.ButtonsPanelControl.GroupBoxButton("Large", True, buttonImageOptions3, DevExpress.XtraBars.Docking2010.ButtonStyle.CheckButton, "", -1, True, Nothing, True, False, True, Nothing, 1), New DevExpress.XtraEditors.ButtonsPanelControl.GroupBoxButton("Reset", False, buttonImageOptions4, DevExpress.XtraBars.Docking2010.ButtonStyle.PushButton, "Reset", -1, True, Nothing, True, False, True, Nothing, -1)})
             Me.htmlPatternLCG.HeaderButtonsLocation = DevExpress.Utils.GroupElementLocation.AfterText

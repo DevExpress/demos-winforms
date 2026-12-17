@@ -1,0 +1,130 @@
+﻿@namespace DevExpress.AI.Demos
+@using System
+@using System.Collections.Generic
+@using System.Linq
+@using DevExpress.AI.Demos.Agents.WorkflowVisualization
+@using DevExpress.AIIntegration.Agents.Workflows
+@using DevExpress.AIIntegration.Blazor.Chat
+@using Microsoft.AspNetCore.Components
+
+<div class="wfv wfv-block">
+    @if(IsRestored) {
+        <div class="wfv-divider">Restored from checkpoint · saved today at @PurchaseFormat.Time(State.RestoredSavedAt.Value)</div>
+    }
+    <div class="wfv-head">
+        <span class="wfv-title">@PurchaseApprovalPresentation.GetTitle(Run)</span>
+        <span class="wfv-status @statusCss">@status</span>
+    </div>
+    @if(!string.IsNullOrEmpty(Run.Error)) {
+        <div class="wfv-error">@Run.Error</div>
+    }
+    @for(int i = 0; i < steps.Count; i++) {
+        WorkflowDisplayStep step = steps[i];
+        bool hasLine = i < steps.Count - 1 || order != null;
+        <div class="wfv-step @GetStateCss(step.State)">
+            <div class="wfv-rail">
+                <span class="wfv-icon @GetStateCss(step.State)"></span>
+                @if(hasLine) {
+                    <span class="wfv-line"></span>
+                }
+            </div>
+            <div class="wfv-body">
+                <div class="wfv-step-head">
+                    <span class="wfv-step-title">@step.Title</span>
+                    <span class="wfv-tag @GetKindCss(step.Kind)">@GetKindText(step.Kind)</span>
+                    @if(step.Badge != null) {
+                        <span class="wfv-badge @GetBadgeCss(step)">@step.Badge</span>
+                    }
+                </div>
+                @if(!string.IsNullOrEmpty(step.Text)) {
+                    <div class="wfv-text">@step.Text</div>
+                }
+                @foreach(WorkflowStepLine line in step.Lines) {
+                    <div class="wfv-check"><span class="wfv-line-icon @GetLineCss(line.Kind)"></span><span>@line.Text</span></div>
+                }
+                @foreach(WorkflowSubStep subStep in step.SubSteps) {
+                    <div class="wfv-sub">
+                        @if(subStep.IsDone) {
+                            <span class="wfv-line-icon ok"></span>
+                        }
+                        else {
+                            <span class="wfv-sub-spinner"></span>
+                        }
+                        <span class="wfv-sub-name">@subStep.Name</span>
+                        <span>@subStep.Text</span>
+                    </div>
+                }
+                @* The card of the request the step waits for: the request data tells which card. *@
+                @if(step.PendingRequest is WorkflowRequest request) {
+                    if(request.Data?.As<RequestForm>() is RequestForm form) {
+                        <RequestFormCard @key="request.Id" Request="@request" Form="@form" CanAnswer="@CanAnswer" />
+                    }
+                    else if(request.Data?.As<SupplierChoiceRequest>() is SupplierChoiceRequest choice) {
+                        <SupplierChoiceCard @key="request.Id" Request="@request" Choice="@choice" CanAnswer="@CanAnswer" />
+                    }
+                    else if(request.Data?.As<ManagerApprovalRequest>() != null) {
+                        <ManagerApprovalCard @key="request.Id" Request="@request" RequestId="@requestId" State="@State" CanAnswer="@CanAnswer" />
+                    }
+                }
+            </div>
+        </div>
+    }
+    @if(order != null) {
+        <div class="wfv-step">
+            <div class="wfv-rail"></div>
+            <div class="wfv-body" style="padding-top: 0">
+                <PurchaseOrderCard Purchase="@order" State="@State" />
+            </div>
+        </div>
+    }
+</div>
+
+@code {
+    IReadOnlyList<WorkflowDisplayStep> steps = default!;
+    string requestId = default!;
+    string status = default!;
+    string statusCss = default!;
+    PurchaseCase order = default!;
+
+    [CascadingParameter] public IAIChat Chat { get; set; } = default!;
+    [Parameter, EditorRequired] public BlazorChatMessage Message { get; set; } = default!;
+    [Parameter, EditorRequired] public WorkflowRun Run { get; set; } = default!;
+    [Parameter, EditorRequired] public WorkflowVisualizationContext State { get; set; } = default!;
+
+    bool IsLatestRun => !Message.Typing && Chat != null && PurchaseChatHistory.GetLatestRun(Chat.SaveMessages())?.Id == Run.Id;
+    bool IsRestored => State.RestoredRequestId != null && State.RestoredRequestId == requestId && State.RestoredSavedAt != null;
+
+    // A run that waits for an answer accepts it only while it is the latest run in the chat and can continue.
+    bool CanAnswer => !Message.Typing && Run.Status == WorkflowStatus.WaitingForInput && IsLatestRun
+        && Message.Contents.OfType<WorkflowRunContent>().LastOrDefault()?.CanContinue != false;
+
+    protected override void OnParametersSet() {
+        requestId = PurchaseApprovalWorkflow.GetRequestId(Run);
+        steps = PurchaseApprovalPresentation.Steps.GetSteps(Run);
+        status = PurchaseApprovalPresentation.GetStatus(Run, State.Store.Find(requestId), out statusCss);
+        order = PurchaseApprovalPresentation.GetOrder(Run);
+    }
+
+    static string GetStateCss(WorkflowStepState state) => state.ToString().ToLowerInvariant();
+
+    static string GetKindCss(WorkflowStepKind kind) => kind.ToString().ToLowerInvariant();
+
+    static string GetKindText(WorkflowStepKind kind) =>
+        kind == WorkflowStepKind.Agent ? "AI agent" : kind == WorkflowStepKind.Human ? "Human" : "Code";
+
+    static string GetBadgeCss(WorkflowDisplayStep step) {
+        switch(step.State) {
+            case WorkflowStepState.Input:
+                return "input";
+            case WorkflowStepState.Paused:
+                return "paused";
+            case WorkflowStepState.Failed:
+                return "failed";
+            default:
+                return "skipped";
+        }
+    }
+
+    static string GetLineCss(WorkflowLineKind kind) =>
+        kind == WorkflowLineKind.Ok ? "ok" : kind == WorkflowLineKind.Warning ? "warning" : "error";
+}

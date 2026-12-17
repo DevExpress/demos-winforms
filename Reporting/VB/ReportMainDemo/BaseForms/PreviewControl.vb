@@ -510,7 +510,6 @@ Namespace XtraReportsDemos
             Dim superToolTip46 As DevExpress.Utils.SuperToolTip = New DevExpress.Utils.SuperToolTip()
             Dim toolTipTitleItem46 As DevExpress.Utils.ToolTipTitleItem = New DevExpress.Utils.ToolTipTitleItem()
             Dim toolTipItem46 As DevExpress.Utils.ToolTipItem = New DevExpress.Utils.ToolTipItem()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(XtraReportsDemos.PreviewControl))
             Dim superToolTip47 As DevExpress.Utils.SuperToolTip = New DevExpress.Utils.SuperToolTip()
             Dim toolTipTitleItem47 As DevExpress.Utils.ToolTipTitleItem = New DevExpress.Utils.ToolTipTitleItem()
             Dim toolTipItem47 As DevExpress.Utils.ToolTipItem = New DevExpress.Utils.ToolTipItem()
@@ -1591,7 +1590,7 @@ Namespace XtraReportsDemos
             ' 
             Me.barButtonItem2.Caption = "Designer"
             Me.barButtonItem2.Id = 57
-            Me.barButtonItem2.ImageOptions.SvgImage = CType((resources.GetObject("barButtonItem2.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.barButtonItem2.ImageOptions.ImageUri.Uri = "windemoicons/reportmaindemo/reportmaindemo_barbuttonitem2"
             Me.barButtonItem2.Name = "barButtonItem2"
             toolTipTitleItem47.Text = "Designer"
             toolTipItem47.LeftIndent = 6

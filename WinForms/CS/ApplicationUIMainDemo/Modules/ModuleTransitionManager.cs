@@ -4,7 +4,6 @@ using System.Drawing;
 using System.Drawing.Imaging;
 using System.Linq;
 using System.Reflection;
-using System.Security;
 using System.Windows.Forms;
 using DevExpress.Data.Utils;
 using DevExpress.DXperience.Demos;
@@ -102,7 +101,6 @@ namespace DevExpress.ApplicationUI.Demos {
             }
             galleryGroup.Items[0].Checked = true;
         }
-        [SecuritySafeCritical]
         static void NormalizeImageAlpha(Bitmap bitmap) {
             var rect = new Rectangle(0, 0, bitmap.Width, bitmap.Height);
             BitmapData bmpData = bitmap.LockBits(rect, ImageLockMode.ReadOnly, PixelFormat.Format32bppPArgb);
@@ -121,7 +119,6 @@ namespace DevExpress.ApplicationUI.Demos {
             }
         }
 
-        [SecuritySafeCritical]
         static void NormalizeAlpha(BitmapData bmpData, int offset) {
             int argb = System.Runtime.InteropServices.Marshal.ReadInt32(bmpData.Scan0, offset);
             Color color = Color.FromArgb(argb);

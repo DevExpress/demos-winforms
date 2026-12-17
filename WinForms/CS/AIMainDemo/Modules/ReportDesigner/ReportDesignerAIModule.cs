@@ -1,55 +1,51 @@
-﻿using System;
+using System;
 using System.Collections.Generic;
 using System.Drawing;
 using DevExpress.AI.Demos.Properties;
 using DevExpress.DXperience.Demos;
+using DevExpress.Skins;
 using DevExpress.XtraReports.UI;
 using DevExpress.XtraSplashScreen;
 using DevExpress.XtraWaitForm;
 
 namespace DevExpress.AI.Demos {
     public partial class ReportDesignerAIModule : AITutorialControl {
+        bool isUpdatingGalleryHeight;
+
         public ReportDesignerAIModule() {
             InitializeComponent();
-            UpdatePaddings();
+            contentPanel.SizeChanged += ContentPanel_SizeChanged;
+            gallery.SizeChanged += Gallery_SizeChanged;
         }
 
         protected override void OnFirstLoad() {
             base.OnFirstLoad();
+            btnRunDesigner.Padding = new System.Windows.Forms.Padding(Scale(24), Scale(6), Scale(24), Scale(6));
+            UpdateThemeColors();
             gallery.InitializeGallery(GetFeatureInfos());
+            UpdateGalleryHeight();
         }
+
+        int Scale(int value) {
+            return (int)Math.Round(value * DeviceDpi / 96d);
+        }
+
         IEnumerable<FeatureTileInfo> GetFeatureInfos() {
             return new[] {
-                new FeatureTileInfo() {
-                    Caption = "Localization",
-                    Description = @"Use AI-powered localization to translate report content to a different language with a single click.
-<href=https://docs.devexpress.com/XtraReports/405435>Learn More</href>",
-                    Image = Resources.ai_reports_localizationThumb
-                },
-                new FeatureTileInfo() {
-                    Caption = "Report Creation",
-                    Description = @"Run the Report Wizard to generate a new report layout based on a natural language prompt.
-<href=https://docs.devexpress.com/XtraReports/405460>Learn More</href>",
-                    Image = Resources.ai_reports_wizardThumb
-                },
-                new FeatureTileInfo() {
-                    Caption = "Report Modification",
-                    Description = @"Chat with an AI Assistant to make adjustments to your report layout (available for .NET 8+).
-<href=https://docs.devexpress.com/XtraReports/405498>Learn More</href>",
-                    Image = Resources.ai_reports_chatThumb
-                },
-                new FeatureTileInfo() {
-                    Caption = "Test Data Preview",
-                    Description = @"Preview your report with AI-generated test data before connecting to a live source.
-<href=https://docs.devexpress.com/XtraReports/405566>Learn More</href>",
-                    Image = Resources.ai_reports_test_dataThumb
-                },
-                new FeatureTileInfo() {
-                    Caption = "Prompt-to-Expression",
-                    Description = @"Generate a data binding expression or a filter condition based on a natural language prompt.
-<href=https://docs.devexpress.com/XtraReports/405646>Learn More</href>",
-                    Image = Resources.ai_expression_Thumb
-                },
+                CreateFeatureInfo("Localization", "Use AI-powered localization to translate report content to a different language with a single click.", "https://docs.devexpress.com/XtraReports/405435"),
+                CreateFeatureInfo("Report Creation", "Run the Report Wizard to generate a new report layout based on a natural language prompt.", "https://docs.devexpress.com/XtraReports/405460"),
+                CreateFeatureInfo("Report Modification", "Chat with an AI Assistant to make adjustments to your report layout (available for .NET 8+).", "https://docs.devexpress.com/XtraReports/405498"),
+                CreateFeatureInfo("Test Data Preview", "Preview your report with AI-generated test data before connecting to a live source.", "https://docs.devexpress.com/XtraReports/405566"),
+                CreateFeatureInfo("Prompt-to-Expression", "Generate a data binding expression or a filter condition based on a natural language prompt.", "https://docs.devexpress.com/XtraReports/405646"),
+                CreateFeatureInfo("Report Troubleshooting", "Use an AI Assistant to troubleshoot report design-related issues: apply fixes automatically or review suggestions manually.","https://docs.devexpress.com/XtraReports/405702/ai-powered-functionality/desktop-reporting"),
+                CreateFeatureInfo("Report Optimization", "Use an AI Assistant to optimize report design and generate cleaner, more consistent layouts (with fewer redundant elements and styles).","https://docs.devexpress.com/XtraReports/405702/ai-powered-functionality/desktop-reporting"),
+            };
+        }
+
+        static FeatureTileInfo CreateFeatureInfo(string caption, string description, string link) {
+            return new FeatureTileInfo {
+                Caption = caption,
+                Description = string.Format("{0}\r\n<href={1}>Learn More</href>", description, link)
             };
         }
 
@@ -58,7 +54,7 @@ namespace DevExpress.AI.Demos {
             using(var form = new DemoWaitForm()) {
                 size = form.Size;
             }
-            Point waitFormLocation = tableLayoutPanel.PointToScreen(new Point((this.Width - size.Width) / 2, (this.Height - size.Height) / 2));
+            Point waitFormLocation = contentPanel.PointToScreen(new Point((this.Width - size.Width) / 2, (this.Height - size.Height) / 2));
             SplashScreenManager.ShowForm(this, typeof(DemoWaitForm), true, false, SplashFormStartPosition.Manual, waitFormLocation);
             using(XtraReport report = CreateReport())
             using(ReportDesignerForm form = new ReportDesignerForm()) {
@@ -75,18 +71,44 @@ namespace DevExpress.AI.Demos {
 
         protected override void OnLookAndFeelChanged() {
             base.OnLookAndFeelChanged();
-            UpdatePaddings();
-        }
-        protected override void UpdatePaddings() {
-            UpdateBottomSpacings(lciUcDisclaimerPanel1, ucDisclaimerPanel1.RoundedPanelOffset);
+            UpdateThemeColors();
         }
 
-        void OnResize(object sender, EventArgs e) {
-            int availableHeight = tableLayoutPanel.ClientSize.Height;
-            int reservedHeight = lblTitle.Height + btnRunDesigner.Height + lblTitle.Margin.Vertical + btnRunDesigner.Margin.Vertical;
-            int maxGalleryHeight = availableHeight - reservedHeight;
-            galleryContainerPanel.MaximumSize = new Size(0, maxGalleryHeight);
-            galleryContainerPanel.MinimumSize = new Size(0, 0);
+        void UpdateThemeColors() {
+            var skin = CommonSkins.GetSkin(LookAndFeel);
+            var windowColor = skin.TranslateColor(SystemColors.Window);
+            var windowTextColor = skin.TranslateColor(SystemColors.WindowText);
+            contentPanel.BackColor = windowColor;
+            galleryContainerPanel.BackColor = windowColor;
+            gallery.UpdateThemeColors(windowColor, windowTextColor);
+            lblTitle.Appearance.ForeColor = windowTextColor;
+            lblTitle.Appearance.Options.UseForeColor = true;
         }
+
+        void ContentPanel_SizeChanged(object sender, EventArgs e) {
+            UpdateGalleryHeight();
+        }
+
+        void Gallery_SizeChanged(object sender, EventArgs e) {
+            UpdateGalleryHeight();
+        }
+
+        void UpdateGalleryHeight() {
+            if(isUpdatingGalleryHeight || contentPanel.ClientSize.Width == 0)
+                return;
+
+            int availableHeight = contentPanel.ClientSize.Height - contentPanel.Padding.Vertical - lblTitle.Height - buttonPanel.Height;
+            int galleryHeight = Math.Min(gallery.Height, Math.Max(0, availableHeight));
+            if(galleryContainerPanel.Height == galleryHeight)
+                return;
+
+            isUpdatingGalleryHeight = true;
+            try {
+                galleryContainerPanel.Height = galleryHeight;
+            } finally {
+                isUpdatingGalleryHeight = false;
+            }
+        }
+
     }
 }

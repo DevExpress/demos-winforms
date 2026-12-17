@@ -34,7 +34,6 @@ namespace DevExpress.AI.Demos {
         private void InitializeComponent() {
             aiChatControl = new AIChatControl();
             layoutControl3 = new DevExpress.XtraLayout.LayoutControl();
-            ucDisclaimerPanel1 = new ucDisclaimerPanel();
             roundedSkinPanel1 = new RoundedSkinPanel();
             sidePanel1 = new SidePanel();
             panelControl1 = new PanelControl();
@@ -45,7 +44,6 @@ namespace DevExpress.AI.Demos {
             Root = new DevExpress.XtraLayout.LayoutControlGroup();
             layoutControlGroup5 = new DevExpress.XtraLayout.LayoutControlGroup();
             lciRoundedSkinPanel1 = new DevExpress.XtraLayout.LayoutControlItem();
-            lciUcDisclaimerPanel1 = new DevExpress.XtraLayout.LayoutControlItem();
             ((System.ComponentModel.ISupportInitialize)aiChatControl).BeginInit();
             ((System.ComponentModel.ISupportInitialize)layoutControl3).BeginInit();
             layoutControl3.SuspendLayout();
@@ -62,7 +60,6 @@ namespace DevExpress.AI.Demos {
             ((System.ComponentModel.ISupportInitialize)Root).BeginInit();
             ((System.ComponentModel.ISupportInitialize)layoutControlGroup5).BeginInit();
             ((System.ComponentModel.ISupportInitialize)lciRoundedSkinPanel1).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)lciUcDisclaimerPanel1).BeginInit();
             SuspendLayout();
             // 
             // aiChatControl
@@ -70,7 +67,6 @@ namespace DevExpress.AI.Demos {
             aiChatControl.Appearance.BackColor = System.Drawing.Color.FromArgb(244, 244, 244);
             aiChatControl.Appearance.Options.UseBackColor = true;
             aiChatControl.Dock = System.Windows.Forms.DockStyle.Fill;
-            aiChatControl.ShowHeader = Utils.DefaultBoolean.True;
             aiChatControl.UseStreaming = Utils.DefaultBoolean.True;
             aiChatControl.Location = new System.Drawing.Point(11, 10);
             aiChatControl.Margin = new System.Windows.Forms.Padding(2);
@@ -82,7 +78,6 @@ namespace DevExpress.AI.Demos {
             // layoutControl3
             // 
             layoutControl3.AllowCustomization = false;
-            layoutControl3.Controls.Add(ucDisclaimerPanel1);
             layoutControl3.Controls.Add(roundedSkinPanel1);
             layoutControl3.Dock = System.Windows.Forms.DockStyle.Fill;
             layoutControl3.Location = new System.Drawing.Point(0, 0);
@@ -92,15 +87,6 @@ namespace DevExpress.AI.Demos {
             layoutControl3.Size = new System.Drawing.Size(992, 521);
             layoutControl3.TabIndex = 4;
             layoutControl3.Text = "layoutControl3";
-            // 
-            // ucDisclaimerPanel1
-            // 
-            ucDisclaimerPanel1.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            ucDisclaimerPanel1.Location = new System.Drawing.Point(0, 0);
-            ucDisclaimerPanel1.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
-            ucDisclaimerPanel1.Name = "ucDisclaimerPanel1";
-            ucDisclaimerPanel1.Size = new System.Drawing.Size(992, 103);
-            ucDisclaimerPanel1.TabIndex = 7;
             // 
             // roundedSkinPanel1
             // 
@@ -131,7 +117,7 @@ namespace DevExpress.AI.Demos {
             panelControl1.Location = new System.Drawing.Point(0, 0);
             panelControl1.Margin = new System.Windows.Forms.Padding(2);
             panelControl1.Name = "panelControl1";
-            panelControl1.Padding = new System.Windows.Forms.Padding(8);
+            panelControl1.Padding = new System.Windows.Forms.Padding(4);
             panelControl1.Size = new System.Drawing.Size(708, 384);
             panelControl1.TabIndex = 2;
             // 
@@ -190,7 +176,7 @@ namespace DevExpress.AI.Demos {
             // 
             layoutControlGroup5.EnableIndentsWithoutBorders = Utils.DefaultBoolean.False;
             layoutControlGroup5.GroupBordersVisible = false;
-            layoutControlGroup5.Items.AddRange(new XtraLayout.BaseLayoutItem[] { lciRoundedSkinPanel1, lciUcDisclaimerPanel1 });
+            layoutControlGroup5.Items.AddRange(new XtraLayout.BaseLayoutItem[] { lciRoundedSkinPanel1 });
             layoutControlGroup5.Name = "Root";
             layoutControlGroup5.Size = new System.Drawing.Size(992, 521);
             layoutControlGroup5.TextVisible = false;
@@ -198,20 +184,11 @@ namespace DevExpress.AI.Demos {
             // lciRoundedSkinPanel1
             // 
             lciRoundedSkinPanel1.Control = roundedSkinPanel1;
-            lciRoundedSkinPanel1.Location = new System.Drawing.Point(0, 103);
+            lciRoundedSkinPanel1.Location = new System.Drawing.Point(0, 0);
             lciRoundedSkinPanel1.Name = "lciRoundedSkinPanel1";
             lciRoundedSkinPanel1.Padding = new DevExpress.XtraLayout.Utils.Padding(0, 0, 0, 0);
-            lciRoundedSkinPanel1.Size = new System.Drawing.Size(992, 418);
+            lciRoundedSkinPanel1.Size = new System.Drawing.Size(992, 521);
             lciRoundedSkinPanel1.TextVisible = false;
-            // 
-            // lciUcDisclaimerPanel1
-            // 
-            lciUcDisclaimerPanel1.Control = ucDisclaimerPanel1;
-            lciUcDisclaimerPanel1.Location = new System.Drawing.Point(0, 0);
-            lciUcDisclaimerPanel1.Name = "lciUcDisclaimerPanel1";
-            lciUcDisclaimerPanel1.Padding = new DevExpress.XtraLayout.Utils.Padding(0, 0, 0, 0);
-            lciUcDisclaimerPanel1.Size = new System.Drawing.Size(992, 103);
-            lciUcDisclaimerPanel1.TextVisible = false;
             // 
             // AIChatModuleBase
             // 
@@ -237,7 +214,6 @@ namespace DevExpress.AI.Demos {
             ((System.ComponentModel.ISupportInitialize)Root).EndInit();
             ((System.ComponentModel.ISupportInitialize)layoutControlGroup5).EndInit();
             ((System.ComponentModel.ISupportInitialize)lciRoundedSkinPanel1).EndInit();
-            ((System.ComponentModel.ISupportInitialize)lciUcDisclaimerPanel1).EndInit();
             ResumeLayout(false);
 
         }
@@ -245,8 +221,6 @@ namespace DevExpress.AI.Demos {
 #End Region
         private XtraLayout.LayoutControl layoutControl3;
         private XtraLayout.LayoutControlGroup layoutControlGroup5;
-        private ucDisclaimerPanel ucDisclaimerPanel1;
-        private XtraLayout.LayoutControlItem lciUcDisclaimerPanel1;
         private AIChatControl aiChatControl;
         private RoundedSkinPanel roundedSkinPanel1;
         private XtraLayout.LayoutControlItem lciRoundedSkinPanel1;

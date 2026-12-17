@@ -24,7 +24,6 @@ Namespace DevExpress.XtraEditors.Demos
             Dim serializableAppearanceObject3 As DevExpress.Utils.SerializableAppearanceObject = New DevExpress.Utils.SerializableAppearanceObject()
             Dim serializableAppearanceObject4 As DevExpress.Utils.SerializableAppearanceObject = New DevExpress.Utils.SerializableAppearanceObject()
             Dim editorButtonImageOptions2 As DevExpress.XtraEditors.Controls.EditorButtonImageOptions = New DevExpress.XtraEditors.Controls.EditorButtonImageOptions()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.XtraEditors.Demos.ModuleButtonEdit))
             Dim serializableAppearanceObject5 As DevExpress.Utils.SerializableAppearanceObject = New DevExpress.Utils.SerializableAppearanceObject()
             Dim serializableAppearanceObject6 As DevExpress.Utils.SerializableAppearanceObject = New DevExpress.Utils.SerializableAppearanceObject()
             Dim serializableAppearanceObject7 As DevExpress.Utils.SerializableAppearanceObject = New DevExpress.Utils.SerializableAppearanceObject()
@@ -348,8 +347,8 @@ Namespace DevExpress.XtraEditors.Demos
             Me.buttonEdit5.Location = New System.Drawing.Point(35, 286)
             Me.buttonEdit5.Name = "buttonEdit5"
             editorButtonImageOptions2.EnableTransparency = False
+            editorButtonImageOptions2.ImageUri.Uri = "windemoicons/windemo_order_id"
             editorButtonImageOptions2.Location = DevExpress.XtraEditors.ImageLocation.MiddleRight
-            editorButtonImageOptions2.SvgImage = CType((resources.GetObject("editorButtonImageOptions2.SvgImage")), DevExpress.Utils.Svg.SvgImage)
             editorButtonImageOptions2.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.buttonEdit5.Properties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Glyph, "Clear Event Log", -1, True, True, False, editorButtonImageOptions2, New DevExpress.Utils.KeyShortcut(System.Windows.Forms.Keys.None), serializableAppearanceObject5, serializableAppearanceObject6, serializableAppearanceObject7, serializableAppearanceObject8, "", Nothing, Nothing, DevExpress.Utils.ToolTipAnchor.[Default])})
             Me.buttonEdit5.Properties.TextEditStyle = DevExpress.XtraEditors.Controls.TextEditStyles.HideTextEditor
@@ -364,16 +363,16 @@ Namespace DevExpress.XtraEditors.Demos
             Me.buttonEdit4.Location = New System.Drawing.Point(35, 144)
             Me.buttonEdit4.Name = "buttonEdit4"
             editorButtonImageOptions3.EnableTransparency = False
-            editorButtonImageOptions3.SvgImage = CType((resources.GetObject("editorButtonImageOptions3.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            editorButtonImageOptions3.ImageUri.Uri = "business%20objects/bo_address"
             editorButtonImageOptions3.SvgImageSize = New System.Drawing.Size(16, 16)
             editorButtonImageOptions4.EnableTransparency = False
-            editorButtonImageOptions4.SvgImage = CType((resources.GetObject("editorButtonImageOptions4.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            editorButtonImageOptions4.ImageUri.Uri = "dashboards/imageload"
             editorButtonImageOptions4.SvgImageSize = New System.Drawing.Size(16, 16)
             editorButtonImageOptions5.EnableTransparency = False
-            editorButtonImageOptions5.SvgImage = CType((resources.GetObject("editorButtonImageOptions5.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            editorButtonImageOptions5.ImageUri.Uri = "navigation/backward"
             editorButtonImageOptions5.SvgImageSize = New System.Drawing.Size(16, 16)
             editorButtonImageOptions6.EnableTransparency = False
-            editorButtonImageOptions6.SvgImage = CType((resources.GetObject("editorButtonImageOptions6.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            editorButtonImageOptions6.ImageUri.Uri = "navigation/forward"
             editorButtonImageOptions6.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.buttonEdit4.Properties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Glyph, "", -1, True, True, False, editorButtonImageOptions3, New DevExpress.Utils.KeyShortcut(System.Windows.Forms.Keys.None), serializableAppearanceObject9, serializableAppearanceObject10, serializableAppearanceObject11, serializableAppearanceObject12, "Home", "Home button", Nothing, DevExpress.Utils.ToolTipAnchor.[Default]), New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Glyph, "", -1, True, True, False, editorButtonImageOptions4, New DevExpress.Utils.KeyShortcut(System.Windows.Forms.Keys.None), serializableAppearanceObject13, serializableAppearanceObject14, serializableAppearanceObject15, serializableAppearanceObject16, "Level Up", "LevelUp button", Nothing, DevExpress.Utils.ToolTipAnchor.[Default]), New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Glyph, "", -1, False, True, False, editorButtonImageOptions5, New DevExpress.Utils.KeyShortcut(System.Windows.Forms.Keys.None), serializableAppearanceObject17, serializableAppearanceObject18, serializableAppearanceObject19, serializableAppearanceObject20, "Back", "Back button", Nothing, DevExpress.Utils.ToolTipAnchor.[Default]), New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Glyph, "", -1, True, True, False, editorButtonImageOptions6, New DevExpress.Utils.KeyShortcut(System.Windows.Forms.Keys.None), serializableAppearanceObject21, serializableAppearanceObject22, serializableAppearanceObject23, serializableAppearanceObject24, "Forward", "Forward button", Nothing, DevExpress.Utils.ToolTipAnchor.[Default])})
             Me.buttonEdit4.Properties.TextEditStyle = DevExpress.XtraEditors.Controls.TextEditStyles.HideTextEditor
@@ -389,8 +388,8 @@ Namespace DevExpress.XtraEditors.Demos
             Me.buttonEdit3.Location = New System.Drawing.Point(35, 112)
             Me.buttonEdit3.Name = "buttonEdit3"
             editorButtonImageOptions7.EnableTransparency = False
+            editorButtonImageOptions7.ImageUri.Uri = "dashboards/open"
             editorButtonImageOptions7.Location = DevExpress.XtraEditors.ImageLocation.MiddleLeft
-            editorButtonImageOptions7.SvgImage = CType((resources.GetObject("editorButtonImageOptions7.SvgImage")), DevExpress.Utils.Svg.SvgImage)
             editorButtonImageOptions7.SvgImageSize = New System.Drawing.Size(16, 16)
             editorButtonImageOptions8.EnableTransparency = False
             editorButtonImageOptions8.Location = DevExpress.XtraEditors.ImageLocation.MiddleLeft

@@ -78,10 +78,8 @@ namespace DevExpress.AI.Demos {
             panelControl2 = new PanelControl();
             aiChatControl1 = new AIChatControl();
             layoutControl3 = new DevExpress.XtraLayout.LayoutControl();
-            ucDisclaimerPanel1 = new ucDisclaimerPanel();
             layoutControlGroup5 = new DevExpress.XtraLayout.LayoutControlGroup();
             lciRoundedSkinPanel1 = new DevExpress.XtraLayout.LayoutControlItem();
-            lciUcDisclaimerPanel1 = new DevExpress.XtraLayout.LayoutControlItem();
             ((System.ComponentModel.ISupportInitialize)roundedSkinPanel1).BeginInit();
             roundedSkinPanel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)panelControl1).BeginInit();
@@ -133,7 +131,6 @@ namespace DevExpress.AI.Demos {
             layoutControl3.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)layoutControlGroup5).BeginInit();
             ((System.ComponentModel.ISupportInitialize)lciRoundedSkinPanel1).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)lciUcDisclaimerPanel1).BeginInit();
             SuspendLayout();
             // 
             // roundedSkinPanel1
@@ -604,25 +601,22 @@ namespace DevExpress.AI.Demos {
             panelControl2.Dock = System.Windows.Forms.DockStyle.Fill;
             panelControl2.Location = new System.Drawing.Point(1, 0);
             panelControl2.Name = "panelControl2";
-            panelControl2.Padding = new System.Windows.Forms.Padding(8);
+            panelControl2.Padding = new System.Windows.Forms.Padding(4);
             panelControl2.Size = new System.Drawing.Size(361, 384);
             panelControl2.TabIndex = 1;
             // 
             // aiChatControl1
             // 
             aiChatControl1.Dock = System.Windows.Forms.DockStyle.Fill;
-            aiChatControl1.HeaderText = "AI Assistant";
             aiChatControl1.Location = new System.Drawing.Point(18, 18);
             aiChatControl1.Margin = new System.Windows.Forms.Padding(2);
             aiChatControl1.Name = "aiChatControl1";
-            aiChatControl1.ShowHeader = Utils.DefaultBoolean.True;
             aiChatControl1.Size = new System.Drawing.Size(325, 348);
             aiChatControl1.TabIndex = 0;
             // 
             // layoutControl3
             // 
             layoutControl3.AllowCustomization = false;
-            layoutControl3.Controls.Add(ucDisclaimerPanel1);
             layoutControl3.Controls.Add(roundedSkinPanel1);
             layoutControl3.Dock = System.Windows.Forms.DockStyle.Fill;
             layoutControl3.Location = new System.Drawing.Point(0, 0);
@@ -633,20 +627,11 @@ namespace DevExpress.AI.Demos {
             layoutControl3.TabIndex = 4;
             layoutControl3.Text = "layoutControl3";
             // 
-            // ucDisclaimerPanel1
-            // 
-            ucDisclaimerPanel1.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            ucDisclaimerPanel1.Location = new System.Drawing.Point(0, 0);
-            ucDisclaimerPanel1.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
-            ucDisclaimerPanel1.Name = "ucDisclaimerPanel1";
-            ucDisclaimerPanel1.Size = new System.Drawing.Size(992, 103);
-            ucDisclaimerPanel1.TabIndex = 7;
-            // 
             // layoutControlGroup5
             // 
             layoutControlGroup5.EnableIndentsWithoutBorders = Utils.DefaultBoolean.False;
             layoutControlGroup5.GroupBordersVisible = false;
-            layoutControlGroup5.Items.AddRange(new XtraLayout.BaseLayoutItem[] { lciRoundedSkinPanel1, lciUcDisclaimerPanel1 });
+            layoutControlGroup5.Items.AddRange(new XtraLayout.BaseLayoutItem[] { lciRoundedSkinPanel1 });
             layoutControlGroup5.Name = "Root";
             layoutControlGroup5.Size = new System.Drawing.Size(992, 521);
             layoutControlGroup5.TextVisible = false;
@@ -654,20 +639,11 @@ namespace DevExpress.AI.Demos {
             // lciRoundedSkinPanel1
             // 
             lciRoundedSkinPanel1.Control = roundedSkinPanel1;
-            lciRoundedSkinPanel1.Location = new System.Drawing.Point(0, 103);
+            lciRoundedSkinPanel1.Location = new System.Drawing.Point(0, 0);
             lciRoundedSkinPanel1.Name = "lciRoundedSkinPanel1";
             lciRoundedSkinPanel1.Padding = new DevExpress.XtraLayout.Utils.Padding(0, 0, 0, 0);
-            lciRoundedSkinPanel1.Size = new System.Drawing.Size(992, 418);
+            lciRoundedSkinPanel1.Size = new System.Drawing.Size(992, 521);
             lciRoundedSkinPanel1.TextVisible = false;
-            // 
-            // lciUcDisclaimerPanel1
-            // 
-            lciUcDisclaimerPanel1.Control = ucDisclaimerPanel1;
-            lciUcDisclaimerPanel1.Location = new System.Drawing.Point(0, 0);
-            lciUcDisclaimerPanel1.Name = "lciUcDisclaimerPanel1";
-            lciUcDisclaimerPanel1.Padding = new DevExpress.XtraLayout.Utils.Padding(0, 0, 0, 0);
-            lciUcDisclaimerPanel1.Size = new System.Drawing.Size(992, 103);
-            lciUcDisclaimerPanel1.TextVisible = false;
             // 
             // RuntimeToolsAIModule
             // 
@@ -729,7 +705,6 @@ namespace DevExpress.AI.Demos {
             layoutControl3.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)layoutControlGroup5).EndInit();
             ((System.ComponentModel.ISupportInitialize)lciRoundedSkinPanel1).EndInit();
-            ((System.ComponentModel.ISupportInitialize)lciUcDisclaimerPanel1).EndInit();
             ResumeLayout(false);
 
         }
@@ -778,8 +753,6 @@ namespace DevExpress.AI.Demos {
         private XtraLayout.LayoutControl layoutControl3;
         private XtraLayout.LayoutControlGroup layoutControlGroup5;
         private XtraLayout.LayoutControlItem lciRoundedSkinPanel1;
-        private ucDisclaimerPanel ucDisclaimerPanel1;
-        private XtraLayout.LayoutControlItem lciUcDisclaimerPanel1;
         private XtraEditors.PanelControl panelControl1;
         private AIChatControl aiChatControl1;
         private XtraGrid.Columns.GridColumn colOrderId;

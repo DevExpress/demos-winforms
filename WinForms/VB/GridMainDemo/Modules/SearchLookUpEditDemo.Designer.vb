@@ -151,7 +151,7 @@ Namespace DevExpress.XtraGrid.Demos
             Me.colCategoryID.ColumnEdit = Me.repositoryItemImageComboBox1
             Me.colCategoryID.FieldName = "CategoryID"
             Me.colCategoryID.ImageOptions.Alignment = CType((resources.GetObject("colCategoryID.ImageOptions.Alignment")), System.Drawing.StringAlignment)
-            Me.colCategoryID.ImageOptions.SvgImage = CType((resources.GetObject("colCategoryID.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.colCategoryID.ImageOptions.ImageUri.Uri = "dashboards/new"
             Me.colCategoryID.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.colCategoryID.Name = "colCategoryID"
             Me.colCategoryID.OptionsColumn.AllowGroup = DevExpress.Utils.DefaultBoolean.[True]

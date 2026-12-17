@@ -4,6 +4,7 @@ Imports DevExpress.Utils.Menu
 Imports DevExpress.DXperience.Demos
 Imports DevExpress.XtraPrinting
 Imports DevExpress.XtraBars.Ribbon
+Imports System.ComponentModel
 
 Namespace DevExpress.XtraScheduler.Demos
 
@@ -33,6 +34,7 @@ Namespace DevExpress.XtraScheduler.Demos
             End Set
         End Property
 
+        <DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)>
         Public Property DemoMainMenu As LookAndFeelMenu
             Get
                 Return menu
@@ -55,6 +57,7 @@ Namespace DevExpress.XtraScheduler.Demos
         Private Sub DisposeManager() Implements IDXMenuManager.DisposeManager
         End Sub
 
+        <DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)>
         Public Property MenuManager As IDXMenuManager
             Get
                 Return fMenuManager

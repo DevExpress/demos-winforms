@@ -25,7 +25,6 @@ namespace DevExpress.XtraScheduler.Demos.Reporting.ReportTemplates {
             this.components = new System.ComponentModel.Container();
             DevExpress.XtraScheduler.TimeRuler timeRuler1 = new DevExpress.XtraScheduler.TimeRuler();
             DevExpress.XtraScheduler.TimeRuler timeRuler2 = new DevExpress.XtraScheduler.TimeRuler();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ReportTemplatesModule));
             this.schedulerControl = new DevExpress.XtraScheduler.SchedulerControl();
             this.schedulerStorage = new DevExpress.XtraScheduler.SchedulerStorage(this.components);
             this.panelControl = new DevExpress.XtraEditors.PanelControl();

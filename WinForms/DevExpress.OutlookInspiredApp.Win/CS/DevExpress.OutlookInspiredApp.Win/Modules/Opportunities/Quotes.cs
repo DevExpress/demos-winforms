@@ -28,7 +28,6 @@ namespace DevExpress.DevAV.Modules {
             InitViewKind();
             InitViewLayout();
             InitEditors();
-            FluentIconHelper.SwapFluentIcons(this);
         }
         void ConfigurePivot() {
             pivotGridControl.GridLayout += (s, e) => {

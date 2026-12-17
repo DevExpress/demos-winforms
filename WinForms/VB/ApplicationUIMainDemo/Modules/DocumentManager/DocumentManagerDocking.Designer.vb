@@ -18,7 +18,6 @@ Namespace DevExpress.ApplicationUI.Demos
 #Region "Windows Form Designer generated code"
         Private Sub InitializeComponent()
             Me.components = New System.ComponentModel.Container()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.ApplicationUI.Demos.DocumentManagerDocking))
             Me.documentManager = New DevExpress.XtraBars.Docking2010.DocumentManager(Me.components)
             Me.barAndDockingController1 = New DevExpress.XtraBars.BarAndDockingController(Me.components)
             Me.barManager1 = New DevExpress.XtraBars.BarManager(Me.components)
@@ -35,7 +34,6 @@ Namespace DevExpress.ApplicationUI.Demos
             Me.dockPanel3 = New DevExpress.XtraBars.Docking.DockPanel()
             Me.dockPanel3_Container = New DevExpress.XtraBars.Docking.ControlContainer()
             Me.tabbedView = New DevExpress.XtraBars.Docking2010.Views.Tabbed.TabbedView(Me.components)
-            Me.svgImageCollection1 = New DevExpress.Utils.SvgImageCollection(Me.components)
             CType((Me.documentManager), System.ComponentModel.ISupportInitialize).BeginInit()
             CType((Me.barAndDockingController1), System.ComponentModel.ISupportInitialize).BeginInit()
             CType((Me.barManager1), System.ComponentModel.ISupportInitialize).BeginInit()
@@ -45,7 +43,6 @@ Namespace DevExpress.ApplicationUI.Demos
             Me.dockPanel1.SuspendLayout()
             Me.dockPanel3.SuspendLayout()
             CType((Me.tabbedView), System.ComponentModel.ISupportInitialize).BeginInit()
-            CType((Me.svgImageCollection1), System.ComponentModel.ISupportInitialize).BeginInit()
             Me.SuspendLayout()
             ' 
             ' documentManager
@@ -196,14 +193,6 @@ Namespace DevExpress.ApplicationUI.Demos
             Me.dockPanel3_Container.Size = New System.Drawing.Size(253, 419)
             Me.dockPanel3_Container.TabIndex = 0
             ' 
-            ' svgImageCollection1
-            ' 
-            Me.svgImageCollection1.Add("Document4", CType((resources.GetObject("svgImageCollection1.Document4")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Document", CType((resources.GetObject("svgImageCollection1.Document")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Document1", CType((resources.GetObject("svgImageCollection1.Document1")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Document2", CType((resources.GetObject("svgImageCollection1.Document2")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Document5", CType((resources.GetObject("svgImageCollection1.Document5")), DevExpress.Utils.Svg.SvgImage))
-            ' 
             ' DocumentManagerDocking
             ' 
             Me.AutoScaleDimensions = New System.Drawing.SizeF(6F, 13F)
@@ -227,7 +216,6 @@ Namespace DevExpress.ApplicationUI.Demos
             Me.dockPanel1.ResumeLayout(False)
             Me.dockPanel3.ResumeLayout(False)
             CType((Me.tabbedView), System.ComponentModel.ISupportInitialize).EndInit()
-            CType((Me.svgImageCollection1), System.ComponentModel.ISupportInitialize).EndInit()
             Me.ResumeLayout(False)
             Me.PerformLayout()
         End Sub
@@ -266,7 +254,5 @@ Namespace DevExpress.ApplicationUI.Demos
         Private dockPanel3_Container As DevExpress.XtraBars.Docking.ControlContainer
 
         Private panelContainer1 As DevExpress.XtraBars.Docking.DockPanel
-
-        Private svgImageCollection1 As DevExpress.Utils.SvgImageCollection
     End Class
 End Namespace

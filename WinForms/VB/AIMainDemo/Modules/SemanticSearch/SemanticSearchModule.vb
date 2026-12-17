@@ -38,17 +38,11 @@ Namespace DevExpress.AI.Demos
             End If
 
             UpdateAppearance()
-            UpdatePaddings()
         End Sub
 
         Protected Overrides Sub OnLookAndFeelChanged()
             MyBase.OnLookAndFeelChanged()
             UpdateAppearance()
-        End Sub
-
-        Protected Overrides Sub UpdatePaddings()
-            MyBase.UpdatePaddings()
-            UpdateBottomSpacings(lciUcDisclaimerPanel1, ucDisclaimerPanel1.RoundedPanelOffset)
         End Sub
 
         Protected Overrides Sub DoHide()

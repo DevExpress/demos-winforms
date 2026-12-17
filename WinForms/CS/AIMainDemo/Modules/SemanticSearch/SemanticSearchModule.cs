@@ -35,15 +35,10 @@ namespace DevExpress.AI.Demos {
                     TaskScheduler.FromCurrentSynchronizationContext());
             }
             UpdateAppearance();
-            UpdatePaddings();
         }
         protected override void OnLookAndFeelChanged() {
             base.OnLookAndFeelChanged();
             UpdateAppearance();
-        }
-        protected override void UpdatePaddings() {
-            base.UpdatePaddings();
-            UpdateBottomSpacings(lciUcDisclaimerPanel1, ucDisclaimerPanel1.RoundedPanelOffset);
         }
 
         protected override void DoHide() {

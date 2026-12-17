@@ -27,7 +27,6 @@ Namespace DevExpress.XtraNavBar.Demos
         Private Sub InitializeComponent()
             Me.components = New System.ComponentModel.Container()
             Dim contextButton1 As DevExpress.Utils.ContextButton = New DevExpress.Utils.ContextButton()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.XtraNavBar.Demos.HamburgerModule))
             Dim contextButton2 As DevExpress.Utils.ContextButton = New DevExpress.Utils.ContextButton()
             Dim contextButton3 As DevExpress.Utils.ContextButton = New DevExpress.Utils.ContextButton()
             Dim contextButton4 As DevExpress.Utils.ContextButton = New DevExpress.Utils.ContextButton()
@@ -380,23 +379,23 @@ Namespace DevExpress.XtraNavBar.Demos
             Me.tileViewMail.ContextButtonOptions.TopPanelPadding = New System.Windows.Forms.Padding(5, 6, 20, 5)
             contextButton1.AlignmentOptions.Position = DevExpress.Utils.ContextItemPosition.Far
             contextButton1.Id = New System.Guid("46c5197d-a771-45bb-9de8-afed5491a3c5")
-            contextButton1.ImageOptionsCollection.ItemNormal.SvgImage = CType((resources.GetObject("resource.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            contextButton1.ImageOptionsCollection.ItemNormal.ImageUri.Uri = "windemoicons/navbarmaindemo/navbarmaindemo_contextbutton1"
             contextButton1.ImageOptionsCollection.ItemNormal.SvgImageSize = New System.Drawing.Size(16, 16)
             contextButton1.Name = "cbExclamation"
             contextButton1.Visibility = DevExpress.Utils.ContextItemVisibility.Visible
             contextButton2.AlignmentOptions.Position = DevExpress.Utils.ContextItemPosition.Far
             contextButton2.Id = New System.Guid("07c1aaac-55bd-4ebc-b850-93a79dede0db")
-            contextButton2.ImageOptionsCollection.ItemNormal.SvgImage = CType((resources.GetObject("resource.SvgImage1")), DevExpress.Utils.Svg.SvgImage)
+            contextButton2.ImageOptionsCollection.ItemNormal.ImageUri.Uri = "windemoicons/navbarmaindemo/navbarmaindemo_contextbutton2"
             contextButton2.ImageOptionsCollection.ItemNormal.SvgImageSize = New System.Drawing.Size(16, 16)
             contextButton2.Name = "cbRemove"
             contextButton3.AlignmentOptions.Position = DevExpress.Utils.ContextItemPosition.Far
             contextButton3.Id = New System.Guid("b5ddbc13-0cf7-4468-afe5-8d6d6df06d77")
-            contextButton3.ImageOptionsCollection.ItemNormal.SvgImage = CType((resources.GetObject("resource.SvgImage2")), DevExpress.Utils.Svg.SvgImage)
+            contextButton3.ImageOptionsCollection.ItemNormal.ImageUri.Uri = "windemoicons/navbarmaindemo/navbarmaindemo_contextbutton3"
             contextButton3.ImageOptionsCollection.ItemNormal.SvgImageSize = New System.Drawing.Size(16, 16)
             contextButton3.Name = "cbEdit"
             contextButton4.AlignmentOptions.Position = DevExpress.Utils.ContextItemPosition.Far
             contextButton4.Id = New System.Guid("83ef3e55-2c44-470e-acca-c4d796b1ecbd")
-            contextButton4.ImageOptionsCollection.ItemNormal.SvgImage = CType((resources.GetObject("resource.SvgImage3")), DevExpress.Utils.Svg.SvgImage)
+            contextButton4.ImageOptionsCollection.ItemNormal.ImageUri.Uri = "windemoicons/navbarmaindemo/navbarmaindemo_contextbutton4"
             contextButton4.ImageOptionsCollection.ItemNormal.SvgImageSize = New System.Drawing.Size(16, 16)
             contextButton4.Name = "cbShow"
             Me.tileViewMail.ContextButtons.Add(contextButton1)
@@ -590,7 +589,7 @@ Namespace DevExpress.XtraNavBar.Demos
             ' 
             Me.employeeElement.Elements.AddRange(New DevExpress.XtraBars.Navigation.AccordionControlElement() {Me.accordionControlElement11, Me.accordionControlElement10, Me.accordionControlElement12})
             Me.employeeElement.Expanded = True
-            Me.employeeElement.ImageOptions.SvgImage = CType((resources.GetObject("employeeElement.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.employeeElement.ImageOptions.ImageUri.Uri = "windemoicons/navbarmaindemo/navbarmaindemo_accordioncontrolelement2"
             Me.employeeElement.Name = "employeeElement"
             toolTipItem1.Text = "Switch to people"
             superToolTip1.Items.Add(toolTipItem1)
@@ -600,7 +599,7 @@ Namespace DevExpress.XtraNavBar.Demos
             ' 
             ' accordionControlElement11
             ' 
-            Me.accordionControlElement11.ImageOptions.SvgImage = CType((resources.GetObject("accordionControlElement11.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.accordionControlElement11.ImageOptions.ImageUri.Uri = "windemoicons/navbarmaindemo/navbarmaindemo_accordioncontrolelement1"
             Me.accordionControlElement11.Name = "accordionControlElement11"
             Me.accordionControlElement11.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item
             Me.accordionControlElement11.Text = "New contact"
@@ -609,7 +608,7 @@ Namespace DevExpress.XtraNavBar.Demos
             ' 
             Me.accordionControlElement10.Elements.AddRange(New DevExpress.XtraBars.Navigation.AccordionControlElement() {Me.accordionControlElement17, Me.accordionControlElement6, Me.accordionControlElement18})
             Me.accordionControlElement10.Expanded = True
-            Me.accordionControlElement10.ImageOptions.SvgImage = CType((resources.GetObject("accordionControlElement10.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.accordionControlElement10.ImageOptions.ImageUri.Uri = "windemoicons/navbarmaindemo/navbarmaindemo_accordioncontrolelement10"
             Me.accordionControlElement10.Name = "accordionControlElement10"
             Me.accordionControlElement10.Text = "Contacts"
             ' 
@@ -617,8 +616,8 @@ Namespace DevExpress.XtraNavBar.Demos
             ' 
             accordionCheckContextButton1.Checked = True
             accordionCheckContextButton1.Id = New System.Guid("4db7b54e-5e42-42ec-aa17-978ab95b406a")
-            accordionCheckContextButton1.ImageOptionsCollection.ItemChecked.SvgImage = CType((resources.GetObject("resource.SvgImage4")), DevExpress.Utils.Svg.SvgImage)
-            accordionCheckContextButton1.ImageOptionsCollection.ItemNormal.SvgImage = CType((resources.GetObject("resource.SvgImage5")), DevExpress.Utils.Svg.SvgImage)
+            accordionCheckContextButton1.ImageOptionsCollection.ItemChecked.ImageUri.Uri = "windemoicons/navbarmaindemo/navbarmaindemo_accordioncheckcontextbutton1"
+            accordionCheckContextButton1.ImageOptionsCollection.ItemNormal.ImageUri.Uri = "windemoicons/navbarmaindemo/navbarmaindemo_accordioncheckcontextbutton1_2"
             accordionCheckContextButton1.Name = "accordionCheckContextButton1"
             accordionCheckContextButton1.Visibility = DevExpress.Utils.ContextItemVisibility.Visible
             Me.accordionControlElement17.ContextButtons.Add(accordionCheckContextButton1)
@@ -631,8 +630,8 @@ Namespace DevExpress.XtraNavBar.Demos
             ' 
             accordionCheckContextButton2.Checked = True
             accordionCheckContextButton2.Id = New System.Guid("d5d312f5-05ca-4ba2-b72d-6d50242816e1")
-            accordionCheckContextButton2.ImageOptionsCollection.ItemChecked.SvgImage = CType((resources.GetObject("resource.SvgImage6")), DevExpress.Utils.Svg.SvgImage)
-            accordionCheckContextButton2.ImageOptionsCollection.ItemNormal.SvgImage = CType((resources.GetObject("resource.SvgImage7")), DevExpress.Utils.Svg.SvgImage)
+            accordionCheckContextButton2.ImageOptionsCollection.ItemChecked.ImageUri.Uri = "windemoicons/navbarmaindemo/navbarmaindemo_accordioncheckcontextbutton1"
+            accordionCheckContextButton2.ImageOptionsCollection.ItemNormal.ImageUri.Uri = "windemoicons/navbarmaindemo/navbarmaindemo_accordioncheckcontextbutton1_2"
             accordionCheckContextButton2.Name = "accordionCheckContextButton1"
             accordionCheckContextButton2.Visibility = DevExpress.Utils.ContextItemVisibility.Visible
             Me.accordionControlElement6.ContextButtons.Add(accordionCheckContextButton2)
@@ -645,8 +644,8 @@ Namespace DevExpress.XtraNavBar.Demos
             ' 
             accordionCheckContextButton3.Checked = True
             accordionCheckContextButton3.Id = New System.Guid("8beba270-f313-46ff-8042-3edab6791028")
-            accordionCheckContextButton3.ImageOptionsCollection.ItemChecked.SvgImage = CType((resources.GetObject("resource.SvgImage8")), DevExpress.Utils.Svg.SvgImage)
-            accordionCheckContextButton3.ImageOptionsCollection.ItemNormal.SvgImage = CType((resources.GetObject("resource.SvgImage9")), DevExpress.Utils.Svg.SvgImage)
+            accordionCheckContextButton3.ImageOptionsCollection.ItemChecked.ImageUri.Uri = "windemoicons/navbarmaindemo/navbarmaindemo_accordioncheckcontextbutton1"
+            accordionCheckContextButton3.ImageOptionsCollection.ItemNormal.ImageUri.Uri = "windemoicons/navbarmaindemo/navbarmaindemo_accordioncheckcontextbutton1_2"
             accordionCheckContextButton3.Name = "accordionCheckContextButton1"
             accordionCheckContextButton3.Visibility = DevExpress.Utils.ContextItemVisibility.Visible
             Me.accordionControlElement18.ContextButtons.Add(accordionCheckContextButton3)
@@ -659,7 +658,7 @@ Namespace DevExpress.XtraNavBar.Demos
             ' 
             Me.accordionControlElement12.Elements.AddRange(New DevExpress.XtraBars.Navigation.AccordionControlElement() {Me.aceAllFilterContact, Me.aceSalesFilterContact, Me.aceSupportFilterContact, Me.aceShippingFilterContact, Me.aceEngineeringFilterContact, Me.aceHRFilterContact, Me.aceManagementFilterContact, Me.aceITFilterContact})
             Me.accordionControlElement12.Expanded = True
-            Me.accordionControlElement12.ImageOptions.SvgImage = CType((resources.GetObject("accordionControlElement12.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.accordionControlElement12.ImageOptions.ImageUri.Uri = "windemoicons/navbarmaindemo/navbarmaindemo_accordioncontrolelement12"
             Me.accordionControlElement12.Name = "accordionControlElement12"
             Me.accordionControlElement12.Text = "Filter Contact list"
             ' 
@@ -723,7 +722,7 @@ Namespace DevExpress.XtraNavBar.Demos
             ' 
             Me.calendarElement.Elements.AddRange(New DevExpress.XtraBars.Navigation.AccordionControlElement() {Me.accordionControlElement5, Me.accordionControlElement7, Me.accordionControlElement8})
             Me.calendarElement.Expanded = True
-            Me.calendarElement.ImageOptions.SvgImage = CType((resources.GetObject("calendarElement.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.calendarElement.ImageOptions.ImageUri.Uri = "windemoicons/navbarmaindemo/navbarmaindemo_calendarelement"
             Me.calendarElement.Name = "calendarElement"
             toolTipItem2.Text = "Switch to calendar"
             superToolTip2.Items.Add(toolTipItem2)
@@ -733,7 +732,7 @@ Namespace DevExpress.XtraNavBar.Demos
             ' 
             ' accordionControlElement5
             ' 
-            Me.accordionControlElement5.ImageOptions.SvgImage = CType((resources.GetObject("accordionControlElement5.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.accordionControlElement5.ImageOptions.ImageUri.Uri = "windemoicons/navbarmaindemo/navbarmaindemo_accordioncontrolelement1"
             Me.accordionControlElement5.Name = "accordionControlElement5"
             Me.accordionControlElement5.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item
             Me.accordionControlElement5.Text = "New event"
@@ -742,7 +741,7 @@ Namespace DevExpress.XtraNavBar.Demos
             ' 
             Me.accordionControlElement7.Elements.AddRange(New DevExpress.XtraBars.Navigation.AccordionControlElement() {Me.accordionControlElement16, Me.accordionControlElement15})
             Me.accordionControlElement7.Expanded = True
-            Me.accordionControlElement7.ImageOptions.SvgImage = CType((resources.GetObject("accordionControlElement7.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.accordionControlElement7.ImageOptions.ImageUri.Uri = "windemoicons/navbarmaindemo/navbarmaindemo_accordioncontrolelement7"
             Me.accordionControlElement7.Name = "accordionControlElement7"
             Me.accordionControlElement7.Text = "Devexpress"
             ' 
@@ -762,7 +761,7 @@ Namespace DevExpress.XtraNavBar.Demos
             ' 
             Me.accordionControlElement8.Elements.AddRange(New DevExpress.XtraBars.Navigation.AccordionControlElement() {Me.accordionControlElement9})
             Me.accordionControlElement8.Expanded = True
-            Me.accordionControlElement8.ImageOptions.SvgImage = CType((resources.GetObject("accordionControlElement8.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.accordionControlElement8.ImageOptions.ImageUri.Uri = "windemoicons/navbarmaindemo/navbarmaindemo_accordioncontrolelement8"
             Me.accordionControlElement8.Name = "accordionControlElement8"
             Me.accordionControlElement8.Text = "Microsoft account"
             ' 
@@ -776,7 +775,7 @@ Namespace DevExpress.XtraNavBar.Demos
             ' 
             Me.mailElement.Elements.AddRange(New DevExpress.XtraBars.Navigation.AccordionControlElement() {Me.accordionControlElement1, Me.accordionControlElement2, Me.accordionControlElement3})
             Me.mailElement.Expanded = True
-            Me.mailElement.ImageOptions.SvgImage = CType((resources.GetObject("mailElement.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.mailElement.ImageOptions.ImageUri.Uri = "windemoicons/navbarmaindemo/navbarmaindemo_mailelement"
             Me.mailElement.Name = "mailElement"
             toolTipItem3.Text = "Switch to mail"
             superToolTip3.Items.Add(toolTipItem3)
@@ -787,7 +786,7 @@ Namespace DevExpress.XtraNavBar.Demos
             ' accordionControlElement1
             ' 
             Me.accordionControlElement1.Expanded = True
-            Me.accordionControlElement1.ImageOptions.SvgImage = CType((resources.GetObject("accordionControlElement1.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.accordionControlElement1.ImageOptions.ImageUri.Uri = "windemoicons/navbarmaindemo/navbarmaindemo_accordioncontrolelement1"
             Me.accordionControlElement1.Name = "accordionControlElement1"
             Me.accordionControlElement1.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item
             Me.accordionControlElement1.Text = "New mail"
@@ -796,7 +795,7 @@ Namespace DevExpress.XtraNavBar.Demos
             ' 
             Me.accordionControlElement2.Elements.AddRange(New DevExpress.XtraBars.Navigation.AccordionControlElement() {Me.accordionControlElement4, Me.accordionControlElement13, Me.accordionControlElement14})
             Me.accordionControlElement2.Expanded = True
-            Me.accordionControlElement2.ImageOptions.SvgImage = CType((resources.GetObject("accordionControlElement2.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.accordionControlElement2.ImageOptions.ImageUri.Uri = "windemoicons/navbarmaindemo/navbarmaindemo_accordioncontrolelement2"
             Me.accordionControlElement2.Name = "accordionControlElement2"
             Me.accordionControlElement2.Text = "Account"
             ' 
@@ -822,7 +821,7 @@ Namespace DevExpress.XtraNavBar.Demos
             ' 
             Me.accordionControlElement3.Elements.AddRange(New DevExpress.XtraBars.Navigation.AccordionControlElement() {Me.allElement, Me.readElement, Me.todayElement, Me.yesterdayElement, Me.importanceElement})
             Me.accordionControlElement3.Expanded = True
-            Me.accordionControlElement3.ImageOptions.SvgImage = CType((resources.GetObject("accordionControlElement3.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.accordionControlElement3.ImageOptions.ImageUri.Uri = "windemoicons/navbarmaindemo/navbarmaindemo_accordioncontrolelement3"
             Me.accordionControlElement3.Name = "accordionControlElement3"
             Me.accordionControlElement3.Text = "Filter Mail list"
             ' 
@@ -864,7 +863,7 @@ Namespace DevExpress.XtraNavBar.Demos
             ' accordionControlElementSetting
             ' 
             Me.accordionControlElementSetting.ControlFooterAlignment = DevExpress.XtraBars.Navigation.AccordionItemFooterAlignment.Far
-            Me.accordionControlElementSetting.ImageOptions.SvgImage = CType((resources.GetObject("accordionControlElementSetting.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.accordionControlElementSetting.ImageOptions.ImageUri.Uri = "windemoicons/navbarmaindemo/navbarmaindemo_accordioncontrolelementsetting"
             Me.accordionControlElementSetting.Name = "accordionControlElementSetting"
             Me.accordionControlElementSetting.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item
             toolTipItem4.Text = "Settings"
@@ -1188,10 +1187,10 @@ Namespace DevExpress.XtraNavBar.Demos
             ' 
             ' svgImageCollection1
             ' 
-            Me.svgImageCollection1.Add("phone", CType((resources.GetObject("svgImageCollection1.phone")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("mobile", CType((resources.GetObject("svgImageCollection1.mobile")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("messages16x16(1)", CType((resources.GetObject("svgImageCollection1.messages16x16(1)")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("skype1", CType((resources.GetObject("svgImageCollection1.skype1")), DevExpress.Utils.Svg.SvgImage))
+            Me.svgImageCollection1.Add("phone", "windemoicons/navbarmaindemo/navbarmaindemo_phone")
+            Me.svgImageCollection1.Add("mobile", "windemoicons/navbarmaindemo/navbarmaindemo_mobile")
+            Me.svgImageCollection1.Add("messages16x16(1)", "windemoicons/navbarmaindemo/navbarmaindemo_contextbutton4")
+            Me.svgImageCollection1.Add("skype1", "windemoicons/navbarmaindemo/navbarmaindemo_skype1")
             ' 
             ' hyperlinkLabelControl1
             ' 

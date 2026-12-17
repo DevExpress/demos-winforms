@@ -3,7 +3,7 @@ namespace DevExpress.AI.Demos {
     using System;
     using System.Threading;
     using System.Windows.Forms;
-    using Azure.AI.OpenAI;
+    using OpenAI;
     using DevExpress.AI.Demos.Helpers;
     using DevExpress.AIIntegration;
     using DevExpress.AIIntegration.Extensions;
@@ -44,11 +44,15 @@ namespace DevExpress.AI.Demos {
         [CodeExampleHighlightTokens("ChangeStyleExtension", "ChangeStyleRequest", "WritingStyle", "ProofreadRequest")]
         [CodeExampleUnderlineTokens("AddDevExpressAIConsole", "RegisterChatClient", "Register", "RegisterAIExceptionHandler", "BuildServiceProvider", "GetService")]
         public static void InvokeWithSettings(LayoutControl layoutControl, SimpleButton button) {
-            string AzureOpenAIEndpoint = "https://api.devexpress.com/demo-openai";
-            string AzureOpenAIKey = "DEMO";
-            string DeploymentName = "demo-mini";
-            IChatClient azureOpenAIClient = new AzureOpenAIClient(new Uri(AzureOpenAIEndpoint),
-                                new System.ClientModel.ApiKeyCredential(AzureOpenAIKey)).GetChatClient(DeploymentName).AsIChatClient();
+            string azureOpenAIEndpoint = DevExpress.Data.Utils.SafeEnvironment.GetEnvironmentVariable("AZURE_OPENAI_ENDPOINT");
+            string azureOpenAIKey = DevExpress.Data.Utils.SafeEnvironment.GetEnvironmentVariable("AZURE_OPENAI_API_KEY");
+            string deploymentName = "demo-mini";
+            var azureOpenAIV1Endpoint = new Uri($"{azureOpenAIEndpoint.TrimEnd('/')}/openai/v1");
+            var openAIClient = new OpenAIClient(
+                new System.ClientModel.ApiKeyCredential(azureOpenAIKey),
+                new OpenAIClientOptions { Endpoint = azureOpenAIV1Endpoint }
+            );
+            IChatClient azureOpenAIClient = openAIClient.GetChatClient(deploymentName).AsIChatClient();
             // Configure the service provider (this should usually be done at application startup)
             var serviceProvider = new ServiceCollection()
                 .AddDevExpressAIConsole(settings => {
@@ -75,11 +79,15 @@ namespace DevExpress.AI.Demos {
         [CodeExampleHighlightTokens("ChangeStyleExtension", "ChangeStyleRequest", "WritingStyle", "ProofreadRequest", "IAIExtension <ProofreadRequest, TextResponse>")]
         [CodeExampleUnderlineTokens("AddDevExpressAIConsole", "AddSingleton", "AddTransient", "BuildServiceProvider", "GetService")]
         public static void InvokeWithServices(LayoutControl layoutControl, SimpleButton button) {
-            string AzureOpenAIEndpoint = "https://api.devexpress.com/demo-openai";
-            string AzureOpenAIKey = "DEMO";
-            string DeploymentName = "demo-mini";
-            IChatClient azureOpenAIClient = new AzureOpenAIClient(new Uri(AzureOpenAIEndpoint),
-                                new System.ClientModel.ApiKeyCredential(AzureOpenAIKey)).GetChatClient(DeploymentName).AsIChatClient();
+            string azureOpenAIEndpoint = DevExpress.Data.Utils.SafeEnvironment.GetEnvironmentVariable("AZURE_OPENAI_ENDPOINT");
+            string azureOpenAIKey = DevExpress.Data.Utils.SafeEnvironment.GetEnvironmentVariable("AZURE_OPENAI_API_KEY");
+            string deploymentName = "demo-mini";
+            var azureOpenAIV1Endpoint = new Uri($"{azureOpenAIEndpoint.TrimEnd('/')}/openai/v1");
+            var openAIClient = new OpenAIClient(
+                new System.ClientModel.ApiKeyCredential(azureOpenAIKey),
+                new OpenAIClientOptions { Endpoint = azureOpenAIV1Endpoint }
+            );
+            IChatClient azureOpenAIClient = openAIClient.GetChatClient(deploymentName).AsIChatClient();
             // Configure the service provider (this should usually be done at application startup)
             var serviceProvider = new ServiceCollection()
                 // 1) You can register IChatClient here

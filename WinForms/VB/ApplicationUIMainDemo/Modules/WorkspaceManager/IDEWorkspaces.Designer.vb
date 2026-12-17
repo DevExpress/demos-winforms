@@ -27,7 +27,6 @@ Namespace DevExpress.ApplicationUI.Demos
         Private Sub InitializeComponent()
             Me.components = New System.ComponentModel.Container()
             Dim combTransition1 As DevExpress.Utils.Animation.CombTransition = New DevExpress.Utils.Animation.CombTransition()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.ApplicationUI.Demos.IDEWorkspaces))
             Dim dockingContainer1 As DevExpress.XtraBars.Docking2010.Views.Tabbed.DockingContainer = New DevExpress.XtraBars.Docking2010.Views.Tabbed.DockingContainer()
             Me.documentGroup1 = New DevExpress.XtraBars.Docking2010.Views.Tabbed.DocumentGroup(Me.components)
             Me.document1 = New DevExpress.XtraBars.Docking2010.Views.Tabbed.Document(Me.components)
@@ -146,81 +145,63 @@ Namespace DevExpress.ApplicationUI.Demos
             ' 
             Me.barButtonItem5.Caption = "New File"
             Me.barButtonItem5.Id = 4
-            Me.barButtonItem5.ImageOptions.Image = CType((resources.GetObject("barButtonItem5.ImageOptions.Image")), System.Drawing.Image)
-            Me.barButtonItem5.ImageOptions.LargeImage = CType((resources.GetObject("barButtonItem5.ImageOptions.LargeImage")), System.Drawing.Image)
-            Me.barButtonItem5.ImageOptions.SvgImage = Global.DevExpress.ApplicationUI.Demos.Properties.Resources._new
+            Me.barButtonItem5.ImageOptions.ImageUri.Uri = "actions/new"
             Me.barButtonItem5.Name = "barButtonItem5"
             ' 
             ' barButtonItem6
             ' 
             Me.barButtonItem6.Caption = "Open"
             Me.barButtonItem6.Id = 5
-            Me.barButtonItem6.ImageOptions.Image = CType((resources.GetObject("barButtonItem6.ImageOptions.Image")), System.Drawing.Image)
-            Me.barButtonItem6.ImageOptions.LargeImage = CType((resources.GetObject("barButtonItem6.ImageOptions.LargeImage")), System.Drawing.Image)
-            Me.barButtonItem6.ImageOptions.SvgImage = Global.DevExpress.ApplicationUI.Demos.Properties.Resources.open
+            Me.barButtonItem6.ImageOptions.ImageUri.Uri = "actions/open"
             Me.barButtonItem6.Name = "barButtonItem6"
             ' 
             ' barButtonItem7
             ' 
             Me.barButtonItem7.Caption = "Save"
             Me.barButtonItem7.Id = 6
-            Me.barButtonItem7.ImageOptions.Image = CType((resources.GetObject("barButtonItem7.ImageOptions.Image")), System.Drawing.Image)
-            Me.barButtonItem7.ImageOptions.LargeImage = CType((resources.GetObject("barButtonItem7.ImageOptions.LargeImage")), System.Drawing.Image)
-            Me.barButtonItem7.ImageOptions.SvgImage = Global.DevExpress.ApplicationUI.Demos.Properties.Resources.save
+            Me.barButtonItem7.ImageOptions.ImageUri.Uri = "outlook%20inspired/save"
             Me.barButtonItem7.Name = "barButtonItem7"
             ' 
             ' barButtonItem8
             ' 
             Me.barButtonItem8.Caption = "Print"
             Me.barButtonItem8.Id = 7
-            Me.barButtonItem8.ImageOptions.Image = CType((resources.GetObject("barButtonItem8.ImageOptions.Image")), System.Drawing.Image)
-            Me.barButtonItem8.ImageOptions.LargeImage = CType((resources.GetObject("barButtonItem8.ImageOptions.LargeImage")), System.Drawing.Image)
-            Me.barButtonItem8.ImageOptions.SvgImage = Global.DevExpress.ApplicationUI.Demos.Properties.Resources.print
+            Me.barButtonItem8.ImageOptions.ImageUri.Uri = "dashboards/print"
             Me.barButtonItem8.Name = "barButtonItem8"
             ' 
             ' barButtonItem9
             ' 
             Me.barButtonItem9.Caption = "Cut"
             Me.barButtonItem9.Id = 8
-            Me.barButtonItem9.ImageOptions.Image = CType((resources.GetObject("barButtonItem9.ImageOptions.Image")), System.Drawing.Image)
-            Me.barButtonItem9.ImageOptions.LargeImage = CType((resources.GetObject("barButtonItem9.ImageOptions.LargeImage")), System.Drawing.Image)
-            Me.barButtonItem9.ImageOptions.SvgImage = Global.DevExpress.ApplicationUI.Demos.Properties.Resources.cut
+            Me.barButtonItem9.ImageOptions.ImageUri.Uri = "edit/cut"
             Me.barButtonItem9.Name = "barButtonItem9"
             ' 
             ' barButtonItem10
             ' 
             Me.barButtonItem10.Caption = "Copy"
             Me.barButtonItem10.Id = 9
-            Me.barButtonItem10.ImageOptions.Image = CType((resources.GetObject("barButtonItem10.ImageOptions.Image")), System.Drawing.Image)
-            Me.barButtonItem10.ImageOptions.LargeImage = CType((resources.GetObject("barButtonItem10.ImageOptions.LargeImage")), System.Drawing.Image)
-            Me.barButtonItem10.ImageOptions.SvgImage = Global.DevExpress.ApplicationUI.Demos.Properties.Resources.copy
+            Me.barButtonItem10.ImageOptions.ImageUri.Uri = "dashboards/duplicate"
             Me.barButtonItem10.Name = "barButtonItem10"
             ' 
             ' barButtonItem11
             ' 
             Me.barButtonItem11.Caption = "Paste"
             Me.barButtonItem11.Id = 10
-            Me.barButtonItem11.ImageOptions.Image = CType((resources.GetObject("barButtonItem11.ImageOptions.Image")), System.Drawing.Image)
-            Me.barButtonItem11.ImageOptions.LargeImage = CType((resources.GetObject("barButtonItem11.ImageOptions.LargeImage")), System.Drawing.Image)
-            Me.barButtonItem11.ImageOptions.SvgImage = Global.DevExpress.ApplicationUI.Demos.Properties.Resources.pastespecial
+            Me.barButtonItem11.ImageOptions.ImageUri.Uri = "richedit/pastespecial"
             Me.barButtonItem11.Name = "barButtonItem11"
             ' 
             ' barButtonItem12
             ' 
             Me.barButtonItem12.Caption = "Undo"
             Me.barButtonItem12.Id = 11
-            Me.barButtonItem12.ImageOptions.Image = CType((resources.GetObject("barButtonItem12.ImageOptions.Image")), System.Drawing.Image)
-            Me.barButtonItem12.ImageOptions.LargeImage = CType((resources.GetObject("barButtonItem12.ImageOptions.LargeImage")), System.Drawing.Image)
-            Me.barButtonItem12.ImageOptions.SvgImage = Global.DevExpress.ApplicationUI.Demos.Properties.Resources.undo
+            Me.barButtonItem12.ImageOptions.ImageUri.Uri = "history/undo"
             Me.barButtonItem12.Name = "barButtonItem12"
             ' 
             ' barButtonItem13
             ' 
             Me.barButtonItem13.Caption = "Redo"
             Me.barButtonItem13.Id = 12
-            Me.barButtonItem13.ImageOptions.Image = CType((resources.GetObject("barButtonItem13.ImageOptions.Image")), System.Drawing.Image)
-            Me.barButtonItem13.ImageOptions.LargeImage = CType((resources.GetObject("barButtonItem13.ImageOptions.LargeImage")), System.Drawing.Image)
-            Me.barButtonItem13.ImageOptions.SvgImage = Global.DevExpress.ApplicationUI.Demos.Properties.Resources.redo
+            Me.barButtonItem13.ImageOptions.ImageUri.Uri = "history/redo"
             Me.barButtonItem13.Name = "barButtonItem13"
             ' 
             ' bar2
@@ -365,54 +346,54 @@ Namespace DevExpress.ApplicationUI.Demos
             ' 
             ' toolboxSvgImages
             ' 
-            Me.toolboxSvgImages.Add("Label", CType((resources.GetObject("toolboxSvgImages.Label")), DevExpress.Utils.Svg.SvgImage))
-            Me.toolboxSvgImages.Add("Button", CType((resources.GetObject("toolboxSvgImages.Button")), DevExpress.Utils.Svg.SvgImage))
-            Me.toolboxSvgImages.Add("CheckBox", CType((resources.GetObject("toolboxSvgImages.CheckBox")), DevExpress.Utils.Svg.SvgImage))
-            Me.toolboxSvgImages.Add("RadioButton", CType((resources.GetObject("toolboxSvgImages.RadioButton")), DevExpress.Utils.Svg.SvgImage))
-            Me.toolboxSvgImages.Add("CheckedComboBox", CType((resources.GetObject("toolboxSvgImages.CheckedComboBox")), DevExpress.Utils.Svg.SvgImage))
-            Me.toolboxSvgImages.Add("ListBox", CType((resources.GetObject("toolboxSvgImages.ListBox")), DevExpress.Utils.Svg.SvgImage))
-            Me.toolboxSvgImages.Add("CheckBoxList", CType((resources.GetObject("toolboxSvgImages.CheckBoxList")), DevExpress.Utils.Svg.SvgImage))
-            Me.toolboxSvgImages.Add("DataGrid", CType((resources.GetObject("toolboxSvgImages.DataGrid")), DevExpress.Utils.Svg.SvgImage))
-            Me.toolboxSvgImages.Add("ListView", CType((resources.GetObject("toolboxSvgImages.ListView")), DevExpress.Utils.Svg.SvgImage))
-            Me.toolboxSvgImages.Add("SpliterControl", CType((resources.GetObject("toolboxSvgImages.SpliterControl")), DevExpress.Utils.Svg.SvgImage))
-            Me.toolboxSvgImages.Add("SplitContainerControl", CType((resources.GetObject("toolboxSvgImages.SplitContainerControl")), DevExpress.Utils.Svg.SvgImage))
-            Me.toolboxSvgImages.Add("Panel", CType((resources.GetObject("toolboxSvgImages.Panel")), DevExpress.Utils.Svg.SvgImage))
-            Me.toolboxSvgImages.Add("TableLayoutPanel", CType((resources.GetObject("toolboxSvgImages.TableLayoutPanel")), DevExpress.Utils.Svg.SvgImage))
-            Me.toolboxSvgImages.Add("GroupBox", CType((resources.GetObject("toolboxSvgImages.GroupBox")), DevExpress.Utils.Svg.SvgImage))
-            Me.toolboxSvgImages.Add("TabControl", CType((resources.GetObject("toolboxSvgImages.TabControl")), DevExpress.Utils.Svg.SvgImage))
-            Me.toolboxSvgImages.Add("LabelControl_DX", CType((resources.GetObject("toolboxSvgImages.LabelControl_DX")), DevExpress.Utils.Svg.SvgImage))
-            Me.toolboxSvgImages.Add("SimpleButton_DX", CType((resources.GetObject("toolboxSvgImages.SimpleButton_DX")), DevExpress.Utils.Svg.SvgImage))
-            Me.toolboxSvgImages.Add("CheckButton_DX", CType((resources.GetObject("toolboxSvgImages.CheckButton_DX")), DevExpress.Utils.Svg.SvgImage))
-            Me.toolboxSvgImages.Add("ToggleSwitch_DX", CType((resources.GetObject("toolboxSvgImages.ToggleSwitch_DX")), DevExpress.Utils.Svg.SvgImage))
-            Me.toolboxSvgImages.Add("CheckEdit_DX", CType((resources.GetObject("toolboxSvgImages.CheckEdit_DX")), DevExpress.Utils.Svg.SvgImage))
-            Me.toolboxSvgImages.Add("RadioGroup_DX", CType((resources.GetObject("toolboxSvgImages.RadioGroup_DX")), DevExpress.Utils.Svg.SvgImage))
-            Me.toolboxSvgImages.Add("TextEdit_DX", CType((resources.GetObject("toolboxSvgImages.TextEdit_DX")), DevExpress.Utils.Svg.SvgImage))
-            Me.toolboxSvgImages.Add("MemoEdit_DX", CType((resources.GetObject("toolboxSvgImages.MemoEdit_DX")), DevExpress.Utils.Svg.SvgImage))
-            Me.toolboxSvgImages.Add("ButtonEdit_DX", CType((resources.GetObject("toolboxSvgImages.ButtonEdit_DX")), DevExpress.Utils.Svg.SvgImage))
-            Me.toolboxSvgImages.Add("SpinEdit_DX", CType((resources.GetObject("toolboxSvgImages.SpinEdit_DX")), DevExpress.Utils.Svg.SvgImage))
-            Me.toolboxSvgImages.Add("CalcEdit_DX", CType((resources.GetObject("toolboxSvgImages.CalcEdit_DX")), DevExpress.Utils.Svg.SvgImage))
-            Me.toolboxSvgImages.Add("ColorEdit_DX", CType((resources.GetObject("toolboxSvgImages.ColorEdit_DX")), DevExpress.Utils.Svg.SvgImage))
-            Me.toolboxSvgImages.Add("DateControl_DX", CType((resources.GetObject("toolboxSvgImages.DateControl_DX")), DevExpress.Utils.Svg.SvgImage))
-            Me.toolboxSvgImages.Add("DateEdit_DX", CType((resources.GetObject("toolboxSvgImages.DateEdit_DX")), DevExpress.Utils.Svg.SvgImage))
-            Me.toolboxSvgImages.Add("TimeEdit_DX", CType((resources.GetObject("toolboxSvgImages.TimeEdit_DX")), DevExpress.Utils.Svg.SvgImage))
-            Me.toolboxSvgImages.Add("LookUpEdit_DX", CType((resources.GetObject("toolboxSvgImages.LookUpEdit_DX")), DevExpress.Utils.Svg.SvgImage))
-            Me.toolboxSvgImages.Add("ListBoxControl_DX", CType((resources.GetObject("toolboxSvgImages.ListBoxControl_DX")), DevExpress.Utils.Svg.SvgImage))
-            Me.toolboxSvgImages.Add("PictureEdit_DX", CType((resources.GetObject("toolboxSvgImages.PictureEdit_DX")), DevExpress.Utils.Svg.SvgImage))
-            Me.toolboxSvgImages.Add("RangeControl_DX", CType((resources.GetObject("toolboxSvgImages.RangeControl_DX")), DevExpress.Utils.Svg.SvgImage))
-            Me.toolboxSvgImages.Add("XrtaTabControl_DX", CType((resources.GetObject("toolboxSvgImages.XrtaTabControl_DX")), DevExpress.Utils.Svg.SvgImage))
-            Me.toolboxSvgImages.Add("BarManager_DX", CType((resources.GetObject("toolboxSvgImages.BarManager_DX")), DevExpress.Utils.Svg.SvgImage))
-            Me.toolboxSvgImages.Add("DocumentManager_DX", CType((resources.GetObject("toolboxSvgImages.DocumentManager_DX")), DevExpress.Utils.Svg.SvgImage))
-            Me.toolboxSvgImages.Add("PopupMenu_DX", CType((resources.GetObject("toolboxSvgImages.PopupMenu_DX")), DevExpress.Utils.Svg.SvgImage))
-            Me.toolboxSvgImages.Add("RadialMenu_DX", CType((resources.GetObject("toolboxSvgImages.RadialMenu_DX")), DevExpress.Utils.Svg.SvgImage))
-            Me.toolboxSvgImages.Add("TileControl_DX", CType((resources.GetObject("toolboxSvgImages.TileControl_DX")), DevExpress.Utils.Svg.SvgImage))
-            Me.toolboxSvgImages.Add("GridControl_DX", CType((resources.GetObject("toolboxSvgImages.GridControl_DX")), DevExpress.Utils.Svg.SvgImage))
-            Me.toolboxSvgImages.Add("GridLookUpEdit_DX", CType((resources.GetObject("toolboxSvgImages.GridLookUpEdit_DX")), DevExpress.Utils.Svg.SvgImage))
-            Me.toolboxSvgImages.Add("PDFViewer_DX", CType((resources.GetObject("toolboxSvgImages.PDFViewer_DX")), DevExpress.Utils.Svg.SvgImage))
-            Me.toolboxSvgImages.Add("ChartControl_DX", CType((resources.GetObject("toolboxSvgImages.ChartControl_DX")), DevExpress.Utils.Svg.SvgImage))
-            Me.toolboxSvgImages.Add("SpreadsheetControl_DX", CType((resources.GetObject("toolboxSvgImages.SpreadsheetControl_DX")), DevExpress.Utils.Svg.SvgImage))
-            Me.toolboxSvgImages.Add("SchedulerControl_DX", CType((resources.GetObject("toolboxSvgImages.SchedulerControl_DX")), DevExpress.Utils.Svg.SvgImage))
-            Me.toolboxSvgImages.Add("PivotGridControl_DX", CType((resources.GetObject("toolboxSvgImages.PivotGridControl_DX")), DevExpress.Utils.Svg.SvgImage))
-            Me.toolboxSvgImages.Add("Map_DX", CType((resources.GetObject("toolboxSvgImages.Map_DX")), DevExpress.Utils.Svg.SvgImage))
+            Me.toolboxSvgImages.Add("Label", "windemoicons/windemo_label")
+            Me.toolboxSvgImages.Add("Button", "windemoicons/windemo_button")
+            Me.toolboxSvgImages.Add("CheckBox", "windemoicons/windemo_checkbox")
+            Me.toolboxSvgImages.Add("RadioButton", "windemoicons/windemo_radiobutton")
+            Me.toolboxSvgImages.Add("CheckedComboBox", "windemoicons/windemo_checkedcombobox")
+            Me.toolboxSvgImages.Add("ListBox", "windemoicons/windemo_listbox")
+            Me.toolboxSvgImages.Add("CheckBoxList", "windemoicons/windemo_checkboxlist")
+            Me.toolboxSvgImages.Add("DataGrid", "windemoicons/windemo_datagrid")
+            Me.toolboxSvgImages.Add("ListView", "windemoicons/windemo_listview")
+            Me.toolboxSvgImages.Add("SpliterControl", "windemoicons/windemo_splitercontrol")
+            Me.toolboxSvgImages.Add("SplitContainerControl", "windemoicons/windemo_splitcontainercontrol")
+            Me.toolboxSvgImages.Add("Panel", "windemoicons/windemo_panel")
+            Me.toolboxSvgImages.Add("TableLayoutPanel", "windemoicons/windemo_tablelayoutpanel")
+            Me.toolboxSvgImages.Add("GroupBox", "windemoicons/windemo_groupbox")
+            Me.toolboxSvgImages.Add("TabControl", "windemoicons/windemo_tabcontrol")
+            Me.toolboxSvgImages.Add("LabelControl_DX", "windemoicons/windemo_labelcontrol_dx")
+            Me.toolboxSvgImages.Add("SimpleButton_DX", "windemoicons/windemo_simplebutton_dx")
+            Me.toolboxSvgImages.Add("CheckButton_DX", "windemoicons/windemo_checkbutton_dx")
+            Me.toolboxSvgImages.Add("ToggleSwitch_DX", "windemoicons/windemo_toggleswitch_dx")
+            Me.toolboxSvgImages.Add("CheckEdit_DX", "windemoicons/windemo_checkedit_dx")
+            Me.toolboxSvgImages.Add("RadioGroup_DX", "windemoicons/windemo_radiogroup_dx")
+            Me.toolboxSvgImages.Add("TextEdit_DX", "windemoicons/windemo_textedit_dx")
+            Me.toolboxSvgImages.Add("MemoEdit_DX", "windemoicons/windemo_memoedit_dx")
+            Me.toolboxSvgImages.Add("ButtonEdit_DX", "windemoicons/windemo_buttonedit_dx")
+            Me.toolboxSvgImages.Add("SpinEdit_DX", "windemoicons/windemo_spinedit_dx")
+            Me.toolboxSvgImages.Add("CalcEdit_DX", "windemoicons/windemo_calcedit_dx")
+            Me.toolboxSvgImages.Add("ColorEdit_DX", "windemoicons/windemo_coloredit_dx")
+            Me.toolboxSvgImages.Add("DateControl_DX", "windemoicons/windemo_datecontrol_dx")
+            Me.toolboxSvgImages.Add("DateEdit_DX", "windemoicons/windemo_dateedit_dx")
+            Me.toolboxSvgImages.Add("TimeEdit_DX", "windemoicons/windemo_timeedit_dx")
+            Me.toolboxSvgImages.Add("LookUpEdit_DX", "windemoicons/windemo_lookupedit_dx")
+            Me.toolboxSvgImages.Add("ListBoxControl_DX", "windemoicons/windemo_listboxcontrol_dx")
+            Me.toolboxSvgImages.Add("PictureEdit_DX", "richedit/insertfigurecaption")
+            Me.toolboxSvgImages.Add("RangeControl_DX", "windemoicons/windemo_rangecontrol_dx")
+            Me.toolboxSvgImages.Add("XrtaTabControl_DX", "windemoicons/windemo_xrtatabcontrol_dx")
+            Me.toolboxSvgImages.Add("BarManager_DX", "windemoicons/windemo_barmanager_dx")
+            Me.toolboxSvgImages.Add("DocumentManager_DX", "windemoicons/windemo_documentmanager_dx")
+            Me.toolboxSvgImages.Add("PopupMenu_DX", "windemoicons/windemo_popupmenu_dx")
+            Me.toolboxSvgImages.Add("RadialMenu_DX", "windemoicons/windemo_radialmenu_dx")
+            Me.toolboxSvgImages.Add("TileControl_DX", "windemoicons/windemo_tilecontrol_dx")
+            Me.toolboxSvgImages.Add("GridControl_DX", "windemoicons/windemo_gridcontrol_dx")
+            Me.toolboxSvgImages.Add("GridLookUpEdit_DX", "windemoicons/windemo_gridlookupedit_dx")
+            Me.toolboxSvgImages.Add("PDFViewer_DX", "windemoicons/windemo_pdfviewer_dx")
+            Me.toolboxSvgImages.Add("ChartControl_DX", "windemoicons/windemo_chartcontrol_dx")
+            Me.toolboxSvgImages.Add("SpreadsheetControl_DX", "windemoicons/windemo_spreadsheetcontrol_dx")
+            Me.toolboxSvgImages.Add("SchedulerControl_DX", "icon%20builder/actions_clock")
+            Me.toolboxSvgImages.Add("PivotGridControl_DX", "windemoicons/windemo_pivotgridcontrol_dx")
+            Me.toolboxSvgImages.Add("Map_DX", "icon%20builder/travel_mappointer")
             ' 
             ' panelContainer1
             ' 

@@ -55,7 +55,7 @@ Namespace DevExpress.XtraCharts.Demos
             Dim chart As ChartControl = New ChartControl()
             bsiPalettes = New BarSubItem()
             bsiPalettes.Caption = "Palette"
-            bsiPalettes.ImageOptions.SvgImage = Properties.Resources.Palette
+            bsiPalettes.ImageOptions.ImageUri.Uri = "dashboards/editcolors"
             AddHandler bsiPalettes.ItemClick, AddressOf cbiPaletteName_Click
             Dim paletteNames As String() = chart.GetLocalizedPaletteNames()
             Dim defaultIndex As Integer = 0
@@ -82,7 +82,7 @@ Namespace DevExpress.XtraCharts.Demos
 
         Private Sub CreateChartDesignerRibbonItem(ByVal ribbonPageGroup As RibbonPageGroup)
             bbiChartDesigner = New ButtonBarItem(Manager, "Designer", New ItemClickEventHandler(AddressOf bbiChartDesigner_Click))
-            bbiChartDesigner.ImageOptions.SvgImage = Properties.Resources.Designer
+            bbiChartDesigner.ImageOptions.ImageUri.Uri = "xaf/action_chart_showdesigner"
             ribbonPageGroup.ItemLinks.Add(bbiChartDesigner)
         End Sub
 

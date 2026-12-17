@@ -136,7 +136,7 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             ' 
             Me.btnExport.Anchor = CType((((System.Windows.Forms.AnchorStyles.Top Or System.Windows.Forms.AnchorStyles.Left) Or System.Windows.Forms.AnchorStyles.Right)), System.Windows.Forms.AnchorStyles)
             Me.btnExport.ImageOptions.Location = DevExpress.XtraEditors.ImageLocation.MiddleLeft
-            Me.btnExport.ImageOptions.SvgImage = Global.DevExpress.XtraSpreadsheet.Demos.Properties.Resources.Save
+            Me.btnExport.ImageOptions.ImageUri.Uri = "outlook%20inspired/save"
             Me.btnExport.Location = New System.Drawing.Point(12, 66)
             Me.btnExport.Name = "btnExport"
             Me.btnExport.Size = New System.Drawing.Size(178, 36)

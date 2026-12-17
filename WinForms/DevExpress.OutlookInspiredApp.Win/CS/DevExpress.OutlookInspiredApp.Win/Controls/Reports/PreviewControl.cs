@@ -1,4 +1,5 @@
 using System;
+using DevExpress.IconLibrary;
 using System.ComponentModel;
 using System.Drawing;
 using DevExpress.Utils.Svg;
@@ -12,9 +13,9 @@ namespace DevExpress.DevAV {
             printPreviewBarItemWholePage.Glyph = null;
             printPreviewBarItemScale.Glyph = null;
             printPreviewBarItemMultiplePages.Glyph = null;
-            printPreviewBarItemWholePage.ImageOptions.SvgImage = SvgImage.FromResources("DevExpress.DevAV.Resources.Fluent.Controls.OverviewControl.scale-fluent-light-blue-16.svg", typeof(MainForm).Assembly);
-            printPreviewBarItemMultiplePages.ImageOptions.SvgImage = SvgImage.FromResources("DevExpress.DevAV.Resources.Fluent.Controls.OverviewControl.page-multiple-fluent-light-blue-16.svg", typeof(MainForm).Assembly);
-            printPreviewBarItemScale.ImageOptions.SvgImage = SvgImage.FromResources("DevExpress.DevAV.Resources.Fluent.Controls.OverviewControl.expand-fluent-light-yellow-16.svg", typeof(MainForm).Assembly);
+            printPreviewBarItemWholePage.ImageOptions.ImageUri.Uri = Icons.Scale;
+            printPreviewBarItemMultiplePages.ImageOptions.ImageUri.Uri = Icons.DocumentCopy;
+            printPreviewBarItemScale.ImageOptions.ImageUri.Uri = Icons.ExpandView;
         }
         public DocumentViewer DocumentViewer {
             get { return documentViewerCore; }

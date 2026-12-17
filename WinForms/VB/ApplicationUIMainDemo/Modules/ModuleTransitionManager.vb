@@ -4,7 +4,6 @@ Imports System.Drawing
 Imports System.Drawing.Imaging
 Imports System.Linq
 Imports System.Reflection
-Imports System.Security
 Imports System.Windows.Forms
 Imports DevExpress.Data.Utils
 Imports DevExpress.DXperience.Demos
@@ -99,7 +98,6 @@ Namespace DevExpress.ApplicationUI.Demos
             galleryGroup.Items(0).Checked = True
         End Sub
 
-        <SecuritySafeCritical>
         Private Shared Sub NormalizeImageAlpha(ByVal bitmap As Bitmap)
             Dim rect = New Rectangle(0, 0, bitmap.Width, bitmap.Height)
             Dim bmpData As BitmapData = bitmap.LockBits(rect, ImageLockMode.ReadOnly, PixelFormat.Format32bppPArgb)
@@ -120,7 +118,6 @@ Namespace DevExpress.ApplicationUI.Demos
             Next
         End Sub
 
-        <SecuritySafeCritical>
         Private Shared Sub NormalizeAlpha(ByVal bmpData As BitmapData, ByVal offset As Integer)
             Dim argb As Integer = Runtime.InteropServices.Marshal.ReadInt32(bmpData.Scan0, offset)
             Dim color As Color = Color.FromArgb(argb)

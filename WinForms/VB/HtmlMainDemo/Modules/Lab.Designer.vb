@@ -73,7 +73,7 @@ Namespace DevExpress.HTML.Demos
             Me.htmlCodeViewer.EnableIXtraResizeableControlInterfaceProxy = False
             Me.htmlCodeViewer.Location = New System.Drawing.Point(13, 36)
             Me.htmlCodeViewer.Name = "htmlCodeViewer"
-            Me.htmlCodeViewer.Size = New System.Drawing.Size(471, 572)
+            Me.htmlCodeViewer.Size = New System.Drawing.Size(471, 528)
             Me.htmlCodeViewer.TabIndex = 1
             ' 
             ' cssCodeViewer
@@ -81,7 +81,7 @@ Namespace DevExpress.HTML.Demos
             Me.cssCodeViewer.EnableIXtraResizeableControlInterfaceProxy = False
             Me.cssCodeViewer.Location = New System.Drawing.Point(13, 36)
             Me.cssCodeViewer.Name = "cssCodeViewer"
-            Me.cssCodeViewer.Size = New System.Drawing.Size(471, 572)
+            Me.cssCodeViewer.Size = New System.Drawing.Size(471, 528)
             Me.cssCodeViewer.TabIndex = 2
             ' 
             ' htmlContentControl
@@ -97,55 +97,55 @@ Namespace DevExpress.HTML.Demos
             Me.htmlContentControl.HtmlTemplate.Template = resources.GetString("htmlContentControl.HtmlTemplate.Template")
             Me.htmlContentControl.Location = New System.Drawing.Point(10, 10)
             Me.htmlContentControl.Name = "htmlContentControl"
-            Me.htmlContentControl.Size = New System.Drawing.Size(539, 627)
+            Me.htmlContentControl.Size = New System.Drawing.Size(423, 583)
             Me.htmlContentControl.TabIndex = 0
             ' 
             ' textEditPhone
             ' 
             Me.textEditPhone.EditValue = "(562) 559-5830"
-            Me.textEditPhone.Location = New System.Drawing.Point(291, 290)
+            Me.textEditPhone.Location = New System.Drawing.Point(224, 313)
             Me.textEditPhone.Margin = New System.Windows.Forms.Padding(4, 5, 4, 5)
             Me.textEditPhone.Name = "textEditPhone"
             Me.textEditPhone.Properties.Appearance.Font = New System.Drawing.Font("Segoe UI", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, (CByte((0))))
             Me.textEditPhone.Properties.Appearance.Options.UseFont = True
             Me.textEditPhone.Properties.BorderStyle = DevExpress.XtraEditors.Controls.BorderStyles.NoBorder
-            Me.textEditPhone.Size = New System.Drawing.Size(201, 18)
+            Me.textEditPhone.Size = New System.Drawing.Size(135, 18)
             Me.textEditPhone.TabIndex = 7
             ' 
             ' textEditEmail
             ' 
             Me.textEditEmail.EditValue = "leahs@dx-email.com"
-            Me.textEditEmail.Location = New System.Drawing.Point(47, 290)
+            Me.textEditEmail.Location = New System.Drawing.Point(47, 313)
             Me.textEditEmail.Margin = New System.Windows.Forms.Padding(4, 5, 4, 5)
             Me.textEditEmail.Name = "textEditEmail"
             Me.textEditEmail.Properties.Appearance.Font = New System.Drawing.Font("Segoe UI", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, (CByte((0))))
             Me.textEditEmail.Properties.Appearance.Options.UseFont = True
             Me.textEditEmail.Properties.BorderStyle = DevExpress.XtraEditors.Controls.BorderStyles.NoBorder
-            Me.textEditEmail.Size = New System.Drawing.Size(202, 18)
+            Me.textEditEmail.Size = New System.Drawing.Size(135, 18)
             Me.textEditEmail.TabIndex = 6
             ' 
             ' textEditFullName
             ' 
             Me.textEditFullName.EditValue = "Leah Simpson"
-            Me.textEditFullName.Location = New System.Drawing.Point(291, 181)
+            Me.textEditFullName.Location = New System.Drawing.Point(224, 194)
             Me.textEditFullName.Margin = New System.Windows.Forms.Padding(4, 5, 4, 5)
             Me.textEditFullName.Name = "textEditFullName"
             Me.textEditFullName.Properties.Appearance.Font = New System.Drawing.Font("Segoe UI", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, (CByte((0))))
             Me.textEditFullName.Properties.Appearance.Options.UseFont = True
             Me.textEditFullName.Properties.BorderStyle = DevExpress.XtraEditors.Controls.BorderStyles.NoBorder
-            Me.textEditFullName.Size = New System.Drawing.Size(201, 18)
+            Me.textEditFullName.Size = New System.Drawing.Size(135, 18)
             Me.textEditFullName.TabIndex = 5
             ' 
             ' textEditDisplayName
             ' 
             Me.textEditDisplayName.EditValue = "Leah Test Coordinator"
-            Me.textEditDisplayName.Location = New System.Drawing.Point(47, 181)
+            Me.textEditDisplayName.Location = New System.Drawing.Point(47, 194)
             Me.textEditDisplayName.Margin = New System.Windows.Forms.Padding(4, 5, 4, 5)
             Me.textEditDisplayName.Name = "textEditDisplayName"
             Me.textEditDisplayName.Properties.Appearance.Font = New System.Drawing.Font("Segoe UI", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, (CByte((0))))
             Me.textEditDisplayName.Properties.Appearance.Options.UseFont = True
             Me.textEditDisplayName.Properties.BorderStyle = DevExpress.XtraEditors.Controls.BorderStyles.NoBorder
-            Me.textEditDisplayName.Size = New System.Drawing.Size(202, 18)
+            Me.textEditDisplayName.Size = New System.Drawing.Size(135, 18)
             Me.textEditDisplayName.TabIndex = 4
             ' 
             ' svgImageCollection1
@@ -160,9 +160,9 @@ Namespace DevExpress.HTML.Demos
             ' 
             Me.leftPanel.Controls.Add(Me.layoutControl1)
             Me.leftPanel.Dock = System.Windows.Forms.DockStyle.Right
-            Me.leftPanel.Location = New System.Drawing.Point(559, 0)
+            Me.leftPanel.Location = New System.Drawing.Point(443, 0)
             Me.leftPanel.Name = "leftPanel"
-            Me.leftPanel.Size = New System.Drawing.Size(498, 647)
+            Me.leftPanel.Size = New System.Drawing.Size(498, 603)
             Me.leftPanel.TabIndex = 2
             Me.leftPanel.Text = "sidePanel1"
             ' 
@@ -177,13 +177,13 @@ Namespace DevExpress.HTML.Demos
             Me.layoutControl1.Name = "layoutControl1"
             Me.layoutControl1.OptionsCustomizationForm.DesignTimeCustomizationFormPositionAndSize = New System.Drawing.Rectangle(1172, 221, 650, 400)
             Me.layoutControl1.Root = Me.Root
-            Me.layoutControl1.Size = New System.Drawing.Size(497, 647)
+            Me.layoutControl1.Size = New System.Drawing.Size(497, 603)
             Me.layoutControl1.TabIndex = 3
             Me.layoutControl1.Text = "layoutControl1"
             ' 
             ' resetButton
             ' 
-            Me.resetButton.Location = New System.Drawing.Point(12, 613)
+            Me.resetButton.Location = New System.Drawing.Point(12, 569)
             Me.resetButton.Name = "resetButton"
             Me.resetButton.Size = New System.Drawing.Size(473, 22)
             Me.resetButton.StyleController = Me.layoutControl1
@@ -197,7 +197,7 @@ Namespace DevExpress.HTML.Demos
             Me.Root.GroupBordersVisible = False
             Me.Root.Items.AddRange(New DevExpress.XtraLayout.BaseLayoutItem() {Me.lciResetButton, Me.tabbedControlGroup1})
             Me.Root.Name = "Root"
-            Me.Root.Size = New System.Drawing.Size(497, 647)
+            Me.Root.Size = New System.Drawing.Size(497, 603)
             Me.Root.TextVisible = False
             ' 
             ' lciResetButton
@@ -205,7 +205,7 @@ Namespace DevExpress.HTML.Demos
             Me.lciResetButton.Control = Me.resetButton
             Me.lciResetButton.ControlAlignment = System.Drawing.ContentAlignment.TopLeft
             Me.lciResetButton.CustomizationFormText = "lciResetButton"
-            Me.lciResetButton.Location = New System.Drawing.Point(0, 601)
+            Me.lciResetButton.Location = New System.Drawing.Point(0, 557)
             Me.lciResetButton.Name = "lciResetButton"
             Me.lciResetButton.Size = New System.Drawing.Size(477, 26)
             Me.lciResetButton.TextVisible = False
@@ -216,7 +216,7 @@ Namespace DevExpress.HTML.Demos
             Me.tabbedControlGroup1.Name = "tabbedControlGroup1"
             Me.tabbedControlGroup1.Padding = New DevExpress.XtraLayout.Utils.Padding(0, 0, 0, 0)
             Me.tabbedControlGroup1.SelectedTabPage = Me.htmlCodeViewerLCG
-            Me.tabbedControlGroup1.Size = New System.Drawing.Size(477, 601)
+            Me.tabbedControlGroup1.Size = New System.Drawing.Size(477, 557)
             Me.tabbedControlGroup1.TabPages.AddRange(New DevExpress.XtraLayout.BaseLayoutItem() {Me.htmlCodeViewerLCG, Me.cssCodeViewerLCG})
             ' 
             ' htmlCodeViewerLCG
@@ -224,7 +224,7 @@ Namespace DevExpress.HTML.Demos
             Me.htmlCodeViewerLCG.Items.AddRange(New DevExpress.XtraLayout.BaseLayoutItem() {Me.layoutControlItem1})
             Me.htmlCodeViewerLCG.Location = New System.Drawing.Point(0, 0)
             Me.htmlCodeViewerLCG.Name = "htmlCodeViewerLCG"
-            Me.htmlCodeViewerLCG.Size = New System.Drawing.Size(471, 572)
+            Me.htmlCodeViewerLCG.Size = New System.Drawing.Size(471, 528)
             Me.htmlCodeViewerLCG.Text = "HTML"
             ' 
             ' layoutControlItem1
@@ -233,7 +233,7 @@ Namespace DevExpress.HTML.Demos
             Me.layoutControlItem1.Location = New System.Drawing.Point(0, 0)
             Me.layoutControlItem1.Name = "layoutControlItem1"
             Me.layoutControlItem1.Padding = New DevExpress.XtraLayout.Utils.Padding(0, 0, 0, 0)
-            Me.layoutControlItem1.Size = New System.Drawing.Size(471, 572)
+            Me.layoutControlItem1.Size = New System.Drawing.Size(471, 528)
             Me.layoutControlItem1.TextVisible = False
             ' 
             ' cssCodeViewerLCG
@@ -241,7 +241,7 @@ Namespace DevExpress.HTML.Demos
             Me.cssCodeViewerLCG.Items.AddRange(New DevExpress.XtraLayout.BaseLayoutItem() {Me.layoutControlItem2})
             Me.cssCodeViewerLCG.Location = New System.Drawing.Point(0, 0)
             Me.cssCodeViewerLCG.Name = "cssCodeViewerLCG"
-            Me.cssCodeViewerLCG.Size = New System.Drawing.Size(471, 572)
+            Me.cssCodeViewerLCG.Size = New System.Drawing.Size(471, 528)
             Me.cssCodeViewerLCG.Text = "CSS"
             ' 
             ' layoutControlItem2
@@ -250,7 +250,7 @@ Namespace DevExpress.HTML.Demos
             Me.layoutControlItem2.Location = New System.Drawing.Point(0, 0)
             Me.layoutControlItem2.Name = "layoutControlItem2"
             Me.layoutControlItem2.Padding = New DevExpress.XtraLayout.Utils.Padding(0, 0, 0, 0)
-            Me.layoutControlItem2.Size = New System.Drawing.Size(471, 572)
+            Me.layoutControlItem2.Size = New System.Drawing.Size(471, 528)
             Me.layoutControlItem2.TextVisible = False
             ' 
             ' panelControl1
@@ -261,7 +261,7 @@ Namespace DevExpress.HTML.Demos
             Me.panelControl1.Location = New System.Drawing.Point(0, 0)
             Me.panelControl1.Name = "panelControl1"
             Me.panelControl1.Padding = New System.Windows.Forms.Padding(10)
-            Me.panelControl1.Size = New System.Drawing.Size(559, 647)
+            Me.panelControl1.Size = New System.Drawing.Size(443, 603)
             Me.panelControl1.TabIndex = 8
             ' 
             ' Lab
@@ -270,7 +270,7 @@ Namespace DevExpress.HTML.Demos
             Me.Controls.Add(Me.leftPanel)
             Me.Name = "Lab"
             Me.Padding = New System.Windows.Forms.Padding(0)
-            Me.Size = New System.Drawing.Size(1057, 647)
+            Me.Size = New System.Drawing.Size(941, 603)
             CType((Me.htmlContentControl), System.ComponentModel.ISupportInitialize).EndInit()
             Me.htmlContentControl.ResumeLayout(False)
             CType((Me.textEditPhone.Properties), System.ComponentModel.ISupportInitialize).EndInit()

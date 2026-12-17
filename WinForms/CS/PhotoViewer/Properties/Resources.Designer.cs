@@ -163,26 +163,6 @@ namespace PhotoViewer.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap Back_16x16 {
-            get {
-                object obj = ResourceManager.GetObject("Back_16x16", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized resource of type System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap Back_32x32 {
-            get {
-                object obj = ResourceManager.GetObject("Back_32x32", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized resource of type System.Drawing.Bitmap.
-        /// </summary>
         internal static System.Drawing.Bitmap Cancel_16x16 {
             get {
                 object obj = ResourceManager.GetObject("Cancel_16x16", resourceCulture);
@@ -393,26 +373,6 @@ namespace PhotoViewer.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap Forward_16x16 {
-            get {
-                object obj = ResourceManager.GetObject("Forward_16x16", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized resource of type System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap Forward_32x32 {
-            get {
-                object obj = ResourceManager.GetObject("Forward_32x32", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized resource of type System.Drawing.Bitmap.
-        /// </summary>
         internal static System.Drawing.Bitmap GenerateData_16x16 {
             get {
                 object obj = ResourceManager.GetObject("GenerateData_16x16", resourceCulture);
@@ -456,36 +416,6 @@ namespace PhotoViewer.Properties {
         internal static System.Drawing.Bitmap ItemMarked_16x16 {
             get {
                 object obj = ResourceManager.GetObject("ItemMarked_16x16", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized resource of type System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap ItemMarked_32x32 {
-            get {
-                object obj = ResourceManager.GetObject("ItemMarked_32x32", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized resource of type System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap Library_16x16 {
-            get {
-                object obj = ResourceManager.GetObject("Library_16x16", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized resource of type System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap Library_32x32 {
-            get {
-                object obj = ResourceManager.GetObject("Library_32x32", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -706,36 +636,6 @@ namespace PhotoViewer.Properties {
         internal static System.Drawing.Bitmap Slideshow_32x32 {
             get {
                 object obj = ResourceManager.GetObject("Slideshow_32x32", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized resource of type System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap Tile {
-            get {
-                object obj = ResourceManager.GetObject("Tile", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized resource of type System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap Undo_16x16 {
-            get {
-                object obj = ResourceManager.GetObject("Undo_16x16", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized resource of type System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap Undo_32x32 {
-            get {
-                object obj = ResourceManager.GetObject("Undo_32x32", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }

@@ -5,7 +5,7 @@ using System.Runtime.InteropServices;
 [assembly: AssemblyTitle("DevExpress.SalesDemo.Model")]
 [assembly: AssemblyDescription("")]
 [assembly: AssemblyConfiguration("")]
-[assembly: AssemblyCompany("")]
+[assembly: AssemblyCompany(AssemblyInfo.AssemblyCompany)]
 [assembly: AssemblyProduct("DevExpress.SalesDemo.Model")]
 [assembly: AssemblyCopyright("Copyright © 2000-2026 Developer Express Inc.")]
 [assembly: AssemblyTrademark("")]

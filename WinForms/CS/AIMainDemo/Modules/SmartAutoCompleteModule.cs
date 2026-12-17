@@ -6,7 +6,6 @@ namespace DevExpress.AI.Demos {
         public SmartAutoCompleteModule() {
             InitializeComponent();
             InitUserRoles();
-            UpdatePaddings();
         }
 
         void InitUserRoles() {
@@ -26,10 +25,6 @@ namespace DevExpress.AI.Demos {
             var behavior = behaviorManager1.GetBehavior<SmartAutoCompleteBehavior>(memoEdit1);
             behavior.Properties.UserRole = role.Description;
             labelControl1.Text = role.Description;
-        }
-
-        protected override void UpdatePaddings() {
-            UpdateBottomSpacings(lciUcDisclaimerPanel1, ucDisclaimerPanel1.RoundedPanelOffset);
         }
     }
 

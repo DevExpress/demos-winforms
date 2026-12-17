@@ -120,7 +120,7 @@ Namespace DevExpress.XtraMap.Demos
             ' 
             Me.barButtonItem1.Caption = ".shp-file"
             Me.barButtonItem1.CategoryGuid = New System.Guid("f62a8a6f-3d2e-45c0-9eed-3470637db758")
-            Me.barButtonItem1.ImageOptions.SvgImage = Global.DevExpress.XtraMap.Demos.Properties.Resources.FormatSHP
+            Me.barButtonItem1.ImageOptions.ImageUri.Uri = "windemoicons/mapmaindemo/mapmaindemo_formatshp"
             Me.barButtonItem1.Id = 0
             Me.barButtonItem1.Name = "barButtonItem1"
             Me.barButtonItem1.Tag = "shp"
@@ -130,7 +130,7 @@ Namespace DevExpress.XtraMap.Demos
             ' 
             Me.barButtonItem2.Caption = ".kml-file"
             Me.barButtonItem2.CategoryGuid = New System.Guid("f62a8a6f-3d2e-45c0-9eed-3470637db758")
-            Me.barButtonItem2.ImageOptions.SvgImage = Global.DevExpress.XtraMap.Demos.Properties.Resources.FormatKML
+            Me.barButtonItem2.ImageOptions.ImageUri.Uri = "windemoicons/mapmaindemo/mapmaindemo_formatkml"
             Me.barButtonItem2.Id = 1
             Me.barButtonItem2.Name = "barButtonItem2"
             Me.barButtonItem2.Tag = "kml"
@@ -140,7 +140,7 @@ Namespace DevExpress.XtraMap.Demos
             ' 
             Me.barButtonItem3.Caption = ".svg-file"
             Me.barButtonItem3.CategoryGuid = New System.Guid("f62a8a6f-3d2e-45c0-9eed-3470637db758")
-            Me.barButtonItem3.ImageOptions.SvgImage = Global.DevExpress.XtraMap.Demos.Properties.Resources.FormatSVG
+            Me.barButtonItem3.ImageOptions.ImageUri.Uri = "windemoicons/mapmaindemo/mapmaindemo_formatsvg"
             Me.barButtonItem3.Id = 2
             Me.barButtonItem3.Name = "barButtonItem3"
             Me.barButtonItem3.Tag = "svg"
@@ -166,7 +166,7 @@ Namespace DevExpress.XtraMap.Demos
             Me.bbLegendAlignment.Caption = "Legend Alignment"
             Me.bbLegendAlignment.DropDownControl = Me.ddLegendAligment
             Me.bbLegendAlignment.Id = 20
-            Me.bbLegendAlignment.ImageOptions.SvgImage = Global.DevExpress.XtraMap.Demos.Properties.Resources.LegendAlignment
+            Me.bbLegendAlignment.ImageOptions.ImageUri.Uri = "windemoicons/mapmaindemo/mapmaindemo_legendalignment"
             Me.bbLegendAlignment.Name = "bbLegendAlignment"
             ' 
             ' ddLegendAligment
@@ -177,22 +177,22 @@ Namespace DevExpress.XtraMap.Demos
             Me.ddLegendAligment.Gallery.ColumnCount = 3
             galleryItemGroup1.CaptionAlignment = DevExpress.XtraBars.Ribbon.GalleryItemGroupCaptionAlignment.Stretch
             galleryItem1.Caption = "TopLeft"
-            galleryItem1.ImageOptions.SvgImage = Global.DevExpress.XtraMap.Demos.Properties.Resources.Alignment1
+            galleryItem1.ImageOptions.ImageUri.Uri = "windemoicons/mapmaindemo/mapmaindemo_alignment1"
             galleryItem2.Caption = "TopCenter"
-            galleryItem2.ImageOptions.SvgImage = Global.DevExpress.XtraMap.Demos.Properties.Resources.Alignment2
+            galleryItem2.ImageOptions.ImageUri.Uri = "windemoicons/mapmaindemo/mapmaindemo_alignment2"
             galleryItem3.Caption = "TopRight"
-            galleryItem3.ImageOptions.SvgImage = Global.DevExpress.XtraMap.Demos.Properties.Resources.Alignment3
+            galleryItem3.ImageOptions.ImageUri.Uri = "windemoicons/mapmaindemo/mapmaindemo_alignment3"
             galleryItem4.Caption = "MiddleLeft"
-            galleryItem4.ImageOptions.SvgImage = Global.DevExpress.XtraMap.Demos.Properties.Resources.Alignment4
+            galleryItem4.ImageOptions.ImageUri.Uri = "windemoicons/mapmaindemo/mapmaindemo_alignment4"
             galleryItem5.Enabled = False
             galleryItem6.Caption = "MiddleRight"
-            galleryItem6.ImageOptions.SvgImage = Global.DevExpress.XtraMap.Demos.Properties.Resources.Alignment5
+            galleryItem6.ImageOptions.ImageUri.Uri = "windemoicons/mapmaindemo/mapmaindemo_alignment5"
             galleryItem7.Caption = "BottomLeft"
-            galleryItem7.ImageOptions.SvgImage = Global.DevExpress.XtraMap.Demos.Properties.Resources.Alignment8
+            galleryItem7.ImageOptions.ImageUri.Uri = "windemoicons/mapmaindemo/mapmaindemo_alignment8"
             galleryItem8.Caption = "BottomCenter"
-            galleryItem8.ImageOptions.SvgImage = Global.DevExpress.XtraMap.Demos.Properties.Resources.Alignment7
+            galleryItem8.ImageOptions.ImageUri.Uri = "windemoicons/mapmaindemo/mapmaindemo_alignment7"
             galleryItem9.Caption = "BottomRight"
-            galleryItem9.ImageOptions.SvgImage = Global.DevExpress.XtraMap.Demos.Properties.Resources.Alignment6
+            galleryItem9.ImageOptions.ImageUri.Uri = "windemoicons/mapmaindemo/mapmaindemo_alignment6"
             galleryItemGroup1.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {galleryItem1, galleryItem2, galleryItem3, galleryItem4, galleryItem5, galleryItem6, galleryItem7, galleryItem8, galleryItem9})
             Me.ddLegendAligment.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {galleryItemGroup1})
             Me.ddLegendAligment.Gallery.ShowGroupCaption = False
@@ -208,14 +208,14 @@ Namespace DevExpress.XtraMap.Demos
             Me.chkPolitical.Id = 1
             Me.chkPolitical.Name = "chkPolitical"
             AddHandler Me.chkPolitical.CheckedChanged, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.MapMode_CheckedChanged)
-            Me.chkPolitical.ImageOptions.SvgImage = Global.DevExpress.XtraMap.Demos.Properties.Resources.Political
+            Me.chkPolitical.ImageOptions.ImageUri.Uri = "windemoicons/mapmaindemo/mapmaindemo_political"
             ' 
             ' chkGDP
             ' 
             Me.chkGDP.Caption = "GDP"
             Me.chkGDP.GroupIndex = 1
             Me.chkGDP.Id = 2
-            Me.chkGDP.ImageOptions.SvgImage = Global.DevExpress.XtraMap.Demos.Properties.Resources.GDP
+            Me.chkGDP.ImageOptions.ImageUri.Uri = "spreadsheet/financial"
             Me.chkGDP.Name = "chkGDP"
             AddHandler Me.chkGDP.CheckedChanged, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.MapMode_CheckedChanged)
             ' 
@@ -224,7 +224,7 @@ Namespace DevExpress.XtraMap.Demos
             Me.chkPopulation.Caption = "Population"
             Me.chkPopulation.GroupIndex = 1
             Me.chkPopulation.Id = 3
-            Me.chkPopulation.ImageOptions.SvgImage = Global.DevExpress.XtraMap.Demos.Properties.Resources.Population
+            Me.chkPopulation.ImageOptions.ImageUri.Uri = "richedit/reviewers"
             Me.chkPopulation.Name = "chkPopulation"
             AddHandler Me.chkPopulation.CheckedChanged, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.MapMode_CheckedChanged)
             ' 
@@ -269,7 +269,7 @@ Namespace DevExpress.XtraMap.Demos
             Me.btnExportShape.Caption = "Export Shapes To .shp file"
             Me.btnExportShape.DropDownControl = Me.popupMenu1
             Me.btnExportShape.Id = 18
-            Me.btnExportShape.ImageOptions.SvgImage = Global.DevExpress.XtraMap.Demos.Properties.Resources.Export
+            Me.btnExportShape.ImageOptions.ImageUri.Uri = "export/export"
             Me.btnExportShape.Name = "btnExportShape"
             Me.btnExportShape.Tag = "shp"
             AddHandler Me.btnExportShape.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.btnExportShape_ItemClick)

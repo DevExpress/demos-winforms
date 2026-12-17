@@ -59,7 +59,7 @@
             resources.ApplyResources(this.gridColumn2, "gridColumn2");
             this.gridColumn2.ColumnEdit = this.repositoryItemImageComboBox2;
             this.gridColumn2.FieldName = "Read";
-            this.gridColumn2.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("gridColumn2.ImageOptions.SvgImage")));
+            this.gridColumn2.ImageOptions.ImageUri.Uri = "actions/new";
             this.gridColumn2.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.gridColumn2.Name = "gridColumn2";
             this.gridColumn2.OptionsColumn.AllowEdit = false;
@@ -90,7 +90,7 @@
             resources.ApplyResources(this.colPriority, "colPriority");
             this.colPriority.ColumnEdit = this.repositoryItemPictureEdit1;
             this.colPriority.FieldName = "gridColumn1";
-            this.colPriority.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("colPriority.ImageOptions.SvgImage")));
+            this.colPriority.ImageOptions.ImageUri.Uri = "scheduling/highimportance";
             this.colPriority.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.colPriority.Name = "colPriority";
             this.colPriority.OptionsColumn.AllowEdit = false;
@@ -165,7 +165,7 @@
             resources.ApplyResources(this.gridColumn3, "gridColumn3");
             this.gridColumn3.ColumnEdit = this.repositoryItemImageComboBox3;
             this.gridColumn3.FieldName = "Attachment";
-            this.gridColumn3.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("gridColumn3.ImageOptions.SvgImage")));
+            this.gridColumn3.ImageOptions.ImageUri.Uri = "business%20objects/bo_fileattachment";
             this.gridColumn3.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.gridColumn3.Name = "gridColumn3";
             this.gridColumn3.OptionsColumn.AllowEdit = false;

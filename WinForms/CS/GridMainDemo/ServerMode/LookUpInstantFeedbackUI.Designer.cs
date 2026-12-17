@@ -75,8 +75,7 @@
             // 
             resources.ApplyResources(this.colHasAttachment, "colHasAttachment");
             this.colHasAttachment.FieldName = "HasAttachment";
-            this.colHasAttachment.ImageOptions.ImageIndex = ((int)(resources.GetObject("colHasAttachment.ImageOptions.ImageIndex")));
-            this.colHasAttachment.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("colHasAttachment.ImageOptions.SvgImage")));
+            this.colHasAttachment.ImageOptions.ImageUri.Uri = "business%20objects/bo_fileattachment";
             this.colHasAttachment.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.colHasAttachment.Name = "colHasAttachment";
             // 

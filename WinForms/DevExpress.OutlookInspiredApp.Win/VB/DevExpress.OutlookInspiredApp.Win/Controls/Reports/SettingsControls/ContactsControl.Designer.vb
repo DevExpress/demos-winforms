@@ -1,3 +1,5 @@
+Imports DevExpress.IconLibrary
+
 Namespace DevExpress.DevAV
 
     Partial Class ContactsControl
@@ -49,7 +51,7 @@ Namespace DevExpress.DevAV
             Me.btnIncludeContacts.Checked = True
             Me.btnIncludeContacts.GroupIndex = 1
             Me.btnIncludeContacts.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.btnIncludeContacts.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.PrintIncludeEvaluations.svg"
+            Me.btnIncludeContacts.ImageUri.Uri = "icon/document_page_columns"
             Me.btnIncludeContacts.Location = New System.Drawing.Point(0, 0)
             Me.btnIncludeContacts.MaximumSize = New System.Drawing.Size(0, 40)
             Me.btnIncludeContacts.MinimumSize = New System.Drawing.Size(0, 40)
@@ -61,8 +63,7 @@ Namespace DevExpress.DevAV
             Me.btnIncludeContacts.Text = "Include Contacts"
             AddHandler Me.btnIncludeContacts.CheckedChanged, New System.EventHandler(AddressOf Me.btnIncludeContacts_CheckedChanged)
             Me.btnExcludeContacts.GroupIndex = 1
-            Me.btnExcludeContacts.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.btnExcludeContacts.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.PrintExcludeEvaluations.svg"
+            Me.btnExcludeContacts.ImageUri.Uri = "icon/document_page_text;Neutral"
             Me.btnExcludeContacts.Location = New System.Drawing.Point(0, 40)
             Me.btnExcludeContacts.MaximumSize = New System.Drawing.Size(0, 40)
             Me.btnExcludeContacts.MinimumSize = New System.Drawing.Size(0, 40)

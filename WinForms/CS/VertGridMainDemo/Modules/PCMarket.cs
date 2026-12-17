@@ -22,9 +22,9 @@ namespace DevExpress.XtraVerticalGrid.Demos {
             }
         }
         void SetUpMRUFilters() {
-            vGridControl1.ActiveFilterString = "([ModelPrice] >= 1250 And [ModelPrice] <= 2000) And [AverageRating] >= 6 And [ProcReleaseYear] >= 2020 and [Discount] >= 0.1";
+            vGridControl1.ActiveFilterString = "([ModelPrice] >= 1250 And [ModelPrice] <= 2000) And [AverageRating] >= 6 And [ProcReleaseYear] >= 2020 and [Discount] >= 0.1m";
             vGridControl1.ActiveFilterString = "([ModelPrice] >= 1250 And [ModelPrice] <= 2000) And [AverageRating] >= 6";
-            vGridControl1.ActiveFilterString = "[AverageRating] >= 6 And [ProcReleaseYear] >= 2020 and [Discount] >= 0.1";
+            vGridControl1.ActiveFilterString = "[AverageRating] >= 6 And [ProcReleaseYear] >= 2020 and [Discount] >= 0.1m";
         }
         void SetUpRecordHeaderPanel() {
             vGridControl1.OptionsHint.ShowRecordHeaderHints = false;

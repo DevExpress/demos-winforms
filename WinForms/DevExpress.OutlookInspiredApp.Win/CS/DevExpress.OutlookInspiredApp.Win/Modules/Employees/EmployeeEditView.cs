@@ -16,7 +16,6 @@ namespace DevExpress.DevAV.Modules {
             gvEvaluations.OptionsView.ShowPreview = false;
             gvTasks.OptionsView.ShowPreview = false;
 
-            FluentIconHelper.SwapFluentIcons(this);
         }
         public EmployeeViewModel ViewModel {
             get { return GetViewModel<EmployeeViewModel>(); }

@@ -281,7 +281,7 @@ Namespace DevExpress.XtraLayout.Demos
             ' labelHint
             ' 
             Me.labelHint.ImageAlignToText = DevExpress.XtraEditors.ImageAlignToText.LeftCenter
-            Me.labelHint.ImageOptions.SvgImage = CType((resources.GetObject("labelHint.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.labelHint.ImageOptions.ImageUri.Uri = "icon%20builder/actions_info"
             Me.labelHint.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.labelHint.Location = New System.Drawing.Point(17, 15)
             Me.labelHint.Margin = New System.Windows.Forms.Padding(17, 3, 3, 3)

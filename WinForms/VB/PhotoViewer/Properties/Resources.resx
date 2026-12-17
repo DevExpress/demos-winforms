@@ -121,9 +121,6 @@
   <data name="NewAlbum_32x32" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Icon\NewAlbum_32x32.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="Forward_32x32" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Icon\Forward_32x32.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
   <data name="Unmark_32x32" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Icon\Unmark_32x32.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
@@ -172,9 +169,6 @@
   <data name="Help_32x32" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Icon\Help_32x32.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="Undo_16x16" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Icon\Undo_16x16.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
   <data name="AddFile_16x16" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Icon\AddFile_16x16.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
@@ -189,9 +183,6 @@
   </data>
   <data name="AddFolder_32x32" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Icon\AddFolder_32x32.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Library_32x32" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Icon\Library_32x32.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="RemoveAlbum_32x32" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Icon\RemoveAlbum_32x32.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
@@ -217,9 +208,6 @@
   <data name="FilterSample" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Icon\FilterSample.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="ItemMarked_32x32" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Icon\ItemMarked_32x32.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
   <data name="Remove_32x32" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Icon\Remove_32x32.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
@@ -231,9 +219,6 @@
   </data>
   <data name="Unmark_16x16" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Icon\Unmark_16x16.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Forward_16x16" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Icon\Forward_16x16.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="AddFile_32x32" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Icon\AddFile_32x32.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
@@ -259,9 +244,6 @@
   <data name="View_32x32" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Icon\View_32x32.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="Back_32x32" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Icon\Back_32x32.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
   <data name="UnmarkAll_32x32" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Icon\UnmarkAll_32x32.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
@@ -286,17 +268,11 @@
   <data name="AddToLibrary_16x16" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Icon\AddToLibrary_16x16.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="Library_16x16" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Icon\Library_16x16.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
   <data name="Edit_32x32" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Icon\Edit_32x32.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="Other_16x16" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Icon\Other_16x16.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Back_16x16" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Icon\Back_16x16.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="NewAlbum_16x16" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Icon\NewAlbum_16x16.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
@@ -307,9 +283,6 @@
   <data name="Other_32x32" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Icon\Other_32x32.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
-  <data name="Undo_32x32" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Icon\Undo_32x32.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
   <data name="AddToLibrary_32x32" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Icon\AddToLibrary_32x32.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
@@ -318,9 +291,6 @@
   </data>
   <data name="ColorMixer_16x16" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Icon\ColorMixer_16x16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="Tile" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Icon\Tile.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="Mark_16x16" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Icon\Mark_16x16.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>

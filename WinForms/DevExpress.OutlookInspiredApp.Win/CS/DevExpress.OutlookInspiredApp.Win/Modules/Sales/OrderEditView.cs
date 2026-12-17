@@ -18,7 +18,6 @@ namespace DevExpress.DevAV.Modules {
             InitializeComponent();
             var fluent = mvvmContext.OfType<OrderViewModel>();
             fluent.SetBinding(ribbonControl, r => r.ApplicationDocumentCaption, x => x.Title);
-            FluentIconHelper.SwapFluentIcons(this);
         }
         void BindCommands() {
             var fluent = mvvmContext.OfType<OrderViewModel>();

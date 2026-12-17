@@ -118,49 +118,22 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"></assembly>
-  <data name="open" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\open.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
-  </data>
-  <data name="save" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\save.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
-  </data>
-  <data name="folder" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\folder.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
-  </data>
-  <data name="navigateForward" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\navigateForward.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
-  </data>
-  <data name="navigateBack" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\navigateBack.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
-  </data>
-  <data name="navigateUp" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\navigateUp.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
-  </data>
   <data name="f3" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\f3.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\f3.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="f4" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\f4.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\f4.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="f5" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\f5.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\f5.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="f6" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\f6.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\f6.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="f7" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\f7.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\f7.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="f8" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\f8.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
-  </data>
-  <data name="car" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\car.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
-  </data>
-  <data name="database" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\database.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
-  </data>
-  <data name="network" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\category.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\f8.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
 </root>

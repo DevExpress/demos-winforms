@@ -1,9 +1,8 @@
+Imports DevExpress.IconLibrary
 Imports DevExpress.DevAV.ViewModels
-Imports DevExpress.Utils.Svg
 Imports DevExpress.XtraBars.Docking2010
 Imports DevExpress.XtraGrid.Views.Tile
 Imports DevExpress.XtraLayout.Utils
-Imports System.Collections.Generic
 Imports System.ComponentModel
 Imports System.Drawing
 Imports System.Windows.Forms
@@ -12,12 +11,6 @@ Namespace DevExpress.DevAV.Modules
 
     Public Partial Class TaskView
         Inherits BaseModuleControl
-
-        Private svgYes As SvgImage
-
-        Private svgNo As SvgImage
-
-        Private priorityImages As IDictionary(Of EmployeeTaskPriority, SvgImage)
 
         Public Sub New()
             MyBase.New(GetType(SynchronizedTaskViewModel))
@@ -31,10 +24,6 @@ Namespace DevExpress.DevAV.Modules
             AddHandler gcTasks.SizeChanged, Sub(s, e)
                 If gcTasks.MainView Is tvTasks Then tvTasks.RefreshData()
             End Sub
-            Dim asm = GetType(MainForm).Assembly
-            svgYes = SvgImage.FromResources("DevExpress.DevAV.Resources.EvaluationYes.svg", asm)
-            svgNo = SvgImage.FromResources("DevExpress.DevAV.Resources.EvaluationNo.svg", asm)
-            priorityImages = CreateTaskPriorityImages(LookAndFeel, "DevExpress.DevAV.Resources.Tasks.")
         End Sub
 
         Private Sub OfficeTabFilter_SelectedItemChanged(ByVal sender As Object, ByVal e As XtraBars.Navigation.NavigationBarItemEventArgs)
@@ -128,8 +117,8 @@ Namespace DevExpress.DevAV.Modules
                 hasBonus = details.Contains("bonus:yes")
             End If
 
-            raiseImg.ImageOptions.SvgImage = If(hasRaise, svgYes, svgNo)
-            bonusImg.ImageOptions.SvgImage = If(hasBonus, svgYes, svgNo)
+            raiseImg.ImageOptions.ImageUri.Uri = If(hasRaise, Icons.CheckmarkCircle, Icons.CloseCircle)
+            bonusImg.ImageOptions.ImageUri.Uri = If(hasBonus, Icons.CheckmarkCircle, Icons.CloseCircle)
         End Sub
 
         Private Sub tvTasks_ItemCustomize(ByVal sender As Object, ByVal e As TileViewItemCustomizeEventArgs)
@@ -139,7 +128,7 @@ Namespace DevExpress.DevAV.Modules
             Dim priorityElement = e.Item.GetElementByName("PriorityImage")
             Dim rowPriority = CType(view.GetRowCellValue(e.RowHandle, view.Columns("Priority")), EmployeeTaskPriority)
             Dim completion As Integer = CInt(view.GetRowCellValue(e.RowHandle, view.Columns("Completion")))
-            priorityElement.ImageOptions.SvgImage = priorityImages(rowPriority)
+            priorityElement.ImageOptions.ImageUri.Uri = EditorHelpers.GetTaskPriorityIcon(rowPriority)
             progressBack.Width = CInt((view.GetViewInfo().GetItemSize().Width / CSng(scaleFactor.Width))) - view.OptionsTiles.ItemPadding.Horizontal
             progressFront.Width = CInt(progressBack.Width * (completion / 100.0F))
         End Sub

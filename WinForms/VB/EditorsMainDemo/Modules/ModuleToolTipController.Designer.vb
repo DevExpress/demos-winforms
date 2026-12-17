@@ -27,8 +27,6 @@ Namespace DevExpress.XtraEditors.Demos
         ''' Required method for Designer support - do not modify
         ''' the contents of this method with the code editor.
         ''' </summary>
-        Private resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.XtraEditors.Demos.ModuleToolTipController))
-
         Private Sub InitializeComponent()
             Me.components = New System.ComponentModel.Container()
             Dim columnDefinition1 As DevExpress.XtraLayout.ColumnDefinition = New DevExpress.XtraLayout.ColumnDefinition()
@@ -104,7 +102,6 @@ Namespace DevExpress.XtraEditors.Demos
             Me.layoutControlGroup10 = New DevExpress.XtraLayout.LayoutControlGroup()
             Me.layoutControlItem16 = New DevExpress.XtraLayout.LayoutControlItem()
             Me.toolTipStyleController = New DevExpress.Utils.ToolTipController(Me.components)
-            Me.svgImageCollection1 = New DevExpress.Utils.SvgImageCollection(Me.components)
             Me.behaviorManager1 = New DevExpress.Utils.Behaviors.BehaviorManager(Me.components)
             Me.tabPane1 = New DevExpress.XtraBars.Navigation.TabPane()
             Me.tabNavigationPage1 = New DevExpress.XtraBars.Navigation.TabNavigationPage()
@@ -173,7 +170,6 @@ Namespace DevExpress.XtraEditors.Demos
             CType((Me.layoutControlItem15), System.ComponentModel.ISupportInitialize).BeginInit()
             CType((Me.layoutControlGroup10), System.ComponentModel.ISupportInitialize).BeginInit()
             CType((Me.layoutControlItem16), System.ComponentModel.ISupportInitialize).BeginInit()
-            CType((Me.svgImageCollection1), System.ComponentModel.ISupportInitialize).BeginInit()
             CType((Me.behaviorManager1), System.ComponentModel.ISupportInitialize).BeginInit()
             CType((Me.tabPane1), System.ComponentModel.ISupportInitialize).BeginInit()
             Me.tabPane1.SuspendLayout()
@@ -908,11 +904,6 @@ Namespace DevExpress.XtraEditors.Demos
             Me.toolTipStyleController.ShowBeak = True
             Me.toolTipStyleController.ToolTipType = DevExpress.Utils.ToolTipType.SuperTip
             ' 
-            ' svgImageCollection1
-            ' 
-            Me.svgImageCollection1.Add("task", "image://svgimages/outlook inspired/task.svg")
-            Me.svgImageCollection1.Add("shipmentawaiting", "image://svgimages/outlook inspired/shipmentawaiting.svg")
-            ' 
             ' tabPane1
             ' 
             Me.tabPane1.Controls.Add(Me.tabNavigationPage1)
@@ -923,9 +914,9 @@ Namespace DevExpress.XtraEditors.Demos
             Me.tabPane1.Location = New System.Drawing.Point(0, 0)
             Me.tabPane1.Name = "tabPane1"
             Me.tabPane1.Pages.AddRange(New DevExpress.XtraBars.Navigation.NavigationPageBase() {Me.tabNavigationPage1, Me.tabNavigationPage2, Me.tabNavigationPage3, Me.tabNavigationPage4})
-            Me.tabPane1.RegularSize = New System.Drawing.Size(875, 599)
+            Me.tabPane1.RegularSize = New System.Drawing.Size(719, 525)
             Me.tabPane1.SelectedPage = Me.tabNavigationPage1
-            Me.tabPane1.Size = New System.Drawing.Size(875, 599)
+            Me.tabPane1.Size = New System.Drawing.Size(719, 525)
             Me.tabPane1.TabIndex = 6
             Me.tabPane1.Text = "tabPane1"
             ' 
@@ -934,7 +925,7 @@ Namespace DevExpress.XtraEditors.Demos
             Me.tabNavigationPage1.Caption = "Flyout tooltip"
             Me.tabNavigationPage1.Controls.Add(Me.layoutControl4)
             Me.tabNavigationPage1.Name = "tabNavigationPage1"
-            Me.tabNavigationPage1.Size = New System.Drawing.Size(875, 566)
+            Me.tabNavigationPage1.Size = New System.Drawing.Size(719, 492)
             ' 
             ' tabNavigationPage2
             ' 
@@ -964,7 +955,7 @@ Namespace DevExpress.XtraEditors.Demos
             Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
             Me.Controls.Add(Me.tabPane1)
             Me.Name = "ModuleToolTipController"
-            Me.Size = New System.Drawing.Size(875, 599)
+            Me.Size = New System.Drawing.Size(719, 525)
             AddHandler Me.Load, New System.EventHandler(AddressOf Me.ModuleToolTipController_Load)
             CType((Me.pceToolTipLocation.Properties), System.ComponentModel.ISupportInitialize).EndInit()
             CType((Me.popupContainerControl1), System.ComponentModel.ISupportInitialize).EndInit()
@@ -1028,7 +1019,6 @@ Namespace DevExpress.XtraEditors.Demos
             CType((Me.layoutControlItem15), System.ComponentModel.ISupportInitialize).EndInit()
             CType((Me.layoutControlGroup10), System.ComponentModel.ISupportInitialize).EndInit()
             CType((Me.layoutControlItem16), System.ComponentModel.ISupportInitialize).EndInit()
-            CType((Me.svgImageCollection1), System.ComponentModel.ISupportInitialize).EndInit()
             CType((Me.behaviorManager1), System.ComponentModel.ISupportInitialize).EndInit()
             CType((Me.tabPane1), System.ComponentModel.ISupportInitialize).EndInit()
             Me.tabPane1.ResumeLayout(False)
@@ -1149,8 +1139,6 @@ Namespace DevExpress.XtraEditors.Demos
         Private layoutControlItem16 As DevExpress.XtraLayout.LayoutControlItem
 
         Private emptySpaceItem1 As DevExpress.XtraLayout.EmptySpaceItem
-
-        Private svgImageCollection1 As DevExpress.Utils.SvgImageCollection
 
         Private layoutControl4 As DevExpress.XtraLayout.LayoutControl
 

@@ -73,7 +73,7 @@ namespace DevExpress.XtraDialogs.Demos {
             this.loadButton.AllowFocus = false;
             this.loadButton.ImageOptions.ImageToTextAlignment = DevExpress.XtraEditors.ImageAlignToText.TopCenter;
             this.loadButton.ImageOptions.Location = DevExpress.XtraEditors.ImageLocation.TopCenter;
-            this.loadButton.ImageOptions.SvgImage = global::DevExpress.XtraDialogs.Demos.Properties.Resources.open;
+            this.loadButton.ImageOptions.ImageUri.Uri = "actions/open";
             this.loadButton.ImageOptions.SvgImageSize = new System.Drawing.Size(90, 90);
             this.loadButton.Location = new System.Drawing.Point(89, 3);
             this.loadButton.Name = "loadButton";
@@ -88,7 +88,7 @@ namespace DevExpress.XtraDialogs.Demos {
             this.saveButton.Enabled = false;
             this.saveButton.ImageOptions.ImageToTextAlignment = DevExpress.XtraEditors.ImageAlignToText.TopCenter;
             this.saveButton.ImageOptions.Location = DevExpress.XtraEditors.ImageLocation.TopCenter;
-            this.saveButton.ImageOptions.SvgImage = global::DevExpress.XtraDialogs.Demos.Properties.Resources.save;
+            this.saveButton.ImageOptions.ImageUri.Uri = "diagramicons/save";
             this.saveButton.ImageOptions.SvgImageSize = new System.Drawing.Size(90, 90);
             this.saveButton.Location = new System.Drawing.Point(89, 129);
             this.saveButton.Name = "saveButton";
@@ -102,7 +102,7 @@ namespace DevExpress.XtraDialogs.Demos {
             this.workingFolderButton.AllowFocus = false;
             this.workingFolderButton.ImageOptions.ImageToTextAlignment = DevExpress.XtraEditors.ImageAlignToText.TopCenter;
             this.workingFolderButton.ImageOptions.Location = DevExpress.XtraEditors.ImageLocation.TopCenter;
-            this.workingFolderButton.ImageOptions.SvgImage = global::DevExpress.XtraDialogs.Demos.Properties.Resources.folder;
+            this.workingFolderButton.ImageOptions.ImageUri.Uri = "icon%20builder/actions_folderclose";
             this.workingFolderButton.ImageOptions.SvgImageSize = new System.Drawing.Size(90, 90);
             this.workingFolderButton.Location = new System.Drawing.Point(89, 255);
             this.workingFolderButton.Name = "workingFolderButton";

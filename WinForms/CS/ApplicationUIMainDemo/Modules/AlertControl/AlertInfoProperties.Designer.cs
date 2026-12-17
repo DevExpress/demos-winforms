@@ -24,7 +24,6 @@ namespace DevExpress.ApplicationUI.Demos {
         /// </summary>
         private void InitializeComponent() {
             this.components = new System.ComponentModel.Container();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(AlertInfoProperties));
             this.icbImage = new DevExpress.XtraEditors.ImageComboBoxEdit();
             this.svgImageCollection1 = new DevExpress.Utils.SvgImageCollection(this.components);
             this.AlertInfoPropertieslayoutControl1ConvertedLayout = new DevExpress.XtraLayout.LayoutControl();
@@ -79,11 +78,11 @@ namespace DevExpress.ApplicationUI.Demos {
             // 
             // svgImageCollection1
             // 
-            this.svgImageCollection1.Add("Scheduler", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Scheduler"))));
-            this.svgImageCollection1.Add("InsertListBox", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.InsertListBox"))));
-            this.svgImageCollection1.Add("Home", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Home"))));
-            this.svgImageCollection1.Add("BO_Department", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.BO_Department"))));
-            this.svgImageCollection1.Add("Products", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Products"))));
+            this.svgImageCollection1.Add("Scheduler", "icon%20builder/actions_clock");
+            this.svgImageCollection1.Add("InsertListBox", "dashboards/insertlistbox");
+            this.svgImageCollection1.Add("Home", "business%20objects/bo_address");
+            this.svgImageCollection1.Add("BO_Department", "business%20objects/bo_department");
+            this.svgImageCollection1.Add("Products", "icon%20builder/shopping_box");
             // 
             // AlertInfoPropertieslayoutControl1ConvertedLayout
             // 

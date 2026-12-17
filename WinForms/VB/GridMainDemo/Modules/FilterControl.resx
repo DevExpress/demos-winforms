@@ -133,193 +133,12 @@
   <metadata name="svgImageCollection1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
     <value>17, 17</value>
   </metadata>
-  <assembly alias="DevExpress.Data.v26.1" name="DevExpress.Data.v26.1, Culture=neutral"></assembly>
-  <data name="svgImageCollection1.Discount" type="DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        AAEAAAD/////AQAAAAAAAAAMAgAAAFlEZXZFeHByZXNzLkRhdGEudjI1LjIsIFZlcnNpb249MjUuMi4w
-        LjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49Nzk4NjhiODE0N2I1ZWFlNAUBAAAAHURl
-        dkV4cHJlc3MuVXRpbHMuU3ZnLlN2Z0ltYWdlAQAAAAREYXRhBwICAAAACQMAAAAPAwAAAE4FAAAC77u/
-        PD94bWwgdmVyc2lvbj0nMS4wJyBlbmNvZGluZz0nVVRGLTgnPz4NCjxzdmcgdmlld0JveD0iLTQgLTQg
-        MzIgMzIiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+DQogIDxnIGlkPSJMYXllcl8x
-        IiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgtNCwgLTQpIj4NCiAgICA8ZyBpZD0iUGVyY2VudCI+DQogICAg
-        ICA8cGF0aCBkPSJNMTMuMSwgMTMuNkMxNC4xLCAxMi42IDE0LjYsIDExLjIgMTQuNiwgOS40QzE0LjYs
-        IDcuNyAxNC4yLCA2LjQgMTMuMywgNS40QzEyLjMsIDQuNSAxMS4xLCA0IDkuNSwgNEM3LjgsIDQgNi41
-        LCA0LjUgNS41LCA1LjZDNC41LCA2LjYgNCwgOCA0LCA5LjhDNCwgMTEuNCA0LjUsIDEyLjcgNS40LCAx
-        My43QzYuMywgMTQuNyA3LjYsIDE1LjEgOS4xLCAxNS4xQzEwLjgsIDE1LjEgMTIuMSwgMTQuNiAxMy4x
-        LCAxMy42ek03LjIsIDkuN0M3LjIsIDcuNyA3LjksIDYuNyA5LjQsIDYuN0MxMC44LCA2LjcgMTEuNCwg
-        Ny43IDExLjQsIDkuNkMxMS40LCAxMS42IDEwLjcsIDEyLjYgOS4zLCAxMi42QzcuOSwgMTIuNSA3LjIs
-        IDExLjYgNy4yLCA5Ljd6IiBmaWxsPSIjNzI3MjcyIiBjbGFzcz0iQmxhY2siIC8+DQogICAgPC9nPg0K
-        ICA8L2c+DQogIDxnIGlkPSJMYXllcl8xIiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgtNCwgLTQpIj4NCiAg
-        ICA8ZyBpZD0iUGVyY2VudCI+DQogICAgICA8cG9seWdvbiBwb2ludHM9IjIyLDQgNiwyOCAxMCwyOCAy
-        Niw0ICAiIGZpbGw9IiM3MjcyNzIiIGNsYXNzPSJCbGFjayIgLz4NCiAgICA8L2c+DQogIDwvZz4NCiAg
-        PGcgaWQ9IkxheWVyXzEiIHRyYW5zZm9ybT0idHJhbnNsYXRlKC00LCAtNCkiPg0KICAgIDxnIGlkPSJQ
-        ZXJjZW50Ij4NCiAgICAgIDxwYXRoIGQ9Ik0yNi43LCAxOC4zQzI1LjgsIDE3LjQgMjQuNiwgMTYuOSAy
-        MywgMTYuOUMyMS4zLCAxNi45IDIwLCAxNy40IDE5LCAxOC41QzE4LCAxOS41IDE3LjUsIDIxIDE3LjUs
-        IDIyLjdDMTcuNSwgMjQuMyAxOCwgMjUuNiAxOC45LCAyNi42QzE5LjgsIDI3LjYgMjEuMSwgMjggMjIu
-        NiwgMjhDMjQuMywgMjggMjUuNiwgMjcuNSAyNi42LCAyNi40QzI3LjYsIDI1LjQgMjguMSwgMjQgMjgu
-        MSwgMjIuMkMyOCwgMjAuNSAyNy42LCAxOS4yIDI2LjcsIDE4LjN6TTIyLjcsIDI1LjRDMjEuMywgMjUu
-        NCAyMC42LCAyNC40IDIwLjYsIDIyLjVDMjAuNiwgMjAuNSAyMS4zLCAxOS41IDIyLjgsIDE5LjVDMjMu
-        NCwgMTkuNSAyMy45LCAxOS44IDI0LjMsIDIwLjNDMjQuNywgMjAuOCAyNC45LCAyMS41IDI0LjksIDIy
-        LjRDMjQuOSwgMjQuNCAyNC4xLCAyNS40IDIyLjcsIDI1LjR6IiBmaWxsPSIjNzI3MjcyIiBjbGFzcz0i
-        QmxhY2siIC8+DQogICAgPC9nPg0KICA8L2c+DQo8L3N2Zz4L
-</value>
-  </data>
-  <data name="svgImageCollection1.Sales" type="DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        AAEAAAD/////AQAAAAAAAAAMAgAAAFlEZXZFeHByZXNzLkRhdGEudjI1LjIsIFZlcnNpb249MjUuMi4w
-        LjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49Nzk4NjhiODE0N2I1ZWFlNAUBAAAAHURl
-        dkV4cHJlc3MuVXRpbHMuU3ZnLlN2Z0ltYWdlAQAAAAREYXRhBwICAAAACQMAAAAPAwAAAC4DAAAC77u/
-        PD94bWwgdmVyc2lvbj0nMS4wJyBlbmNvZGluZz0nVVRGLTgnPz4NCjxzdmcgdmlld0JveD0iLTIgLTIg
-        MzIgMzIiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+DQogIDxnIGlkPSJMYXllcl8x
-        IiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgtMiwgLTIpIj4NCiAgICA8ZyBpZD0iU2hvcHBpbmdDYXJ0Ij4N
-        CiAgICAgIDxjaXJjbGUgY3g9IjEzIiBjeT0iMjciIHI9IjMiIGZpbGw9IiM3MjcyNzIiIGNsYXNzPSJC
-        bGFjayIgLz4NCiAgICA8L2c+DQogIDwvZz4NCiAgPGcgaWQ9IkxheWVyXzEiIHRyYW5zZm9ybT0idHJh
-        bnNsYXRlKC0yLCAtMikiPg0KICAgIDxnIGlkPSJTaG9wcGluZ0NhcnQiPg0KICAgICAgPHBhdGggZD0i
-        TTE2LjMsIDE4TDI0LjIsIDE4QzI0LjYsIDE4IDI0LjksIDE3LjggMjUuMSwgMTcuNUwyOS45LCA5LjVD
-        MzAuMywgOC44IDI5LjgsIDggMjksIDhMMTAuNCwgOEw2LjgsIDJMNi44LCAyTDIsIDJMMiwgNEw1Ljcs
-        IDRMMTMuNSwgMTcuMkwxMC42LCAyMEwxMC4yLCAyMC40QzkuNywgMjEgMTAuMSwgMjIgMTEsIDIyTDEx
-        LjUsIDIyTDI4LCAyMkwyOCwgMjBMMTMuNSwgMjBMMTUuNSwgMThMMTYuMywgMTh6IiBmaWxsPSIjNzI3
-        MjcyIiBjbGFzcz0iQmxhY2siIC8+DQogICAgPC9nPg0KICA8L2c+DQogIDxnIGlkPSJMYXllcl8xIiB0
-        cmFuc2Zvcm09InRyYW5zbGF0ZSgtMiwgLTIpIj4NCiAgICA8ZyBpZD0iU2hvcHBpbmdDYXJ0Ij4NCiAg
-        ICAgIDxjaXJjbGUgY3g9IjI1IiBjeT0iMjciIHI9IjMiIGZpbGw9IiM3MjcyNzIiIGNsYXNzPSJCbGFj
-        ayIgLz4NCiAgICA8L2c+DQogIDwvZz4NCjwvc3ZnPgs=
-</value>
-  </data>
-  <data name="svgImageCollection1.UnitPrice" type="DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        AAEAAAD/////AQAAAAAAAAAMAgAAAFlEZXZFeHByZXNzLkRhdGEudjI1LjIsIFZlcnNpb249MjUuMi4w
-        LjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49Nzk4NjhiODE0N2I1ZWFlNAUBAAAAHURl
-        dkV4cHJlc3MuVXRpbHMuU3ZnLlN2Z0ltYWdlAQAAAAREYXRhBwICAAAACQMAAAAPAwAAAA8JAAAC77u/
-        PD94bWwgdmVyc2lvbj0nMS4wJyBlbmNvZGluZz0nVVRGLTgnPz4NCjxzdmcgdmlld0JveD0iLTIgLTIg
-        MzIgMzIiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+DQogIDxnIGlkPSJMYXllcl8x
-        IiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgtMiwgLTIpIj4NCiAgICA8ZyBpZD0iQ3VycmVuY3lFeGNoYW5n
-        ZSI+DQogICAgICA8cGF0aCBkPSJNMTEsIDJDNiwgMiAyLCA2IDIsIDExQzIsIDE2IDYsIDIwIDExLCAy
-        MEMxNiwgMjAgMjAsIDE2IDIwLCAxMUMyMCwgNiAxNiwgMiAxMSwgMnpNMTUsIDguNUMxNC4zLCA4LjEg
-        MTMuNSwgNy45IDEyLjcsIDcuOUMxMS43LCA3LjkgMTEsIDguMiAxMC40LCA4LjhDMTAsIDkuMSA5Ljcs
-        IDkuNSA5LjYsIDEwTDEzLCAxMEwxMywgMTJMOS42LCAxMkM5LjcsIDEyLjUgMTAsIDEyLjkgMTAuMywg
-        MTMuM0MxMC45LCAxMy45IDExLjYsIDE0LjEgMTIuNiwgMTQuMUMxMy41LCAxNC4xIDE0LjMsIDEzLjkg
-        MTUuMSwgMTMuNUwxNS4xLCAxNS41QzE0LjQsIDE1LjggMTMuNCwgMTYgMTIuMiwgMTZDMTAuNiwgMTYg
-        OS40LCAxNS42IDguNSwgMTQuN0M3LjYsIDE0IDcuMiwgMTMuMSA3LjEsIDEyTDYsIDEyTDYsIDEwTDcu
-        MSwgMTBDNy4zLCA5IDcuOCwgOC4xIDguNSwgNy40QzkuNSwgNi40IDEwLjgsIDYgMTIuNCwgNkMxMy40
-        LCA2IDE0LjIsIDYuMSAxNC45LCA2LjRMMTQuOSwgOC41eiIgZmlsbD0iI0ZGQjExNSIgY2xhc3M9Illl
-        bGxvdyIgLz4NCiAgICA8L2c+DQogIDwvZz4NCiAgPGcgaWQ9IkxheWVyXzEiIHRyYW5zZm9ybT0idHJh
-        bnNsYXRlKC0yLCAtMikiPg0KICAgIDxnIGlkPSJDdXJyZW5jeUV4Y2hhbmdlIj4NCiAgICAgIDxwYXRo
-        IGQ9Ik0yMSwgMTJDMTYsIDEyIDEyLCAxNiAxMiwgMjFDMTIsIDI2IDE2LCAzMCAyMSwgMzBDMjYsIDMw
-        IDMwLCAyNiAzMCwgMjFDMzAsIDE2IDI2LCAxMiAyMSwgMTJ6TTI0LjMsIDI0LjVDMjQuMSwgMjQuOSAy
-        My44LCAyNS4yIDIzLjUsIDI1LjRDMjMuMSwgMjUuNiAyMi43LCAyNS44IDIyLjMsIDI1LjlDMjIuMiwg
-        MjUuOSAyMi4xLCAyNS45IDIyLCAyNS45TDIyLCAyN0wyMCwgMjdMMjAsIDI2QzE5LjgsIDI2IDE5LjUs
-        IDI1LjkgMTkuMywgMjUuOUMxOC44LCAyNS44IDE4LjQsIDI1LjcgMTgsIDI1LjVMMTgsIDIzLjNDMTgu
-        NCwgMjMuNiAxOC45LCAyMy45IDE5LjMsIDI0QzE5LjgsIDI0LjIgMjAuMiwgMjQuMiAyMC43LCAyNC4y
-        QzIxLCAyNC4yIDIxLjIsIDI0LjIgMjEuNCwgMjQuMUMyMS42LCAyNC4xIDIxLjgsIDI0IDIxLjksIDIz
-        LjlDMjIsIDIzLjggMjIuMSwgMjMuNyAyMi4yLCAyMy42QzIyLjMsIDIzLjUgMjIuMywgMjMuNCAyMi4z
-        LCAyMy4yQzIyLjMsIDIzIDIyLjIsIDIyLjggMjIuMSwgMjIuN0MyMiwgMjIuNiAyMS44LCAyMi40IDIx
-        LjcsIDIyLjNDMjEuNSwgMjIuMiAyMS4zLCAyMi4xIDIxLCAyMS45QzIwLjcsIDIxLjggMjAuNSwgMjEu
-        NyAyMC4yLCAyMS41QzE5LjQsIDIxLjIgMTguOSwgMjAuOCAxOC41LCAyMC4zQzE4LjEsIDE5LjggMTcu
-        OSwgMTkuMyAxNy45LCAxOC43QzE3LjksIDE4LjIgMTgsIDE3LjggMTguMiwgMTcuNEMxOC40LCAxNyAx
-        OC43LCAxNi43IDE5LCAxNi41QzE5LjMsIDE2LjMgMTkuNiwgMTYuMiAxOS45LCAxNi4xTDE5LjksIDE1
-        TDIxLjksIDE1TDIxLjksIDE2QzIyLjMsIDE2IDIyLjcsIDE2IDIzLCAxNi4xQzIzLjQsIDE2LjIgMjMu
-        NSwgMTYuMiAyMy45LCAxNi4zTDIzLjksIDE4LjNDMjMuNywgMTguMiAyMy44LCAxOC4yIDIzLjYsIDE4
-        LjFDMjMuNCwgMTggMjMuMiwgMTcuOSAyMywgMTcuOUMyMi44LCAxNy44IDIyLjYsIDE3LjggMjIuNCwg
-        MTcuOEMyMi4yLCAxNy44IDIyLCAxNy44IDIxLjgsIDE3LjhDMjEuNiwgMTcuOCAyMS4zLCAxNy44IDIx
-        LjEsIDE3LjlDMjAuOSwgMTcuOSAyMC43LCAxOCAyMC42LCAxOC4xQzIwLjUsIDE4LjIgMjAuNCwgMTgu
-        MyAyMC4zLCAxOC40QzIwLjIsIDE4LjUgMjAuMiwgMTguNyAyMC4yLCAxOC44QzIwLjIsIDE5IDIwLjIs
-        IDE5LjEgMjAuMywgMTkuMkMyMC40LCAxOS4zIDIwLjUsIDE5LjQgMjAuNywgMTkuNkMyMC45LCAxOS43
-        IDIxLCAxOS44IDIxLjMsIDE5LjlDMjEuNSwgMjAgMjEuOCwgMjAuMSAyMi4xLCAyMC4yQzIyLjUsIDIw
-        LjQgMjIuOCwgMjAuNSAyMy4xLCAyMC43QzIzLjQsIDIwLjkgMjMuNywgMjEuMSAyMy45LCAyMS4zQzI0
-        LjEsIDIxLjUgMjQuMywgMjEuOCAyNC40LCAyMi4xQzI0LjUsIDIyLjQgMjQuNiwgMjIuNyAyNC42LCAy
-        My4xQzI0LjYsIDIzLjcgMjQuNSwgMjQuMSAyNC4zLCAyNC41eiIgZmlsbD0iIzAzOUMyMyIgY2xhc3M9
-        IkdyZWVuIiAvPg0KICAgIDwvZz4NCiAgPC9nPg0KPC9zdmc+Cw==
-</value>
-  </data>
-  <data name="svgImageCollection1.Product" type="DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        AAEAAAD/////AQAAAAAAAAAMAgAAAFlEZXZFeHByZXNzLkRhdGEudjI1LjIsIFZlcnNpb249MjUuMi4w
-        LjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49Nzk4NjhiODE0N2I1ZWFlNAUBAAAAHURl
-        dkV4cHJlc3MuVXRpbHMuU3ZnLlN2Z0ltYWdlAQAAAAREYXRhBwICAAAACQMAAAAPAwAAAA4DAAAC77u/
-        PD94bWwgdmVyc2lvbj0nMS4wJyBlbmNvZGluZz0nVVRGLTgnPz4NCjxzdmcgdmlld0JveD0iLTYgLTIg
-        MzIgMzIiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+DQogIDxnIGlkPSJMYXllcl8x
-        IiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgtNiwgLTIpIj4NCiAgICA8ZyBpZD0iUmVzdGF1cmFudCI+DQog
-        ICAgICA8cGF0aCBkPSJNMTQsIDEwTDEyLCAxMEwxMiwgMkwxMCwgMkwxMCwgMTBMOCwgMTBMOCwgMkw2
-        LCAyTDYsIDEwTDYsIDExQzYsIDEzLjQgNy43LCAxNS40IDEwLCAxNS45QzkuMSwgMjAuMiA4LCAyNiA4
-        LCAyN0M4LCAyOC43IDkuMywgMzAgMTEsIDMwQzEyLjcsIDMwIDE0LCAyOC43IDE0LCAyN0MxNCwgMjYg
-        MTIuOSwgMjAuMiAxMiwgMTUuOUMxNC4zLCAxNS40IDE2LCAxMy40IDE2LCAxMUwxNiwgMTBMMTYsIDJM
-        MTQsIDJMMTQsIDEweiIgZmlsbD0iI0ZGQjExNSIgY2xhc3M9IlllbGxvdyIgLz4NCiAgICA8L2c+DQog
-        IDwvZz4NCiAgPGcgaWQ9IkxheWVyXzEiIHRyYW5zZm9ybT0idHJhbnNsYXRlKC02LCAtMikiPg0KICAg
-        IDxnIGlkPSJSZXN0YXVyYW50Ij4NCiAgICAgIDxwYXRoIGQ9Ik0xOCwgMThMMjIsIDE4TDIyLCAyOEMy
-        MiwgMjkuMSAyMi45LCAzMCAyNCwgMzBDMjUuMSwgMzAgMjYsIDI5LjEgMjYsIDI4TDI2LCAxN0wyNiwg
-        MTZMMjYsIDhMMjYsIDIuOEMyNiwgMi44IDI2LCAyLjYgMjYsIDJDMTgsIDIgMTgsIDE4IDE4LCAxOHoi
-        IGZpbGw9IiNGRkIxMTUiIGNsYXNzPSJZZWxsb3ciIC8+DQogICAgPC9nPg0KICA8L2c+DQo8L3N2Zz4L
-</value>
-  </data>
-  <data name="svgImageCollection1.order_id" type="DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        AAEAAAD/////AQAAAAAAAAAMAgAAAFlEZXZFeHByZXNzLkRhdGEudjI1LjIsIFZlcnNpb249MjUuMi4w
-        LjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49Nzk4NjhiODE0N2I1ZWFlNAUBAAAAHURl
-        dkV4cHJlc3MuVXRpbHMuU3ZnLlN2Z0ltYWdlAQAAAAREYXRhBwICAAAACQMAAAAPAwAAACkDAAAC77u/
-        PD94bWwgdmVyc2lvbj0nMS4wJyBlbmNvZGluZz0nVVRGLTgnPz4NCjxzdmcgeD0iMHB4IiB5PSIwcHgi
-        IHZpZXdCb3g9IjAgMCAzMiAzMiIgdmVyc2lvbj0iMS4xIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcv
-        MjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiBlbmFibGUt
-        YmFja2dyb3VuZD0ibmV3IDAgMCAzMiAzMiIgeG1sOnNwYWNlPSJwcmVzZXJ2ZSIgaWQ9IkxheWVyXzEi
-        Pg0KICA8c3R5bGUgdHlwZT0idGV4dC9jc3MiPgoJLkJsdWV7ZmlsbDojMTE3N0Q3O30KCS5CbGFja3tm
-        aWxsOiM3MjcyNzI7fQo8L3N0eWxlPg0KICA8cGF0aCBkPSJNMjcsMTlsLTgsOGwtNC00bDgtOEwyNywx
-        OXogTTI4LDE4bDEuNy0xLjdjMC40LTAuNCwwLjQtMSwwLTEuM0wyNywxMi4zYy0wLjQtMC40LTEtMC40
-        LTEuMywwTDI0LDE0TDI4LDE4eiAgIE0xNCwyNHY0aDRMMTQsMjR6IiBmaWxsPSIjMTE3N0Q3IiBjbGFz
-        cz0iQmx1ZSIgLz4NCiAgPHBhdGggZD0iTTI1LDRIMTBIOEw2LDZMNCw4bC0yLDJ2MnY5YzAsMC42LDAu
-        NCwxLDEsMWgxMWwyLTJINHYtOGg1YzAuNiwwLDEtMC40LDEtMVY2aDE0djZsMi0yVjVDMjYsNC40LDI1
-        LjYsNCwyNSw0ICB6IiBmaWxsPSIjNzI3MjcyIiBjbGFzcz0iQmxhY2siIC8+DQogIDxyZWN0IHg9IjEy
-        IiB5PSIxMCIgd2lkdGg9IjEwIiBoZWlnaHQ9IjIiIGZpbGw9IiM3MjcyNzIiIGNsYXNzPSJCbGFjayIg
-        Lz4NCiAgPHBvbHlnb24gcG9pbnRzPSIyMCwxNiA2LDE2IDYsMTQgMjIsMTQgIiBmaWxsPSIjNzI3Mjcy
-        IiBjbGFzcz0iQmxhY2siIC8+DQo8L3N2Zz4L
-</value>
-  </data>
-  <data name="svgImageCollection1.Product1" type="DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        AAEAAAD/////AQAAAAAAAAAMAgAAAFlEZXZFeHByZXNzLkRhdGEudjI1LjIsIFZlcnNpb249MjUuMi4w
-        LjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49Nzk4NjhiODE0N2I1ZWFlNAUBAAAAHURl
-        dkV4cHJlc3MuVXRpbHMuU3ZnLlN2Z0ltYWdlAQAAAAREYXRhBwICAAAACQMAAAAPAwAAAO0CAAAC77u/
-        PD94bWwgdmVyc2lvbj0nMS4wJyBlbmNvZGluZz0nVVRGLTgnPz4NCjxzdmcgeD0iMHB4IiB5PSIwcHgi
-        IHZpZXdCb3g9IjAgMCAzMiAzMiIgdmVyc2lvbj0iMS4xIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcv
-        MjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiBlbmFibGUt
-        YmFja2dyb3VuZD0ibmV3IDAgMCAzMiAzMiIgeG1sOnNwYWNlPSJwcmVzZXJ2ZSIgaWQ9IkxheWVyXzEi
-        Pg0KICA8c3R5bGUgdHlwZT0idGV4dC9jc3MiPgoJLlllbGxvd3tmaWxsOiNGRkIxMTU7fQoJLlJlZHtm
-        aWxsOiNEMTFDMUM7fQoJLkJsYWNre2ZpbGw6IzcyNzI3Mjt9CgkuR3JlZW57ZmlsbDojMDM5QzIzO30K
-        CS5CbHVle2ZpbGw6IzExNzdENzt9Cjwvc3R5bGU+DQogIDxnIGlkPSJCb3giPg0KICAgIDxwb2x5Z29u
-        IHBvaW50cz0iMTgsNCAxMCw0IDIsMTIgMTAsMTIgICIgZmlsbD0iIzcyNzI3MiIgY2xhc3M9IkJsYWNr
-        IiAvPg0KICAgIDxyZWN0IHg9IjIiIHk9IjE0IiB3aWR0aD0iMjAiIGhlaWdodD0iMTQiIGZpbGw9IiM3
-        MjcyNzIiIGNsYXNzPSJCbGFjayIgLz4NCiAgICA8cG9seWdvbiBwb2ludHM9IjI0LDI4IDMwLDIyIDMw
-        LDYuOCAyNCwxMi44ICAiIGZpbGw9IiM3MjcyNzIiIGNsYXNzPSJCbGFjayIgLz4NCiAgICA8cG9seWdv
-        biBwb2ludHM9IjIxLDQgMTMsMTIgMjEuOSwxMiAyOS45LDQgICIgZmlsbD0iIzcyNzI3MiIgY2xhc3M9
-        IkJsYWNrIiAvPg0KICA8L2c+DQo8L3N2Zz4L
-</value>
-  </data>
-  <data name="svgImageCollection1.Quantity" type="DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        AAEAAAD/////AQAAAAAAAAAMAgAAAFlEZXZFeHByZXNzLkRhdGEudjI1LjIsIFZlcnNpb249MjUuMi4w
-        LjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49Nzk4NjhiODE0N2I1ZWFlNAUBAAAAHURl
-        dkV4cHJlc3MuVXRpbHMuU3ZnLlN2Z0ltYWdlAQAAAAREYXRhBwICAAAACQMAAAAPAwAAAGUDAAAC77u/
-        PD94bWwgdmVyc2lvbj0nMS4wJyBlbmNvZGluZz0nVVRGLTgnPz4NCjxzdmcgeD0iMHB4IiB5PSIwcHgi
-        IHZpZXdCb3g9IjAgMCAzMiAzMiIgdmVyc2lvbj0iMS4xIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcv
-        MjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiBlbmFibGUt
-        YmFja2dyb3VuZD0ibmV3IDAgMCAzMiAzMiIgeG1sOnNwYWNlPSJwcmVzZXJ2ZSIgaWQ9IkxheWVyXzEi
-        Pg0KICA8c3R5bGUgdHlwZT0idGV4dC9jc3MiPgoJLlllbGxvd3tmaWxsOiNGRkIxMTU7fQoJLlJlZHtm
-        aWxsOiNEMTFDMUM7fQoJLkJsYWNre2ZpbGw6IzcyNzI3Mjt9CgkuR3JlZW57ZmlsbDojMDM5QzIzO30K
-        CS5CbHVle2ZpbGw6IzExNzdENzt9Cjwvc3R5bGU+DQogIDxnIGlkPSJTaG9wcGluZ0Jhc2tldCI+DQog
-        ICAgPHBhdGggZD0iTTE1LjcsMTMuN2w4LThjMC40LTAuNCwwLjQtMSwwLTEuNGMtMC40LTAuNC0xLTAu
-        NC0xLjQsMGwtOCw4Yy0wLjQsMC40LTAuNCwxLDAsMS40UzE1LjMsMTQuMSwxNS43LDEzLjd6IiBmaWxs
-        PSIjMDM5QzIzIiBjbGFzcz0iR3JlZW4iIC8+DQogICAgPHBhdGggZD0iTTI3LDEyaC02LjhsLTMuMSwz
-        LjFDMTYuNiwxNS43LDE1LjgsMTYsMTUsMTZzLTEuNi0wLjMtMi4xLTAuOUMxMi4zLDE0LjYsMTIsMTMu
-        OCwxMiwxMyAgIGMwLTAuMywwLjEtMC43LDAuMi0xSDVjLTAuNiwwLTEsMC41LTEsMXYyYzAsMC41LDAu
-        NCwxLDEsMWgxdjExYzAsMC41LDAuNCwxLDEsMWgxOGMwLjYsMCwxLTAuNSwxLTFWMTZoMWMwLjYsMCwx
-        LTAuNSwxLTF2LTIgICBDMjgsMTIuNSwyNy42LDEyLDI3LDEyeiIgZmlsbD0iIzAzOUMyMyIgY2xhc3M9
-        IkdyZWVuIiAvPg0KICA8L2c+DQo8L3N2Zz4L
-</value>
-  </data>
   <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a"></assembly>
   <data name="icbViewMode.Location" type="System.Drawing.Point, System.Drawing">
     <value>134, 41</value>
   </data>
-  <assembly alias="DevExpress.Utils.v26.1" name="DevExpress.Utils.v26.1, Culture=neutral"></assembly>
-  <data name="icbViewMode.Properties.Buttons" type="DevExpress.XtraEditors.Controls.ButtonPredefines, DevExpress.Utils.v26.1">
+  <assembly alias="DevExpress.Utils.v26.2" name="DevExpress.Utils.v26.2, Culture=neutral"></assembly>
+  <data name="icbViewMode.Properties.Buttons" type="DevExpress.XtraEditors.Controls.ButtonPredefines, DevExpress.Utils.v26.2">
     <value>Combo</value>
   </data>
   <data name="icbViewMode.Size" type="System.Drawing.Size, System.Drawing">
@@ -328,7 +147,7 @@
   <data name="icbDisplayStyle.Location" type="System.Drawing.Point, System.Drawing">
     <value>134, 7</value>
   </data>
-  <data name="icbDisplayStyle.Properties.Buttons" type="DevExpress.XtraEditors.Controls.ButtonPredefines, DevExpress.Utils.v26.1">
+  <data name="icbDisplayStyle.Properties.Buttons" type="DevExpress.XtraEditors.Controls.ButtonPredefines, DevExpress.Utils.v26.2">
     <value>Combo</value>
   </data>
   <data name="icbDisplayStyle.Size" type="System.Drawing.Size, System.Drawing">
@@ -341,7 +160,7 @@
     <value>icbDisplayStyle</value>
   </data>
   <data name="&gt;&gt;icbDisplayStyle.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.ImageComboBoxEdit, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.ImageComboBoxEdit, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;icbDisplayStyle.Parent" xml:space="preserve">
     <value>layoutControl1</value>
@@ -355,7 +174,7 @@
   <data name="ceValue.Location" type="System.Drawing.Point, System.Drawing">
     <value>134, 360</value>
   </data>
-  <data name="ceValue.Properties.Buttons" type="DevExpress.XtraEditors.Controls.ButtonPredefines, DevExpress.Utils.v26.1">
+  <data name="ceValue.Properties.Buttons" type="DevExpress.XtraEditors.Controls.ButtonPredefines, DevExpress.Utils.v26.2">
     <value>Combo</value>
   </data>
   <data name="ceValue.Size" type="System.Drawing.Size, System.Drawing">
@@ -368,7 +187,7 @@
     <value>ceValue</value>
   </data>
   <data name="&gt;&gt;ceValue.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.ColorEdit, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.ColorEdit, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;ceValue.Parent" xml:space="preserve">
     <value>layoutControl1</value>
@@ -382,7 +201,7 @@
   <data name="ceOperator.Location" type="System.Drawing.Point, System.Drawing">
     <value>134, 336</value>
   </data>
-  <data name="ceOperator.Properties.Buttons" type="DevExpress.XtraEditors.Controls.ButtonPredefines, DevExpress.Utils.v26.1">
+  <data name="ceOperator.Properties.Buttons" type="DevExpress.XtraEditors.Controls.ButtonPredefines, DevExpress.Utils.v26.2">
     <value>Combo</value>
   </data>
   <data name="ceOperator.Size" type="System.Drawing.Size, System.Drawing">
@@ -395,7 +214,7 @@
     <value>ceOperator</value>
   </data>
   <data name="&gt;&gt;ceOperator.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.ColorEdit, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.ColorEdit, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;ceOperator.Parent" xml:space="preserve">
     <value>layoutControl1</value>
@@ -419,7 +238,7 @@
     <value>ceToolTips</value>
   </data>
   <data name="&gt;&gt;ceToolTips.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.CheckEdit, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.CheckEdit, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;ceToolTips.Parent" xml:space="preserve">
     <value>layoutControl1</value>
@@ -433,7 +252,7 @@
   <data name="ceGroupOperator.Location" type="System.Drawing.Point, System.Drawing">
     <value>134, 312</value>
   </data>
-  <data name="ceGroupOperator.Properties.Buttons" type="DevExpress.XtraEditors.Controls.ButtonPredefines, DevExpress.Utils.v26.1">
+  <data name="ceGroupOperator.Properties.Buttons" type="DevExpress.XtraEditors.Controls.ButtonPredefines, DevExpress.Utils.v26.2">
     <value>Combo</value>
   </data>
   <data name="ceGroupOperator.Size" type="System.Drawing.Size, System.Drawing">
@@ -446,7 +265,7 @@
     <value>ceGroupOperator</value>
   </data>
   <data name="&gt;&gt;ceGroupOperator.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.ColorEdit, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.ColorEdit, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;ceGroupOperator.Parent" xml:space="preserve">
     <value>layoutControl1</value>
@@ -460,7 +279,7 @@
   <data name="ceFieldName.Location" type="System.Drawing.Point, System.Drawing">
     <value>134, 288</value>
   </data>
-  <data name="ceFieldName.Properties.Buttons" type="DevExpress.XtraEditors.Controls.ButtonPredefines, DevExpress.Utils.v26.1">
+  <data name="ceFieldName.Properties.Buttons" type="DevExpress.XtraEditors.Controls.ButtonPredefines, DevExpress.Utils.v26.2">
     <value>Combo</value>
   </data>
   <data name="ceFieldName.Size" type="System.Drawing.Size, System.Drawing">
@@ -473,7 +292,7 @@
     <value>ceFieldName</value>
   </data>
   <data name="&gt;&gt;ceFieldName.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.ColorEdit, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.ColorEdit, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;ceFieldName.Parent" xml:space="preserve">
     <value>layoutControl1</value>
@@ -497,7 +316,7 @@
     <value>ceOperandTypeIcon</value>
   </data>
   <data name="&gt;&gt;ceOperandTypeIcon.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.CheckEdit, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.CheckEdit, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;ceOperandTypeIcon.Parent" xml:space="preserve">
     <value>layoutControl1</value>
@@ -511,7 +330,7 @@
   <data name="ceEmptyValue.Location" type="System.Drawing.Point, System.Drawing">
     <value>134, 264</value>
   </data>
-  <data name="ceEmptyValue.Properties.Buttons" type="DevExpress.XtraEditors.Controls.ButtonPredefines, DevExpress.Utils.v26.1">
+  <data name="ceEmptyValue.Properties.Buttons" type="DevExpress.XtraEditors.Controls.ButtonPredefines, DevExpress.Utils.v26.2">
     <value>Combo</value>
   </data>
   <data name="ceEmptyValue.Size" type="System.Drawing.Size, System.Drawing">
@@ -524,7 +343,7 @@
     <value>ceEmptyValue</value>
   </data>
   <data name="&gt;&gt;ceEmptyValue.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.ColorEdit, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.ColorEdit, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;ceEmptyValue.Parent" xml:space="preserve">
     <value>layoutControl1</value>
@@ -548,7 +367,7 @@
     <value>ceGroupCommandsIcon</value>
   </data>
   <data name="&gt;&gt;ceGroupCommandsIcon.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.CheckEdit, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.CheckEdit, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;ceGroupCommandsIcon.Parent" xml:space="preserve">
     <value>layoutControl1</value>
@@ -575,7 +394,7 @@
     <value>seSeparatorHeight</value>
   </data>
   <data name="&gt;&gt;seSeparatorHeight.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.SpinEdit, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.SpinEdit, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;seSeparatorHeight.Parent" xml:space="preserve">
     <value>layoutControl1</value>
@@ -602,7 +421,7 @@
     <value>seLevelIndent</value>
   </data>
   <data name="&gt;&gt;seLevelIndent.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.SpinEdit, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.SpinEdit, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;seLevelIndent.Parent" xml:space="preserve">
     <value>layoutControl1</value>
@@ -663,7 +482,7 @@
     <value>layoutControl1</value>
   </data>
   <data name="&gt;&gt;layoutControl1.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControl, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControl, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControl1.Parent" xml:space="preserve">
     <value>navigationPage1</value>
@@ -678,7 +497,7 @@
     <value>icbViewMode</value>
   </data>
   <data name="&gt;&gt;icbViewMode.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.ImageComboBoxEdit, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.ImageComboBoxEdit, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;icbViewMode.Parent" xml:space="preserve">
     <value>layoutControl1</value>
@@ -708,7 +527,7 @@
     <value>sbApply</value>
   </data>
   <data name="&gt;&gt;sbApply.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.SimpleButton, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.SimpleButton, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;sbApply.Parent" xml:space="preserve">
     <value>layoutControl2</value>
@@ -740,7 +559,7 @@
   <data name="repositoryItemLookUpEdit1.AutoHeight" type="System.Boolean, mscorlib">
     <value>False</value>
   </data>
-  <data name="repositoryItemLookUpEdit1.Buttons" type="DevExpress.XtraEditors.Controls.ButtonPredefines, DevExpress.Utils.v26.1">
+  <data name="repositoryItemLookUpEdit1.Buttons" type="DevExpress.XtraEditors.Controls.ButtonPredefines, DevExpress.Utils.v26.2">
     <value>Combo</value>
   </data>
   <data name="repositoryItemLookUpEdit1.Columns" xml:space="preserve">
@@ -767,7 +586,7 @@
   <data name="repositoryItemCalcEdit1.AutoHeight" type="System.Boolean, mscorlib">
     <value>False</value>
   </data>
-  <data name="repositoryItemCalcEdit1.Buttons" type="DevExpress.XtraEditors.Controls.ButtonPredefines, DevExpress.Utils.v26.1">
+  <data name="repositoryItemCalcEdit1.Buttons" type="DevExpress.XtraEditors.Controls.ButtonPredefines, DevExpress.Utils.v26.2">
     <value>Combo</value>
   </data>
   <data name="gridColumnUnitPrice.ImageOptions.ImageIndex" type="System.Int32, mscorlib">
@@ -830,7 +649,8 @@
   <data name="gridColumnOrderDate.VisibleIndex" type="System.Int32, mscorlib">
     <value>5</value>
   </data>
-  <data name="gridView1.GroupSummary" type="DevExpress.Data.SummaryItemType, DevExpress.Data.v26.1">
+  <assembly alias="DevExpress.Data.v26.2" name="DevExpress.Data.v26.2, Culture=neutral"></assembly>
+  <data name="gridView1.GroupSummary" type="DevExpress.Data.SummaryItemType, DevExpress.Data.v26.2">
     <value>Count</value>
   </data>
   <data name="gridView1.GroupSummary1" xml:space="preserve">
@@ -852,7 +672,7 @@
     <value>gridControl1</value>
   </data>
   <data name="&gt;&gt;gridControl1.Type" xml:space="preserve">
-    <value>DevExpress.XtraGrid.GridControl, DevExpress.XtraGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraGrid.GridControl, DevExpress.XtraGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;gridControl1.Parent" xml:space="preserve">
     <value>layoutControl2</value>
@@ -876,7 +696,7 @@
     <value>filterControl1</value>
   </data>
   <data name="&gt;&gt;filterControl1.Type" xml:space="preserve">
-    <value>DevExpress.DataAccess.UI.FilterEditorControl, DevExpress.DataAccess.v26.1.UI, Culture=neutral</value>
+    <value>DevExpress.DataAccess.UI.FilterEditorControl, DevExpress.DataAccess.v26.2.UI, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;filterControl1.Parent" xml:space="preserve">
     <value>layoutControl2</value>
@@ -903,7 +723,7 @@
     <value>layoutControl2</value>
   </data>
   <data name="&gt;&gt;layoutControl2.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControl, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControl, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControl2.Parent" xml:space="preserve">
     <value>tabPage1</value>
@@ -918,7 +738,7 @@
     <value>tabPage1</value>
   </data>
   <data name="&gt;&gt;tabPage1.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.Navigation.TabNavigationPage, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.Navigation.TabNavigationPage, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;tabPage1.Parent" xml:space="preserve">
     <value>tabPane1</value>
@@ -948,7 +768,7 @@
     <value>sbReset</value>
   </data>
   <data name="&gt;&gt;sbReset.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.SimpleButton, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.SimpleButton, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;sbReset.Parent" xml:space="preserve">
     <value>layoutControl3</value>
@@ -975,7 +795,7 @@
     <value>sbApplyFilter2</value>
   </data>
   <data name="&gt;&gt;sbApplyFilter2.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.SimpleButton, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.SimpleButton, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;sbApplyFilter2.Parent" xml:space="preserve">
     <value>layoutControl3</value>
@@ -1035,7 +855,7 @@
     <value>gridControl2</value>
   </data>
   <data name="&gt;&gt;gridControl2.Type" xml:space="preserve">
-    <value>DevExpress.XtraGrid.GridControl, DevExpress.XtraGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraGrid.GridControl, DevExpress.XtraGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;gridControl2.Parent" xml:space="preserve">
     <value>layoutControl3</value>
@@ -1059,7 +879,7 @@
     <value>filterControl2</value>
   </data>
   <data name="&gt;&gt;filterControl2.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.FilterControl, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.FilterControl, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;filterControl2.Parent" xml:space="preserve">
     <value>layoutControl3</value>
@@ -1086,7 +906,7 @@
     <value>layoutControl3</value>
   </data>
   <data name="&gt;&gt;layoutControl3.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControl, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControl, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControl3.Parent" xml:space="preserve">
     <value>tabPage2</value>
@@ -1101,7 +921,7 @@
     <value>tabPage2</value>
   </data>
   <data name="&gt;&gt;tabPage2.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.Navigation.TabNavigationPage, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.Navigation.TabNavigationPage, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;tabPage2.Parent" xml:space="preserve">
     <value>tabPane1</value>
@@ -1125,7 +945,7 @@
     <value>tabPane1</value>
   </data>
   <data name="&gt;&gt;tabPane1.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.Navigation.TabPane, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.Navigation.TabPane, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;tabPane1.Parent" xml:space="preserve">
     <value>$this</value>
@@ -1143,7 +963,7 @@
     <value>navigationPage1</value>
   </data>
   <data name="&gt;&gt;navigationPage1.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.Navigation.TabNavigationPage, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.Navigation.TabNavigationPage, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;navigationPage1.Parent" xml:space="preserve">
     <value>navigationPane1</value>
@@ -1170,7 +990,7 @@
     <value>navigationPane1</value>
   </data>
   <data name="&gt;&gt;navigationPane1.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.Navigation.TabPane, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.Navigation.TabPane, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;navigationPane1.Parent" xml:space="preserve">
     <value>sidePanel1</value>
@@ -1197,7 +1017,7 @@
     <value>sidePanel1</value>
   </data>
   <data name="&gt;&gt;sidePanel1.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.SidePanel, DevExpress.Utils.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.SidePanel, DevExpress.Utils.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;sidePanel1.Parent" xml:space="preserve">
     <value>$this</value>
@@ -1208,50 +1028,50 @@
   <metadata name="imageCollection1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
     <value>182, 17</value>
   </metadata>
-  <data name="imageCollection1.ImageStream" type="DevExpress.Utils.ImageCollectionStreamer, DevExpress.Utils.v26.1" mimetype="application/x-microsoft.net.object.bytearray.base64">
+  <data name="imageCollection1.ImageStream" type="DevExpress.Utils.ImageCollectionStreamer, DevExpress.Utils.v26.2" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
-        AAEAAAD/////AQAAAAAAAAAMAgAAAFpEZXZFeHByZXNzLlV0aWxzLnYyNS4yLCBWZXJzaW9uPTI1LjIu
+        AAEAAAD/////AQAAAAAAAAAMAgAAAFpEZXZFeHByZXNzLlV0aWxzLnYyNi4yLCBWZXJzaW9uPTI2LjIu
         MC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPTc5ODY4YjgxNDdiNWVhZTQMAwAAAFFT
         eXN0ZW0uRHJhd2luZywgVmVyc2lvbj00LjAuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRv
         a2VuPWIwM2Y1ZjdmMTFkNTBhM2EFAQAAAChEZXZFeHByZXNzLlV0aWxzLkltYWdlQ29sbGVjdGlvblN0
         cmVhbWVyAgAAAAlJbWFnZVNpemUERGF0YQQHE1N5c3RlbS5EcmF3aW5nLlNpemUDAAAAAgIAAAAF/P//
         /xNTeXN0ZW0uRHJhd2luZy5TaXplAgAAAAV3aWR0aAZoZWlnaHQAAAgIAwAAABAAAAAQAAAACQUAAAAP
-        BQAAADYIAAACHAQAAIlQTkcNChoKAAAADUlIRFIAAAAQAAAAEAgGAAAAH/P/YQAAAARnQU1BAACxjwv8
-        YQUAAAAhdEVYdFRpdGxlAEFwcGx5O09LO0NoZWNrO0JhcnM7UmliYm9uO2RjyGgAAAOmSURBVDhPTZN9
-        UNN1HMd/oqsMzoROrTMbAznGw4YD7c4j6Ahl5CSKuhULJ9Fkjo0SiKc05oETH7isKQNsy4xVMyDwCFwg
-        yCImD01sg8U4UJ7aeIgHgYz+evf9zbrrd/e6+919P+/X5/O5+36pyZUGau6hiSLfOsL6jAvsmFxtqO54
-        NadfaQhbUH7L7T+h5zRklQcLyfljBI/5v8yU688b1NRKPUW5Vo3ucFIWa1umOshYWrMPrVYV7E4D5la7
-        MDRTA9PQWaibBSj4MrRPVOgXSDeafXjrkYAOC9KZz2R8GjxsMB3D5HIThpcqMTCvwp25XNgXz2B0WQvX
-        agsaLQXI13Fnk/P9uCTnMbFc5xZseO80u6nOXADHwmV0/H4EnS4JzC4Zuqfl6JlRoGdWjma7GL/NV6DV
-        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
-        AAAASUVORK5CYIIL
+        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
+        dZFG1yb86akAAAAASUVORK5CYIIL
 </value>
   </data>
   <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
@@ -1267,307 +1087,307 @@
     <value>gridColumnSuspended</value>
   </data>
   <data name="&gt;&gt;gridColumnSuspended.Type" xml:space="preserve">
-    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;svgImageCollection1.Name" xml:space="preserve">
     <value>svgImageCollection1</value>
   </data>
   <data name="&gt;&gt;svgImageCollection1.Type" xml:space="preserve">
-    <value>DevExpress.Utils.SvgImageCollection, DevExpress.Utils.v26.1, Culture=neutral</value>
+    <value>DevExpress.Utils.SvgImageCollection, DevExpress.Utils.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControlGroup1.Name" xml:space="preserve">
     <value>layoutControlGroup1</value>
   </data>
   <data name="&gt;&gt;layoutControlGroup1.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlGroup, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlGroup, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControlGroup5.Name" xml:space="preserve">
     <value>layoutControlGroup5</value>
   </data>
   <data name="&gt;&gt;layoutControlGroup5.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlGroup, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlGroup, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControlItem5.Name" xml:space="preserve">
     <value>layoutControlItem5</value>
   </data>
   <data name="&gt;&gt;layoutControlItem5.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControlItem6.Name" xml:space="preserve">
     <value>layoutControlItem6</value>
   </data>
   <data name="&gt;&gt;layoutControlItem6.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControlItem1.Name" xml:space="preserve">
     <value>layoutControlItem1</value>
   </data>
   <data name="&gt;&gt;layoutControlItem1.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControlItem7.Name" xml:space="preserve">
     <value>layoutControlItem7</value>
   </data>
   <data name="&gt;&gt;layoutControlItem7.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControlItem8.Name" xml:space="preserve">
     <value>layoutControlItem8</value>
   </data>
   <data name="&gt;&gt;layoutControlItem8.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;lgColors.Name" xml:space="preserve">
     <value>lgColors</value>
   </data>
   <data name="&gt;&gt;lgColors.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlGroup, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlGroup, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControlItem9.Name" xml:space="preserve">
     <value>layoutControlItem9</value>
   </data>
   <data name="&gt;&gt;layoutControlItem9.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControlItem2.Name" xml:space="preserve">
     <value>layoutControlItem2</value>
   </data>
   <data name="&gt;&gt;layoutControlItem2.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControlItem3.Name" xml:space="preserve">
     <value>layoutControlItem3</value>
   </data>
   <data name="&gt;&gt;layoutControlItem3.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControlItem4.Name" xml:space="preserve">
     <value>layoutControlItem4</value>
   </data>
   <data name="&gt;&gt;layoutControlItem4.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControlItem10.Name" xml:space="preserve">
     <value>layoutControlItem10</value>
   </data>
   <data name="&gt;&gt;layoutControlItem10.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;emptySpaceItem1.Name" xml:space="preserve">
     <value>emptySpaceItem1</value>
   </data>
   <data name="&gt;&gt;emptySpaceItem1.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.EmptySpaceItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.EmptySpaceItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControlItem12.Name" xml:space="preserve">
     <value>layoutControlItem12</value>
   </data>
   <data name="&gt;&gt;layoutControlItem12.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControlItem11.Name" xml:space="preserve">
     <value>layoutControlItem11</value>
   </data>
   <data name="&gt;&gt;layoutControlItem11.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;gridView1.Name" xml:space="preserve">
     <value>gridView1</value>
   </data>
   <data name="&gt;&gt;gridView1.Type" xml:space="preserve">
-    <value>DevExpress.XtraGrid.Views.Grid.GridView, DevExpress.XtraGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraGrid.Views.Grid.GridView, DevExpress.XtraGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;gridColumnOrder.Name" xml:space="preserve">
     <value>gridColumnOrder</value>
   </data>
   <data name="&gt;&gt;gridColumnOrder.Type" xml:space="preserve">
-    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;gridColumnProduct.Name" xml:space="preserve">
     <value>gridColumnProduct</value>
   </data>
   <data name="&gt;&gt;gridColumnProduct.Type" xml:space="preserve">
-    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;repositoryItemLookUpEdit1.Name" xml:space="preserve">
     <value>repositoryItemLookUpEdit1</value>
   </data>
   <data name="&gt;&gt;repositoryItemLookUpEdit1.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.Repository.RepositoryItemLookUpEdit, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.Repository.RepositoryItemLookUpEdit, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;gridColumnUnitPrice.Name" xml:space="preserve">
     <value>gridColumnUnitPrice</value>
   </data>
   <data name="&gt;&gt;gridColumnUnitPrice.Type" xml:space="preserve">
-    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;repositoryItemCalcEdit1.Name" xml:space="preserve">
     <value>repositoryItemCalcEdit1</value>
   </data>
   <data name="&gt;&gt;repositoryItemCalcEdit1.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.Repository.RepositoryItemCalcEdit, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.Repository.RepositoryItemCalcEdit, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;gridColumnQuantity.Name" xml:space="preserve">
     <value>gridColumnQuantity</value>
   </data>
   <data name="&gt;&gt;gridColumnQuantity.Type" xml:space="preserve">
-    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;repositoryItemSpinEdit1.Name" xml:space="preserve">
     <value>repositoryItemSpinEdit1</value>
   </data>
   <data name="&gt;&gt;repositoryItemSpinEdit1.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.Repository.RepositoryItemSpinEdit, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.Repository.RepositoryItemSpinEdit, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;gridColumnDiscount.Name" xml:space="preserve">
     <value>gridColumnDiscount</value>
   </data>
   <data name="&gt;&gt;gridColumnDiscount.Type" xml:space="preserve">
-    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;gridColumnOrderDate.Name" xml:space="preserve">
     <value>gridColumnOrderDate</value>
   </data>
   <data name="&gt;&gt;gridColumnOrderDate.Type" xml:space="preserve">
-    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;Root.Name" xml:space="preserve">
     <value>Root</value>
   </data>
   <data name="&gt;&gt;Root.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlGroup, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlGroup, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControlItem13.Name" xml:space="preserve">
     <value>layoutControlItem13</value>
   </data>
   <data name="&gt;&gt;layoutControlItem13.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControlGroup2.Name" xml:space="preserve">
     <value>layoutControlGroup2</value>
   </data>
   <data name="&gt;&gt;layoutControlGroup2.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlGroup, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlGroup, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControlItem14.Name" xml:space="preserve">
     <value>layoutControlItem14</value>
   </data>
   <data name="&gt;&gt;layoutControlItem14.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControlGroup7.Name" xml:space="preserve">
     <value>layoutControlGroup7</value>
   </data>
   <data name="&gt;&gt;layoutControlGroup7.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlGroup, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlGroup, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;emptySpaceItem3.Name" xml:space="preserve">
     <value>emptySpaceItem3</value>
   </data>
   <data name="&gt;&gt;emptySpaceItem3.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.EmptySpaceItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.EmptySpaceItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControlItem15.Name" xml:space="preserve">
     <value>layoutControlItem15</value>
   </data>
   <data name="&gt;&gt;layoutControlItem15.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;splitterItem1.Name" xml:space="preserve">
     <value>splitterItem1</value>
   </data>
   <data name="&gt;&gt;splitterItem1.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.SplitterItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.SplitterItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;gridView2.Name" xml:space="preserve">
     <value>gridView2</value>
   </data>
   <data name="&gt;&gt;gridView2.Type" xml:space="preserve">
-    <value>DevExpress.XtraGrid.Views.Grid.GridView, DevExpress.XtraGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraGrid.Views.Grid.GridView, DevExpress.XtraGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;gridColumnID.Name" xml:space="preserve">
     <value>gridColumnID</value>
   </data>
   <data name="&gt;&gt;gridColumnID.Type" xml:space="preserve">
-    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;gridColumnSubject.Name" xml:space="preserve">
     <value>gridColumnSubject</value>
   </data>
   <data name="&gt;&gt;gridColumnSubject.Type" xml:space="preserve">
-    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;gridColumnImplemented.Name" xml:space="preserve">
     <value>gridColumnImplemented</value>
   </data>
   <data name="&gt;&gt;gridColumnImplemented.Type" xml:space="preserve">
-    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;repositoryItemProgressBar1.Name" xml:space="preserve">
     <value>repositoryItemProgressBar1</value>
   </data>
   <data name="&gt;&gt;repositoryItemProgressBar1.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.Repository.RepositoryItemProgressBar, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.Repository.RepositoryItemProgressBar, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControlGroup3.Name" xml:space="preserve">
     <value>layoutControlGroup3</value>
   </data>
   <data name="&gt;&gt;layoutControlGroup3.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlGroup, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlGroup, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControlItem16.Name" xml:space="preserve">
     <value>layoutControlItem16</value>
   </data>
   <data name="&gt;&gt;layoutControlItem16.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControlGroup4.Name" xml:space="preserve">
     <value>layoutControlGroup4</value>
   </data>
   <data name="&gt;&gt;layoutControlGroup4.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlGroup, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlGroup, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControlItem17.Name" xml:space="preserve">
     <value>layoutControlItem17</value>
   </data>
   <data name="&gt;&gt;layoutControlItem17.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControlGroup6.Name" xml:space="preserve">
     <value>layoutControlGroup6</value>
   </data>
   <data name="&gt;&gt;layoutControlGroup6.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlGroup, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlGroup, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;emptySpaceItem2.Name" xml:space="preserve">
     <value>emptySpaceItem2</value>
   </data>
   <data name="&gt;&gt;emptySpaceItem2.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.EmptySpaceItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.EmptySpaceItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControlItem18.Name" xml:space="preserve">
     <value>layoutControlItem18</value>
   </data>
   <data name="&gt;&gt;layoutControlItem18.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControlItem19.Name" xml:space="preserve">
     <value>layoutControlItem19</value>
   </data>
   <data name="&gt;&gt;layoutControlItem19.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;splitterItem2.Name" xml:space="preserve">
     <value>splitterItem2</value>
   </data>
   <data name="&gt;&gt;splitterItem2.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.SplitterItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.SplitterItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;imageCollection1.Name" xml:space="preserve">
     <value>imageCollection1</value>
   </data>
   <data name="&gt;&gt;imageCollection1.Type" xml:space="preserve">
-    <value>DevExpress.Utils.ImageCollection, DevExpress.Utils.v26.1, Culture=neutral</value>
+    <value>DevExpress.Utils.ImageCollection, DevExpress.Utils.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;$this.Name" xml:space="preserve">
     <value>FilterControl</value>

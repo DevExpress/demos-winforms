@@ -350,7 +350,7 @@ namespace DevExpress.DevAV.Modules {
             
             
             this.stylesRibbonPageGroup1.CaptionButtonVisible = DevExpress.Utils.DefaultBoolean.True;
-            this.stylesRibbonPageGroup1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("stylesRibbonPageGroup1.ImageOptions.Image")));
+            this.stylesRibbonPageGroup1.ImageOptions.ImageUri.Uri = "icon/text_style";
             this.stylesRibbonPageGroup1.ItemLinks.Add(this.galleryChangeStyleItem1);
             this.stylesRibbonPageGroup1.Name = "stylesRibbonPageGroup1";
             
@@ -2213,7 +2213,7 @@ namespace DevExpress.DevAV.Modules {
             
             
             this.tableAlignmentRibbonPageGroup1.CaptionButtonVisible = DevExpress.Utils.DefaultBoolean.False;
-            this.tableAlignmentRibbonPageGroup1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("tableAlignmentRibbonPageGroup1.ImageOptions.Image")));
+            this.tableAlignmentRibbonPageGroup1.ImageOptions.ImageUri.Uri = "icon/text_align_left";
             this.tableAlignmentRibbonPageGroup1.ItemLinks.Add(this.toggleTableCellsTopLeftAlignmentItem1, "TL");
             this.tableAlignmentRibbonPageGroup1.ItemLinks.Add(this.toggleTableCellsMiddleLeftAlignmentItem1, "CL");
             this.tableAlignmentRibbonPageGroup1.ItemLinks.Add(this.toggleTableCellsBottomLeftAlignmentItem1, "BL");
@@ -2389,7 +2389,7 @@ namespace DevExpress.DevAV.Modules {
             
             
             this.textRibbonPageGroup1.CaptionButtonVisible = DevExpress.Utils.DefaultBoolean.False;
-            this.textRibbonPageGroup1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("textRibbonPageGroup1.ImageOptions.Image")));
+            this.textRibbonPageGroup1.ImageOptions.ImageUri.Uri = "icon/document_page_text";
             this.textRibbonPageGroup1.ItemLinks.Add(this.insertTextBoxItem1, "X");
             this.textRibbonPageGroup1.Name = "textRibbonPageGroup1";
             

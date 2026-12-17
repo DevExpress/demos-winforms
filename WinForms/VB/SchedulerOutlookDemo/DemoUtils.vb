@@ -2,7 +2,6 @@ Imports System
 Imports System.Data
 Imports System.Drawing
 Imports System.IO
-Imports System.Linq
 Imports System.Windows.Forms
 Imports DevExpress.DXperience.Demos
 Imports DevExpress.Utils.Svg
@@ -105,14 +104,6 @@ Namespace DevExpress.XtraScheduler.Demos
             FillStorageCollection(storage.Resources.Items, resDataResourceName)
         End Sub
 
-        Public Shared Function FindResourceName(ByVal resourceName As String) As String
-            Dim resourceNames As String() = Reflection.Assembly.GetExecutingAssembly().GetManifestResourceNames()
-            If resourceNames.Contains(resourceName) Then Return resourceName
-            Dim indx As Integer = resourceName.IndexOf("."c)
-            If indx < 0 OrElse indx = resourceName.Length - 1 Then Return ""
-            Return FindResourceName(resourceName.Substring(indx + 1))
-        End Function
-
         Public Shared Function GetResourceStream(ByVal resourceName As String) As Stream
             Dim result As Stream = Reflection.Assembly.GetExecutingAssembly().GetManifestResourceStream("DevExpress.XtraScheduler.Demos." & resourceName)
             If result IsNot Nothing Then Return result
@@ -123,12 +114,6 @@ Namespace DevExpress.XtraScheduler.Demos
             Dim indx As Integer = resourceName.IndexOf(".")
             If indx < 0 OrElse indx = resourceName.Length - 1 Then Return result
             Return GetResourceStream(resourceName.Substring(indx + 1))
-        End Function
-
-        Public Shared Function GetResourceImage(ByVal resourceName As String) As Image
-            Using stream As Stream = GetResourceStream(resourceName)
-                Return Image.FromStream(stream)
-            End Using
         End Function
 
         Public Shared Function GetResourceSvgImage(ByVal resourceName As String) As SvgImage

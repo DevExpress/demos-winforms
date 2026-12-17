@@ -19,7 +19,6 @@ Namespace DevExpress.XtraCharts.Demos
         ''' </summary>
         Private Overloads Sub InitializeComponent()
             Me.components = New System.ComponentModel.Container()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.XtraCharts.Demos.Pie3DDoughnut3DFunnel3DViewsDemo))
             Dim simpleDiagram3D1 As DevExpress.XtraCharts.SimpleDiagram3D = New DevExpress.XtraCharts.SimpleDiagram3D()
             Dim series1 As DevExpress.XtraCharts.Series = New DevExpress.XtraCharts.Series()
             Dim pie3DSeriesLabel1 As DevExpress.XtraCharts.Pie3DSeriesLabel = New DevExpress.XtraCharts.Pie3DSeriesLabel()
@@ -184,8 +183,7 @@ Namespace DevExpress.XtraCharts.Demos
             Me.documentPie3D.ControlName = "dockPanelPie3D"
             Me.documentPie3D.FloatLocation = New System.Drawing.Point(0, 0)
             Me.documentPie3D.FloatSize = New System.Drawing.Size(200, 200)
-            Me.documentPie3D.ImageOptions.SvgImage = CType((resources.GetObject("documentPie3D.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
-            Me.documentPie3D.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
+            Me.documentPie3D.ImageOptions.ImageUri.Uri = "chart/charttype_pie3d"
             Me.documentPie3D.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.[False]
             Me.documentPie3D.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.[True]
             Me.documentPie3D.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.[False]
@@ -196,8 +194,7 @@ Namespace DevExpress.XtraCharts.Demos
             Me.documentDoughnut3D.ControlName = "dockPanelDoughnut3D"
             Me.documentDoughnut3D.FloatLocation = New System.Drawing.Point(0, 0)
             Me.documentDoughnut3D.FloatSize = New System.Drawing.Size(200, 200)
-            Me.documentDoughnut3D.ImageOptions.SvgImage = CType((resources.GetObject("documentDoughnut3D.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
-            Me.documentDoughnut3D.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
+            Me.documentDoughnut3D.ImageOptions.ImageUri.Uri = "chart/charttype_doughnut3d"
             Me.documentDoughnut3D.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.[False]
             Me.documentDoughnut3D.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.[True]
             Me.documentDoughnut3D.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.[False]
@@ -208,8 +205,7 @@ Namespace DevExpress.XtraCharts.Demos
             Me.documentFunnel3D.ControlName = "dockPanelFunnel3D"
             Me.documentFunnel3D.FloatLocation = New System.Drawing.Point(0, 0)
             Me.documentFunnel3D.FloatSize = New System.Drawing.Size(200, 200)
-            Me.documentFunnel3D.ImageOptions.SvgImage = CType((resources.GetObject("documentFunnel3D.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
-            Me.documentFunnel3D.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
+            Me.documentFunnel3D.ImageOptions.ImageUri.Uri = "chart/charttype_funnel3d"
             Me.documentFunnel3D.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.[False]
             Me.documentFunnel3D.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.[True]
             Me.documentFunnel3D.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.[False]

@@ -40,8 +40,7 @@ namespace DevExpress.DevAV.Modules {
             
             
             
-            this.btnNewTask.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.btnNewTask.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.NewTasks.svg?Size=16x16";
+            this.btnNewTask.ImageUri.Uri = "icon/clipboard_add;Size16";
             this.btnNewTask.Location = new System.Drawing.Point(14, 14);
             this.btnNewTask.MaximumSize = new System.Drawing.Size(150, 0);
             this.btnNewTask.MinimumSize = new System.Drawing.Size(150, 0);

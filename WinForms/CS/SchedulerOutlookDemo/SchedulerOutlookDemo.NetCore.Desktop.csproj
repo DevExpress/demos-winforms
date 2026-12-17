@@ -3,7 +3,7 @@
   <PropertyGroup>
     <ProjectGuid>{DC7E506B-5DE9-0830-3636-15D00CC0C5F1}</ProjectGuid>
     <EnableDefaultItems>False</EnableDefaultItems>
-    <TargetFramework>net8.0-windows</TargetFramework>
+    <TargetFramework>net10.0-windows</TargetFramework>
     <UseWPF>True</UseWPF>
     <UseWindowsForms>True</UseWindowsForms>
     <EnableWindowsTargeting>True</EnableWindowsTargeting>
@@ -42,9 +42,9 @@
     <DefineConstants>TRACE;</DefineConstants>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="DevExpress.Win.BonusSkins" VersionOverride="26.1.7" />
-    <PackageReference Include="DevExpress.Win.Demos" VersionOverride="26.1.7" />
-    <PackageReference Include="DevExpress.Win.Design" VersionOverride="26.1.7" />
+    <PackageReference Include="DevExpress.Win.BonusSkins" VersionOverride="26.2.3" />
+    <PackageReference Include="DevExpress.Win.Demos" VersionOverride="26.2.3" />
+    <PackageReference Include="DevExpress.Win.Design" VersionOverride="26.2.3" />
     
     
     
@@ -432,11 +432,8 @@
     <EmbeddedResource Include="Images\Overview-Logo.png" />
     <EmbeddedResource Include="Images\Overview-Support-Normal.png" />
     <EmbeddedResource Include="Images\Private.svg" />
-    <EmbeddedResource Include="Images\HighImportance.svg" />
-    <EmbeddedResource Include="Images\LowImportance.svg" />
     <EmbeddedResource Include="Images\Categorize.svg" />
     <EmbeddedResource Include="Images\Dinner.svg" />
-    <Content Include="Images\Export.svg" />
     <EmbeddedResource Include="Images\Forward.svg" />
     <Content Include="Images\recurrence.bmp" />
     <Content Include="Images\recurrence_except.bmp" />
@@ -471,7 +468,6 @@
       <LastGenOutput>Settings.Designer.cs</LastGenOutput>
     </Content>
     
-    <Content Include="Resources\Calendar.svg" />
     <Content Include="Resources\icon-page-next-16.png" />
     <Content Include="Resources\icon-page-prev-16.png" />
     <Content Include="Resources\icon-pages-16.png" />
@@ -480,39 +476,11 @@
     <Content Include="Resources\icon-fittopage-16.png" />
     <Content Include="Resources\icon-print-42x40.png" />
     <EmbeddedResource Include="Resources\Events.ics" />
-    <Content Include="Resources\Private.svg" />
-    <Content Include="Resources\HighImportance.svg" />
-    <Content Include="Resources\LowImportance.svg" />
-    <Content Include="Resources\Export.svg" />
-    <Content Include="Resources\ResetChanges.svg" />
-    <Content Include="Resources\Scheduler_Import.svg" />
-    <Content Include="Resources\Scheduler_Next7Days.svg" />
-    <Content Include="Resources\Scheduler_OutlookImport.svg" />
-    <Content Include="Resources\Scheduler_Forward.svg" />
-    <Content Include="Resources\Scheduler_Print.svg" />
-    <Content Include="Resources\Scheduler_Properties.svg" />
-    <Content Include="Resources\Scheduler_ViewSettings.svg" />
-    <Content Include="Resources\Scheduler_ResetView.svg" />
     <Content Include="Resources\small_calendar.svg" />
     <Content Include="Resources\small_dayonepage.svg" />
-    <Content Include="Resources\small_memo.svg" />
     <Content Include="Resources\small_monthonepage.svg" />
-    <Content Include="Resources\small_monthtwopage.svg" />
     <Content Include="Resources\small_trifold.svg" />
-    <Content Include="Resources\small_weeklefttorightonepage.svg" />
-    <Content Include="Resources\small_weeklefttorightwopage.svg" />
     <Content Include="Resources\small_weekonepage.svg" />
-    <Content Include="Resources\small_weektwopage.svg" />
-    <Content Include="Resources\ViewSetting.svg" />
-    <Content Include="Resources\Scheduler_Categorize.svg" />
-    <Content Include="Resources\Scheduler_TimeZones.svg" />
-    <Content Include="Resources\Recurrence.svg" />
-    <Content Include="Resources\Delete.svg" />
-    <Content Include="Resources\SaveAndClose2.svg" />
-    <Content Include="Resources\Save.svg" />
-    <Content Include="Resources\Up.svg" />
-    <Content Include="Resources\Down.svg" />
-    <Content Include="Resources\Delete1.svg" />
     <Content Include="TasksDataSet1.xsd">
       <Generator>MSDataSetGenerator</Generator>
       <LastGenOutput>TasksDataSet1.Designer.cs</LastGenOutput>

@@ -48,9 +48,9 @@ Namespace DevExpress.XtraCharts.Demos
                     spinEditCount.EditValue = Options.ThresholdValue
                 Case TopNMode.ThresholdPercent
                     spinEditCount.Properties.IsFloatValue = True
-                    spinEditCount.Properties.MinValue = New Decimal(1.5)
+                    spinEditCount.Properties.MinValue = 1.5D
                     spinEditCount.Properties.MaxValue = 100
-                    spinEditCount.Properties.Increment = New Decimal(0.1)
+                    spinEditCount.Properties.Increment = 0.1D
                     spinEditCount.Properties.Mask.EditMask = "f1"
                     spinEditCount.EditValue = Options.ThresholdPercent
                 Case Else

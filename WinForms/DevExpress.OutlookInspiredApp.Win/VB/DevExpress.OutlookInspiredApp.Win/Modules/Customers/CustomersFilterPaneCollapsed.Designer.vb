@@ -46,8 +46,7 @@ Namespace DevExpress.DevAV.Modules
             Me.navigationBar.TabIndex = 2
             Me.navigationBar.ViewMode = DevExpress.XtraBars.Navigation.OfficeNavigationBarViewMode.Skinned
             Me.btnNew.Dock = System.Windows.Forms.DockStyle.Top
-            Me.btnNew.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.btnNew.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.NewCustomer.svg?Size=16x16"
+            Me.btnNew.ImageOptions.ImageUri.Uri = "icon/user_add_green;Size16"
             Me.btnNew.ImageOptions.Location = DevExpress.XtraEditors.ImageLocation.MiddleCenter
             Me.btnNew.Location = New System.Drawing.Point(0, 0)
             Me.btnNew.MaximumSize = New System.Drawing.Size(50, 28)

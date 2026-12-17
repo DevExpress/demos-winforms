@@ -2897,8 +2897,7 @@ Namespace DevExpress.DevAV.Modules
             Me.galleryPivotStylesItem1.Name = "galleryPivotStylesItem1"
             Me.biClose.Caption = "Close"
             Me.biClose.Id = 716
-            Me.biClose.ImageOptions.Image = Global.DevExpress.DevAV.Properties.Resources.icon_close_16
-            Me.biClose.ImageOptions.LargeImage = Global.DevExpress.DevAV.Properties.Resources.icon_close_32
+            Me.biClose.ImageOptions.ImageUri.Uri = "icon/close_circle"
             Me.biClose.Name = "biClose"
             Me.chartToolsRibbonPageCategory1.Control = Me.spreadsheetControl
             Me.chartToolsRibbonPageCategory1.Name = "chartToolsRibbonPageCategory1"

@@ -8,7 +8,6 @@ namespace DevExpress.DevAV {
         bool defaultValue;
         public SortOrderControl() {
             InitializeComponent();
-            FluentIconHelper.SwapFluentIcons(this);
         }
         public SortOrderControl(Action<bool> callback, bool defaultValue)
             : this() {

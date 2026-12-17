@@ -154,8 +154,7 @@ Namespace DevExpress.XtraEditors.Demos
             Dim button = New PeekFormButton()
             button.ToolTip = "Custom Button"
             button.UseCaption = False
-            button.ImageOptions.SvgImage = svgImageCollection1(0)
-            button.ImageOptions.SvgImageSize = svgImageCollection1.ImageSize
+            button.ImageOptions.ImageUri.Uri = "setup/properties"
             Return button
         End Function
 

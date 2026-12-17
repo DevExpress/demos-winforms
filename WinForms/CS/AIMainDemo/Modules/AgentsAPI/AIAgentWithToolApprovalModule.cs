@@ -1,14 +1,12 @@
 ﻿#if NET
 using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Threading.Tasks;
-using DevExpress.AI.Demos.Agents.ToolApprovals;
-using DevExpress.AIIntegration.Blazor.Chat;
+using System.ComponentModel;
+using System.ComponentModel.DataAnnotations;
 using DevExpress.AIIntegration.Blazor.Chat.WebView;
-using DevExpress.AIIntegration.WinForms.Chat;
-using DevExpress.XtraBars.Alerter;
-using Microsoft.Extensions.AI;
+using DevExpress.AIIntegration.Chat;
+using DevExpress.Utils;
+using DevExpress.XtraDataLayout;
+using DevExpress.XtraEditors;
 #endif
 
 namespace DevExpress.AI.Demos {
@@ -16,45 +14,34 @@ namespace DevExpress.AI.Demos {
 #if NET
         public const string ServiceKey = nameof(AIAgentWithToolApprovalModule);
 
-        readonly Dictionary<string, ToolApprovalRequestBatch> requestToBatchMap = new();
-
         public AIAgentWithToolApprovalModule() {
             InitializeComponent();
-
-            ChatControl.IncludeFunctionCallInfo = Utils.DefaultBoolean.True;
-            ChatControl.ContentFormat = ResponseContentFormat.PlainText;
-            ChatControl.ResponseReceived += ChatControl_ResponseReceived;
-            ChatControl.SetMessageContentTemplate((message) => (builder) => {
-                builder.OpenComponent<AIAgentWithToolApprovalMessageContentTemplate>(0);
-                builder.AddAttribute(1, "Message", message);
-                builder.AddAttribute(2, "RequestToBatchMap", requestToBatchMap);
-                builder.AddAttribute(3, "SendResponsesAsync", (Func<List<AIContent>, Task>)SendResponsesAsync);
-                builder.CloseComponent();
-            });
+            ApplyOptions();
         }
 
-        void ChatControl_ResponseReceived(object sender, AIChatControlResponseReceivedEventArgs e) {
-            foreach(var message in e.Messages) {
-                var requests = message.Contents.OfType<ToolApprovalRequestContent>().ToList();
-                if(requests.Count == 0) continue;
+        protected override Type GetOptionsType() => typeof(AIAgentWithToolApprovalModuleOptions);
+        protected new AIAgentWithToolApprovalModuleOptions Options => (AIAgentWithToolApprovalModuleOptions)base.Options;
 
-                var requestBatch = new ToolApprovalRequestBatch(requests);
-                requests.ForEach(r => requestToBatchMap[r.RequestId] = requestBatch);
-
-                message.Visible = true;
+        protected override void OnOptionsFieldRetrieved(FieldRetrievedEventArgs e) {
+            if(e.FieldName == nameof(Options.ToolApprovalResponseMode)) {
+                e.Item.TextLocation = Locations.Top;
+                if(e.Control is ComboBoxEdit cbEdit)
+                    cbEdit.Properties.Appearance.TextOptions.HAlignment = HorzAlignment.Near;
             }
         }
-
-        async Task SendResponsesAsync(List<AIContent> responses) {
-            if(responses == null || responses.Count == 0) return;
-            await ChatControl.SendMessageAsync(responses);
+        protected override void OptionsPropertyChanged(object sender, PropertyChangedEventArgs e) {
+            ApplyOptions();
+        }
+        void ApplyOptions() {
+            ChatControl.AlwaysApproveButtonVisible = Options.AlwaysApproveButtonVisible ? DefaultBoolean.True : DefaultBoolean.False;
+            ChatControl.ToolApprovalResponseMode = Options.ToolApprovalResponseMode;
         }
 
         protected override string ChatClientServiceKey => ServiceKey;
         protected override PromptSuggestion[] PromptSuggestions => [
-            new PromptSuggestion("Update inactive accounts", "Move inactive Texas accounts to the Tier 2 service level.", "Update all of our inactive accounts in Texas to Tier 2 status.", false),
-            new PromptSuggestion("Nudge late payers", "Send a friendly reminder to everyone with an unpaid invoice.", "Follow up on all invoices that are more than 30 days overdue.", false),
-            new PromptSuggestion("Archive past orders", "Move orders placed before 2020 into long-term storage.", "Tidy up the order history by archiving everything from before 2020.", false)
+            new PromptSuggestion("Update inactive accounts", "Move inactive Texas accounts to the Tier 2 service level.", "Move all inactive accounts in Texas to the Tier 2 service level.", false),
+            new PromptSuggestion("Remind late payers", "Send a payment reminder to clients with overdue invoices.", "Send a payment reminder to all clients with overdue invoices.", false),
+            new PromptSuggestion("Archive old orders", "Archive all orders placed before 2020.", "Archive all orders placed before 2020.", false)
         ];
         protected override string Icon => "&#x1F6E1;&#xFE0F;";
         protected override string Title => "AI Chat with Tool Calling Approval";
@@ -65,4 +52,27 @@ namespace DevExpress.AI.Demos {
             """;
 #endif
     }
+#if NET
+    public class AIAgentWithToolApprovalModuleOptions : AgentModuleOptionsBase {
+        bool alwaysApproveButtonVisible;
+        [Display(Name = "Show Always Approve Button")]
+        public bool AlwaysApproveButtonVisible {
+            get { return alwaysApproveButtonVisible; }
+            set {
+                alwaysApproveButtonVisible = value;
+                NotifyPropertyChanged(nameof(AlwaysApproveButtonVisible));
+            }
+        }
+
+        AIChatToolApprovalResponseMode toolApprovalResponseMode = AIChatToolApprovalResponseMode.Manual;
+        [Display(Name = "Response Mode")]
+        public AIChatToolApprovalResponseMode ToolApprovalResponseMode {
+            get { return toolApprovalResponseMode; }
+            set {
+                toolApprovalResponseMode = value;
+                NotifyPropertyChanged(nameof(ToolApprovalResponseMode));
+            }
+        }
+    }
+#endif
 }

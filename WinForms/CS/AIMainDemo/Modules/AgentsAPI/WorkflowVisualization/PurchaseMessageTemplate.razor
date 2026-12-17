@@ -1,0 +1,38 @@
+﻿@namespace DevExpress.AI.Demos
+@using System
+@using DevExpress.AIIntegration.Agents.Workflows
+@using DevExpress.AIIntegration.Blazor.Chat
+@using Microsoft.AspNetCore.Components
+@implements IDisposable
+
+@* The chat does not show workflow runs itself: this template shows the run that the message carries. *@
+@if(PurchaseChatHistory.GetRun(Message) is WorkflowRun run) {
+    <PurchaseWorkflowStyles />
+    <PurchaseWorkflowView Message="@Message" Run="@run" State="@State" />
+}
+else if(Message.Role == ChatMessageRole.User) {
+    <span style="white-space: pre-wrap">@Message.Text</span>
+}
+else {
+    @* The chat asks the model for plain text (AIChatControl.ContentFormat is PlainText). *@
+    <div style="white-space: pre-line">@Message.Text</div>
+}
+
+@code {
+    [Parameter, EditorRequired] public BlazorChatMessage Message { get; set; } = default!;
+    [Parameter, EditorRequired] public WorkflowVisualizationContext State { get; set; } = default!;
+
+    protected override void OnInitialized() {
+        State.Changed += OnContextChanged;
+    }
+
+    // A manager's reply, a countdown, a restored request, or a response in progress changes what the run shows.
+    void OnContextChanged(object sender, EventArgs e) {
+        if(PurchaseChatHistory.GetRun(Message) != null)
+            InvokeAsync(StateHasChanged);
+    }
+
+    public void Dispose() {
+        State.Changed -= OnContextChanged;
+    }
+}

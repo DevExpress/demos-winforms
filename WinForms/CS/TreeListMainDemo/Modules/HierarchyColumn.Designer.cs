@@ -24,7 +24,6 @@
         /// </summary>
         private void InitializeComponent() {
             this.components = new System.ComponentModel.Container();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(HierarchyColumn));
             DevExpress.XtraTreeList.StyleFormatConditions.TreeListFormatRule treeListFormatRule1 = new DevExpress.XtraTreeList.StyleFormatConditions.TreeListFormatRule();
             DevExpress.XtraEditors.FormatConditionRuleDataBar formatConditionRuleDataBar1 = new DevExpress.XtraEditors.FormatConditionRuleDataBar();
             this.statusColumn = new DevExpress.XtraTreeList.Columns.TreeListColumn();
@@ -77,7 +76,7 @@
             this.completedColumn.FieldName = "IsCompleted";
             this.completedColumn.Fixed = DevExpress.XtraTreeList.Columns.FixedStyle.Left;
             this.completedColumn.ImageOptions.Alignment = System.Drawing.StringAlignment.Center;
-            this.completedColumn.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("completedColumn.ImageOptions.SvgImage")));
+            this.completedColumn.ImageOptions.ImageUri.Uri = "windemoicons/windemo_completedcolumn";
             this.completedColumn.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.completedColumn.MaxWidth = 33;
             this.completedColumn.MinWidth = 33;
@@ -103,14 +102,14 @@
             // 
             // svgImageCollection
             // 
-            this.svgImageCollection.Add("YellowFlag", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection.YellowFlag"))));
-            this.svgImageCollection.Add("RedFlag", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection.RedFlag"))));
-            this.svgImageCollection.Add("apply", "image://devav/actions/apply.svg");
-            this.svgImageCollection.Add("show", "image://devav/actions/show.svg");
-            this.svgImageCollection.Add("bookmark", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection.bookmark"))));
-            this.svgImageCollection.Add("GreenFlag", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection.GreenFlag"))));
-            this.svgImageCollection.Add("IndentDecrease", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection.IndentDecrease"))));
-            this.svgImageCollection.Add("IndentIncrease", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection.IndentIncrease"))));
+            this.svgImageCollection.Add("YellowFlag", "windemoicons/windemo_yellowflag");
+            this.svgImageCollection.Add("RedFlag", "windemoicons/windemo_redflag");
+            this.svgImageCollection.Add("apply", "windemoicons/windemo_completedcolumn");
+            this.svgImageCollection.Add("show", "windemoicons/windemo_descriptioncolumn");
+            this.svgImageCollection.Add("bookmark", "windemoicons/windemo_bookmark");
+            this.svgImageCollection.Add("GreenFlag", "windemoicons/treelistmaindemo/treelistmaindemo_greenflag");
+            this.svgImageCollection.Add("IndentDecrease", "format/indentdecrease");
+            this.svgImageCollection.Add("IndentIncrease", "format/indentincrease");
             // 
             // priorityColumn
             // 
@@ -118,7 +117,7 @@
             this.priorityColumn.FieldName = "Priority";
             this.priorityColumn.Fixed = DevExpress.XtraTreeList.Columns.FixedStyle.Left;
             this.priorityColumn.ImageOptions.Alignment = System.Drawing.StringAlignment.Center;
-            this.priorityColumn.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("priorityColumn.ImageOptions.SvgImage")));
+            this.priorityColumn.ImageOptions.ImageUri.Uri = "windemoicons/windemo_prioritycolumn";
             this.priorityColumn.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.priorityColumn.MaxWidth = 33;
             this.priorityColumn.MinWidth = 33;
@@ -248,7 +247,7 @@
             this.descriptionColumn.FieldName = "HasDescription";
             this.descriptionColumn.Fixed = DevExpress.XtraTreeList.Columns.FixedStyle.Left;
             this.descriptionColumn.ImageOptions.Alignment = System.Drawing.StringAlignment.Center;
-            this.descriptionColumn.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("descriptionColumn.ImageOptions.SvgImage")));
+            this.descriptionColumn.ImageOptions.ImageUri.Uri = "windemoicons/windemo_descriptioncolumn";
             this.descriptionColumn.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.descriptionColumn.MaxWidth = 33;
             this.descriptionColumn.MinWidth = 33;

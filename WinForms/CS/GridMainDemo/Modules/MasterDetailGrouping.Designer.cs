@@ -255,8 +255,7 @@ namespace DevExpress.XtraGrid.Demos {
             // 
             resources.ApplyResources(this.colContactName, "colContactName");
             this.colContactName.FieldName = "ContactName";
-            this.colContactName.ImageOptions.ImageIndex = ((int)(resources.GetObject("colContactName.ImageOptions.ImageIndex")));
-            this.colContactName.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("colContactName.ImageOptions.SvgImage")));
+            this.colContactName.ImageOptions.ImageUri.Uri = "business%20objects/bo_contact";
             this.colContactName.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.colContactName.Name = "colContactName";
             // 
@@ -300,7 +299,7 @@ namespace DevExpress.XtraGrid.Demos {
             // 
             resources.ApplyResources(this.colPhone, "colPhone");
             this.colPhone.FieldName = "Phone";
-            this.colPhone.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("colPhone.ImageOptions.SvgImage")));
+            this.colPhone.ImageOptions.ImageUri.Uri = "outlook%20inspired/glyph_phone";
             this.colPhone.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.colPhone.Name = "colPhone";
             // 
@@ -326,7 +325,7 @@ namespace DevExpress.XtraGrid.Demos {
             this.chJoined.Appearance.Options.UseTextOptions = true;
             this.chJoined.Appearance.TextOptions.WordWrap = DevExpress.Utils.WordWrap.Wrap;
             this.chJoined.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.chJoined.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("chJoined.ImageOptions.SvgImage")));
+            this.chJoined.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_chjoined";
             resources.ApplyResources(this.chJoined, "chJoined");
             this.chJoined.Name = "chJoined";
             this.chJoined.Tag = "Merged Group Panel";
@@ -341,7 +340,7 @@ namespace DevExpress.XtraGrid.Demos {
             this.chOwner.Appearance.TextOptions.WordWrap = DevExpress.Utils.WordWrap.Wrap;
             this.chOwner.Checked = true;
             this.chOwner.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.chOwner.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("chOwner.ImageOptions.SvgImage")));
+            this.chOwner.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_chowner";
             resources.ApplyResources(this.chOwner, "chOwner");
             this.chOwner.Name = "chOwner";
             this.chOwner.Tag = "Separate Group Panels";

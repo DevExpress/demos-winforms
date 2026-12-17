@@ -190,9 +190,7 @@ Namespace DevExpress.XtraScheduler.Demos
             resources.ApplyResources(Me.btnSaveAndClose, "btnSaveAndClose")
             Me.btnSaveAndClose.CategoryGuid = New System.Guid("6ffddb2b-9015-4d97-a4c1-91613e0ef537")
             Me.btnSaveAndClose.Id = 3
-            Me.btnSaveAndClose.ImageOptions.Image = CType((resources.GetObject("btnSaveAndClose.ImageOptions.Image")), System.Drawing.Image)
-            Me.btnSaveAndClose.ImageOptions.LargeImage = CType((resources.GetObject("btnSaveAndClose.ImageOptions.LargeImage")), System.Drawing.Image)
-            Me.btnSaveAndClose.ImageOptions.SvgImage = Global.DevExpress.XtraScheduler.Demos.Properties.Resources.SaveAndClose2
+            Me.btnSaveAndClose.ImageOptions.ImageUri.Uri = "save/saveandclose2"
             Me.btnSaveAndClose.Name = "btnSaveAndClose"
             AddHandler Me.btnSaveAndClose.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.btnSaveAndClose_ItemClick)
             ' 
@@ -201,9 +199,7 @@ Namespace DevExpress.XtraScheduler.Demos
             resources.ApplyResources(Me.btnDelete, "btnDelete")
             Me.btnDelete.CategoryGuid = New System.Guid("6ffddb2b-9015-4d97-a4c1-91613e0ef537")
             Me.btnDelete.Id = 4
-            Me.btnDelete.ImageOptions.Image = CType((resources.GetObject("btnDelete.ImageOptions.Image")), System.Drawing.Image)
-            Me.btnDelete.ImageOptions.LargeImage = CType((resources.GetObject("btnDelete.ImageOptions.LargeImage")), System.Drawing.Image)
-            Me.btnDelete.ImageOptions.SvgImage = Global.DevExpress.XtraScheduler.Demos.Properties.Resources.Delete
+            Me.btnDelete.ImageOptions.ImageUri.Uri = "dashboards/delete"
             Me.btnDelete.Name = "btnDelete"
             AddHandler Me.btnDelete.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.barButtonDelete_ItemClick)
             ' 
@@ -257,9 +253,7 @@ Namespace DevExpress.XtraScheduler.Demos
             resources.ApplyResources(Me.btnRecurrence, "btnRecurrence")
             Me.btnRecurrence.CategoryGuid = New System.Guid("6ffddb2b-9015-4d97-a4c1-91613e0ef537")
             Me.btnRecurrence.Id = 17
-            Me.btnRecurrence.ImageOptions.Image = CType((resources.GetObject("btnRecurrence.ImageOptions.Image")), System.Drawing.Image)
-            Me.btnRecurrence.ImageOptions.LargeImage = CType((resources.GetObject("btnRecurrence.ImageOptions.LargeImage")), System.Drawing.Image)
-            Me.btnRecurrence.ImageOptions.SvgImage = Global.DevExpress.XtraScheduler.Demos.Properties.Resources.Recurrence
+            Me.btnRecurrence.ImageOptions.ImageUri.Uri = "scheduling/recurrence"
             Me.btnRecurrence.Name = "btnRecurrence"
             AddHandler Me.btnRecurrence.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.barRecurrence_ItemClick)
             ' 
@@ -268,8 +262,7 @@ Namespace DevExpress.XtraScheduler.Demos
             resources.ApplyResources(Me.btnSave, "btnSave")
             Me.btnSave.CategoryGuid = New System.Guid("6ffddb2b-9015-4d97-a4c1-91613e0ef537")
             Me.btnSave.Id = 1
-            Me.btnSave.ImageOptions.Image = CType((resources.GetObject("btnSave.ImageOptions.Image")), System.Drawing.Image)
-            Me.btnSave.ImageOptions.SvgImage = Global.DevExpress.XtraScheduler.Demos.Properties.Resources.Save
+            Me.btnSave.ImageOptions.ImageUri.Uri = "windemoicons/scheduleroutlookdemo/scheduleroutlookdemo_save"
             Me.btnSave.Name = "btnSave"
             AddHandler Me.btnSave.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.btnSave_ItemClick)
             ' 
@@ -278,9 +271,7 @@ Namespace DevExpress.XtraScheduler.Demos
             resources.ApplyResources(Me.btnNext, "btnNext")
             Me.btnNext.CategoryGuid = New System.Guid("6ffddb2b-9015-4d97-a4c1-91613e0ef537")
             Me.btnNext.Id = 3
-            Me.btnNext.ImageOptions.Image = CType((resources.GetObject("btnNext.ImageOptions.Image")), System.Drawing.Image)
-            Me.btnNext.ImageOptions.LargeImage = CType((resources.GetObject("btnNext.ImageOptions.LargeImage")), System.Drawing.Image)
-            Me.btnNext.ImageOptions.SvgImage = Global.DevExpress.XtraScheduler.Demos.Properties.Resources.Down
+            Me.btnNext.ImageOptions.ImageUri.Uri = "windemoicons/scheduleroutlookdemo/scheduleroutlookdemo_down"
             Me.btnNext.Name = "btnNext"
             AddHandler Me.btnNext.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.btnNext_ItemClick)
             ' 
@@ -289,9 +280,7 @@ Namespace DevExpress.XtraScheduler.Demos
             resources.ApplyResources(Me.btnPrevious, "btnPrevious")
             Me.btnPrevious.CategoryGuid = New System.Guid("6ffddb2b-9015-4d97-a4c1-91613e0ef537")
             Me.btnPrevious.Id = 4
-            Me.btnPrevious.ImageOptions.Image = CType((resources.GetObject("btnPrevious.ImageOptions.Image")), System.Drawing.Image)
-            Me.btnPrevious.ImageOptions.LargeImage = CType((resources.GetObject("btnPrevious.ImageOptions.LargeImage")), System.Drawing.Image)
-            Me.btnPrevious.ImageOptions.SvgImage = Global.DevExpress.XtraScheduler.Demos.Properties.Resources.Up
+            Me.btnPrevious.ImageOptions.ImageUri.Uri = "windemoicons/scheduleroutlookdemo/scheduleroutlookdemo_up"
             Me.btnPrevious.Name = "btnPrevious"
             AddHandler Me.btnPrevious.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.btnPrevious_ItemClick)
             ' 
@@ -301,9 +290,7 @@ Namespace DevExpress.XtraScheduler.Demos
             resources.ApplyResources(Me.btnTimeZones, "btnTimeZones")
             Me.btnTimeZones.CategoryGuid = New System.Guid("6ffddb2b-9015-4d97-a4c1-91613e0ef537")
             Me.btnTimeZones.Id = 1
-            Me.btnTimeZones.ImageOptions.Image = CType((resources.GetObject("btnTimeZones.ImageOptions.Image")), System.Drawing.Image)
-            Me.btnTimeZones.ImageOptions.LargeImage = CType((resources.GetObject("btnTimeZones.ImageOptions.LargeImage")), System.Drawing.Image)
-            Me.btnTimeZones.ImageOptions.SvgImage = Global.DevExpress.XtraScheduler.Demos.Properties.Resources.Scheduler_TimeZones
+            Me.btnTimeZones.ImageOptions.ImageUri.Uri = "scheduling/timezones"
             Me.btnTimeZones.Name = "btnTimeZones"
             AddHandler Me.btnTimeZones.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.btnTimeZones_ItemClick)
             ' 
@@ -314,9 +301,7 @@ Namespace DevExpress.XtraScheduler.Demos
             resources.ApplyResources(Me.bbiCategorize, "bbiCategorize")
             Me.bbiCategorize.DropDownControl = Me.pmCategorize
             Me.bbiCategorize.Id = 5
-            Me.bbiCategorize.ImageOptions.Image = CType((resources.GetObject("bbiCategorize.ImageOptions.Image")), System.Drawing.Image)
-            Me.bbiCategorize.ImageOptions.LargeImage = CType((resources.GetObject("bbiCategorize.ImageOptions.LargeImage")), System.Drawing.Image)
-            Me.bbiCategorize.ImageOptions.SvgImage = Global.DevExpress.XtraScheduler.Demos.Properties.Resources.Scheduler_Categorize
+            Me.bbiCategorize.ImageOptions.ImageUri.Uri = "scheduling/categorize"
             Me.bbiCategorize.Name = "bbiCategorize"
             ' 
             ' pmCategorize
@@ -329,7 +314,7 @@ Namespace DevExpress.XtraScheduler.Demos
             Me.btnIsPrivate.ButtonStyle = DevExpress.XtraBars.BarButtonStyle.Check
             resources.ApplyResources(Me.btnIsPrivate, "btnIsPrivate")
             Me.btnIsPrivate.Id = 6
-            Me.btnIsPrivate.ImageOptions.SvgImage = Global.DevExpress.XtraScheduler.Demos.Properties.Resources.[Private]
+            Me.btnIsPrivate.ImageOptions.ImageUri.Uri = "windemoicons/scheduleroutlookdemo/scheduleroutlookdemo_private"
             Me.btnIsPrivate.Name = "btnIsPrivate"
             Me.btnIsPrivate.RibbonStyle = CType(((DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithText Or DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithoutText)), DevExpress.XtraBars.Ribbon.RibbonItemStyles)
             AddHandler Me.btnIsPrivate.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.OnBtnIsPrivateItemClick)
@@ -339,7 +324,7 @@ Namespace DevExpress.XtraScheduler.Demos
             Me.btnHighImportance.ButtonStyle = DevExpress.XtraBars.BarButtonStyle.Check
             resources.ApplyResources(Me.btnHighImportance, "btnHighImportance")
             Me.btnHighImportance.Id = 7
-            Me.btnHighImportance.ImageOptions.SvgImage = Global.DevExpress.XtraScheduler.Demos.Properties.Resources.HighImportance
+            Me.btnHighImportance.ImageOptions.ImageUri.Uri = "windemoicons/scheduleroutlookdemo/scheduleroutlookdemo_highimportance"
             Me.btnHighImportance.Name = "btnHighImportance"
             Me.btnHighImportance.RibbonStyle = CType(((DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithText Or DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithoutText)), DevExpress.XtraBars.Ribbon.RibbonItemStyles)
             AddHandler Me.btnHighImportance.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.OnBtnHightImportanceItemClick)
@@ -349,7 +334,7 @@ Namespace DevExpress.XtraScheduler.Demos
             Me.btnLowImportance.ButtonStyle = DevExpress.XtraBars.BarButtonStyle.Check
             resources.ApplyResources(Me.btnLowImportance, "btnLowImportance")
             Me.btnLowImportance.Id = 8
-            Me.btnLowImportance.ImageOptions.SvgImage = Global.DevExpress.XtraScheduler.Demos.Properties.Resources.LowImportance
+            Me.btnLowImportance.ImageOptions.ImageUri.Uri = "windemoicons/scheduleroutlookdemo/scheduleroutlookdemo_lowimportance"
             Me.btnLowImportance.Name = "btnLowImportance"
             Me.btnLowImportance.RibbonStyle = CType(((DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithText Or DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithoutText)), DevExpress.XtraBars.Ribbon.RibbonItemStyles)
             AddHandler Me.btnLowImportance.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.OnBtnLowImportanceItemClick)

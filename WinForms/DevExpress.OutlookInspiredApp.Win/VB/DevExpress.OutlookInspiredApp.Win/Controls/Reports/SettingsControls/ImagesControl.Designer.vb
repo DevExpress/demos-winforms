@@ -48,8 +48,7 @@ Namespace DevExpress.DevAV
             Me.settingsLayout.TabIndex = 3
             Me.btnDisplayImages.Checked = True
             Me.btnDisplayImages.GroupIndex = 1
-            Me.btnDisplayImages.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.btnDisplayImages.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.ShowProduct.svg"
+            Me.btnDisplayImages.ImageOptions.ImageUri.Uri = "icon/list_items"
             Me.btnDisplayImages.Location = New System.Drawing.Point(0, 0)
             Me.btnDisplayImages.MaximumSize = New System.Drawing.Size(0, 40)
             Me.btnDisplayImages.MinimumSize = New System.Drawing.Size(0, 40)
@@ -61,8 +60,7 @@ Namespace DevExpress.DevAV
             Me.btnDisplayImages.Text = "Display Product Images"
             AddHandler Me.btnDisplayImages.CheckedChanged, New System.EventHandler(AddressOf Me.btnDisplayImages_CheckedChanged)
             Me.btnHideImages.GroupIndex = 1
-            Me.btnHideImages.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.btnHideImages.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.HideProduct.svg"
+            Me.btnHideImages.ImageOptions.ImageUri.Uri = "icon/list_items;Neutral"
             Me.btnHideImages.Location = New System.Drawing.Point(0, 40)
             Me.btnHideImages.MaximumSize = New System.Drawing.Size(0, 40)
             Me.btnHideImages.MinimumSize = New System.Drawing.Size(0, 40)

@@ -21,7 +21,6 @@ namespace DevExpress.DevAV.Modules {
             ViewModel.EntityChanged += ViewModel_EntityChanged;
             richEditControl.ZoomChanged += richEditControl_ZoomChanged;
             richEditControl.CalculateDocumentVariable += documentServer_CalculateDocumentVariable;
-            FluentIconHelper.SwapFluentIcons(this);
         }
         protected override void OnMVVMContextReleasing() {
             ViewModel.EntityChanged -= ViewModel_EntityChanged;

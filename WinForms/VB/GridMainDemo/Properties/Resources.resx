@@ -145,9 +145,6 @@
     <value>Show Group Panel</value>
   </data>
   <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"></assembly>
-  <data name="Reply" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Reply.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
   <data name="Favorites" xml:space="preserve">
     <value>Favorites</value>
   </data>
@@ -189,9 +186,6 @@
   </data>
   <data name="GridMultiSelectModeRowSelect" xml:space="preserve">
     <value>Row Select</value>
-  </data>
-  <data name="SelectedAllSmall" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\SelectedAllSmall.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="InterpolationModeHighQualityBilinear" xml:space="preserve">
     <value>High Quality Bilinear</value>
@@ -251,9 +245,6 @@ within the current detail's group panel...</value>
   </data>
   <data name="ForColumn" xml:space="preserve">
     <value> for the [{0}] column</value>
-  </data>
-  <data name="ReplyAll" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\ReplyAll.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="ShowColumnHeaders" xml:space="preserve">
     <value>Show Column Headers</value>
@@ -414,9 +405,6 @@ You can display or hide any button.</value>
   <data name="ShowDetailButtons" xml:space="preserve">
     <value>Show Detail Buttons</value>
   </data>
-  <data name="NewFolderSmall" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\NewFolderSmall.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
   <data name="Management" xml:space="preserve">
     <value>Management</value>
   </data>
@@ -492,9 +480,6 @@ by typing directly within the cells.</value>
   <data name="ActiveGrid_100kRecords_DataReloading" xml:space="preserve">
     <value>Data reloading: {0} sec.</value>
   </data>
-  <data name="RecentPlacesSmall" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\RecentPlacesSmall.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
   <data name="CustomTextName" xml:space="preserve">
     <value>Full Name (custom text)</value>
   </data>
@@ -548,9 +533,6 @@ by typing directly within the cells.</value>
   </data>
   <data name="MultiSelect" xml:space="preserve">
     <value>Multi Select</value>
-  </data>
-  <data name="DesktopSmall" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\DesktopSmall.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="LowPriority" xml:space="preserve">
     <value>Low priority</value>
@@ -611,9 +593,6 @@ by typing directly within the cells.</value>
   </data>
   <data name="ShowCardView" xml:space="preserve">
     <value>Show Card View</value>
-  </data>
-  <data name="MoveToLarge" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\MoveToLarge.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="SelectionOptions" xml:space="preserve">
     <value>Selection Options</value>
@@ -683,9 +662,6 @@ Grids and editors are at the heart of most major applications and choosing the b
   </data>
   <data name="InterpolationModeLow" xml:space="preserve">
     <value>Low</value>
-  </data>
-  <data name="OptionsLarge" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\OptionsLarge.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="UnitsInStock" xml:space="preserve">
     <value>Units in Stock</value>
@@ -815,9 +791,6 @@ On subsequent runs, you can add more records to the database or just start the d
   <data name="LoadingProducts" xml:space="preserve">
     <value>Loading Products...</value>
   </data>
-  <data name="HideSelectedItemsLarge" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\HideSelectedItemsLarge.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
   <data name="Files" xml:space="preserve">
     <value>Files</value>
   </data>
@@ -826,9 +799,6 @@ On subsequent runs, you can add more records to the database or just start the d
   </data>
   <data name="CreatingData" xml:space="preserve">
     <value>Creating Data...</value>
-  </data>
-  <data name="LibrarySmall" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\LibrarySmall.bmp;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="EmptyConditionCaption" xml:space="preserve">
     <value>Empty format rule {0}</value>
@@ -841,12 +811,6 @@ On subsequent runs, you can add more records to the database or just start the d
   </data>
   <data name="GroupDrawModeDefault" xml:space="preserve">
     <value>Default</value>
-  </data>
-  <data name="NewItemSmall" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\NewItemSmall.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
-  <data name="CopyLarge" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\CopyLarge.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="FileAttributes" xml:space="preserve">
     <value>File Attributes</value>
@@ -887,9 +851,6 @@ to zoom in on the current detail view.</value>
   </data>
   <data name="TrackBar" xml:space="preserve">
     <value>Track Bar</value>
-  </data>
-  <data name="PasteLarge" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\PasteLarge.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="LoadingCustomers" xml:space="preserve">
     <value>Loading Customers...</value>
@@ -935,9 +896,6 @@ to zoom in on the current detail view.</value>
   </data>
   <data name="Row" xml:space="preserve">
     <value>Row</value>
-  </data>
-  <data name="DownloadsSmall" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\DownloadsSmall.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="ViewOptions" xml:space="preserve">
     <value>View Options</value>
@@ -987,9 +945,6 @@ to zoom in on the current detail view.</value>
   <data name="CheckedComboBox" xml:space="preserve">
     <value>Checked Combo Box</value>
   </data>
-  <data name="Forward" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Forward.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
-  </data>
   <data name="ShowColumnsSelector" xml:space="preserve">
     <value>Show Columns &amp;Selector</value>
   </data>
@@ -1007,9 +962,6 @@ to zoom in on the current detail view.</value>
   </data>
   <data name="Goals" xml:space="preserve">
     <value>Goals</value>
-  </data>
-  <data name="CopyToLarge" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\CopyToLarge.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="CustomSummaryCaption" xml:space="preserve">
     <value>count records WHERE Freight &gt;= {0}</value>
@@ -1050,9 +1002,6 @@ by clicking the Zoom button.</value>
   </data>
   <data name="CellSelect" xml:space="preserve">
     <value>Cell Select</value>
-  </data>
-  <data name="DocumentsSmall" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\DocumentsSmall.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="QA" xml:space="preserve">
     <value>QA</value>
@@ -1148,31 +1097,10 @@ by clicking the Zoom button.</value>
     <value>The selection has been pasted in Excel(Biff8), RTF and HTML formats</value>
   </data>
   <data name="Mail" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Mail.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\Mail.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="MailWithAttach" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\MailWithAttach.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
-  </data>
-  <data name="about" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\about.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
-  </data>
-  <data name="check" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\check.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
-  </data>
-  <data name="close" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\close.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
-  </data>
-  <data name="download" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\download.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
-  </data>
-  <data name="starCheck" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\starCheck.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
-  </data>
-  <data name="starUncheck" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\starUncheck.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
-  </data>
-  <data name="uncheck" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\uncheck.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\MailWithAttach.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="MessageTile" xml:space="preserve">
     <value>&lt;!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0 Transitional//EN\"&gt;&lt;html&gt;&lt;body&gt;&lt;style type=\"text/css\"&gt;.style1{font-size: x-small;font-family: \"Segoe UI\";}.style2{font-family: \"Segoe UI\";color: #666666;}.style3{font-family: \"Segoe UI\";}&lt;/style&gt;</value>
@@ -1183,14 +1111,11 @@ by clicking the Zoom button.</value>
   <data name="MessageTileEx" xml:space="preserve">
     <value>&lt;span class=\"style3\"&gt;{0} (&lt;/span&gt;&lt;span class=\"style1\"&gt;{1}&lt;/span&gt;&lt;span class=\"style3\"&gt;)&lt;/span&gt;&lt;span class=\"style2\"&gt;&lt;br /&gt;{2}&lt;br /&gt;&lt;br /&gt;&lt;/span&gt;</value>
   </data>
-  <data name="Settings" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Settings.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
-  </data>
   <data name="isBlackFridayDiscount" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\isBlackFridayDiscount.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\isBlackFridayDiscount.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="Actions_Calendar" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Actions_Calendar.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\Actions_Calendar.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="ShowForHotTrackedRow" xml:space="preserve">
     <value>Show For Hot Tracked Row</value>
@@ -1230,5 +1155,26 @@ by clicking the Zoom button.</value>
   </data>
   <data name="MergedCellEditModeDisabled" xml:space="preserve">
     <value>Disabled</value>
+  </data>
+  <data name="countryAE" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Flags\ae.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="countryAU" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Flags\au.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="countryCA" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Flags\ca.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="countryDE" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Flags\de.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="countryGB" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Flags\gb.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="countryJP" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Flags\jp.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="countryUS" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\Flags\us.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
 </root>

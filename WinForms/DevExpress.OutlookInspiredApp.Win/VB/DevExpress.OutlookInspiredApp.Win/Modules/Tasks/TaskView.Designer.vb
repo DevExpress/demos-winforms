@@ -371,7 +371,6 @@ Namespace DevExpress.DevAV.Modules
             tileViewItemElement7.Appearance.Normal.Options.UseFont = True
             tileViewItemElement7.Appearance.Normal.Options.UseForeColor = True
             tileViewItemElement7.ColumnIndex = 2
-            tileViewItemElement7.ImageOptions.Image = Global.DevExpress.DevAV.Properties.Resources.icon_about_16
             tileViewItemElement7.ImageOptions.ImageAlignment = DevExpress.XtraEditors.TileItemContentAlignment.MiddleRight
             tileViewItemElement7.ImageOptions.ImageToTextAlignment = DevExpress.XtraEditors.TileControlImageToTextAlignment.Top
             tileViewItemElement7.Name = "RaiseImage"
@@ -384,7 +383,6 @@ Namespace DevExpress.DevAV.Modules
             tileViewItemElement8.Appearance.Normal.Options.UseFont = True
             tileViewItemElement8.Appearance.Normal.Options.UseForeColor = True
             tileViewItemElement8.ColumnIndex = 3
-            tileViewItemElement8.ImageOptions.Image = Global.DevExpress.DevAV.Properties.Resources.icon_about_16
             tileViewItemElement8.ImageOptions.ImageAlignment = DevExpress.XtraEditors.TileItemContentAlignment.MiddleLeft
             tileViewItemElement8.ImageOptions.ImageToTextAlignment = DevExpress.XtraEditors.TileControlImageToTextAlignment.Top
             tileViewItemElement8.Name = "BonusImage"
@@ -483,7 +481,6 @@ Namespace DevExpress.DevAV.Modules
             Me.tvTasks.TileSpans.Add(tableSpan7)
             Me.tvTasks.TileSpans.Add(tableSpan8)
             tileViewItemElement9.ColumnIndex = 2
-            tileViewItemElement9.ImageOptions.Image = Global.DevExpress.DevAV.Properties.Resources.MediumPriority
             tileViewItemElement9.ImageOptions.ImageAlignment = DevExpress.XtraEditors.TileItemContentAlignment.MiddleRight
             tileViewItemElement9.Name = "PriorityImage"
             tileViewItemElement9.Text = ""
@@ -622,10 +619,10 @@ Namespace DevExpress.DevAV.Modules
             Me.buttonImages.Add("WindowsUIButtonGlyph_0", CType((resources.GetObject("buttonImages.WindowsUIButtonGlyph_0")), DevExpress.Utils.Svg.SvgImage))
             Me.buttonImages.Add("WindowsUIButtonGlyph_1", CType((resources.GetObject("buttonImages.WindowsUIButtonGlyph_1")), DevExpress.Utils.Svg.SvgImage))
             Me.buttonImages.Add("WindowsUIButtonGlyph_2", CType((resources.GetObject("buttonImages.WindowsUIButtonGlyph_2")), DevExpress.Utils.Svg.SvgImage))
-            Me.images.Add("glyph_message", "image://svgimages/outlook inspired/glyph_message.svg")
-            Me.images.Add("glyph_phone", "image://svgimages/outlook inspired/glyph_phone.svg")
-            Me.images.Add("electronics_video", "image://svgimages/icon builder/electronics_video.svg")
-            Me.images.Add("glyph_mail", "image://svgimages/outlook inspired/glyph_mail.svg")
+            Me.images.Add("glyph_message", "icon/comment;Neutral")
+            Me.images.Add("glyph_phone", "icon/phone_call;Neutral")
+            Me.images.Add("electronics_video", "icon/video_camera;Neutral")
+            Me.images.Add("glyph_mail", "icon/mail;Neutral")
             Me.layoutControlGroup1.CustomizationFormText = "Root"
             Me.layoutControlGroup1.EnableIndentsWithoutBorders = DevExpress.Utils.DefaultBoolean.[True]
             Me.layoutControlGroup1.GroupBordersVisible = False

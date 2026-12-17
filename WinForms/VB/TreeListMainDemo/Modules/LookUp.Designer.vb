@@ -26,7 +26,6 @@ Namespace DevExpress.XtraTreeList.Demos
         ''' </summary>
         Private Sub InitializeComponent()
             Me.components = New System.ComponentModel.Container()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.XtraTreeList.Demos.LookUp))
             Me.tabPane = New DevExpress.XtraBars.Navigation.TabPane()
             Me.tabPage1 = New DevExpress.XtraBars.Navigation.TabNavigationPage()
             Me.xtraScrollableControl1 = New DevExpress.XtraEditors.XtraScrollableControl()
@@ -576,12 +575,12 @@ Namespace DevExpress.XtraTreeList.Demos
             ' 
             ' svgImageCollection2
             ' 
-            Me.svgImageCollection2.Add("User", CType((resources.GetObject("svgImageCollection2.User")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection2.Add("Marketing", CType((resources.GetObject("svgImageCollection2.Marketing")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection2.Add("Employeer", CType((resources.GetObject("svgImageCollection2.Employeer")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection2.Add("User1", CType((resources.GetObject("svgImageCollection2.User1")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection2.Add("Engineering", CType((resources.GetObject("svgImageCollection2.Engineering")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection2.Add("Sales", CType((resources.GetObject("svgImageCollection2.Sales")), DevExpress.Utils.Svg.SvgImage))
+            Me.svgImageCollection2.Add("User", "icon%20builder/actions_user")
+            Me.svgImageCollection2.Add("Marketing", "windemoicons/treelistmaindemo/treelistmaindemo_marketing")
+            Me.svgImageCollection2.Add("Employeer", "windemoicons/windemo_employeer")
+            Me.svgImageCollection2.Add("User1", "windemoicons/treelistmaindemo/treelistmaindemo_user1")
+            Me.svgImageCollection2.Add("Engineering", "windemoicons/treelistmaindemo/treelistmaindemo_engineering")
+            Me.svgImageCollection2.Add("Sales", "windemoicons/treelistmaindemo/treelistmaindemo_marketing")
             ' 
             ' colStartDate
             ' 
@@ -638,15 +637,15 @@ Namespace DevExpress.XtraTreeList.Demos
             ' 
             ' svgImageCollection3
             ' 
-            Me.svgImageCollection3.Add("Action_Validation_Validate", CType((resources.GetObject("svgImageCollection3.Action_Validation_Validate")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection3.Add("State_Task_InProgress", CType((resources.GetObject("svgImageCollection3.State_Task_InProgress")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection3.Add("State_Task_NotStarted", CType((resources.GetObject("svgImageCollection3.State_Task_NotStarted")), DevExpress.Utils.Svg.SvgImage))
+            Me.svgImageCollection3.Add("Action_Validation_Validate", "xaf/action_validation_validate")
+            Me.svgImageCollection3.Add("State_Task_InProgress", "xaf/state_task_inprogress")
+            Me.svgImageCollection3.Add("State_Task_NotStarted", "xaf/state_task_notstarted")
             ' 
             ' svgImageCollection1
             ' 
-            Me.svgImageCollection1.Add("Business_Briefcase", CType((resources.GetObject("svgImageCollection1.Business_Briefcase")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Item", CType((resources.GetObject("svgImageCollection1.Item")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Notes", CType((resources.GetObject("svgImageCollection1.Notes")), DevExpress.Utils.Svg.SvgImage))
+            Me.svgImageCollection1.Add("Business_Briefcase", "business%20objects/bo_project")
+            Me.svgImageCollection1.Add("Item", "windemoicons/treelistmaindemo/treelistmaindemo_item")
+            Me.svgImageCollection1.Add("Notes", "windemoicons/windemo_notes")
             ' 
             ' LookUp
             ' 

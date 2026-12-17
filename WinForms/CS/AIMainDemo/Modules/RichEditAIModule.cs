@@ -18,10 +18,6 @@ namespace DevExpress.AI.Demos {
             else {
                 richEditControl1.Options.VerticalScrollbar.Visibility = RichEditScrollbarVisibility.Hidden;
             }
-            UpdatePaddings();
-        }
-        protected override void UpdatePaddings() {
-            UpdateBottomSpacings(lciUcDisclaimerPanel1, ucDisclaimerPanel1.RoundedPanelOffset);
         }
     }
 }

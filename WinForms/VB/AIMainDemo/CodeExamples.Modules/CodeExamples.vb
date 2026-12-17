@@ -34,7 +34,7 @@ Namespace DevExpress.AI.Demos
             Return tokens
         End Function
 
-        Private ReadOnly Shared DefaultTokens As String() = New String() {"IChatClient", "AzureOpenAIClient", "ApiKeyCredential", "IAIExtensionsContainer", "AIExtensionsContainerDefault", "AIExtensionsContainerLocal", "AIExtensionsContainerDesktop", "AIExceptionHandler", "IAIExceptionHandler"}
+        Private ReadOnly Shared DefaultTokens As String() = New String() {"IChatClient", "OpenAIClient", "ApiKeyCredential", "IAIExtensionsContainer", "AIExtensionsContainerDefault", "AIExtensionsContainerLocal", "AIExtensionsContainerDesktop", "AIExceptionHandler", "IAIExceptionHandler"}
 
 #End Region  ' HighlightTokens
         Protected Overrides Function InitializeReferences() As List(Of String)

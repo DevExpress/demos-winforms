@@ -53,7 +53,7 @@ namespace DevExpress.XtraCharts.Demos {
             ChartControl chart = new ChartControl();
             bsiPalettes = new BarSubItem();
             bsiPalettes.Caption = "Palette";
-            bsiPalettes.ImageOptions.SvgImage = Properties.Resources.Palette;
+            bsiPalettes.ImageOptions.ImageUri.Uri = "dashboards/editcolors";
             bsiPalettes.ItemClick += cbiPaletteName_Click;
             string[] paletteNames = chart.GetLocalizedPaletteNames();
             int defaultIndex = 0;
@@ -78,7 +78,7 @@ namespace DevExpress.XtraCharts.Demos {
         }
         void CreateChartDesignerRibbonItem(RibbonPageGroup ribbonPageGroup) {
             bbiChartDesigner = new ButtonBarItem(Manager, "Designer", new ItemClickEventHandler(bbiChartDesigner_Click));
-            bbiChartDesigner.ImageOptions.SvgImage = Properties.Resources.Designer;
+            bbiChartDesigner.ImageOptions.ImageUri.Uri = "xaf/action_chart_showdesigner";
             ribbonPageGroup.ItemLinks.Add(bbiChartDesigner);
         }
         void cbiPaletteName_Click(object sender, ItemClickEventArgs e) {

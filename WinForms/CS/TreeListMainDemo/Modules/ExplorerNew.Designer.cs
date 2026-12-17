@@ -20,7 +20,6 @@ namespace DevExpress.XtraTreeList.Demos {
         /// </summary>
         private void InitializeComponent() {
             this.components = new System.ComponentModel.Container();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ExplorerNew));
             this.navigationTreeList = new DevExpress.XtraTreeList.TreeList();
             this.navNameCol = new DevExpress.XtraTreeList.Columns.TreeListColumn();
             this.svgImageCollection1 = new DevExpress.Utils.SvgImageCollection(this.components);
@@ -137,8 +136,8 @@ namespace DevExpress.XtraTreeList.Demos {
             // 
             this.backButton.AllowFocus = false;
             this.backButton.ButtonStyle = DevExpress.XtraEditors.Controls.BorderStyles.NoBorder;
+            this.backButton.ImageOptions.ImageUri.Uri = "windemoicons/treelistmaindemo/treelistmaindemo_backbutton";
             this.backButton.ImageOptions.Location = DevExpress.XtraEditors.ImageLocation.MiddleCenter;
-            this.backButton.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("backButton.ImageOptions.SvgImage")));
             this.backButton.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.backButton.Location = new System.Drawing.Point(7, 3);
             this.backButton.MinimumSize = new System.Drawing.Size(26, 26);
@@ -153,8 +152,8 @@ namespace DevExpress.XtraTreeList.Demos {
             // 
             this.forwardButton.AllowFocus = false;
             this.forwardButton.ButtonStyle = DevExpress.XtraEditors.Controls.BorderStyles.NoBorder;
+            this.forwardButton.ImageOptions.ImageUri.Uri = "windemoicons/treelistmaindemo/treelistmaindemo_forwardbutton";
             this.forwardButton.ImageOptions.Location = DevExpress.XtraEditors.ImageLocation.MiddleCenter;
-            this.forwardButton.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("forwardButton.ImageOptions.SvgImage")));
             this.forwardButton.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.forwardButton.Location = new System.Drawing.Point(41, 3);
             this.forwardButton.MinimumSize = new System.Drawing.Size(26, 26);
@@ -170,8 +169,8 @@ namespace DevExpress.XtraTreeList.Demos {
             this.recentButton.AllowFocus = false;
             this.recentButton.ButtonStyle = DevExpress.XtraEditors.Controls.BorderStyles.NoBorder;
             this.recentButton.Enabled = false;
+            this.recentButton.ImageOptions.ImageUri.Uri = "windemoicons/windemo_arrow2down";
             this.recentButton.ImageOptions.Location = DevExpress.XtraEditors.ImageLocation.MiddleCenter;
-            this.recentButton.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("recentButton.ImageOptions.SvgImage")));
             this.recentButton.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.recentButton.Location = new System.Drawing.Point(75, 3);
             this.recentButton.MinimumSize = new System.Drawing.Size(26, 26);
@@ -187,8 +186,8 @@ namespace DevExpress.XtraTreeList.Demos {
             // 
             this.upButton.AllowFocus = false;
             this.upButton.ButtonStyle = DevExpress.XtraEditors.Controls.BorderStyles.NoBorder;
+            this.upButton.ImageOptions.ImageUri.Uri = "windemoicons/windemo_btnupto";
             this.upButton.ImageOptions.Location = DevExpress.XtraEditors.ImageLocation.MiddleCenter;
-            this.upButton.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("upButton.ImageOptions.SvgImage")));
             this.upButton.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.upButton.Location = new System.Drawing.Point(109, 3);
             this.upButton.MinimumSize = new System.Drawing.Size(26, 26);

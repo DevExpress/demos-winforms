@@ -2,7 +2,9 @@ Imports System
 Imports System.Collections.Generic
 Imports System.ComponentModel
 Imports System.ComponentModel.DataAnnotations
+Imports System.Globalization
 Imports System.Runtime.CompilerServices
+Imports System.Text
 Imports System.Windows.Forms
 Imports DevExpress.AIIntegration.WinForms
 Imports DevExpress.Data.Utils
@@ -20,16 +22,16 @@ Namespace DevExpress.AI.Demos
 
         Private Const LayoutCopyText As String = "Payment: Amount - $123.00
 Statement Date: 10/15/2024
-Account Number: 133244556
+Account #: 1332 4455 6
 Name: John Smith
-Contact: (123) 456-7890
-Email: john@myemail.com
+Contact: +1 123.456.7890
+Email: John.SMITH@MyEmail.COM
 Address:
 - 123 Elm St Apt 4B
 - New York, NY 10001"
 
         Private Const GridCopyText As String = "Transactions 
-- Hanari Carnes - Invoice amount due: $123.00, due by 10/30/2024. Status: Processed ✅
+- HANARI CARNES LTD. - Invoice amount due: $123.00, due by 10/30/2024. Status: Processed ✅
 - Que Delicia - Amount: $231.00 | Due date: 10/29/2024 | Not processed yet 
 - Romero y tomillo - $369.00 required by 10/28/2024, Processed ✅ 
 - Mere Paillard - Payment: $158.00, due: 10/31/2024, unprocessed 
@@ -59,8 +61,13 @@ Reminder: 1 hour before the meeting."
 
         Private colProcessed As GridColumn
 
+        Private companyEdit As RepositoryItemComboBox
+
+        Private demoValueParser As SmartPasteDemoValueParser
+
         Public Sub New()
             InitializeComponent()
+            checkEditValueParser.AutoSizeInLayoutControl = True
             InitLayoutControl()
             tabPane1_SelectedPageIndexChanged(tabPane1, EventArgs.Empty)
             UpdatePaddings()
@@ -72,6 +79,7 @@ Reminder: 1 hour before the meeting."
             MyBase.OnLoad(e)
             gridControl1.ForceInitialize()
             InitGridControl()
+            InitValueParser()
         End Sub
 
         Protected Overrides Sub DoHide()
@@ -82,7 +90,13 @@ Reminder: 1 hour before the meeting."
         End Sub
 
         Protected Overrides Sub UpdatePaddings()
-            UpdateBottomSpacings(lciUcDisclaimerPanel1, ucDisclaimerPanel1.RoundedPanelOffset)
+            UpdateCopyPanelHeight()
+        End Sub
+
+        Private Sub UpdateCopyPanelHeight()
+            Dim contentHeight As Integer = checkEditValueParser.Bounds.Bottom + labelControl3.Top
+            Dim panelBorders As Integer = sidePanel2.Height - sidePanel2.ClientSize.Height
+            sidePanel2.Height = contentHeight + panelBorders
         End Sub
 
         Private Sub InitLayoutControl()
@@ -112,10 +126,10 @@ Reminder: 1 hour before the meeting."
             colProcessed = gridView1.Columns("Processed")
             colProcessed.Caption = "Processed"
             ' The Company column uses a ComboBox in-place editor that shows a list of available companies.
-            Dim riComboBox As RepositoryItemComboBox = New RepositoryItemComboBox()
-            riComboBox.Items.AddRange(SmartPasteDataHelper.companies)
-            gridControl1.RepositoryItems.Add(riComboBox)
-            colCompany.ColumnEdit = riComboBox
+            companyEdit = New RepositoryItemComboBox()
+            companyEdit.Items.AddRange(SmartPasteDataHelper.companies)
+            gridControl1.RepositoryItems.Add(companyEdit)
+            colCompany.ColumnEdit = companyEdit
             ' Hide a column.
             colID.Visible = False
             AddHandler gridControl1.MainView.InvalidValueException, AddressOf ViewInvalidValueException
@@ -124,6 +138,23 @@ Reminder: 1 hour before the meeting."
             Dim itemsDescriptions = New List(Of AIItemDescription)() From {New AIItemDescription(colPayment, "The total monetary value of the order, typically in USD."), New AIItemDescription(colDate, "The date by which the company expects the order to be fulfilled."), New AIItemDescription(colProcessed, "A Boolean value indicating whether the order has been processed.")}
             Dim smartPasteBehavior = behaviorManager1.GetBehavior(Of SmartPasteBehavior)(gridControl1.MainView)
             smartPasteBehavior.Properties.ItemDescriptions.AddRange(itemsDescriptions)
+        End Sub
+
+        Private Sub InitValueParser()
+            demoValueParser = New SmartPasteDemoValueParser(emailEdit1.Properties, radioGroup1.Properties, companyEdit)
+            UpdateValueParser()
+        End Sub
+
+        Private Sub UpdateValueParser()
+            Dim valueParser As SmartPasteEditValueParser = SmartPasteEditValueParser.Default
+            If checkEditValueParser.Checked Then valueParser = demoValueParser
+            behaviorManager1.GetBehavior(Of SmartPasteBehavior)(layoutControl1).Properties.EditValueParser = valueParser
+            behaviorManager1.GetBehavior(Of SmartPasteBehavior)(gridControl1.MainView).Properties.EditValueParser = valueParser
+        End Sub
+
+        Private Sub checkEditValueParser_CheckedChanged(ByVal sender As Object, ByVal e As EventArgs)
+            If demoValueParser Is Nothing Then Return
+            UpdateValueParser()
         End Sub
 
         Private Sub ViewInvalidValueException(ByVal sender As Object, ByVal e As InvalidValueExceptionEventArgs)
@@ -163,6 +194,9 @@ Reminder: 1 hour before the meeting."
             Else
                 memoEdit1.Text = SchedulerCopyText
             End If
+
+            ' The Scheduler behavior does not use a value parser.
+            If checkEditValueParser IsNot Nothing Then checkEditValueParser.Enabled = tabPane1.SelectedPage IsNot schedulerControlTabNavigationPage
         End Sub
 
         Private Class CSharpImpl
@@ -173,6 +207,87 @@ Reminder: 1 hour before the meeting."
                 Return value
             End Function
         End Class
+    End Class
+
+    Public Class SmartPasteDemoValueParser
+        Inherits SmartPasteEditValueParser
+
+        Private ReadOnly emailItem As RepositoryItem
+
+        Private ReadOnly accountItem As RepositoryItem
+
+        Private ReadOnly companyItem As RepositoryItemComboBox
+
+        Public Sub New(ByVal emailItem As RepositoryItem, ByVal accountItem As RepositoryItem, ByVal companyItem As RepositoryItemComboBox)
+            Me.emailItem = emailItem
+            Me.accountItem = accountItem
+            Me.companyItem = companyItem
+        End Sub
+
+        Public Overrides Function ParseEditValue(ByVal repositoryItem As RepositoryItem, ByVal value As String) As Object
+            If repositoryItem Is Nothing OrElse String.IsNullOrEmpty(value) Then Return MyBase.ParseEditValue(repositoryItem, value)
+            ' Email addresses are case-insensitive. Store them in lower case.
+            If repositoryItem Is emailItem Then Return value.Trim().ToLowerInvariant()
+            ' Account numbers can include group separators. Keep digits only.
+            If repositoryItem Is accountItem Then Return GetAccountNumber(value)
+            ' The base parser converts an option number to a combo box item. If an AI service returns
+            ' a company name instead of an option number, find the closest item in the predefined list.
+            If repositoryItem Is companyItem Then Return ParseCompany(value)
+            Return MyBase.ParseEditValue(repositoryItem, value)
+        End Function
+
+        Private Function ParseCompany(ByVal value As String) As Object
+            Dim parsedValue As Object = MyBase.ParseEditValue(companyItem, value)
+            Dim companyName As String = Convert.ToString(parsedValue)
+            If IsPredefinedCompany(companyName) Then Return parsedValue
+            Return FindClosestCompany(companyName)
+        End Function
+
+        Private Function IsPredefinedCompany(ByVal companyName As String) As Boolean
+            For Each listItem As Object In companyItem.Items
+                If String.Equals(Convert.ToString(listItem), companyName, StringComparison.Ordinal) Then Return True
+            Next
+
+            Return False
+        End Function
+
+        Private Function FindClosestCompany(ByVal companyName As String) As Object
+            Dim normalizedName As String = NormalizeText(companyName)
+            If normalizedName.Length = 0 Then Return companyName
+            For Each candidate As Object In companyItem.Items
+                Dim normalizedCandidate As String = NormalizeText(Convert.ToString(candidate))
+                If normalizedCandidate.Length = 0 Then Continue For
+                If normalizedCandidate.StartsWith(normalizedName, StringComparison.Ordinal) OrElse normalizedName.StartsWith(normalizedCandidate, StringComparison.Ordinal) Then Return candidate
+            Next
+
+            Return companyName
+        End Function
+
+        Private Shared Function NormalizeText(ByVal value As String) As String
+            Dim decomposedValue As String = value.Normalize(NormalizationForm.FormD)
+            Dim normalizedValue As StringBuilder = New StringBuilder(decomposedValue.Length)
+            For Each decomposedSymbol As Char In decomposedValue
+                If CharUnicodeInfo.GetUnicodeCategory(decomposedSymbol) = UnicodeCategory.NonSpacingMark Then Continue For
+                If Char.IsLetterOrDigit(decomposedSymbol) Then normalizedValue.Append(Char.ToLowerInvariant(decomposedSymbol))
+            Next
+
+            Return normalizedValue.ToString()
+        End Function
+
+        Private Shared Function GetAccountNumber(ByVal value As String) As String
+            Dim accountDigits As String = GetDigits(value)
+            If accountDigits.Length = 0 Then Return value.Trim()
+            Return accountDigits
+        End Function
+
+        Private Shared Function GetDigits(ByVal value As String) As String
+            Dim digits As StringBuilder = New StringBuilder(value.Length)
+            For Each valueSymbol As Char In value
+                If Char.IsDigit(valueSymbol) Then digits.Append(valueSymbol)
+            Next
+
+            Return digits.ToString()
+        End Function
     End Class
 
     Public Class Record

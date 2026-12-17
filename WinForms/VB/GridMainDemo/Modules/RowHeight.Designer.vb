@@ -142,11 +142,11 @@ Namespace DevExpress.XtraGrid.Demos
             ' 
             ' svgImageCollection1
             ' 
-            Me.svgImageCollection1.Add("Doctor1", CType((resources.GetObject("svgImageCollection1.Doctor1")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Miss1", CType((resources.GetObject("svgImageCollection1.Miss1")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Mr1", CType((resources.GetObject("svgImageCollection1.Mr1")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Mrs1", CType((resources.GetObject("svgImageCollection1.Mrs1")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Ms1", CType((resources.GetObject("svgImageCollection1.Ms1")), DevExpress.Utils.Svg.SvgImage))
+            Me.svgImageCollection1.Add("Doctor1", "business%20objects/bo_lead")
+            Me.svgImageCollection1.Add("Miss1", "windemoicons/windemo_miss")
+            Me.svgImageCollection1.Add("Mr1", "windemoicons/windemo_mr")
+            Me.svgImageCollection1.Add("Mrs1", "windemoicons/windemo_mrs")
+            Me.svgImageCollection1.Add("Ms1", "windemoicons/windemo_ms")
             ' 
             ' colBirthDate1
             ' 

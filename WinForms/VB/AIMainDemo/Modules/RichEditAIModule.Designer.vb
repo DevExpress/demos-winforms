@@ -412,9 +412,7 @@ Namespace DevExpress.AI.Demos
             Me.documentViewsRibbonPageGroup1 = New DevExpress.XtraRichEdit.UI.DocumentViewsRibbonPageGroup()
             Me.showRibbonPageGroup1 = New DevExpress.XtraRichEdit.UI.ShowRibbonPageGroup()
             Me.zoomRibbonPageGroup1 = New DevExpress.XtraRichEdit.UI.ZoomRibbonPageGroup()
-            Me.ucDisclaimerPanel1 = New DevExpress.AI.Demos.ucDisclaimerPanel()
             Me.Root = New DevExpress.XtraLayout.LayoutControlGroup()
-            Me.lciUcDisclaimerPanel1 = New DevExpress.XtraLayout.LayoutControlItem()
             Me.layoutControlItem2 = New DevExpress.XtraLayout.LayoutControlItem()
             Me.richEditBarController1 = New DevExpress.XtraRichEdit.UI.RichEditBarController(Me.components)
             Me.behaviorManager1 = New DevExpress.Utils.Behaviors.BehaviorManager(Me.components)
@@ -430,7 +428,6 @@ Namespace DevExpress.AI.Demos
             CType((Me.repositoryItemBorderLineWeight1), System.ComponentModel.ISupportInitialize).BeginInit()
             CType((Me.repositoryItemFloatingObjectOutlineWeight1), System.ComponentModel.ISupportInitialize).BeginInit()
             CType((Me.Root), System.ComponentModel.ISupportInitialize).BeginInit()
-            CType((Me.lciUcDisclaimerPanel1), System.ComponentModel.ISupportInitialize).BeginInit()
             CType((Me.layoutControlItem2), System.ComponentModel.ISupportInitialize).BeginInit()
             CType((Me.richEditBarController1), System.ComponentModel.ISupportInitialize).BeginInit()
             CType((Me.behaviorManager1), System.ComponentModel.ISupportInitialize).BeginInit()
@@ -440,7 +437,6 @@ Namespace DevExpress.AI.Demos
             ' 
             Me.layoutControl1.AllowCustomization = False
             Me.layoutControl1.Controls.Add(Me.roundedSkinPanel1)
-            Me.layoutControl1.Controls.Add(Me.ucDisclaimerPanel1)
             Me.layoutControl1.Dock = System.Windows.Forms.DockStyle.Fill
             Me.layoutControl1.Location = New System.Drawing.Point(0, 202)
             Me.layoutControl1.Name = "layoutControl1"
@@ -2612,39 +2608,22 @@ Namespace DevExpress.AI.Demos
             Me.zoomRibbonPageGroup1.ItemLinks.Add(Me.zoomInItem1)
             Me.zoomRibbonPageGroup1.Name = "zoomRibbonPageGroup1"
             ' 
-            ' ucDisclaimerPanel1
-            ' 
-            Me.ucDisclaimerPanel1.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink
-            Me.ucDisclaimerPanel1.Location = New System.Drawing.Point(0, 0)
-            Me.ucDisclaimerPanel1.Name = "ucDisclaimerPanel1"
-            Me.ucDisclaimerPanel1.Size = New System.Drawing.Size(784, 103)
-            Me.ucDisclaimerPanel1.TabIndex = 5
-            ' 
             ' Root
             ' 
             Me.Root.EnableIndentsWithoutBorders = DevExpress.Utils.DefaultBoolean.[False]
             Me.Root.GroupBordersVisible = False
-            Me.Root.Items.AddRange(New DevExpress.XtraLayout.BaseLayoutItem() {Me.lciUcDisclaimerPanel1, Me.layoutControlItem2})
+            Me.Root.Items.AddRange(New DevExpress.XtraLayout.BaseLayoutItem() {Me.layoutControlItem2})
             Me.Root.Name = "Root"
             Me.Root.Size = New System.Drawing.Size(784, 230)
             Me.Root.TextVisible = False
             ' 
-            ' lciUcDisclaimerPanel1
-            ' 
-            Me.lciUcDisclaimerPanel1.Control = Me.ucDisclaimerPanel1
-            Me.lciUcDisclaimerPanel1.Location = New System.Drawing.Point(0, 0)
-            Me.lciUcDisclaimerPanel1.Name = "lciUcDisclaimerPanel1"
-            Me.lciUcDisclaimerPanel1.Padding = New DevExpress.XtraLayout.Utils.Padding(0, 0, 0, 0)
-            Me.lciUcDisclaimerPanel1.Size = New System.Drawing.Size(784, 103)
-            Me.lciUcDisclaimerPanel1.TextVisible = False
-            ' 
             ' layoutControlItem2
             ' 
             Me.layoutControlItem2.Control = Me.roundedSkinPanel1
-            Me.layoutControlItem2.Location = New System.Drawing.Point(0, 103)
+            Me.layoutControlItem2.Location = New System.Drawing.Point(0, 0)
             Me.layoutControlItem2.Name = "layoutControlItem2"
             Me.layoutControlItem2.Padding = New DevExpress.XtraLayout.Utils.Padding(0, 0, 0, 0)
-            Me.layoutControlItem2.Size = New System.Drawing.Size(784, 127)
+            Me.layoutControlItem2.Size = New System.Drawing.Size(784, 230)
             Me.layoutControlItem2.TextVisible = False
             ' 
             ' richEditBarController1
@@ -2964,7 +2943,6 @@ Namespace DevExpress.AI.Demos
             CType((Me.repositoryItemBorderLineWeight1), System.ComponentModel.ISupportInitialize).EndInit()
             CType((Me.repositoryItemFloatingObjectOutlineWeight1), System.ComponentModel.ISupportInitialize).EndInit()
             CType((Me.Root), System.ComponentModel.ISupportInitialize).EndInit()
-            CType((Me.lciUcDisclaimerPanel1), System.ComponentModel.ISupportInitialize).EndInit()
             CType((Me.layoutControlItem2), System.ComponentModel.ISupportInitialize).EndInit()
             CType((Me.richEditBarController1), System.ComponentModel.ISupportInitialize).EndInit()
             CType((Me.behaviorManager1), System.ComponentModel.ISupportInitialize).EndInit()
@@ -3706,10 +3684,6 @@ Namespace DevExpress.AI.Demos
         Private zoomRibbonPageGroup1 As DevExpress.XtraRichEdit.UI.ZoomRibbonPageGroup
 
         Private richEditControl1 As DevExpress.XtraRichEdit.RichEditControl
-
-        Private ucDisclaimerPanel1 As DevExpress.AI.Demos.ucDisclaimerPanel
-
-        Private lciUcDisclaimerPanel1 As DevExpress.XtraLayout.LayoutControlItem
 
         Private roundedSkinPanel1 As DevExpress.XtraEditors.RoundedSkinPanel
 

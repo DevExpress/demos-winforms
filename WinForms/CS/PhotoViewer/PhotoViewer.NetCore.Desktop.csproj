@@ -3,7 +3,7 @@
   <PropertyGroup>
     <ProjectGuid>{B4156BE6-E132-0EA7-3F28-40ED855A6300}</ProjectGuid>
     <EnableDefaultItems>False</EnableDefaultItems>
-    <TargetFramework>net8.0-windows</TargetFramework>
+    <TargetFramework>net10.0-windows</TargetFramework>
     <UseWPF>True</UseWPF>
     <UseWindowsForms>True</UseWindowsForms>
     <EnableWindowsTargeting>True</EnableWindowsTargeting>
@@ -43,8 +43,8 @@
     
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="DevExpress.Win.BonusSkins" VersionOverride="26.1.7" />
-    <PackageReference Include="DevExpress.Win.Design" VersionOverride="26.1.7" />
+    <PackageReference Include="DevExpress.Win.BonusSkins" VersionOverride="26.2.3" />
+    <PackageReference Include="DevExpress.Win.Design" VersionOverride="26.2.3" />
     
     
     
@@ -196,10 +196,6 @@
     <EmbeddedResource Include="AppIcon.ico" />
     <Content Include="Icon\ColorMixer_16x16.png" />
     <Content Include="Icon\ColorMixer_32x32.png" />
-    <Content Include="Icon\Library_16x16.png" />
-  </ItemGroup>
-  <ItemGroup>
-    <Content Include="Icon\Library_32x32.png" />
   </ItemGroup>
   <ItemGroup>
     <Content Include="Icon\View_16x16.png" />
@@ -238,8 +234,6 @@
     <Content Include="Icon\Edit_32x32.png" />
     <Content Include="Icon\Edit_16x16.png" />
     <Content Include="Icon\Collage_16x16.png" />
-    <Content Include="Icon\Back_16x16.png" />
-    <Content Include="Icon\Back_32x32.png" />
     <Content Include="Icon\Close_16x16.png" />
     <Content Include="Icon\Close_32x32.png" />
     <Content Include="Icon\Film_16x16.png" />
@@ -258,11 +252,8 @@
     <Content Include="Icon\Help_32x32.png" />
     <Content Include="Icon\Folder_16x16.png" />
     <Content Include="Icon\Folder_32x32.png" />
-    <Content Include="Icon\Forward_32x32.png" />
-    <Content Include="Icon\Forward_16x16.png" />
     <Content Include="Icon\FilterSample.png" />
     <Content Include="Icon\ItemMarked_16x16.png" />
-    <Content Include="Icon\ItemMarked_32x32.png" />
     <Content Include="Icon\Other_32x32.png" />
     <Content Include="Icon\Other_16x16.png" />
     <Content Include="Icon\RemoveFromAlbum_16x16.png" />
@@ -277,9 +268,6 @@
     <Content Include="Icon\SelectAllMarked_32x32.png" />
     <Content Include="Icon\Slideshow_16x16.png" />
     <Content Include="Icon\Slideshow_32x32.png" />
-    <Content Include="Icon\Tile.png" />
-    <Content Include="Icon\Undo_16x16.png" />
-    <Content Include="Icon\Undo_32x32.png" />
     <Content Include="Icon\UnmarkAll_32x32.png" />
     <Content Include="Icon\Unmark_16x16.png" />
     <Content Include="Icon\Unmark_32x32.png" />

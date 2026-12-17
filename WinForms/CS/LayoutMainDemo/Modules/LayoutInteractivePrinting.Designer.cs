@@ -58,7 +58,7 @@ namespace DevExpress.XtraLayout.Demos {
             this.btnPrintPreview.Appearance.Options.UseFont = true;
             this.btnPrintPreview.ImageOptions.ImageToTextAlignment = DevExpress.XtraEditors.ImageAlignToText.LeftCenter;
             this.btnPrintPreview.ImageOptions.ImageToTextIndent = 10;
-            this.btnPrintPreview.ImageOptions.SvgImage = global::DevExpress.XtraLayout.Demos.Properties.Resources.print;
+            this.btnPrintPreview.ImageOptions.ImageUri.Uri = "print/print";
             this.btnPrintPreview.Location = new System.Drawing.Point(612, 12);
             this.btnPrintPreview.Name = "btnPrintPreview";
             this.btnPrintPreview.Size = new System.Drawing.Size(188, 41);

@@ -142,8 +142,8 @@
   <data name="repositoryItemImageComboBox1.AutoHeight" type="System.Boolean, mscorlib">
     <value>False</value>
   </data>
-  <assembly alias="DevExpress.Utils.v26.1" name="DevExpress.Utils.v26.1, Culture=neutral"></assembly>
-  <data name="repositoryItemImageComboBox1.Buttons" type="DevExpress.XtraEditors.Controls.ButtonPredefines, DevExpress.Utils.v26.1">
+  <assembly alias="DevExpress.Utils.v26.2" name="DevExpress.Utils.v26.2, Culture=neutral"></assembly>
+  <data name="repositoryItemImageComboBox1.Buttons" type="DevExpress.XtraEditors.Controls.ButtonPredefines, DevExpress.Utils.v26.2">
     <value>Combo</value>
   </data>
   <data name="repositoryItemImageComboBox1.Items" xml:space="preserve">
@@ -194,103 +194,6 @@
   <metadata name="svgImageCollection1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
     <value>17, 17</value>
   </metadata>
-  <assembly alias="DevExpress.Data.v26.1" name="DevExpress.Data.v26.1, Culture=neutral"></assembly>
-  <data name="svgImageCollection1.Doctor1" type="DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        AAEAAAD/////AQAAAAAAAAAMAgAAAFlEZXZFeHByZXNzLkRhdGEudjI2LjEsIFZlcnNpb249MjYuMS4w
-        LjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49Nzk4NjhiODE0N2I1ZWFlNAUBAAAAHURl
-        dkV4cHJlc3MuVXRpbHMuU3ZnLlN2Z0ltYWdlAQAAAAREYXRhBwICAAAACQMAAAAPAwAAALMCAAAC77u/
-        PD94bWwgdmVyc2lvbj0nMS4wJyBlbmNvZGluZz0nVVRGLTgnPz4NCjxzdmcgeD0iMHB4IiB5PSIwcHgi
-        IHZpZXdCb3g9IjAgMCAzMiAzMiIgdmVyc2lvbj0iMS4xIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcv
-        MjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB4bWw6c3Bh
-        Y2U9InByZXNlcnZlIiBpZD0iTGF5ZXJfMSI+DQogIDxwYXRoIGQ9Ik0xMCw5LjljLTAuMSwwLjUsMC4y
-        LDAuOSwwLjQsMS40cy0wLjEsMS43LDAuOSwxLjZjMCwwLDAsMC4xLDAsMC4yYzAuNiwyLjMsMiw0Ljks
-        NC43LDQuOXM0LjItMi42LDQuNy00LjkgIFYxM2MxLDAuMSwwLjYtMS4xLDAuOS0xLjZjMC4yLTAuNSww
-        LjQtMC45LDAuMy0xLjRjLTAuMS0wLjQtMC40LTAuNC0wLjUtMC4zQzIzLjIsNC44LDIwLjMsNSwyMC4z
-        LDVTMjAsMiwxNC44LDIgIEMxMCwyLDkuNCw2LDEwLjUsOS42QzEwLjQsOS42LDEwLjEsOS43LDEwLDku
-        OXoiIGZpbGw9IiM3MjcyNzIiIGNsYXNzPSJCbGFjayIgLz4NCiAgPHBhdGggZD0iTTIwLDE4bC0yLjQs
-        Ny45TDE3LDIybDAuNi0yaC0zLjJsMC42LDJsLTAuNiwzLjlMMTIsMThjLTIuMywzLjUtOCwxLTgsOC41
-        VjMwaDEwaDFoMmgxaDEwdi0zLjUgIEMyOCwxOS4xLDIyLjMsMjEuNCwyMCwxOHoiIGZpbGw9IiM3Mjcy
-        NzIiIGNsYXNzPSJCbGFjayIgLz4NCjwvc3ZnPgs=
-</value>
-  </data>
-  <data name="svgImageCollection1.Miss1" type="DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        AAEAAAD/////AQAAAAAAAAAMAgAAAFlEZXZFeHByZXNzLkRhdGEudjI2LjEsIFZlcnNpb249MjYuMS4w
-        LjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49Nzk4NjhiODE0N2I1ZWFlNAUBAAAAHURl
-        dkV4cHJlc3MuVXRpbHMuU3ZnLlN2Z0ltYWdlAQAAAAREYXRhBwICAAAACQMAAAAPAwAAAHgCAAAC77u/
-        PD94bWwgdmVyc2lvbj0nMS4wJyBlbmNvZGluZz0nVVRGLTgnPz4NCjxzdmcgeD0iMHB4IiB5PSIwcHgi
-        IHZpZXdCb3g9IjAgMCAzMiAzMiIgdmVyc2lvbj0iMS4xIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcv
-        MjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB4bWw6c3Bh
-        Y2U9InByZXNlcnZlIiBpZD0iTGF5ZXJfMSI+DQogIDxwYXRoIGQ9Ik0xNiwyMGMxLjYsMCwyLjgtMSwz
-        LjYtMi4yYzIuOC0wLjQsNS4xLTEuMyw2LjEtMi40Yy0xLTAuNi0xLjYtMS43LTEuOC0yLjljMC0wLjIs
-        MC0wLjMsMC0wLjV2LTIgIGMwLTIuMi0xLjgtNC00LTRjMC0yLjItMS44LTQtNC00Yy00LjQsMC04LDMu
-        Ni04LDh2MmMwLDAuMiwwLDAuMywwLDAuNWMtMC4xLDEuMi0wLjgsMi4yLTEuOCwyLjljMSwxLjEsMy4z
-        LDIsNi4yLDIuNCAgQzEzLjIsMTksMTQuNCwyMCwxNiwyMHoiIGZpbGw9IiM3MjcyNzIiIGNsYXNzPSJC
-        bGFjayIgLz4NCiAgPHBhdGggZD0iTTIwLDIwYzAsMi4yLTMsNC00LDRzLTQtMS44LTQtNGMtMi4yLDMu
-        NS04LDQtOCw4djAuNVYzMGgyNHYtMS41VjI4QzI4LDI0LDIyLjMsMjMuMywyMCwyMHoiIGZpbGw9IiNE
-        MTFDMUMiIGNsYXNzPSJSZWQiIC8+DQo8L3N2Zz4L
-</value>
-  </data>
-  <data name="svgImageCollection1.Mr1" type="DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        AAEAAAD/////AQAAAAAAAAAMAgAAAFlEZXZFeHByZXNzLkRhdGEudjI2LjEsIFZlcnNpb249MjYuMS4w
-        LjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49Nzk4NjhiODE0N2I1ZWFlNAUBAAAAHURl
-        dkV4cHJlc3MuVXRpbHMuU3ZnLlN2Z0ltYWdlAQAAAAREYXRhBwICAAAACQMAAAAPAwAAAJoCAAAC77u/
-        PD94bWwgdmVyc2lvbj0nMS4wJyBlbmNvZGluZz0nVVRGLTgnPz4NCjxzdmcgeD0iMHB4IiB5PSIwcHgi
-        IHZpZXdCb3g9IjAgMCAzMiAzMiIgdmVyc2lvbj0iMS4xIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcv
-        MjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB4bWw6c3Bh
-        Y2U9InByZXNlcnZlIiBpZD0iTGF5ZXJfMSI+DQogIDxwYXRoIGQ9Ik0xMCw5LjljLTAuMSwwLjUsMC4y
-        LDAuOSwwLjQsMS40cy0wLjEsMS43LDAuOSwxLjZjMCwwLDAsMC4xLDAsMC4yYzAuNiwyLjMsMiw0Ljks
-        NC43LDQuOXM0LjItMi42LDQuNy00LjkgIFYxM2MxLDAuMSwwLjYtMS4xLDAuOS0xLjZjMC4yLTAuNSww
-        LjQtMC45LDAuMy0xLjRjLTAuMS0wLjQtMC40LTAuNC0wLjUtMC4zQzIzLjIsNC44LDIwLjMsNSwyMC4z
-        LDVTMjAsMiwxNC44LDIgIEMxMCwyLDkuNCw2LDEwLjUsOS42QzEwLjQsOS42LDEwLjEsOS43LDEwLDku
-        OXoiIGZpbGw9IiM3MjcyNzIiIGNsYXNzPSJCbGFjayIgLz4NCiAgPHBhdGggZD0iTTIwLDE4YzAsMi4y
-        LTMsNC00LDRzLTQtMS44LTQtNGMtMi4zLDMuNS04LDEtOCw4LjVWMzBoMTBoMWgyaDFoMTB2LTMuNUMy
-        OCwxOS4xLDIyLjMsMjEuNCwyMCwxOHoiIGZpbGw9IiMxMTc3RDciIGNsYXNzPSJCbHVlIiAvPg0KPC9z
-        dmc+Cw==
-</value>
-  </data>
-  <data name="svgImageCollection1.Mrs1" type="DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        AAEAAAD/////AQAAAAAAAAAMAgAAAFlEZXZFeHByZXNzLkRhdGEudjI2LjEsIFZlcnNpb249MjYuMS4w
-        LjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49Nzk4NjhiODE0N2I1ZWFlNAUBAAAAHURl
-        dkV4cHJlc3MuVXRpbHMuU3ZnLlN2Z0ltYWdlAQAAAAREYXRhBwICAAAACQMAAAAPAwAAAHMCAAAC77u/
-        PD94bWwgdmVyc2lvbj0nMS4wJyBlbmNvZGluZz0nVVRGLTgnPz4NCjxzdmcgeD0iMHB4IiB5PSIwcHgi
-        IHZpZXdCb3g9IjAgMCAzMiAzMiIgdmVyc2lvbj0iMS4xIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcv
-        MjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB4bWw6c3Bh
-        Y2U9InByZXNlcnZlIiBpZD0iTGF5ZXJfMSI+DQogIDxwYXRoIGQ9Ik0yOCwyOGMwLTQtNS43LTQuNy04
-        LThsLTQsOGwtNC04Yy0yLjIsMy41LTgsNC04LDhsMCwwdjAuNVYzMGgyNHYtMS41VjI4TDI4LDI4eiIg
-        ZmlsbD0iIzAzOUMyMyIgY2xhc3M9IkdyZWVuIiAvPg0KICA8cGF0aCBkPSJNMTYuMSwyMGMxLjYsMCwy
-        LjgtMSwzLjYtMi4yYzIuOC0wLjQsNS4xLTEuMyw2LjEtMi40Yy0xLTAuNi0xLjYtMS43LTEuOC0yLjlj
-        MC0wLjIsMC0wLjMsMC0wLjV2LTIgIGMwLTIuMi0xLjgtNC00LTRjMC0yLjItMS44LTQtNC00Yy00LjQs
-        MC04LDMuNi04LDh2MmMwLDAuMiwwLDAuMywwLDAuNWMtMC4xLDEuMi0wLjgsMi4yLTEuOCwyLjljMSwx
-        LjEsMy4zLDIsNi4yLDIuNCAgQzEzLjMsMTksMTQuNSwyMCwxNi4xLDIweiIgZmlsbD0iIzcyNzI3MiIg
-        Y2xhc3M9IkJsYWNrIiAvPg0KPC9zdmc+Cw==
-</value>
-  </data>
-  <data name="svgImageCollection1.Ms1" type="DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        AAEAAAD/////AQAAAAAAAAAMAgAAAFlEZXZFeHByZXNzLkRhdGEudjI2LjEsIFZlcnNpb249MjYuMS4w
-        LjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49Nzk4NjhiODE0N2I1ZWFlNAUBAAAAHURl
-        dkV4cHJlc3MuVXRpbHMuU3ZnLlN2Z0ltYWdlAQAAAAREYXRhBwICAAAACQMAAAAPAwAAAIIDAAAC77u/
-        PD94bWwgdmVyc2lvbj0nMS4wJyBlbmNvZGluZz0nVVRGLTgnPz4NCjxzdmcgeD0iMHB4IiB5PSIwcHgi
-        IHZpZXdCb3g9IjAgMCAzMiAzMiIgdmVyc2lvbj0iMS4xIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcv
-        MjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB4bWw6c3Bh
-        Y2U9InByZXNlcnZlIiBpZD0iTGF5ZXJfMSI+DQogIDxwYXRoIGQ9Ik0xNi4xLDIwYzEuNiwwLDIuOC0x
-        LDMuNi0yLjJjMi44LTAuNCw1LjEtMS4zLDYuMS0yLjRjLTEtMC42LTEuNi0xLjctMS44LTIuOWMwLTAu
-        MiwwLTAuMywwLTAuNXYtMiAgYzAtMi4yLTEuOC00LTQtNGMwLTIuMi0xLjgtNC00LTRjLTQuNCwwLTgs
-        My42LTgsOHYyYzAsMC4yLDAsMC4zLDAsMC41Yy0wLjEsMS4yLTAuOCwyLjItMS44LDIuOWMxLDEuMSwz
-        LjMsMiw2LjIsMi40ICBDMTMuMywxOSwxNC41LDIwLDE2LjEsMjB6IiBmaWxsPSIjNzI3MjcyIiBjbGFz
-        cz0iQmxhY2siIC8+DQogIDxnIGlkPSJCdXNpbmVzc3dvbWFuXzFfIj4NCiAgICA8Zz4NCiAgICAgIDxw
-        YXRoIGQ9Ik0yOCwyOGMwLTQtNS43LTQuNy04LThsLTIuMiw0LjRjLTAuNywxLjUtMi44LDEuNS0zLjYs
-        MEwxMiwyMGMtMi4yLDMuNS04LDQtOCw4bDAsMHYwLjVWMzBoMjR2LTEuNVYyOCAgICBMMjgsMjh6IiBm
-        aWxsPSIjNzI3MjcyIiBjbGFzcz0iQmxhY2siIC8+DQogICAgPC9nPg0KICAgIDxnPg0KICAgICAgPHBh
-        dGggZD0iTTI4LDI4YzAtNC01LjctNC43LTgtOGwtMi4yLDQuNGMtMC43LDEuNS0yLjgsMS41LTMuNiww
-        TDEyLDIwYy0yLjIsMy41LTgsNC04LDhsMCwwdjAuNVYzMGgyNHYtMS41VjI4ICAgIEwyOCwyOHoiIGZp
-        bGw9IiM3MjcyNzIiIGNsYXNzPSJCbGFjayIgLz4NCiAgICA8L2c+DQogIDwvZz4NCjwvc3ZnPgs=
-</value>
-  </data>
   <data name="colTitleOfCourtesy1.Visible" type="System.Boolean, mscorlib">
     <value>True</value>
   </data>
@@ -450,7 +353,7 @@
     <value>gridControl1</value>
   </data>
   <data name="&gt;&gt;gridControl1.Type" xml:space="preserve">
-    <value>DevExpress.XtraGrid.GridControl, DevExpress.XtraGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraGrid.GridControl, DevExpress.XtraGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;gridControl1.Parent" xml:space="preserve">
     <value>panelControl1</value>
@@ -483,7 +386,7 @@
     <value>cheAutoHeight</value>
   </data>
   <data name="&gt;&gt;cheAutoHeight.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.CheckEdit, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.CheckEdit, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;cheAutoHeight.Parent" xml:space="preserve">
     <value>layoutControl1</value>
@@ -507,7 +410,7 @@
     <value>chePicture</value>
   </data>
   <data name="&gt;&gt;chePicture.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.CheckEdit, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.CheckEdit, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;chePicture.Parent" xml:space="preserve">
     <value>layoutControl1</value>
@@ -531,7 +434,7 @@
     <value>cheMemo</value>
   </data>
   <data name="&gt;&gt;cheMemo.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.CheckEdit, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.CheckEdit, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;cheMemo.Parent" xml:space="preserve">
     <value>layoutControl1</value>
@@ -564,7 +467,7 @@
     <value>layoutControl1</value>
   </data>
   <data name="&gt;&gt;layoutControl1.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControl, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControl, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControl1.Parent" xml:space="preserve">
     <value>navigationPage1</value>
@@ -582,7 +485,7 @@
     <value>sbSwitching</value>
   </data>
   <data name="&gt;&gt;sbSwitching.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.SimpleButton, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.SimpleButton, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;sbSwitching.Parent" xml:space="preserve">
     <value>layoutControl1</value>
@@ -600,7 +503,7 @@
     <value>navigationPage1</value>
   </data>
   <data name="&gt;&gt;navigationPage1.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.Navigation.TabNavigationPage, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.Navigation.TabNavigationPage, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;navigationPage1.Parent" xml:space="preserve">
     <value>navigationPane1</value>
@@ -627,7 +530,7 @@
     <value>navigationPane1</value>
   </data>
   <data name="&gt;&gt;navigationPane1.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.Navigation.TabPane, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.Navigation.TabPane, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;navigationPane1.Parent" xml:space="preserve">
     <value>sidePanel1</value>
@@ -651,7 +554,7 @@
     <value>panelControl1</value>
   </data>
   <data name="&gt;&gt;panelControl1.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.PanelControl, DevExpress.Utils.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.PanelControl, DevExpress.Utils.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;panelControl1.Parent" xml:space="preserve">
     <value>$this</value>
@@ -678,7 +581,7 @@
     <value>sidePanel1</value>
   </data>
   <data name="&gt;&gt;sidePanel1.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.SidePanel, DevExpress.Utils.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.SidePanel, DevExpress.Utils.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;sidePanel1.Parent" xml:space="preserve">
     <value>$this</value>
@@ -702,193 +605,193 @@
     <value>cardView1</value>
   </data>
   <data name="&gt;&gt;cardView1.Type" xml:space="preserve">
-    <value>DevExpress.XtraGrid.Views.Card.CardView, DevExpress.XtraGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraGrid.Views.Card.CardView, DevExpress.XtraGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;colFirstName1.Name" xml:space="preserve">
     <value>colFirstName1</value>
   </data>
   <data name="&gt;&gt;colFirstName1.Type" xml:space="preserve">
-    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;colLastName1.Name" xml:space="preserve">
     <value>colLastName1</value>
   </data>
   <data name="&gt;&gt;colLastName1.Type" xml:space="preserve">
-    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;colTitle1.Name" xml:space="preserve">
     <value>colTitle1</value>
   </data>
   <data name="&gt;&gt;colTitle1.Type" xml:space="preserve">
-    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;colTitleOfCourtesy1.Name" xml:space="preserve">
     <value>colTitleOfCourtesy1</value>
   </data>
   <data name="&gt;&gt;colTitleOfCourtesy1.Type" xml:space="preserve">
-    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;repositoryItemImageComboBox1.Name" xml:space="preserve">
     <value>repositoryItemImageComboBox1</value>
   </data>
   <data name="&gt;&gt;repositoryItemImageComboBox1.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.Repository.RepositoryItemImageComboBox, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.Repository.RepositoryItemImageComboBox, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;svgImageCollection1.Name" xml:space="preserve">
     <value>svgImageCollection1</value>
   </data>
   <data name="&gt;&gt;svgImageCollection1.Type" xml:space="preserve">
-    <value>DevExpress.Utils.SvgImageCollection, DevExpress.Utils.v26.1, Culture=neutral</value>
+    <value>DevExpress.Utils.SvgImageCollection, DevExpress.Utils.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;colBirthDate1.Name" xml:space="preserve">
     <value>colBirthDate1</value>
   </data>
   <data name="&gt;&gt;colBirthDate1.Type" xml:space="preserve">
-    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;colHireDate1.Name" xml:space="preserve">
     <value>colHireDate1</value>
   </data>
   <data name="&gt;&gt;colHireDate1.Type" xml:space="preserve">
-    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;colHomePhone1.Name" xml:space="preserve">
     <value>colHomePhone1</value>
   </data>
   <data name="&gt;&gt;colHomePhone1.Type" xml:space="preserve">
-    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;colNotes1.Name" xml:space="preserve">
     <value>colNotes1</value>
   </data>
   <data name="&gt;&gt;colNotes1.Type" xml:space="preserve">
-    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;repositoryItemMemoEdit1.Name" xml:space="preserve">
     <value>repositoryItemMemoEdit1</value>
   </data>
   <data name="&gt;&gt;repositoryItemMemoEdit1.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.Repository.RepositoryItemMemoEdit, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.Repository.RepositoryItemMemoEdit, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;colPhoto1.Name" xml:space="preserve">
     <value>colPhoto1</value>
   </data>
   <data name="&gt;&gt;colPhoto1.Type" xml:space="preserve">
-    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;repositoryItemPictureEdit1.Name" xml:space="preserve">
     <value>repositoryItemPictureEdit1</value>
   </data>
   <data name="&gt;&gt;repositoryItemPictureEdit1.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.Repository.RepositoryItemPictureEdit, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.Repository.RepositoryItemPictureEdit, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;gridView1.Name" xml:space="preserve">
     <value>gridView1</value>
   </data>
   <data name="&gt;&gt;gridView1.Type" xml:space="preserve">
-    <value>DevExpress.XtraGrid.Views.Grid.GridView, DevExpress.XtraGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraGrid.Views.Grid.GridView, DevExpress.XtraGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;colBirthDate.Name" xml:space="preserve">
     <value>colBirthDate</value>
   </data>
   <data name="&gt;&gt;colBirthDate.Type" xml:space="preserve">
-    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;colFirstName.Name" xml:space="preserve">
     <value>colFirstName</value>
   </data>
   <data name="&gt;&gt;colFirstName.Type" xml:space="preserve">
-    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;colHireDate.Name" xml:space="preserve">
     <value>colHireDate</value>
   </data>
   <data name="&gt;&gt;colHireDate.Type" xml:space="preserve">
-    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;colHomePhone.Name" xml:space="preserve">
     <value>colHomePhone</value>
   </data>
   <data name="&gt;&gt;colHomePhone.Type" xml:space="preserve">
-    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;colLastName.Name" xml:space="preserve">
     <value>colLastName</value>
   </data>
   <data name="&gt;&gt;colLastName.Type" xml:space="preserve">
-    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;colNotes.Name" xml:space="preserve">
     <value>colNotes</value>
   </data>
   <data name="&gt;&gt;colNotes.Type" xml:space="preserve">
-    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;colPhoto.Name" xml:space="preserve">
     <value>colPhoto</value>
   </data>
   <data name="&gt;&gt;colPhoto.Type" xml:space="preserve">
-    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;colTitle.Name" xml:space="preserve">
     <value>colTitle</value>
   </data>
   <data name="&gt;&gt;colTitle.Type" xml:space="preserve">
-    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;colTitleOfCourtesy.Name" xml:space="preserve">
     <value>colTitleOfCourtesy</value>
   </data>
   <data name="&gt;&gt;colTitleOfCourtesy.Type" xml:space="preserve">
-    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControlGroup1.Name" xml:space="preserve">
     <value>layoutControlGroup1</value>
   </data>
   <data name="&gt;&gt;layoutControlGroup1.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlGroup, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlGroup, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControlGroup2.Name" xml:space="preserve">
     <value>layoutControlGroup2</value>
   </data>
   <data name="&gt;&gt;layoutControlGroup2.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlGroup, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlGroup, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControlItem1.Name" xml:space="preserve">
     <value>layoutControlItem1</value>
   </data>
   <data name="&gt;&gt;layoutControlItem1.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControlItem2.Name" xml:space="preserve">
     <value>layoutControlItem2</value>
   </data>
   <data name="&gt;&gt;layoutControlItem2.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControlItem3.Name" xml:space="preserve">
     <value>layoutControlItem3</value>
   </data>
   <data name="&gt;&gt;layoutControlItem3.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControlGroup3.Name" xml:space="preserve">
     <value>layoutControlGroup3</value>
   </data>
   <data name="&gt;&gt;layoutControlGroup3.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlGroup, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlGroup, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControlItem4.Name" xml:space="preserve">
     <value>layoutControlItem4</value>
   </data>
   <data name="&gt;&gt;layoutControlItem4.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;emptySpaceItem1.Name" xml:space="preserve">
     <value>emptySpaceItem1</value>
   </data>
   <data name="&gt;&gt;emptySpaceItem1.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.EmptySpaceItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.EmptySpaceItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;$this.Name" xml:space="preserve">
     <value>RowHeight</value>

@@ -48,8 +48,7 @@ Namespace DevExpress.DevAV
             Me.settingsLayout.TabIndex = 3
             Me.btnIncludeEvaluations.Checked = True
             Me.btnIncludeEvaluations.GroupIndex = 1
-            Me.btnIncludeEvaluations.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.btnIncludeEvaluations.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.PrintIncludeEvaluations.svg"
+            Me.btnIncludeEvaluations.ImageUri.Uri = "icon/document_page_columns"
             Me.btnIncludeEvaluations.Location = New System.Drawing.Point(0, 0)
             Me.btnIncludeEvaluations.MaximumSize = New System.Drawing.Size(0, 40)
             Me.btnIncludeEvaluations.MinimumSize = New System.Drawing.Size(0, 40)
@@ -61,8 +60,7 @@ Namespace DevExpress.DevAV
             Me.btnIncludeEvaluations.Text = "Include Evaluations"
             AddHandler Me.btnIncludeEvaluations.CheckedChanged, New System.EventHandler(AddressOf Me.btnAscendingOrder_CheckedChanged)
             Me.btnExcludeEvaluations.GroupIndex = 1
-            Me.btnExcludeEvaluations.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.btnExcludeEvaluations.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.PrintExcludeEvaluations.svg"
+            Me.btnExcludeEvaluations.ImageUri.Uri = "icon/document_page_text;Neutral"
             Me.btnExcludeEvaluations.Location = New System.Drawing.Point(0, 40)
             Me.btnExcludeEvaluations.MaximumSize = New System.Drawing.Size(0, 40)
             Me.btnExcludeEvaluations.MinimumSize = New System.Drawing.Size(0, 40)

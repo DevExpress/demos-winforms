@@ -1,4 +1,4 @@
-Imports DevExpress.DevAV.Common.Utils
+Imports DevExpress.IconLibrary
 
 Namespace DevExpress.DevAV.Services
 
@@ -35,24 +35,28 @@ Namespace DevExpress.DevAV.Services
         End Function
 
         Public Overridable Function GetModuleImageUri(ByVal moduleType As ModuleType, ByVal Optional smallImage As Boolean = False) As String Implements IModuleResourceProvider.GetModuleImageUri
+            Dim icon As Icon
             Select Case moduleType
                 Case ModuleType.Employees, ModuleType.EmployeesFilterPane
-                    Return If(smallImage, GetFluentIconName("business%20objects/bo_position;Size16x16"), GetFluentIconName("business%20objects/bo_position"))
+                    icon = Icons.User
                 Case ModuleType.Customers, ModuleType.CustomersFilterPane
-                    Return If(smallImage, GetFluentIconName("business%20objects/bo_customer;Size16x16"), GetFluentIconName("business%20objects/bo_customer"))
+                    icon = Icons.UserCase
                 Case ModuleType.Products, ModuleType.ProductsFilterPane
-                    Return If(smallImage, GetFluentIconName("business%20objects/bo_product;Size16x16"), GetFluentIconName("business%20objects/bo_product"))
+                    icon = Icons.BoxIsometric
                 Case ModuleType.Orders, ModuleType.OrdersFilterPane
-                    Return If(smallImage, GetFluentIconName("business%20objects/bo_sale;Size16x16"), GetFluentIconName("business%20objects/bo_sale"))
+                    icon = Icons.CartCoins
                 Case ModuleType.Quotes, ModuleType.QuotesFilterPane
-                    Return If(smallImage, GetFluentIconName("business%20objects/bo_opportunity;Size16x16"), GetFluentIconName("business%20objects/bo_opportunity"))
+                    icon = Icons.ArrowTrendingUpGreen
                 Case ModuleType.Tasks, ModuleType.TasksFilterPane
-                    Return If(smallImage, GetFluentIconName("resource://DevExpress.DevAV.Resources.Modules.Tasks.svg?Size=16x16"), GetFluentIconName("resource://DevExpress.DevAV.Resources.Modules.Tasks.svg"))
+                    Return If(smallImage, "resource://DevExpress.DevAV.Resources.Modules.Tasks.svg?Size=16x16", "resource://DevExpress.DevAV.Resources.Modules.Tasks.svg")
                 Case ModuleType.Unknown
                     Return Nothing
                 Case Else
                     Return Nothing
             End Select
+
+            If smallImage Then icon.Size = IconSize.Size16
+            Return icon
         End Function
     End Class
 End Namespace

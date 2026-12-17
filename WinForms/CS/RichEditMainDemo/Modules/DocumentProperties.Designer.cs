@@ -199,7 +199,7 @@
             // 
             this.barSubItem1.Caption = "Insert Document Property";
             this.barSubItem1.Id = 16;
-            this.barSubItem1.ImageOptions.SvgImage = global::DevExpress.XtraRichEdit.Demos.Properties.Resources.InsertDocumentProperty;
+            this.barSubItem1.ImageOptions.ImageUri.Uri = "windemoicons/richeditmaindemo/richeditmaindemo_insertdocumentproperty";
             this.barSubItem1.LinksPersistInfo.AddRange(new DevExpress.XtraBars.LinkPersistInfo[] {
             new DevExpress.XtraBars.LinkPersistInfo(this.insertCategoryItem),
             new DevExpress.XtraBars.LinkPersistInfo(this.insertCreatedItem),

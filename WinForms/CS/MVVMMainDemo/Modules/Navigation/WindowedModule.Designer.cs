@@ -23,7 +23,6 @@
         /// the contents of this method with the code editor.
         /// </summary>
         private void InitializeComponent() {
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(WindowedModule));
             this.ribbonControl = new DevExpress.XtraBars.Ribbon.RibbonControl();
             this.biAccounts = new DevExpress.XtraBars.BarButtonItem();
             this.biCategories = new DevExpress.XtraBars.BarButtonItem();
@@ -63,21 +62,21 @@
             this.biAccounts.Caption = "Accounts";
             this.biAccounts.Id = 1;
             this.biAccounts.Name = "biAccounts";
-            this.biAccounts.ImageOptions.SvgImage = global::DevExpress.MVVM.Demos.Properties.Resources.currency;
+            this.biAccounts.ImageOptions.ImageUri.Uri = "dashboards/currency";
             // 
             // biCategories
             // 
             this.biCategories.Caption = "Categories";
             this.biCategories.Id = 2;
             this.biCategories.Name = "biCategories";
-            this.biCategories.ImageOptions.SvgImage = global::DevExpress.MVVM.Demos.Properties.Resources.pieseries;
+            this.biCategories.ImageOptions.ImageUri.Uri = "dashboards/pieseries";
             // 
             // biTransactions
             // 
             this.biTransactions.Caption = "Transactions";
             this.biTransactions.Id = 3;
             this.biTransactions.Name = "biTransactions";
-            this.biTransactions.ImageOptions.SvgImage = global::DevExpress.MVVM.Demos.Properties.Resources.Transactions;
+            this.biTransactions.ImageOptions.ImageUri.Uri = "windemoicons/mvvmmaindemo/mvvmmaindemo_transactions";
             // 
             // ribbonPage1
             // 

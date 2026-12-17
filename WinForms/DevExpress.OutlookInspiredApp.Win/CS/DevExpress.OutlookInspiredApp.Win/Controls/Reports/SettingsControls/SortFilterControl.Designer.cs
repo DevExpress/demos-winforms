@@ -94,8 +94,7 @@ namespace DevExpress.DevAV {
             
             this.btnOrderDate.Checked = true;
             this.btnOrderDate.GroupIndex = 1;
-            this.btnOrderDate.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.btnOrderDate.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.SortByOrderDate.svg";
+            this.btnOrderDate.ImageUri.Uri = "icon/calendar_sort_ascending_by_date";
             this.btnOrderDate.Location = new System.Drawing.Point(0, 0);
             this.btnOrderDate.MaximumSize = new System.Drawing.Size(0, 40);
             this.btnOrderDate.MinimumSize = new System.Drawing.Size(0, 40);
@@ -110,8 +109,7 @@ namespace DevExpress.DevAV {
             
             
             this.btnInvoice.GroupIndex = 1;
-            this.btnInvoice.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.btnInvoice.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.SortByInvoice.svg";
+            this.btnInvoice.ImageUri.Uri = "icon/document_sort_descending";
             this.btnInvoice.Location = new System.Drawing.Point(0, 40);
             this.btnInvoice.MaximumSize = new System.Drawing.Size(0, 40);
             this.btnInvoice.MinimumSize = new System.Drawing.Size(0, 40);

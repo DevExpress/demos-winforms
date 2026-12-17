@@ -1,5 +1,4 @@
 Imports System.Windows.Forms
-Imports DevExpress.DevAV.Common.Utils
 Imports DevExpress.DevAV.ViewModels
 Imports DevExpress.XtraEditors
 
@@ -17,7 +16,6 @@ Namespace DevExpress.DevAV.Modules
             BindEditors()
             gvEvaluations.OptionsView.ShowPreview = False
             gvTasks.OptionsView.ShowPreview = False
-            SwapFluentIcons(Me)
         End Sub
 
         Public ReadOnly Property ViewModel As EmployeeViewModel

@@ -11,7 +11,6 @@ namespace DevExpress.DevAV {
         bool defaultValue;
         public SortFilterControl() {
             InitializeComponent();
-            FluentIconHelper.SwapFluentIcons(this);
         }
         public SortFilterControl(Action<bool> callback, bool defaultValue, Action<DateTime> fromDate, DateTime defaultFromDate, Action<DateTime> toDate, DateTime defaultToDate)
             : this() {

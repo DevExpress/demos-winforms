@@ -60,55 +60,5 @@ Namespace DevExpress.XtraSpreadsheet.Demos.Properties
                 DevExpress.XtraSpreadsheet.Demos.Properties.Resources.resourceCulture = value
             End Set
         End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        ''' </summary>
-        Friend Shared ReadOnly Property ManyPages As DevExpress.Utils.Svg.SvgImage
-            Get
-                Dim obj As Object = DevExpress.XtraSpreadsheet.Demos.Properties.Resources.ResourceManager.GetObject("ManyPages", DevExpress.XtraSpreadsheet.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), DevExpress.Utils.Svg.SvgImage)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        ''' </summary>
-        Friend Shared ReadOnly Property Save As DevExpress.Utils.Svg.SvgImage
-            Get
-                Dim obj As Object = DevExpress.XtraSpreadsheet.Demos.Properties.Resources.ResourceManager.GetObject("Save", DevExpress.XtraSpreadsheet.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), DevExpress.Utils.Svg.SvgImage)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        ''' </summary>
-        Friend Shared ReadOnly Property SaveXLS As DevExpress.Utils.Svg.SvgImage
-            Get
-                Dim obj As Object = DevExpress.XtraSpreadsheet.Demos.Properties.Resources.ResourceManager.GetObject("SaveXLS", DevExpress.XtraSpreadsheet.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), DevExpress.Utils.Svg.SvgImage)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        ''' </summary>
-        Friend Shared ReadOnly Property SaveXLSX As DevExpress.Utils.Svg.SvgImage
-            Get
-                Dim obj As Object = DevExpress.XtraSpreadsheet.Demos.Properties.Resources.ResourceManager.GetObject("SaveXLSX", DevExpress.XtraSpreadsheet.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), DevExpress.Utils.Svg.SvgImage)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        ''' </summary>
-        Friend Shared ReadOnly Property WholePage As DevExpress.Utils.Svg.SvgImage
-            Get
-                Dim obj As Object = DevExpress.XtraSpreadsheet.Demos.Properties.Resources.ResourceManager.GetObject("WholePage", DevExpress.XtraSpreadsheet.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), DevExpress.Utils.Svg.SvgImage)
-            End Get
-        End Property
     End Class
 End Namespace

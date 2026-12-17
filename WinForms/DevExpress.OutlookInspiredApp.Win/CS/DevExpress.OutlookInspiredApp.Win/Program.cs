@@ -7,7 +7,8 @@ namespace DevExpress.DevAV {
     using DevExpress.Utils.Taskbar;
 #if NET
     using Microsoft.Extensions.AI;
-    using Azure.AI.OpenAI;
+    using OpenAI;
+    using DevExpress.AI.Demos;
     using DevExpress.AIIntegration;
     using System.ClientModel.Primitives;
     using System.Net.Http;
@@ -40,6 +41,7 @@ namespace DevExpress.DevAV {
                     return;
                 
                 DevExpress.XtraEditors.WindowsFormsSettings.EnableFormSkins();
+                DevExpress.XtraEditors.WindowsFormsSettings.SetFluentIconStyle();
                 DevExpress.XtraEditors.WindowsFormsSettings.ForceDirectXPaint();
                 DevExpress.XtraEditors.WindowsFormsSettings.TrackWindowsAppMode = Utils.DefaultBoolean.True;
                 DevExpress.XtraEditors.WindowsFormsSettings.DefaultLookAndFeel.SetSkinStyle(LookAndFeel.SkinStyle.WXI);
@@ -56,12 +58,11 @@ namespace DevExpress.DevAV {
                 Application.EnableVisualStyles();
                 Application.SetCompatibleTextRenderingDefault(false);
 #if NET
-                AzureOpenAIClient azureOpenAIClient = new AzureOpenAIClient(AzureOpenAIEndpoint, AzureOpenAIKey, new AzureOpenAIClientOptions() {
-                    Transport = new PromoteHttpStatusErrorsPipelineTransport()
-                });
-                #pragma warning disable OPENAI001
+                AzureOpenAIConnectionInput.AskIfMissing();
+                OpenAIClient azureOpenAIClient = AzureOpenAIConnection.CreateClient(new PromoteHttpStatusErrorsPipelineTransport());
+#pragma warning disable OPENAI001 
                 var chatClient = azureOpenAIClient.GetResponsesClient().AsIChatClient("demo");
-                #pragma warning restore OPENAI001
+#pragma warning restore OPENAI001
                 var serviceCollection = new ServiceCollection();
                 serviceCollection.AddSingleton(chatClient);
                 
@@ -104,36 +105,6 @@ namespace DevExpress.DevAV {
                 }
                 base.OnReceivedResponse(message, httpResponse);
             }
-        }
-        
-        static Uri AzureOpenAIEndpoint {
-            get {
-                string azureOpenAIEndpoint = GetEnvironmentVariable("AZURE_OPENAI_ENDPOINT", IsDeveloperMode);
-                if(string.IsNullOrEmpty(azureOpenAIEndpoint))
-                    azureOpenAIEndpoint = "https://api.devexpress.com/demo-openai";
-                return new Uri(azureOpenAIEndpoint);
-            }
-        }
-        static System.ClientModel.ApiKeyCredential AzureOpenAIKey {
-            get {
-                string azureOpenAIKey = GetEnvironmentVariable("AZURE_OPENAI_API_KEY", IsDeveloperMode);
-                if(string.IsNullOrEmpty(azureOpenAIKey))
-                    azureOpenAIKey = "DEMO";
-                return new System.ClientModel.ApiKeyCredential(azureOpenAIKey);
-            }
-        }
-        static bool IsDeveloperMode {
-            get { return string.Equals(AssemblyInfo.Version, $"{AssemblyInfo.VersionShort}.0.0", StringComparison.InvariantCultureIgnoreCase); }
-        }
-        static string GetEnvironmentVariable(string variableName, bool allowSetNewEnvironmentVariable = false) {
-            string environmentVariable = SafeEnvironment.GetEnvironmentVariable(variableName, EnvironmentVariableTarget.User);
-            if(string.IsNullOrEmpty(environmentVariable) && allowSetNewEnvironmentVariable) {
-                environmentVariable = XtraInputBox.Show($"Please enter {variableName} variable.", variableName, string.Empty);
-                if(string.IsNullOrEmpty(environmentVariable))
-                    Application.Exit();
-                SafeEnvironment.SetEnvironmentVariable(variableName, environmentVariable, EnvironmentVariableTarget.User);
-            }
-            return environmentVariable;
         }
 #endif
     }

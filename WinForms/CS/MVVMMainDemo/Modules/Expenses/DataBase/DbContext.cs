@@ -32,6 +32,7 @@ namespace DevExpress.MVVM.Demos.DataBase {
 #else
 namespace DevExpress.MVVM.Demos.DataBase {
     using System.IO;
+    using DevExpress.Data.Helpers;
     using DevExpress.Internal;
     using DevExpress.MVVM.Demos.Model;
     using Microsoft.EntityFrameworkCore;
@@ -55,10 +56,10 @@ namespace DevExpress.MVVM.Demos.DataBase {
             //https://docs.microsoft.com/en-us/ef/core/providers/sqlite/limitations
             modelBuilder.Entity<Account>()
                 .Property(e => e.Amount)
-                .HasConversion<double>();
+                .HasConversion(amount => (double)amount, value => DecimalConverterWithRounding.FromDouble(value));
             modelBuilder.Entity<Transaction>()
                 .Property(e => e.Amount)
-                .HasConversion<double>();
+                .HasConversion(amount => (double)amount, value => DecimalConverterWithRounding.FromDouble(value));
         }
     }
 }

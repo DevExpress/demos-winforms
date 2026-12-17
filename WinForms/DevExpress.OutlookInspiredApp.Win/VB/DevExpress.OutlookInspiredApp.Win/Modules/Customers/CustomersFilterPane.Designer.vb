@@ -35,8 +35,7 @@ Namespace DevExpress.DevAV.Modules
             Me.btnNavigationContainer.SuspendLayout()
             Me.SuspendLayout()
             Me.btnNewCustomer.Dock = System.Windows.Forms.DockStyle.Fill
-            Me.btnNewCustomer.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.btnNewCustomer.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.NewCustomer.svg?Size=16x16"
+            Me.btnNewCustomer.ImageOptions.ImageUri.Uri = "icon/user_add_green;Size16"
             Me.btnNewCustomer.Location = New System.Drawing.Point(0, 0)
             Me.btnNewCustomer.Name = "btnNewCustomer"
             Me.btnNewCustomer.Size = New System.Drawing.Size(315, 28)

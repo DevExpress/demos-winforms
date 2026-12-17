@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?><Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" DefaultTargets="Build" ToolsVersion="16.0">
+﻿<?xml version="1.0" encoding="utf-8"?><Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" DefaultTargets="Build" ToolsVersion="18.0">
   <PropertyGroup>
     <OptionInfer>On</OptionInfer>
     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
@@ -13,7 +13,7 @@
     <ApplicationIcon>AppIcon.ico</ApplicationIcon>
     <BaseIntermediateOutputPath>obj_netFW</BaseIntermediateOutputPath>
     <DoNotCopyLocalIfInGac>true</DoNotCopyLocalIfInGac>
-    <ConvertToNet8Windows />
+    <ConvertToNet10Windows />
     <PlatformTarget>AnyCPU</PlatformTarget>
     <Prefer32Bit>true</Prefer32Bit>
     <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
@@ -43,47 +43,47 @@
 </ItemGroup>
 ONLY NETCORE3-->
   <ItemGroup>
-    <Reference Include="DevExpress.BonusSkins.v26.1">
+    <Reference Include="DevExpress.BonusSkins.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Data.Desktop.v26.1">
+    <Reference Include="DevExpress.Data.Desktop.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Data.v26.1">
+    <Reference Include="DevExpress.Data.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Drawing.v26.1">
+    <Reference Include="DevExpress.Drawing.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Printing.v26.1.Core">
+    <Reference Include="DevExpress.Printing.v26.2.Core">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Utils.v26.1">
+    <Reference Include="DevExpress.Utils.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraBars.v26.1">
+    <Reference Include="DevExpress.XtraBars.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraEditors.v26.1">
+    <Reference Include="DevExpress.XtraEditors.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraLayout.v26.1">
+    <Reference Include="DevExpress.XtraLayout.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraNavBar.v26.1">
+    <Reference Include="DevExpress.XtraNavBar.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraPrinting.v26.1">
+    <Reference Include="DevExpress.XtraPrinting.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
@@ -251,10 +251,6 @@ ONLY NETCORE3-->
     <EmbeddedResource Include="AppIcon.ico" />
     <Content Include="Icon\ColorMixer_16x16.png" />
     <Content Include="Icon\ColorMixer_32x32.png" />
-    <Content Include="Icon\Library_16x16.png" />
-  </ItemGroup>
-  <ItemGroup>
-    <Content Include="Icon\Library_32x32.png" />
   </ItemGroup>
   <ItemGroup>
     <Content Include="Icon\View_16x16.png" />
@@ -293,8 +289,6 @@ ONLY NETCORE3-->
     <Content Include="Icon\Edit_32x32.png" />
     <Content Include="Icon\Edit_16x16.png" />
     <Content Include="Icon\Collage_16x16.png" />
-    <Content Include="Icon\Back_16x16.png" />
-    <Content Include="Icon\Back_32x32.png" />
     <Content Include="Icon\Close_16x16.png" />
     <Content Include="Icon\Close_32x32.png" />
     <Content Include="Icon\Film_16x16.png" />
@@ -313,11 +307,8 @@ ONLY NETCORE3-->
     <Content Include="Icon\Help_32x32.png" />
     <Content Include="Icon\Folder_16x16.png" />
     <Content Include="Icon\Folder_32x32.png" />
-    <Content Include="Icon\Forward_32x32.png" />
-    <Content Include="Icon\Forward_16x16.png" />
     <Content Include="Icon\FilterSample.png" />
     <Content Include="Icon\ItemMarked_16x16.png" />
-    <Content Include="Icon\ItemMarked_32x32.png" />
     <Content Include="Icon\Other_32x32.png" />
     <Content Include="Icon\Other_16x16.png" />
     <Content Include="Icon\RemoveFromAlbum_16x16.png" />
@@ -332,9 +323,6 @@ ONLY NETCORE3-->
     <Content Include="Icon\SelectAllMarked_32x32.png" />
     <Content Include="Icon\Slideshow_16x16.png" />
     <Content Include="Icon\Slideshow_32x32.png" />
-    <Content Include="Icon\Tile.png" />
-    <Content Include="Icon\Undo_16x16.png" />
-    <Content Include="Icon\Undo_32x32.png" />
     <Content Include="Icon\UnmarkAll_32x32.png" />
     <Content Include="Icon\Unmark_16x16.png" />
     <Content Include="Icon\Unmark_32x32.png" />

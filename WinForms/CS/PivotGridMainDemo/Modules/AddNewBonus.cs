@@ -24,19 +24,37 @@ namespace DevExpress.XtraPivotGrid.Demos.Modules {
             set { pivot = value; }
         }
 
-        void teBonusName_EditValueChanging(object sender, DevExpress.XtraEditors.Controls.ChangingEventArgs e) {
-            if(string.IsNullOrEmpty(teBonusName.Text)) {
-                buttonOK.Enabled = false;
-                beExpression.Enabled = false;
-            } else {
-                buttonOK.Enabled = true;
-                beExpression.Enabled = true;
+        const string DuplicateBonusNameMessage = "A field with this name already exists. Specify a different name.";
+
+        static string GetBonusFieldName(string bonusName) {
+            return "field_" + bonusName;
+        }
+
+        bool IsBonusNameUnique(string bonusName) {
+            string fieldName = GetBonusFieldName(bonusName);
+            foreach(PivotGridField field in PivotGrid.Fields) {
+                if(field.Name == fieldName || string.Equals(field.GetCaption(), bonusName, StringComparison.CurrentCultureIgnoreCase))
+                    return false;
             }
+            return true;
+        }
+
+        bool ValidateBonusName(string bonusName) {
+            bool isEmpty = string.IsNullOrWhiteSpace(bonusName);
+            bool isUnique = isEmpty || IsBonusNameUnique(bonusName);
+            teBonusName.ErrorText = isUnique ? string.Empty : DuplicateBonusNameMessage;
+            buttonOK.Enabled = !isEmpty && isUnique;
+            beExpression.Enabled = !isEmpty && isUnique;
+            return !isEmpty && isUnique;
+        }
+
+        void teBonusName_EditValueChanging(object sender, DevExpress.XtraEditors.Controls.ChangingEventArgs e) {
+            ValidateBonusName(e.NewValue as string);
         }
 
         PivotGridField GetNewInvisibleBonusField() {
             PivotGridField newBonusField = new PivotGridField("", PivotArea.DataArea);
-            newBonusField.Name = "field_" + teBonusName.Text;
+            newBonusField.Name = GetBonusFieldName(teBonusName.Text);
             newBonusField.Caption = teBonusName.Text;
             newBonusField.Visible = false;
             newBonusField.DataBinding = new ExpressionDataBinding(beExpression.Text);
@@ -45,6 +63,8 @@ namespace DevExpress.XtraPivotGrid.Demos.Modules {
         }
 
         private void beExpression_ButtonClick(object sender, DevExpress.XtraEditors.Controls.ButtonPressedEventArgs e) {
+            if(!ValidateBonusName(teBonusName.Text))
+                return;
             PivotGridField newBonus = GetNewInvisibleBonusField();
             PivotGrid.Fields.Add(newBonus);
             PivotGrid.ShowExpressionEditor(newBonus);
@@ -53,6 +73,8 @@ namespace DevExpress.XtraPivotGrid.Demos.Modules {
         }
 
         private void buttonOK_Click(object sender, EventArgs e) {
+            if(!ValidateBonusName(teBonusName.Text))
+                return;
             PivotGridField newBonus = GetNewInvisibleBonusField();
             newBonus.Visible = true;
             newBonus.AreaIndex = PivotGrid.GetFieldsByArea(PivotArea.DataArea).Count;

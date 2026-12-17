@@ -1,0 +1,228 @@
+﻿@namespace DevExpress.AI.Demos
+@using DevExpress.AI.Demos.Models
+@using DevExpress.AI.Demos.Services.AGUIHITL
+@using DevExpress.Blazor
+
+<section class="@CssClass">
+    <div class="dx-hitl-card-header d-flex align-items-center justify-content-between p-3">
+        <div class="dx-hitl-card-header-text">
+            @Title
+        </div>
+        <div class="dx-hitl-card-header-number">
+            @PurchaseOrder.Number
+        </div>
+    </div>
+
+    <div class="d-flex flex-column p-3 gap-3">
+        <div class="d-grid dx-hitl-summary-grid">
+            <div class="dx-hitl-summary-entry d-flex flex-grow-1 flex-column">
+                <span>Vendor</span>
+                <strong>@PurchaseOrder.VendorName</strong>
+            </div>
+            <div class="dx-hitl-summary-entry d-flex flex-grow-1 flex-column">
+                <span>Office</span>
+                <strong>@PurchaseOrder.Office</strong>
+            </div>
+            <div class="dx-hitl-summary-entry d-flex flex-grow-1 flex-column">
+                <span>Delivery</span>
+                <strong>@PurchaseOrder.DeliveryEstimate</strong>
+            </div>
+        </div>
+
+        <DxGrid Data="@PurchaseOrder.Lines"
+                CssClass="dx-hitl-grid"
+                AllowSort="false"
+                PageSize="4"
+                EditMode="GridEditMode.EditRow"
+                EditModelSaving="OnEditModelSaving"
+                KeyFieldName="@nameof(PurchaseOrderLine.ProductId)"
+                ColumnResizeMode="GridColumnResizeMode.NextColumn">
+            <Columns>
+                <DxGridDataColumn FieldName="@nameof(PurchaseOrderLine.ProductId)"
+                                  Caption="Product ID"
+                                  ReadOnly="true"
+                                  Width="20%" />
+                <DxGridDataColumn FieldName="@nameof(PurchaseOrderLine.Item)"
+                                  Caption="Item"
+                                  ReadOnly="true"
+                                  Width="20%" />
+                <DxGridDataColumn FieldName="@nameof(PurchaseOrderLine.Quantity)"
+                                  Caption="Quantity"
+                                  Width="20%" />
+                <DxGridDataColumn FieldName="@nameof(PurchaseOrderLine.UnitPrice)"
+                                  Caption="Unit Price"
+                                  ReadOnly="true"
+                                  Width="20%">
+                    <CellDisplayTemplate>
+                        @AGUISharedTemplateHelper.FormatCurrency((decimal)context.Value)
+                    </CellDisplayTemplate>
+                </DxGridDataColumn>
+                <DxGridDataColumn FieldName="@nameof(PurchaseOrderLine.Amount)"
+                                  Caption="Amount"
+                                  ReadOnly="true"
+                                  Width="20%">
+                    <CellDisplayTemplate>
+                        @AGUISharedTemplateHelper.FormatCurrency((decimal)context.Value)
+                    </CellDisplayTemplate>
+                </DxGridDataColumn>
+                @if(Approved == null) {
+                    <DxGridCommandColumn EditButtonVisible="true"
+                                         NewButtonVisible="false"
+                                         DeleteButtonVisible="false"
+                                         Width="80px" />
+                }
+            </Columns>
+        </DxGrid>
+
+        <div class="d-flex gap-3 align-items-center justify-content-end">
+            @if(Approved == null) {
+                <div class="dx-hitl-check d-flex flex-grow-1 align-items-center gap-2">
+                    <div class="@GetCheckIconCssClass()">
+                        @(IsWithinBudget ? AGUISharedIcons.Checkmark : AGUISharedIcons.Cancel)
+                    </div>
+                    <div class="dx-hitl-check-text d-flex flex-column gap-1">
+                        <div class="dx-hitl-check-text-title overflow-hidden">
+                            @(IsWithinBudget ? "Budget available" : "Budget check failed")
+                        </div>
+                        <div class="overflow-hidden">
+                            @AGUISharedTemplateHelper.FormatCurrency(AGUIHITLRepository.Budget) remaining this quarter.
+                        </div>
+                    </div>
+                </div>
+            }
+            <div class="dx-hitl-total-wording">
+                Total
+            </div>
+            <div class="dx-hitl-total-value">
+                @AGUISharedTemplateHelper.FormatCurrency(PurchaseOrder.Total)
+            </div>
+        </div>
+    </div>
+
+    @ChildContent
+</section>
+
+<style>
+    .dx-hitl-card {
+        width: 100%;
+        margin: 0 0 10px;
+        overflow: hidden;
+        border: 1px solid var(--dxds-color-border-subtle, var(--bs-border-color));
+        border-radius: 8px;
+        background: var(--dxds-color-bg, var(--bs-body-bg));
+    }
+
+    .dx-hitl-card-header {
+        border-bottom: 1px solid var(--dxds-color-border-subtle, var(--bs-border-color));
+    }
+
+    .dx-hitl-card-header-text {
+        font-size: var(--dxds-font-size-title-sm, 16px);
+        font-weight: var(--dxds-font-weight-title-default, 600);
+        line-height: var(--dxds-line-height-title-sm, 24px);
+    }
+
+    .dx-hitl-card-header-number {
+        color: var(--dxds-color-content-subtle, #444);
+        font-size: var(--dxds-font-size-base-md, 14px);
+        font-weight: var(--dxds-font-weight-base-strong, 600);
+        line-height: var(--dxds-line-height-base-md, 20px);
+    }
+
+    .dx-hitl-summary-grid {
+        grid-template-columns: 1fr 1fr 1fr;
+        gap: 8px 12px;
+    }
+
+    .dx-hitl-summary-entry {
+        gap: 4px;
+    }
+
+    .dx-hitl-summary-grid span {
+        display: block;
+        color: var(--dxds-color-content-subtle, var(--bs-gray-700));
+    }
+
+    .dx-hitl-summary-grid strong {
+        display: block;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+        font-weight: var(--dxds-font-weight-base-strong, 700);
+    }
+
+    .dx-hitl-grid {
+        --dxbl-grid-border-radius: 8px;
+    }
+
+    .dx-hitl-grid td {
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+    }
+
+    .dx-hitl-check {
+        min-width: 0;
+    }
+
+    .dx-hitl-check-icon {
+        padding: 6px;
+        border-radius: 50%;
+        border: 1px solid var(--dxds-color-border-success, var(--bs-success));
+        color: var(--dxds-color-content-success, var(--bs-success));
+        background: var(--dxds-color-bg-success-subtler, var(--bs-success-bg-subtle));
+    }
+
+    .dx-hitl-check-icon-rejected {
+        border-color: var(--dxds-color-border-danger, var(--bs-danger));
+        color: var(--dxds-color-content-danger, var(--bs-danger));
+        background: var(--dxds-color-bg-danger-subtler, var(--bs-danger-bg-subtle));
+    }
+
+    .dx-hitl-check-text {
+        min-width: 0;
+    }
+
+    .dx-hitl-check-text div {
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+
+    .dx-hitl-check-text-title {
+        font-weight: var(--dxds-font-weight-base-strong, 700);
+        line-height: 20px;
+    }
+
+    .dx-hitl-total-value {
+        font-size: var(--dxds-font-size-title-lg, 24px);
+        font-weight: var(--dxds-font-weight-title-default, 600);
+        line-height: normal;
+    }
+
+    @@media (max-width: 700px) {
+        .dx-hitl-summary-grid {
+            grid-template-columns: 1fr;
+        }
+    }
+</style>
+
+@code {
+    [Parameter] public string CssClass { get; set; } = "dx-hitl-card";
+    [Parameter] public string Title { get; set; } = "";
+    [Parameter] public PurchaseOrder PurchaseOrder { get; set; } = default!;
+    [Parameter] public bool? Approved { get; set; }
+    [Parameter] public RenderFragment ChildContent { get; set; }
+
+    bool IsWithinBudget => PurchaseOrder.Total <= AGUIHITLRepository.Budget;
+
+    string GetCheckIconCssClass() {
+        var cssClass = "dx-hitl-check-icon d-flex align-items-center justify-content-center";
+        return IsWithinBudget ? cssClass : cssClass + " dx-hitl-check-icon-rejected";
+    }
+
+    void OnEditModelSaving(GridEditModelSavingEventArgs args) {
+        var item = (PurchaseOrderLine)args.DataItem;
+        var editModel = (PurchaseOrderLine)args.EditModel;
+        item.Quantity = editModel.Quantity;
+    }
+}

@@ -126,30 +126,5 @@
   <metadata name="documentViewerRibbonController1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
     <value>281, 17</value>
   </metadata>
-  <assembly alias="DevExpress.Data.v26.1" name="DevExpress.Data.v26.1, Culture=neutral"></assembly>
-  <data name="showDesignerBarItem.ImageOptions.SvgImage" type="DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        AAEAAAD/////AQAAAAAAAAAMAgAAAFlEZXZFeHByZXNzLkRhdGEudjI1LjEsIFZlcnNpb249MjUuMS4w
-        LjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49Nzk4NjhiODE0N2I1ZWFlNAUBAAAAHURl
-        dkV4cHJlc3MuVXRpbHMuU3ZnLlN2Z0ltYWdlAQAAAAREYXRhBwICAAAACQMAAAAPAwAAAB0EAAAC77u/
-        PD94bWwgdmVyc2lvbj0nMS4wJyBlbmNvZGluZz0nVVRGLTgnPz4NCjxzdmcgeD0iMHB4IiB5PSIwcHgi
-        IHZpZXdCb3g9IjAgMCAzMiAzMiIgdmVyc2lvbj0iMS4xIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcv
-        MjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB4bWw6c3Bh
-        Y2U9InByZXNlcnZlIj4NCiAgPHBhdGggZD0iTTIsMzBoMjhWMkwyLDMweiBNMjYsMjZIMTBsMTYtMTZW
-        MjZ6IiBmaWxsPSIjRkZCMTE1IiBjbGFzcz0iWWVsbG93IiAvPg0KICA8Zz4NCiAgICA8ZyBvcGFjaXR5
-        PSIwLjQiIGNsYXNzPSJzdDAiPg0KICAgICAgPHBvbHlnb24gcG9pbnRzPSIyMCwyMyAyNCwyNCAyMywy
-        MCAgICIgZmlsbD0iIzcyNzI3MiIgb3BhY2l0eT0iMC40IiBjbGFzcz0iQmxhY2siIC8+DQogICAgPC9n
-        Pg0KICAgIDxwb2x5Z29uIHBvaW50cz0iMjIsMjMuNSAyNCwyNCAyMy41LDIyICAiIGZpbGw9IiM3Mjcy
-        NzIiIGNsYXNzPSJCbGFjayIgLz4NCiAgPC9nPg0KICA8cG9seWdvbiBwb2ludHM9IjIwLDIzIDgsMTAu
-        OSAxMC45LDggMjMsMjAgIiBmaWxsPSIjMTE3N0Q3IiBjbGFzcz0iQmx1ZSIgLz4NCiAgPHJlY3QgeD0i
-        NiIgeT0iMjgiIHdpZHRoPSIyIiBoZWlnaHQ9IjIiIGZpbGw9IiNGRkZGRkYiIGNsYXNzPSJXaGl0ZSIg
-        Lz4NCiAgPHJlY3QgeD0iMTAiIHk9IjI4IiB3aWR0aD0iMiIgaGVpZ2h0PSIyIiBmaWxsPSIjRkZGRkZG
-        IiBjbGFzcz0iV2hpdGUiIC8+DQogIDxyZWN0IHg9IjE0IiB5PSIyOCIgd2lkdGg9IjIiIGhlaWdodD0i
-        MiIgZmlsbD0iI0ZGRkZGRiIgY2xhc3M9IldoaXRlIiAvPg0KICA8cmVjdCB4PSIxOCIgeT0iMjgiIHdp
-        ZHRoPSIyIiBoZWlnaHQ9IjIiIGZpbGw9IiNGRkZGRkYiIGNsYXNzPSJXaGl0ZSIgLz4NCiAgPHJlY3Qg
-        eD0iMjIiIHk9IjI4IiB3aWR0aD0iMiIgaGVpZ2h0PSIyIiBmaWxsPSIjRkZGRkZGIiBjbGFzcz0iV2hp
-        dGUiIC8+DQogIDxyZWN0IHg9IjI2IiB5PSIyOCIgd2lkdGg9IjIiIGhlaWdodD0iMiIgZmlsbD0iI0ZG
-        RkZGRiIgY2xhc3M9IldoaXRlIiAvPg0KPC9zdmc+Cw==
-</value>
-  </data>
+  <assembly alias="DevExpress.Data.v26.2" name="DevExpress.Data.v26.2, Culture=neutral"></assembly>
 </root>

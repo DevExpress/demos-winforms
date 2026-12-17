@@ -1,0 +1,13 @@
+﻿@namespace DevExpress.AI.Demos
+
+<div class="dx-order-summary-entry">
+    <div class="dx-order-summary-wording">@Label</div>
+    <div class="dx-order-summary-value">
+        @ChildContent
+    </div>
+</div>
+
+@code {
+    [Parameter] public string Label { get; set; } = default!;
+    [Parameter] public RenderFragment ChildContent { get; set; } = default!;
+}

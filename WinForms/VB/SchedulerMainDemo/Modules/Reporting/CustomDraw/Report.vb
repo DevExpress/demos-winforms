@@ -6,6 +6,7 @@ Imports DevExpress.XtraScheduler.Native
 Imports System.Drawing.Drawing2D
 Imports DevExpress.Utils.Controls
 Imports DevExpress.Utils
+Imports System.ComponentModel
 
 Namespace DevExpress.XtraScheduler.Demos.Reporting.CustomDraw
 
@@ -36,6 +37,7 @@ Namespace DevExpress.XtraScheduler.Demos.Reporting.CustomDraw
             InitializeComponent()
         End Sub
 
+        <DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)>
         Public Property AllowCustomDrawDayHeader As Boolean
             Get
                 Return _allowCustomDrawDayHeader
@@ -46,6 +48,7 @@ Namespace DevExpress.XtraScheduler.Demos.Reporting.CustomDraw
             End Set
         End Property
 
+        <DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)>
         Public Property AllowCustomDrawResourceHeader As Boolean
             Get
                 Return _allowCustomDrawResourceHeader
@@ -56,6 +59,7 @@ Namespace DevExpress.XtraScheduler.Demos.Reporting.CustomDraw
             End Set
         End Property
 
+        <DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)>
         Public Property AllowCustomDrawAllDayArea As Boolean
             Get
                 Return _allowCustomDrawAllDayArea
@@ -66,6 +70,7 @@ Namespace DevExpress.XtraScheduler.Demos.Reporting.CustomDraw
             End Set
         End Property
 
+        <DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)>
         Public Property AllowCustomDrawTimeCell As Boolean
             Get
                 Return _allowCustomDrawTimeCell
@@ -76,6 +81,7 @@ Namespace DevExpress.XtraScheduler.Demos.Reporting.CustomDraw
             End Set
         End Property
 
+        <DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)>
         Public Property AllowCustomDrawTimeRuler As Boolean
             Get
                 Return _allowCustomDrawTimeRuler
@@ -86,6 +92,7 @@ Namespace DevExpress.XtraScheduler.Demos.Reporting.CustomDraw
             End Set
         End Property
 
+        <DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)>
         Public Property AllowCustomDrawAppointment As Boolean
             Get
                 Return _allowCustomDrawAppointment
@@ -96,6 +103,7 @@ Namespace DevExpress.XtraScheduler.Demos.Reporting.CustomDraw
             End Set
         End Property
 
+        <DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)>
         Public Property AllowCustomDrawAppointmentBackground As Boolean
             Get
                 Return _allowCustomDrawAppointmentBackground

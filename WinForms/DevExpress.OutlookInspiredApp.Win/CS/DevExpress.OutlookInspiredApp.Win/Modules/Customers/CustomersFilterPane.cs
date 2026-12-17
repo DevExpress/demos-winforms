@@ -11,7 +11,6 @@ namespace DevExpress.DevAV.Modules {
             InitializeComponent();
             this.accordionPresenterCore = CreateAccordionPresenter();
             BindCommands();
-            FluentIconHelper.SwapFluentIcons(this);
         }
         protected override void OnDisposing() {
             Presenter.Dispose();

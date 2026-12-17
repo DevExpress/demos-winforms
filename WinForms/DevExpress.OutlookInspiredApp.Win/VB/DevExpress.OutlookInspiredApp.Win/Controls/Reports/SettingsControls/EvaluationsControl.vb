@@ -1,6 +1,5 @@
 Imports System
 Imports System.Windows.Forms
-Imports DevExpress.DevAV.Common.Utils
 
 Namespace DevExpress.DevAV
 
@@ -13,7 +12,6 @@ Namespace DevExpress.DevAV
 
         Public Sub New()
             InitializeComponent()
-            SwapFluentIcons(Me)
         End Sub
 
         Public Sub New(ByVal callback As Action(Of Boolean), ByVal defaultValue As Boolean)

@@ -11,7 +11,10 @@ Imports DevExpress.DXperience.Demos
 Imports DevExpress.Internal
 Imports DevExpress.Utils
 Imports DevExpress.XtraEditors
+#If Not NET
+Imports DevExpress.Data.NetCompatibility.Extensions
 
+#End If
 Namespace XtraReportsDemos
 
     Public Class frmMain
@@ -180,7 +183,7 @@ Namespace XtraReportsDemos
             Using manifestResourceStream As Stream = assembly.GetManifestResourceStream(manifestResourceName)
                 If manifestResourceStream Is Nothing Then Return Nothing
                 Dim data As Byte() = New Byte(CInt(manifestResourceStream.Length) - 1) {}
-                manifestResourceStream.Read(data, 0, data.Length)
+                manifestResourceStream.ReadExactly(data)
                 Try
                     Dim location As String = Path.GetDirectoryName(GetType(frmMain).Assembly.Location)
                     Dim fullAssemblyPath As String = Path.Combine(location, assemblyName)

@@ -135,39 +135,4 @@
         tv4B/kd2ds88PKEAAAAASUVORK5CYII=
 </value>
   </data>
-  <assembly alias="DevExpress.Data.v26.1" name="DevExpress.Data.v26.1, Culture=neutral"></assembly>
-  <data name="tabAppearance.ImageOptions.SvgImage" type="DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        AAEAAAD/////AQAAAAAAAAAMAgAAAFlEZXZFeHByZXNzLkRhdGEudjI2LjEsIFZlcnNpb249MjYuMS4w
-        LjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49Nzk4NjhiODE0N2I1ZWFlNAUBAAAAHURl
-        dkV4cHJlc3MuVXRpbHMuU3ZnLlN2Z0ltYWdlAQAAAAREYXRhBwICAAAACQMAAAAPAwAAAGIBAAAC77u/
-        PD94bWwgdmVyc2lvbj0nMS4wJyBlbmNvZGluZz0nVVRGLTgnPz4NCjxzdmcgdmlld0JveD0iLTMuNCAt
-        NCAzMiAzMiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4NCiAgPGcgaWQ9IkxheWVy
-        XzEiIHRyYW5zZm9ybT0idHJhbnNsYXRlKC0zLjQsIC00KSI+DQogICAgPGcgaWQ9IlJhdGluZ18xXyI+
-        DQogICAgICA8cG9seWdvbiBwb2ludHM9IjE2LDQgMTkuOSwxMS45IDI4LjYsMTMuMiAyMi4zLDE5LjMg
-        MjMuOCwyOCAxNiwyMy45IDguMiwyOCA5LjcsMTkuMyAzLjQsMTMuMiAxMi4xLDExLjkgICIgZmlsbD0i
-        IzcyNzI3MiIgY2xhc3M9IkJsYWNrIiAvPg0KICAgIDwvZz4NCiAgPC9nPg0KPC9zdmc+Cw==
-</value>
-  </data>
-  <data name="tabOptions.ImageOptions.SvgImage" type="DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        AAEAAAD/////AQAAAAAAAAAMAgAAAFlEZXZFeHByZXNzLkRhdGEudjI2LjEsIFZlcnNpb249MjYuMS4w
-        LjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49Nzk4NjhiODE0N2I1ZWFlNAUBAAAAHURl
-        dkV4cHJlc3MuVXRpbHMuU3ZnLlN2Z0ltYWdlAQAAAAREYXRhBwICAAAACQMAAAAPAwAAAEADAAAC77u/
-        PD94bWwgdmVyc2lvbj0nMS4wJyBlbmNvZGluZz0nVVRGLTgnPz4NCjxzdmcgdmlld0JveD0iLTIgLTIg
-        MzIgMzIiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+DQogIDxnIGlkPSJMYXllcl8x
-        IiB0cmFuc2Zvcm09InRyYW5zbGF0ZSgtMiwgLTIpIj4NCiAgICA8ZyBpZD0iU2V0dGluZ3MiPg0KICAg
-        ICAgPHBhdGggZD0iTTMwLCAxOEwzMCwgMTRMMjUuNiwgMTMuM0MyNS40LCAxMi41IDI1LjEsIDExLjgg
-        MjQuNywgMTEuMkwyNy4zLCA3LjZMMjQuNSwgNC44TDIwLjksIDcuNEMyMC4yLCA3IDE5LjUsIDYuNyAx
-        OC44LCA2LjVMMTgsIDJMMTQsIDJMMTMuMywgNi40QzEyLjUsIDYuNiAxMS44LCA2LjkgMTEuMiwgNy4z
-        TDcuNSwgNC43TDQuNywgNy41TDcuMywgMTEuMUM2LjksIDExLjggNi42LCAxMi41IDYuNCwgMTMuMkwy
-        LCAxNEwyLCAxOEw2LjQsIDE4LjdDNi42LCAxOS41IDYuOSwgMjAuMiA3LjMsIDIwLjhMNC43LCAyNC40
-        TDcuNSwgMjcuMkwxMS4xLCAyNC42QzExLjgsIDI1IDEyLjUsIDI1LjMgMTMuMiwgMjUuNUwxNCwgMzBM
-        MTgsIDMwTDE4LjcsIDI1LjZDMTkuNSwgMjUuNCAyMC4yLCAyNS4xIDIwLjgsIDI0LjdMMjQuNCwgMjcu
-        M0wyNy4yLCAyNC41TDI0LjYsIDIwLjlDMjUsIDIwLjIgMjUuMywgMTkuNSAyNS41LCAxOC44TDMwLCAx
-        OHpNMTYsIDIwQzEzLjgsIDIwIDEyLCAxOC4yIDEyLCAxNkMxMiwgMTMuOCAxMy44LCAxMiAxNiwgMTJD
-        MTguMiwgMTIgMjAsIDEzLjggMjAsIDE2QzIwLCAxOC4yIDE4LjIsIDIwIDE2LCAyMHoiIGZpbGw9IiM3
-        MjcyNzIiIGNsYXNzPSJCbGFjayIgLz4NCiAgICA8L2c+DQogIDwvZz4NCjwvc3ZnPgs=
-</value>
-  </data>
 </root>

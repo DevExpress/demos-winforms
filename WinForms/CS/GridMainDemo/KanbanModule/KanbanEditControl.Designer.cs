@@ -24,7 +24,6 @@
         /// </summary>
         private void InitializeComponent() {
             DevExpress.XtraEditors.TileItemElement tileItemElement1 = new DevExpress.XtraEditors.TileItemElement();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(KanbanEditControl));
             this.layoutControl1 = new DevExpress.XtraLayout.LayoutControl();
             this.progressBarControl1 = new DevExpress.XtraEditors.ProgressBarControl();
             this.gridControl1 = new DevExpress.XtraGrid.GridControl();
@@ -198,7 +197,7 @@
             // addMemberItem
             // 
             tileItemElement1.ImageOptions.ImageAlignment = DevExpress.XtraEditors.TileItemContentAlignment.MiddleCenter;
-            tileItemElement1.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("resource.SvgImage")));
+            tileItemElement1.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_simplecontextbutton1";
             tileItemElement1.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             tileItemElement1.Text = "";
             this.addMemberItem.Elements.Add(tileItemElement1);

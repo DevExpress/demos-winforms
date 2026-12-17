@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?><Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" DefaultTargets="Build" ToolsVersion="16.0">
+﻿<?xml version="1.0" encoding="utf-8"?><Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" DefaultTargets="Build" ToolsVersion="18.0">
   <PropertyGroup>
     <OptionInfer>On</OptionInfer>
     <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
@@ -13,7 +13,7 @@
     </RootNamespace>
     <BaseIntermediateOutputPath>obj_netFW</BaseIntermediateOutputPath>
     <DoNotCopyLocalIfInGac>true</DoNotCopyLocalIfInGac>
-    <ConvertToNet8Windows />
+    <ConvertToNet10Windows />
     <PlatformTarget>AnyCPU</PlatformTarget>
     <Prefer32Bit>true</Prefer32Bit>
     <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
@@ -56,72 +56,72 @@
 </ItemGroup>
 ONLY NETCORE3-->
   <ItemGroup>
-    <Reference Include="DevExpress.Data.Desktop.v26.1">
+    <Reference Include="DevExpress.Data.Desktop.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Data.v26.1">
-      <Name>DevExpress.Data.v26.1</Name>
+    <Reference Include="DevExpress.Data.v26.2">
+      <Name>DevExpress.Data.v26.2</Name>
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Drawing.v26.1">
+    <Reference Include="DevExpress.Drawing.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Printing.v26.1.Core">
+    <Reference Include="DevExpress.Printing.v26.2.Core">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Office.v26.1.Core">
+    <Reference Include="DevExpress.Office.v26.2.Core">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.RichEdit.v26.1.Core">
+    <Reference Include="DevExpress.RichEdit.v26.2.Core">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Tutorials.v26.1">
+    <Reference Include="DevExpress.Tutorials.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Utils.v26.1">
+    <Reference Include="DevExpress.Utils.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraBars.v26.1">
+    <Reference Include="DevExpress.XtraBars.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraEditors.v26.1">
+    <Reference Include="DevExpress.XtraEditors.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraGrid.v26.1">
+    <Reference Include="DevExpress.XtraGrid.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraNavBar.v26.1">
+    <Reference Include="DevExpress.XtraNavBar.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraRichEdit.v26.1">
+    <Reference Include="DevExpress.XtraRichEdit.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraTreeList.v26.1">
+    <Reference Include="DevExpress.XtraTreeList.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraVerticalGrid.v26.1">
+    <Reference Include="DevExpress.XtraVerticalGrid.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.BonusSkins.v26.1">
+    <Reference Include="DevExpress.BonusSkins.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Images.v26.1">
+    <Reference Include="DevExpress.Images.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>

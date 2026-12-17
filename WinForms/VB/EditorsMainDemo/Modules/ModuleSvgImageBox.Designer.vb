@@ -190,7 +190,6 @@ Namespace DevExpress.XtraEditors.Demos
             Dim svgImageItem162 As DevExpress.XtraEditors.SvgImageItem = New DevExpress.XtraEditors.SvgImageItem("82/1")
             Dim svgImageItem163 As DevExpress.XtraEditors.SvgImageItem = New DevExpress.XtraEditors.SvgImageItem("83")
             Dim svgImageItem164 As DevExpress.XtraEditors.SvgImageItem = New DevExpress.XtraEditors.SvgImageItem("83/1")
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.XtraEditors.Demos.ModuleSvgImageBox))
             Me.svgImageBox = New DevExpress.XtraEditors.SvgImageBox()
             Me.toolTipController = New DevExpress.Utils.ToolTipController(Me.components)
             Me.layoutControl1 = New DevExpress.XtraLayout.LayoutControl()
@@ -1015,7 +1014,7 @@ Namespace DevExpress.XtraEditors.Demos
             ' 
             Me.barButtonItem1.Caption = "Export To SVG"
             Me.barButtonItem1.Id = 1
-            Me.barButtonItem1.ImageOptions.SvgImage = CType((resources.GetObject("barButtonItem1.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.barButtonItem1.ImageOptions.ImageUri.Uri = "export/export"
             Me.barButtonItem1.Name = "barButtonItem1"
             AddHandler Me.barButtonItem1.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.OnExportBarButtonItemClick)
             ' 

@@ -165,7 +165,7 @@ Namespace DevExpress.XtraMap.Demos
             ' 
             Me.ExportBarButtonItem.Caption = "Save to KML"
             Me.ExportBarButtonItem.Id = 7
-            Me.ExportBarButtonItem.ImageOptions.SvgImage = Global.DevExpress.XtraMap.Demos.Properties.Resources.Export
+            Me.ExportBarButtonItem.ImageOptions.ImageUri.Uri = "export/export"
             Me.ExportBarButtonItem.Name = "ExportBarButtonItem"
             AddHandler Me.ExportBarButtonItem.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.OnExportBarButtonItemClick)
             ' 

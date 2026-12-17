@@ -114,8 +114,7 @@ namespace DevExpress.DevAV.Modules {
             this.biSave.Caption = "Save";
             this.biSave.Id = 1;
             this.biSave.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.biSave.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.biSave.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Save.svg";
+            this.biSave.ImageOptions.ImageUri.Uri = "icon/save;Neutral";
             this.biSave.Name = "biSave";
             
             
@@ -123,8 +122,7 @@ namespace DevExpress.DevAV.Modules {
             this.biClose.Caption = "Close";
             this.biClose.Id = 2;
             this.biClose.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.biClose.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.biClose.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Close.svg";
+            this.biClose.ImageOptions.ImageUri.Uri = "icon/close_circle";
             this.biClose.ItemShortcut = new DevExpress.XtraBars.BarShortcut(System.Windows.Forms.Keys.Escape);
             this.biClose.Name = "biClose";
             
@@ -133,8 +131,7 @@ namespace DevExpress.DevAV.Modules {
             this.biSaveAndClose.Caption = "Save && Close";
             this.biSaveAndClose.Id = 3;
             this.biSaveAndClose.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.biSaveAndClose.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.biSaveAndClose.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.SaveAndClose.svg";
+            this.biSaveAndClose.ImageOptions.ImageUri.Uri = "icon/save_close";
             this.biSaveAndClose.Name = "biSaveAndClose";
             
             
@@ -142,8 +139,7 @@ namespace DevExpress.DevAV.Modules {
             this.biDelete.Caption = "Delete";
             this.biDelete.Id = 4;
             this.biDelete.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.biDelete.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.biDelete.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Delete.svg";
+            this.biDelete.ImageOptions.ImageUri.Uri = "icon/close";
             this.biDelete.Name = "biDelete";
             
             
@@ -151,8 +147,7 @@ namespace DevExpress.DevAV.Modules {
             this.biPrint.Caption = "Print";
             this.biPrint.Id = 8;
             this.biPrint.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.biPrint.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.biPrint.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Print.svg";
+            this.biPrint.ImageOptions.ImageUri.Uri = "icon/printer";
             this.biPrint.Name = "biPrint";
             
             
@@ -160,8 +155,7 @@ namespace DevExpress.DevAV.Modules {
             this.biPrintPreview.Caption = "Print Preview";
             this.biPrintPreview.Id = 9;
             this.biPrintPreview.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.biPrintPreview.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.biPrintPreview.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.PrintPreview.svg";
+            this.biPrintPreview.ImageOptions.ImageUri.Uri = "icon/merge_field_view_data";
             this.biPrintPreview.Name = "biPrintPreview";
             
             
@@ -169,8 +163,7 @@ namespace DevExpress.DevAV.Modules {
             this.barExportItem.Caption = "Export";
             this.barExportItem.Id = 11;
             this.barExportItem.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.barExportItem.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.barExportItem.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Export.svg";
+            this.barExportItem.ImageOptions.ImageUri.Uri = "icon/save_export";
             this.barExportItem.ImageOptions.LargeImageIndex = 50;
             this.barExportItem.Name = "barExportItem";
             
@@ -180,8 +173,7 @@ namespace DevExpress.DevAV.Modules {
             this.biHigh.CategoryGuid = new System.Guid("6ffddb2b-9015-4d97-a4c1-91613e0ef537");
             this.biHigh.Id = 16;
             this.biHigh.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.biHigh.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.biHigh.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.High.svg";
+            this.biHigh.ImageOptions.ImageUri.Uri = "icon/arrow_trending_up_red";
             this.biHigh.Name = "biHigh";
             
             
@@ -190,8 +182,7 @@ namespace DevExpress.DevAV.Modules {
             this.biMedium.CategoryGuid = new System.Guid("6ffddb2b-9015-4d97-a4c1-91613e0ef537");
             this.biMedium.Id = 17;
             this.biMedium.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.biMedium.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.biMedium.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Medium.svg";
+            this.biMedium.ImageOptions.ImageUri.Uri = "icon/arrow_trending_up";
             this.biMedium.Name = "biMedium";
             
             
@@ -200,8 +191,7 @@ namespace DevExpress.DevAV.Modules {
             this.biLow.CategoryGuid = new System.Guid("6ffddb2b-9015-4d97-a4c1-91613e0ef537");
             this.biLow.Id = 18;
             this.biLow.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.biLow.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.biLow.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Low.svg";
+            this.biLow.ImageOptions.ImageUri.Uri = "icon/arrow_trending_up_yellow";
             this.biLow.Name = "biLow";
             
             
@@ -210,8 +200,7 @@ namespace DevExpress.DevAV.Modules {
             this.biUnlikely.CategoryGuid = new System.Guid("6ffddb2b-9015-4d97-a4c1-91613e0ef537");
             this.biUnlikely.Id = 19;
             this.biUnlikely.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.biUnlikely.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.biUnlikely.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Unlike.svg";
+            this.biUnlikely.ImageOptions.ImageUri.Uri = "icon/arrow_trending_down;Neutral";
             this.biUnlikely.Name = "biUnlikely";
             
             

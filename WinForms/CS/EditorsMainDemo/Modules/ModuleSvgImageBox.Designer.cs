@@ -188,7 +188,6 @@
             DevExpress.XtraEditors.SvgImageItem svgImageItem162 = new DevExpress.XtraEditors.SvgImageItem("82/1");
             DevExpress.XtraEditors.SvgImageItem svgImageItem163 = new DevExpress.XtraEditors.SvgImageItem("83");
             DevExpress.XtraEditors.SvgImageItem svgImageItem164 = new DevExpress.XtraEditors.SvgImageItem("83/1");
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ModuleSvgImageBox));
             this.svgImageBox = new DevExpress.XtraEditors.SvgImageBox();
             this.toolTipController = new DevExpress.Utils.ToolTipController(this.components);
             this.layoutControl1 = new DevExpress.XtraLayout.LayoutControl();
@@ -1039,7 +1038,7 @@
             // 
             this.barButtonItem1.Caption = "Export To SVG";
             this.barButtonItem1.Id = 1;
-            this.barButtonItem1.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("barButtonItem1.ImageOptions.SvgImage")));
+            this.barButtonItem1.ImageOptions.ImageUri.Uri = "export/export";
             this.barButtonItem1.Name = "barButtonItem1";
             this.barButtonItem1.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.OnExportBarButtonItemClick);
             // 

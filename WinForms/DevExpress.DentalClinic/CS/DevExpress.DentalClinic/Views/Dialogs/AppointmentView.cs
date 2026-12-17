@@ -9,6 +9,7 @@ using DevExpress.XtraEditors;
 using DevExpress.XtraEditors.Calendar;
 using DevExpress.XtraEditors.Controls;
 using DevExpress.XtraLayout;
+using System.ComponentModel;
 
 namespace DevExpress.DentalClinic.View {
     public partial class AppointmentView : XtraUserControl, IFreeDateTimeService {
@@ -47,6 +48,7 @@ namespace DevExpress.DentalClinic.View {
             else
                 e.IsDisabled = true;
         }
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public Appointment Appointment { get; set; }
         void InitializeBindings() {
             var fluentAPI = mvvmContext1.OfType<AppointmentViewModel>();
@@ -107,9 +109,13 @@ namespace DevExpress.DentalClinic.View {
             if(!e.HitInfo.HitTest.InRowCheckBox)
                 e.Node.Checked = !e.Node.Checked;
         }
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public HashSet<DateTime> FreeDays { get; set; }
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public DateTime LastAppointmentDay { get; set; }
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public HashSet<DateTimeRange> FreeTimes { get; set; }
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public List<IGrouping<DateTime, DateTimeRange>> Dates { get; set; }
     }
 }

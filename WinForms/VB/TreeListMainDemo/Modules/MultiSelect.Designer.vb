@@ -22,7 +22,6 @@ Namespace DevExpress.XtraTreeList.Demos
         ''' </summary>
         Private Sub InitializeComponent()
             Me.components = New System.ComponentModel.Container()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.XtraTreeList.Demos.MultiSelect))
             Me.treeList = New DevExpress.XtraTreeList.TreeList()
             Me.treeListColumn1 = New DevExpress.XtraTreeList.Columns.TreeListColumn()
             Me.treeListColumn2 = New DevExpress.XtraTreeList.Columns.TreeListColumn()
@@ -136,12 +135,12 @@ Namespace DevExpress.XtraTreeList.Demos
             ' 
             ' svgImageCollection1
             ' 
-            Me.svgImageCollection1.Add("User", CType((resources.GetObject("svgImageCollection1.User")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Marketing", CType((resources.GetObject("svgImageCollection1.Marketing")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Employeer", CType((resources.GetObject("svgImageCollection1.Employeer")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("User1", CType((resources.GetObject("svgImageCollection1.User1")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Engineering", CType((resources.GetObject("svgImageCollection1.Engineering")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Sales", CType((resources.GetObject("svgImageCollection1.Sales")), DevExpress.Utils.Svg.SvgImage))
+            Me.svgImageCollection1.Add("User", "icon%20builder/actions_user")
+            Me.svgImageCollection1.Add("Marketing", "windemoicons/treelistmaindemo/treelistmaindemo_marketing")
+            Me.svgImageCollection1.Add("Employeer", "windemoicons/windemo_employeer")
+            Me.svgImageCollection1.Add("User1", "windemoicons/treelistmaindemo/treelistmaindemo_user1")
+            Me.svgImageCollection1.Add("Engineering", "windemoicons/treelistmaindemo/treelistmaindemo_engineering")
+            Me.svgImageCollection1.Add("Sales", "windemoicons/treelistmaindemo/treelistmaindemo_marketing")
             ' 
             ' sidePanel1
             ' 

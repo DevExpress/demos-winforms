@@ -27,9 +27,9 @@ Namespace DevExpress.XtraVerticalGrid.Demos
         End Sub
 
         Private Sub SetUpMRUFilters()
-            vGridControl1.ActiveFilterString = "([ModelPrice] >= 1250 And [ModelPrice] <= 2000) And [AverageRating] >= 6 And [ProcReleaseYear] >= 2020 and [Discount] >= 0.1"
+            vGridControl1.ActiveFilterString = "([ModelPrice] >= 1250 And [ModelPrice] <= 2000) And [AverageRating] >= 6 And [ProcReleaseYear] >= 2020 and [Discount] >= 0.1m"
             vGridControl1.ActiveFilterString = "([ModelPrice] >= 1250 And [ModelPrice] <= 2000) And [AverageRating] >= 6"
-            vGridControl1.ActiveFilterString = "[AverageRating] >= 6 And [ProcReleaseYear] >= 2020 and [Discount] >= 0.1"
+            vGridControl1.ActiveFilterString = "[AverageRating] >= 6 And [ProcReleaseYear] >= 2020 and [Discount] >= 0.1m"
         End Sub
 
         Private Sub SetUpRecordHeaderPanel()

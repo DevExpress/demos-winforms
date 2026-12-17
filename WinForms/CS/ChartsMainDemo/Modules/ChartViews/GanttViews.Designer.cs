@@ -17,7 +17,6 @@
         /// </summary>
         private void InitializeComponent() {
             this.components = new System.ComponentModel.Container();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(GanttViewsDemo));
             DevExpress.XtraCharts.GanttDiagram ganttDiagram1 = new DevExpress.XtraCharts.GanttDiagram();
             DevExpress.XtraCharts.ConstantLine constantLine1 = new DevExpress.XtraCharts.ConstantLine();
             DevExpress.XtraCharts.Series series1 = new DevExpress.XtraCharts.Series();
@@ -227,8 +226,7 @@
             this.documentGantt.ControlName = "dockPanelGantt";
             this.documentGantt.FloatLocation = new System.Drawing.Point(0, 0);
             this.documentGantt.FloatSize = new System.Drawing.Size(200, 200);
-            this.documentGantt.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("documentGantt.ImageOptions.SvgImage")));
-            this.documentGantt.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
+            this.documentGantt.ImageOptions.ImageUri.Uri = "chart/charttype_gantt";
             this.documentGantt.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.False;
             this.documentGantt.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.True;
             this.documentGantt.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.False;
@@ -239,8 +237,7 @@
             this.documentGanttSideBySide.ControlName = "dockPanelGanttSideBySide";
             this.documentGanttSideBySide.FloatLocation = new System.Drawing.Point(0, 0);
             this.documentGanttSideBySide.FloatSize = new System.Drawing.Size(200, 200);
-            this.documentGanttSideBySide.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("documentGanttSideBySide.ImageOptions.SvgImage")));
-            this.documentGanttSideBySide.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
+            this.documentGanttSideBySide.ImageOptions.ImageUri.Uri = "chart/charttype_sidebysidegantt";
             this.documentGanttSideBySide.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.False;
             this.documentGanttSideBySide.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.True;
             this.documentGanttSideBySide.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.False;

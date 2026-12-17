@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?><Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+﻿<?xml version="1.0" encoding="utf-8"?><Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
   <Target Name="EmbedCodeExampleResources" BeforeTargets="PrepareForBuild">
     <ItemGroup>
@@ -21,7 +21,7 @@
     <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
     <Deterministic>true</Deterministic>
     <DoNotCopyLocalIfInGac>true</DoNotCopyLocalIfInGac>
-    <ConvertToNet8WindowsRazor />
+    <ConvertToNet10WindowsRazor />
     <PlatformTarget>AnyCPU</PlatformTarget>
     <BaseIntermediateOutputPath>obj_netFW</BaseIntermediateOutputPath>
     <ResolveAssemblyWarnOrErrorOnTargetArchitectureMismatch>None</ResolveAssemblyWarnOrErrorOnTargetArchitectureMismatch>
@@ -50,75 +50,75 @@
     <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
   </PropertyGroup>
   <ItemGroup>
-    <Reference Include="DevExpress.AIIntegration.WinForms.Reporting.v26.1">
+    <Reference Include="DevExpress.AIIntegration.WinForms.Reporting.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.AIIntegration.Reporting.Common.v26.1">
+    <Reference Include="DevExpress.AIIntegration.Reporting.Common.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.AIIntegration.Reporting.Common.v26.1">
+    <Reference Include="DevExpress.AIIntegration.Reporting.Common.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.AIIntegration.Printing.v26.1">
+    <Reference Include="DevExpress.AIIntegration.Printing.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.DataAccess.v26.1">
+    <Reference Include="DevExpress.DataAccess.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.DataAccess.v26.1.UI">
+    <Reference Include="DevExpress.DataAccess.v26.2.UI">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.DataVisualization.v26.1.Core">
+    <Reference Include="DevExpress.DataVisualization.v26.2.Core">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Images.v26.1">
+    <Reference Include="DevExpress.Images.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Pdf.v26.1.Core">
+    <Reference Include="DevExpress.Pdf.v26.2.Core">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Spreadsheet.v26.1.Core">
+    <Reference Include="DevExpress.Spreadsheet.v26.2.Core">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Utils.v26.1.UI">
+    <Reference Include="DevExpress.Utils.v26.2.UI">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraPdfViewer.v26.1">
+    <Reference Include="DevExpress.XtraPdfViewer.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraCharts.v26.1">
+    <Reference Include="DevExpress.XtraCharts.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraScheduler.v26.1">
+    <Reference Include="DevExpress.XtraScheduler.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraScheduler.v26.1.Core">
+    <Reference Include="DevExpress.XtraScheduler.v26.2.Core">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraScheduler.v26.1.Core.Desktop">
+    <Reference Include="DevExpress.XtraScheduler.v26.2.Core.Desktop">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraSpreadsheet.v26.1">
+    <Reference Include="DevExpress.XtraSpreadsheet.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraTreeMap.v26.1">
+    <Reference Include="DevExpress.XtraTreeMap.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
@@ -149,138 +149,145 @@
     <Reference Include="System.Xml">
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.AIIntegration.v26.1">
+    <Reference Include="DevExpress.AIIntegration.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.AIIntegration.Desktop.v26.1">
+    <Reference Include="DevExpress.AIIntegration.Desktop.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.AIIntegration.SemanticSearch.v26.1">
+    <Reference Include="DevExpress.AIIntegration.SemanticSearch.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.AIIntegration.WinForms.v26.1">
+    <Reference Include="DevExpress.AIIntegration.WinForms.Common.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.AIIntegration.WinForms.SemanticSearch.v26.1">
+    <Reference Include="DevExpress.AIIntegration.WinForms.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.DevAV.v26.1.Data">
+    <Reference Include="DevExpress.AIIntegration.WinForms.Printing.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Printing.v26.1.Core">
+    <Reference Include="DevExpress.AIIntegration.WinForms.SemanticSearch.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Charts.v26.1.Core">
+    <Reference Include="DevExpress.DevAV.v26.2.Data">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Data.Desktop.v26.1">
+    <Reference Include="DevExpress.Printing.v26.2.Core">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Data.v26.1">
+    <Reference Include="DevExpress.Charts.v26.2.Core">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.DevAV.v26.1.Data">
+    <Reference Include="DevExpress.Data.Desktop.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.DemoData.v26.1">
+    <Reference Include="DevExpress.Data.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Drawing.v26.1">
+    <Reference Include="DevExpress.DevAV.v26.2.Data">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Office.v26.1.Core">
+    <Reference Include="DevExpress.DemoData.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.RichEdit.v26.1.Core">
+    <Reference Include="DevExpress.Drawing.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Tutorials.v26.1">
+    <Reference Include="DevExpress.Office.v26.2.Core">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Utils.v26.1">
+    <Reference Include="DevExpress.RichEdit.v26.2.Core">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Mvvm.v26.1">
+    <Reference Include="DevExpress.Tutorials.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Xpo.v26.1">
+    <Reference Include="DevExpress.Utils.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraBars.v26.1">
+    <Reference Include="DevExpress.Mvvm.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraEditors.v26.1">
+    <Reference Include="DevExpress.Xpo.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraGantt.v26.1">
+    <Reference Include="DevExpress.XtraBars.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraGrid.v26.1">
+    <Reference Include="DevExpress.XtraEditors.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraPrinting.v26.1">
+    <Reference Include="DevExpress.XtraGantt.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraLayout.v26.1">
+    <Reference Include="DevExpress.XtraGrid.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraNavBar.v26.1">
+    <Reference Include="DevExpress.XtraPrinting.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraRichEdit.v26.1">
+    <Reference Include="DevExpress.XtraLayout.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraTreeList.v26.1">
+    <Reference Include="DevExpress.XtraNavBar.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraVerticalGrid.v26.1">
+    <Reference Include="DevExpress.XtraRichEdit.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraReports.v26.1">
+    <Reference Include="DevExpress.XtraTreeList.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraReports.v26.1.Extensions">
+    <Reference Include="DevExpress.XtraVerticalGrid.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.DemoReports.v26.1">
+    <Reference Include="DevExpress.XtraReports.v26.2">
+      <HintPath></HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="DevExpress.XtraReports.v26.2.Extensions">
+      <HintPath></HintPath>
+      <Private>False</Private>
+    </Reference>
+    <Reference Include="DevExpress.DemoReports.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Agents\ToolApprovals\ToolApprovalAIFunctions.vb" />
-    <Compile Include="Agents\ToolApprovals\ToolApprovalRequestBatch.vb" />
     <Compile Include="AITools\SimpleTools.vb" />
     <Compile Include="CodeExamples\AttachBehaviors.vb" />
     <Compile Include="CodeExamples\CustomInvocation.vb" />
@@ -290,6 +297,11 @@
       <SubType>Form</SubType>
     </Compile>
     <Compile Include="Helpers\AIExceptionHandler.vb" />
+    <Compile Include="Helpers\AIRibbonMenuManager.vb" />
+    <Compile Include="Helpers\AzureOpenAIConnection.vb" />
+    <Compile Include="Helpers\CollapsibleDescriptionController.vb" />
+    <Compile Include="Helpers\AzureOpenAIConnectionInput.vb" />
+    <Compile Include="Helpers\RateLimitHandling.vb" />
     <Compile Include="Helpers\DemosInfo.vb" />
     <Compile Include="CodeExamples.Modules\CodeExamples.vb">
       <SubType>UserControl</SubType>
@@ -297,29 +309,47 @@
     <Compile Include="CodeExamples.Modules\CodeExamples.Designer.vb">
       <DependentUpon>CodeExamples.vb</DependentUpon>
     </Compile>
-    <Compile Include="Modules\AgentsAPI\AGUIIntegrationModule.vb">
+    <Compile Include="Modules\AGUI\AGUIToolRendering\AGUIToolRenderingModule.vb">
       <SubType>UserControl</SubType>
     </Compile>
-    <Compile Include="Modules\AgentsAPI\AGUIIntegrationModule.Designer.vb">
-      <DependentUpon>AGUIIntegrationModule.vb</DependentUpon>
+    <Compile Include="Modules\AGUI\AGUIToolRendering\AGUIToolRenderingModule.Designer.vb">
+      <DependentUpon>AGUIToolRenderingModule.vb</DependentUpon>
     </Compile>
+    <Compile Include="Modules\AGUI\AGUISharedModuleBase.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Modules\AGUI\AGUIServerTools\AGUIServerToolsModule.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Modules\AGUI\AGUIServerTools\AGUIServerToolsModule.Designer.vb">
+      <DependentUpon>AGUIServerToolsModule.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Modules\AGUI\AGUIHITL\AGUIHITLModule.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Modules\AGUI\AGUIHITL\AGUIHITLModule.Designer.vb">
+      <DependentUpon>AGUIHITLModule.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Modules\AGUI\AGUISharedIcons.vb" />
+    <Compile Include="Modules\AGUI\AGUISharedTemplateHelper.vb" />
     <Compile Include="Modules\AgentsAPI\AIAgentWithToolApprovalModule.vb">
       <SubType>UserControl</SubType>
     </Compile>
     <Compile Include="Modules\AgentsAPI\AIAgentWithToolApprovalModule.Designer.vb">
       <DependentUpon>AIAgentWithToolApprovalModule.vb</DependentUpon>
     </Compile>
+    <Compile Include="Modules\AgentsAPI\AIChatContentVisualizationsModule.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Modules\AgentsAPI\AIChatContentVisualizationsModule.Designer.vb">
+      <DependentUpon>AIChatContentVisualizationsModule.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Modules\AgentsAPI\AIChatContentVisualizationsTemplate.razor.vb" />
     <Compile Include="Modules\AgentsAPI\ToolCallingAgentModule.vb">
       <SubType>UserControl</SubType>
     </Compile>
     <Compile Include="Modules\AgentsAPI\ToolCallingAgentModule.Designer.vb">
       <DependentUpon>ToolCallingAgentModule.vb</DependentUpon>
-    </Compile>
-    <Compile Include="Modules\AgentsAPI\WorkflowAsAgentModule.vb">
-      <SubType>UserControl</SubType>
-    </Compile>
-    <Compile Include="Modules\AgentsAPI\WorkflowAsAgentModule.Designer.vb">
-      <DependentUpon>WorkflowAsAgentModule.vb</DependentUpon>
     </Compile>
     <Compile Include="Modules\AgentsAPI\WorkflowResponseStreamingModule.vb">
       <SubType>UserControl</SubType>
@@ -327,11 +357,14 @@
     <Compile Include="Modules\AgentsAPI\WorkflowResponseStreamingModule.Designer.vb">
       <DependentUpon>WorkflowResponseStreamingModule.vb</DependentUpon>
     </Compile>
-    <Compile Include="Modules\AgentsAPI\WorkflowWithExecutorsModule.vb">
+    <Compile Include="Modules\AgentsAPI\WorkflowVisualization\WorkflowVisualizationModule.vb">
       <SubType>UserControl</SubType>
     </Compile>
-    <Compile Include="Modules\AgentsAPI\WorkflowWithExecutorsModule.Designer.vb">
-      <DependentUpon>WorkflowWithExecutorsModule.vb</DependentUpon>
+    <Compile Include="Modules\AgentsAPI\WorkflowVisualization\WorkflowVisualizationModule.Designer.vb">
+      <DependentUpon>WorkflowVisualizationModule.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Modules\AgentsAPI\WorkflowVisualization\WorkflowVisualizationModule.Grid.vb">
+      <DependentUpon>WorkflowVisualizationModule.vb</DependentUpon>
     </Compile>
     <Compile Include="Modules\AIChatDemos\AIChatCustomizeAppearanceModule.vb">
       <SubType>UserControl</SubType>
@@ -369,12 +402,6 @@
     <Compile Include="Modules\AIChatDemos\MessageTemplate.razor.vb" />
     <Compile Include="Modules\Base\AITutorialControl.vb">
       <SubType>UserControl</SubType>
-    </Compile>
-    <Compile Include="Modules\Base\ucDisclaimerPanel.vb">
-      <SubType>UserControl</SubType>
-    </Compile>
-    <Compile Include="Modules\Base\ucDisclaimerPanel.Designer.vb">
-      <DependentUpon>ucDisclaimerPanel.vb</DependentUpon>
     </Compile>
     <Compile Include="Modules\PromptToExpressionAIModule.vb">
       <SubType>UserControl</SubType>
@@ -476,9 +503,6 @@
     <EmbeddedResource Include="Modules\AIChatDemos\AIChatResourcesModule.resx">
       <DependentUpon>AIChatResourcesModule.vb</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="Modules\Base\ucDisclaimerPanel.resx">
-      <DependentUpon>ucDisclaimerPanel.vb</DependentUpon>
-    </EmbeddedResource>
     <EmbeddedResource Include="Modules\PromptToExpressionAIModule.resx">
       <DependentUpon>PromptToExpressionAIModule.vb</DependentUpon>
     </EmbeddedResource>
@@ -539,10 +563,22 @@
     <Content Include="Modules\AIChatDemos\AIGeneratedLabel.razor" />
     <Content Include="Modules\AIChatDemos\MessageContentTemplate.razor" />
     <Content Include="Modules\AgentsAPI\EmptyMessageAreaTemplate.razor" />
-    <Content Include="Modules\AgentsAPI\WeatherWidgetComponent.razor" />
-    <Content Include="Modules\AgentsAPI\WeatherMessageContentTemplate.razor" />
-    <Content Include="Modules\AgentsAPI\ReasoningMessage.razor" />
-    <Content Include="Modules\AgentsAPI\AIAgentWithToolApprovalMessageContentTemplate.razor" />
+    <Content Include="Modules\AgentsAPI\AIChatContentVisualizationsTemplate.razor" />
+    <Content Include="Modules\AgentsAPI\WorkflowResponseStreamingTemplate.razor" />
+    <Content Include="Modules\AGUI\AGUIToolRendering\AGUIToolRenderingWeatherWidget.razor" />
+    <Content Include="Modules\AGUI\AGUIToolRendering\AGUIToolRenderingMessageContentTemplate.razor" />
+    <Content Include="Modules\AGUI\AGUIServerTools\AGUIServerToolsMessageContentTemplate.razor" />
+    <Content Include="Modules\AGUI\AGUIServerTools\AGUIServerToolsOrderSummaryEntry.razor" />
+    <Content Include="Modules\AGUI\AGUIHITL\AGUIHITLMessageContentTemplate.razor" />
+    <Content Include="Modules\AGUI\AGUIHITL\AGUIHITLOrderCard.razor" />
+    <Content Include="Modules\AgentsAPI\WorkflowVisualization\PurchaseWorkflowStyles.razor" />
+    <Content Include="Modules\AgentsAPI\WorkflowVisualization\PurchaseMessageTemplate.razor" />
+    <Content Include="Modules\AgentsAPI\WorkflowVisualization\PurchaseWorkflowView.razor" />
+    <Content Include="Modules\AgentsAPI\WorkflowVisualization\PurchaseStartView.razor" />
+    <Content Include="Modules\AgentsAPI\WorkflowVisualization\RequestFormCard.razor" />
+    <Content Include="Modules\AgentsAPI\WorkflowVisualization\SupplierChoiceCard.razor" />
+    <Content Include="Modules\AgentsAPI\WorkflowVisualization\ManagerApprovalCard.razor" />
+    <Content Include="Modules\AgentsAPI\WorkflowVisualization\PurchaseOrderCard.razor" />
     <None Include="Properties\Settings.settings">
       <Generator>SettingsSingleFileGenerator</Generator>
       <LastGenOutput>Settings.Designer.vb</LastGenOutput>
@@ -559,9 +595,6 @@
   <ItemGroup>
     <Compile Include="Agents\AgentFactory.vb" />
     <Compile Include="Agents\Shakespearean\ShakespeareanTools.vb" />
-    <Compile Include="Agents\TextProcessing\TextProcessingExecutors.vb" />
-    <Compile Include="Agents\WorkflowInfra\WorkflowResponseProvider.vb" />
-    <Compile Include="Agents\WorkflowInfra\WorkflowEventContent.vb" />
     <Compile Include="Modules\AgentsAPI\AgentModuleBase.vb">
       <SubType>UserControl</SubType>
     </Compile>
@@ -574,10 +607,33 @@
     <Compile Include="Modules\AgentsAPI\ReasoningModule.Designer.vb">
       <DependentUpon>ReasoningModule.vb</DependentUpon>
     </Compile>
-    <Compile Include="Agents\Weather\WeatherAgentTools.vb" />
-    <Compile Include="Models\WeatherModels.vb" />
-    <Compile Include="Services\WeatherService.vb" />
+    <Compile Include="Agents\AGUIToolRendering\AGUIToolRenderingFunctions.vb" />
+    <Compile Include="Models\AGUIToolRenderingModels.vb" />
+    <Compile Include="Services\AGUIToolRendering\AGUIToolRenderingWeatherService.vb" />
     <Compile Include="Services\AGUIHost.vb" />
+    <Compile Include="Agents\AGUIServerTools\AGUIServerToolsFunctions.vb" />
+    <Compile Include="Models\AGUIServerToolsModels.vb" />
+    <Compile Include="Services\AGUIServerTools\AGUIServerToolsOrderDataProvider.vb" />
+    <Compile Include="Services\AGUIServerTools\IAGUIServerToolsOrderDataProvider.vb" />
+    <Compile Include="Services\AGUIServerTools\IAGUIServerToolsOrderRepository.vb" />
+    <Compile Include="Services\AGUIServerTools\AGUIServerToolsOrderRepository.vb" />
+    <Compile Include="Agents\AGUIHITL\AGUIHITLChatResponseUpdateStream.vb" />
+    <Compile Include="Agents\AGUIHITL\AGUIHITLClientSideChatClient.vb" />
+    <Compile Include="Agents\AGUIHITL\AGUIHITLServerSideChatClient.vb" />
+    <Compile Include="Agents\AGUIHITL\AGUIHITLWorkflowMessages.vb" />
+    <Compile Include="Agents\AGUIHITL\AGUIHITLWorkflowRunner.vb" />
+    <Compile Include="Models\AGUIHITLModels.vb" />
+    <Compile Include="Services\AGUIHITL\AGUIHITLRepository.vb" />
+    <Compile Include="Agents\WorkflowVisualization\PurchaseApprovalModels.vb" />
+    <Compile Include="Agents\WorkflowVisualization\PurchaseApprovalWorkflow.vb" />
+    <Compile Include="Agents\WorkflowVisualization\PurchaseRequestRecord.vb" />
+    <Compile Include="Agents\WorkflowVisualization\PurchaseRequestStore.vb" />
+    <Compile Include="Modules\AgentsAPI\WorkflowVisualization\WorkflowPresentation.vb" />
+    <Compile Include="Modules\AgentsAPI\WorkflowVisualization\PurchaseApprovalPresentation.vb" />
+    <Compile Include="Modules\AgentsAPI\WorkflowVisualization\PurchaseAssistant.vb" />
+    <Compile Include="Modules\AgentsAPI\WorkflowVisualization\PurchaseChatHistory.vb" />
+    <Compile Include="Agents\WorkflowVisualization\PurchaseRunTracking.vb" />
+    <Compile Include="Modules\AgentsAPI\WorkflowVisualization\WorkflowVisualizationContext.vb" />
   </ItemGroup>
   <ItemGroup>
     <None Include="App.config" />
@@ -586,12 +642,17 @@
     <EmbeddedResource Include="AppIcon.ico" />
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="Azure.AI.OpenAI" />
+    <PackageReference Include="OpenAI" />
     <PackageReference Include="Microsoft.Extensions.AI.OpenAI" />
+    <PackageReference Include="System.Text.Json">
+      <netcore3ignore />
+    </PackageReference>
     <PackageReference Include="Microsoft.Extensions.AI" />
     <PackageReference Include="Microsoft.Extensions.VectorData.Abstractions" />
-    <PackageReference Include="Microsoft.Extensions.DependencyInjection" />
-    <PackageReference Include="Microsoft.SemanticKernel.Connectors.InMemory" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection">
+      <netcore3ignore />
+    </PackageReference>
+    <PackageReference Include="CommunityToolkit.VectorData.InMemory" />
     <PackageReference Include="System.Numerics.Tensors" />
   </ItemGroup>
   <ItemGroup>
@@ -611,15 +672,19 @@
     <Content Include="Resources\ai_assistant_menu_dark.png" />
     <Content Include="Resources\ai_smart_search.png" />
     <Content Include="Resources\Reports\AIExpressionGuide.png" />
+    <Content Include="Resources\Reports\AIExpressionGuideDark.png" />
+    <Content Include="Resources\Reports\AIOptimizerGuide.png" />
+    <Content Include="Resources\Reports\AIOptimizerGuideDark.png" />
+    <Content Include="Resources\Reports\AITroubleshooterGuide.png" />
+    <Content Include="Resources\Reports\AITroubleshooterGuideDark.png" />
     <Content Include="Resources\Reports\ChatGuide.png" />
-    <Content Include="Resources\Reports\ChatThumb.png" />
-    <Content Include="Resources\Reports\ExpressionsThumb.png" />
-    <Content Include="Resources\Reports\FakeDataThumb.png" />
+    <Content Include="Resources\Reports\ChatGuideDark.png" />
     <Content Include="Resources\Reports\LocalizationGuide.png" />
-    <Content Include="Resources\Reports\LocalizationThumb.png" />
+    <Content Include="Resources\Reports\LocalizationGuideDark.png" />
     <Content Include="Resources\Reports\TestDataGuide.png" />
+    <Content Include="Resources\Reports\TestDataGuideDark.png" />
     <Content Include="Resources\Reports\WizardGuide.png" />
-    <Content Include="Resources\Reports\WizardThumb.png" />
+    <Content Include="Resources\Reports\WizardGuideDark.png" />
   </ItemGroup>
   <ItemGroup>
     <Compile Include="AITools\GridControlAITools.vb" />
@@ -636,27 +701,38 @@
   </ItemGroup>
   <!--ONLY NETCORE3
   <ItemGroup>
-	<Reference Include="DevExpress.AIIntegration.Agents.v26.1">
-      <HintPath>..\..\..\..\Bin\NETCore\DevExpress.AIIntegration.Agents.v26.1.dll</HintPath>
+    <Compile Include="Helpers\MarkdownRenderHelper.vb" />
+  </ItemGroup>
+ONLY NETCORE3-->
+  <!--ONLY NETCORE3
+  <ItemGroup>
+	<Reference Include="DevExpress.AIIntegration.Agents.v26.2">
+      <HintPath>..\..\..\..\Bin\NETCore\DevExpress.AIIntegration.Agents.v26.2.dll</HintPath>
     </Reference>
-    <Reference Include="DevExpress.AIIntegration.WinForms.Chat.v26.1">
-      <HintPath>..\..\..\..\Bin\NETCore\DevExpress.AIIntegration.WinForms.Chat.v26.1.dll</HintPath>
+	<Reference Include="DevExpress.AIIntegration.Agents.Workflows.v26.2">
+	  <HintPath>..\..\..\..\Bin\NETCore\DevExpress.AIIntegration.Agents.Workflows.v26.2.dll</HintPath>
+	</Reference>
+    <Reference Include="DevExpress.AIIntegration.WinForms.Chat.v26.2">
+      <HintPath>..\..\..\..\Bin\NETCore\DevExpress.AIIntegration.WinForms.Chat.v26.2.dll</HintPath>
     </Reference>
-    <Reference Include="DevExpress.AIIntegration.Blazor.Chat.v26.1">
-      <HintPath>..\..\..\..\Bin\NETCore\DevExpress.AIIntegration.Blazor.Chat.v26.1.dll</HintPath>
+    <Reference Include="DevExpress.AIIntegration.Blazor.Chat.v26.2">
+      <HintPath>..\..\..\..\Bin\NETCore\DevExpress.AIIntegration.Blazor.Chat.v26.2.dll</HintPath>
     </Reference>
-    <Reference Include="DevExpress.AIIntegration.Blazor.Chat.WebView.v26.1">
-      <HintPath>..\..\..\..\Bin\NETCore\DevExpress.AIIntegration.Blazor.Chat.WebView.v26.1.dll</HintPath>
+    <Reference Include="DevExpress.AIIntegration.Blazor.Chat.WebView.v26.2">
+      <HintPath>..\..\..\..\Bin\NETCore\DevExpress.AIIntegration.Blazor.Chat.WebView.v26.2.dll</HintPath>
     </Reference>
-    <Reference Include="DevExpress.Blazor.Resources.v26.1">
-      <HintPath>..\..\..\..\Bin\NETCore\DevExpress.Blazor.Resources.v26.1.dll</HintPath>
+    <Reference Include="DevExpress.Blazor.Resources.v26.2">
+      <HintPath>..\..\..\..\Bin\NETCore\DevExpress.Blazor.Resources.v26.2.dll</HintPath>
       <Private>True</Private>
     </Reference>
-    <Reference Include="DevExpress.Blazor.v26.1">
-      <HintPath>..\..\..\..\Bin\NETCore\DevExpress.Blazor.v26.1.dll</HintPath>
+    <Reference Include="DevExpress.Blazor.v26.2">
+      <HintPath>..\..\..\..\Bin\NETCore\DevExpress.Blazor.v26.2.dll</HintPath>
       <Private>True</Private>
     </Reference>
-    <PackageReference Include="Microsoft.AspNetCore.Components.Web"/>
+    <Reference Include="DevExpress.Blazor.Grid.v26.2">
+      <HintPath>..\..\..\..\Bin\NETCore\DevExpress.Blazor.Grid.v26.2.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
     <PackageReference Include="Microsoft.AspNetCore.Components.WebView.WindowsForms"/>
   </ItemGroup>
 ONLY NETCORE3-->
@@ -664,9 +740,11 @@ ONLY NETCORE3-->
   <Target Name="wwwrootPublish" BeforeTargets="Build" Condition="$(DEMO_REMOVE)==''">
     <Exec Command="xcopy /E /I /Y /R ..\..\..\..\Blazor\DevExpress.Blazor\wwwroot\* wwwroot\_content\DevExpress.Blazor\" ContinueOnError="true" />
     <Exec Command="xcopy /E /I /Y /R ..\..\..\..\Blazor\DevExpress.Blazor.Themes.Fluent\wwwroot\* wwwroot\_content\DevExpress.Blazor.Themes.Fluent\" ContinueOnError="true" />
+    <Exec Command="xcopy /E /I /Y /R ..\..\..\..\Blazor\DevExpress.Blazor.Resources\wwwroot\* wwwroot\_content\DevExpress.Blazor.Resources\" ContinueOnError="true" />
     
     <Exec Command="xcopy /E /I /Y /R ..\..\..\..\Blazor\DevExpress.Blazor\wwwroot\* bin\DebugNetCoreDesktop\wwwroot\_content\DevExpress.Blazor\" ContinueOnError="true" />
     <Exec Command="xcopy /E /I /Y /R ..\..\..\..\Blazor\DevExpress.Blazor.Themes.Fluent\wwwroot\* bin\DebugNetCoreDesktop\wwwroot\_content\DevExpress.Blazor.Themes.Fluent\" ContinueOnError="true" />
+    <Exec Command="xcopy /E /I /Y /R ..\..\..\..\Blazor\DevExpress.Blazor.Resources\wwwroot\* bin\DebugNetCoreDesktop\wwwroot\_content\DevExpress.Blazor.Resources\" ContinueOnError="true" />
   </Target>
 ONLY NETCORE3-->
   <!--ONLY NETCORE3
@@ -679,11 +757,13 @@ ONLY NETCORE3-->
   <PackageReference Include="Microsoft.CodeAnalysis" />
   <PackageReference Include="System.Data.SqlClient" />
   <PackageReference Include="Markdig" /> 
-  <PackageReference Include="AGUI.Client" />
   <PackageReference Include="Microsoft.Agents.AI" />
-  <PackageReference Include="Microsoft.Agents.AI.Hosting" />
-  <PackageReference Include="Microsoft.Agents.AI.Hosting.AGUI.AspNetCore" />
   <PackageReference Include="Microsoft.Agents.AI.Workflows" />
+  <PackageReference Include="AGUI.Abstractions" />
+  <PackageReference Include="AGUI.Client" />
+  <PackageReference Include="Microsoft.Agents.AI.Hosting.AGUI.AspNetCore" />
+  <PackageReference Include="AGUI.Server" />
+  <FrameworkReference Include="Microsoft.AspNetCore.App" />
 </ItemGroup>
 ONLY NETCORE3-->
   <!--ONLY NETCORE3  

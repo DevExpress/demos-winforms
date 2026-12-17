@@ -27,7 +27,6 @@ Namespace DevExpress.XtraGrid.Demos
         Private Sub InitializeComponent()
             Dim gridFormatRule1 As DevExpress.XtraGrid.GridFormatRule = New DevExpress.XtraGrid.GridFormatRule()
             Dim formatConditionRuleValue1 As DevExpress.XtraEditors.FormatConditionRuleValue = New DevExpress.XtraEditors.FormatConditionRuleValue()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.XtraGrid.Demos.InlineGrouping))
             Me.colInStock = New DevExpress.XtraGrid.Columns.GridColumn()
             Me.navigationPane1 = New DevExpress.XtraBars.Navigation.TabPane()
             Me.navigationPage1 = New DevExpress.XtraBars.Navigation.TabNavigationPage()
@@ -311,7 +310,7 @@ Namespace DevExpress.XtraGrid.Demos
             ' 
             Me.colTrademarkImage.FieldName = "TrademarkImage"
             Me.colTrademarkImage.ImageOptions.Alignment = System.Drawing.StringAlignment.Center
-            Me.colTrademarkImage.ImageOptions.SvgImage = CType((resources.GetObject("colTrademarkImage.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.colTrademarkImage.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_coltrademarkimage"
             Me.colTrademarkImage.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.colTrademarkImage.Name = "colTrademarkImage"
             Me.colTrademarkImage.OptionsColumn.AllowFocus = False

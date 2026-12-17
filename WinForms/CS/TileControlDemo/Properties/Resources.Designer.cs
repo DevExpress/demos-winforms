@@ -123,16 +123,6 @@ namespace DevExpress.XtraBars.TileControlDemo.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap Game {
-            get {
-                object obj = ResourceManager.GetObject("Game", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized resource of type System.Drawing.Bitmap.
-        /// </summary>
         internal static System.Drawing.Bitmap Games {
             get {
                 object obj = ResourceManager.GetObject("Games", resourceCulture);

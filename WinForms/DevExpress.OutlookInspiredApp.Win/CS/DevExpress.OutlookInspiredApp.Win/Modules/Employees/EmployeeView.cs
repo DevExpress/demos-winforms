@@ -3,6 +3,7 @@ namespace DevExpress.DevAV.Modules {
     using System.Drawing;
     using System.Windows.Forms;
     using DevExpress.DevAV;
+    using DevExpress.IconLibrary;
     using DevExpress.DevAV.ViewModels;
     using DevExpress.XtraBars.Docking2010;
     using DevExpress.XtraGrid.Views.Tile;
@@ -11,11 +12,9 @@ namespace DevExpress.DevAV.Modules {
     using System.ComponentModel;
     using DevExpress.LookAndFeel;
     using DevExpress.DevAV.Common.Utils;
+    using DevExpress.Utils;
 
     public partial class EmployeeView : BaseModuleControl {
-        SvgImage svgYes;
-        SvgImage svgNo;
-        IDictionary<EmployeeTaskPriority, SvgImage> priorityImages;
         public EmployeeView()
             : base(typeof(SynchronizedEmployeeViewModel)) {
             InitializeComponent();
@@ -30,10 +29,6 @@ namespace DevExpress.DevAV.Modules {
                     tvTasks.RefreshData();
             };
 
-            var asm = typeof(MainForm).Assembly;
-            svgYes = SvgImage.FromResources(FluentIconHelper.GetFluentIconName("DevExpress.DevAV.Resources.EvaluationYes.svg"), asm);
-            svgNo = SvgImage.FromResources(FluentIconHelper.GetFluentIconName("DevExpress.DevAV.Resources.EvaluationNo.svg"), asm);
-            priorityImages = SVGHelper.CreateTaskPriorityImages(LookAndFeel, "DevExpress.DevAV.Resources.Tasks.");
         }
 
         protected override void OnMVVMContextReleasing() {
@@ -115,8 +110,9 @@ namespace DevExpress.DevAV.Modules {
                 hasRaise = details.Contains("raise:yes");
                 hasBonus = details.Contains("bonus:yes");
             }
-            raiseImg.ImageOptions.SvgImage = hasRaise ? svgYes : svgNo;
-            bonusImg.ImageOptions.SvgImage = hasBonus ? svgYes : svgNo;
+            raiseImg.ImageOptions.ImageUri.Uri = hasRaise ? Icons.CheckmarkCircle : Icons.CloseCircle;
+            bonusImg.ImageOptions.ImageUri.Uri = hasBonus ? Icons.CheckmarkCircle : Icons.CloseCircle;
+
         }
         void tvTasks_ItemCustomize(object sender, XtraGrid.Views.Tile.TileViewItemCustomizeEventArgs e) {
             var view = sender as TileView;
@@ -126,7 +122,7 @@ namespace DevExpress.DevAV.Modules {
             var rowPriority = (EmployeeTaskPriority)view.GetRowCellValue(e.RowHandle, view.Columns["Priority"]);
             int completion = (int)view.GetRowCellValue(e.RowHandle, view.Columns["Completion"]);
 
-            priorityElement.ImageOptions.SvgImage = priorityImages[rowPriority];
+            priorityElement.ImageOptions.ImageUri.Uri = EditorHelpers.GetTaskPriorityIcon(rowPriority, IconSize.Size16);
             progressBack.Width = (int)(view.GetViewInfo().GetItemSize().Width / (float)scaleFactor.Width) - view.OptionsTiles.ItemPadding.Horizontal;
             progressFront.Width = (int)(progressBack.Width * (completion / 100.0f));
         }

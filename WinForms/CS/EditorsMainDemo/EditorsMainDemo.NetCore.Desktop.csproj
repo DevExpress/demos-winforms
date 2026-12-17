@@ -3,7 +3,7 @@
   <PropertyGroup>
     <ProjectGuid>{D06EB94C-DE3F-0C07-3FF0-723252A08DA6}</ProjectGuid>
     <EnableDefaultItems>False</EnableDefaultItems>
-    <TargetFramework>net8.0-windows</TargetFramework>
+    <TargetFramework>net10.0-windows</TargetFramework>
     <UseWPF>True</UseWPF>
     <UseWindowsForms>True</UseWindowsForms>
     <EnableWindowsTargeting>True</EnableWindowsTargeting>
@@ -42,8 +42,8 @@
     <DefineConstants>TRACE;</DefineConstants>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="DevExpress.Win.BonusSkins" VersionOverride="26.1.7" />
-    <PackageReference Include="DevExpress.Win.Demos" VersionOverride="26.1.7" />
+    <PackageReference Include="DevExpress.Win.BonusSkins" VersionOverride="26.2.3" />
+    <PackageReference Include="DevExpress.Win.Demos" VersionOverride="26.2.3" />
     
     
     
@@ -731,7 +731,6 @@
   <ItemGroup>
     <Content Include="Resources\ca.svg" />
     <Content Include="Resources\Meeting.svg" />
-    <Content Include="Resources\customeremployees.svg" />
     <Content Include="Resources\Doctor.png" />
     <Content Include="Resources\Flight.png" />
     <Content Include="Resources\Game.png" />

@@ -3,7 +3,6 @@ Imports System.Collections.Generic
 Imports System.ComponentModel
 Imports System.Drawing
 Imports System.Windows.Forms
-Imports DevExpress.DevAV.Common.Utils
 Imports DevExpress.DevAV.Reports.Spreadsheet
 Imports DevExpress.DevAV.ViewModels
 Imports DevExpress.Spreadsheet
@@ -22,7 +21,6 @@ Namespace DevExpress.DevAV.Modules
             InitializeComponent()
             Dim fluent = mvvmContext.OfType(Of OrderViewModel)()
             fluent.SetBinding(ribbonControl, Function(r) r.ApplicationDocumentCaption, Function(x) x.Title)
-            SwapFluentIcons(Me)
         End Sub
 
         Private Sub BindCommands()

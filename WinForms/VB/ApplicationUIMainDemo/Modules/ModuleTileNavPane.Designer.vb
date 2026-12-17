@@ -25,7 +25,6 @@ Namespace DevExpress.ApplicationUI.Demos
         ''' the contents of this method with the code editor.
         ''' </summary>
         Private Sub InitializeComponent()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.ApplicationUI.Demos.ModuleTileNavPane))
             Dim tileItemElement1 As DevExpress.XtraEditors.TileItemElement = New DevExpress.XtraEditors.TileItemElement()
             Dim tileItemElement2 As DevExpress.XtraEditors.TileItemElement = New DevExpress.XtraEditors.TileItemElement()
             Dim tileItemElement3 As DevExpress.XtraEditors.TileItemElement = New DevExpress.XtraEditors.TileItemElement()
@@ -292,7 +291,7 @@ Namespace DevExpress.ApplicationUI.Demos
             ' navButtonHome
             ' 
             Me.navButtonHome.Caption = Nothing
-            Me.navButtonHome.ImageOptions.SvgImage = CType((resources.GetObject("navButtonHome.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.navButtonHome.ImageOptions.ImageUri.Uri = "windemoicons/applicationuimaindemo/applicationuimaindemo_navbuttonhome"
             Me.navButtonHome.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.navButtonHome.Name = "navButtonHome"
             AddHandler Me.navButtonHome.ElementClick, New DevExpress.XtraBars.Navigation.NavElementClickEventHandler(AddressOf Me.navButtonHome_ElementClick)
@@ -307,7 +306,7 @@ Namespace DevExpress.ApplicationUI.Demos
             ' 
             Me.catCreateNew.Alignment = DevExpress.XtraBars.Navigation.NavButtonAlignment.Right
             Me.catCreateNew.Caption = "Create"
-            Me.catCreateNew.ImageOptions.SvgImage = CType((resources.GetObject("catCreateNew.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.catCreateNew.ImageOptions.ImageUri.Uri = "windemoicons/applicationuimaindemo/applicationuimaindemo_catcreatenew"
             Me.catCreateNew.Items.AddRange(New DevExpress.XtraBars.Navigation.TileNavItem() {Me.tileNavItem6, Me.tileNavItem7, Me.tileNavItem8, Me.tileNavItem9, Me.tileNavItem10, Me.tileNavItem11})
             Me.catCreateNew.Name = "catCreateNew"
             ' 
@@ -404,7 +403,7 @@ Namespace DevExpress.ApplicationUI.Demos
             ' 
             Me.navButtonSettings.Alignment = DevExpress.XtraBars.Navigation.NavButtonAlignment.Right
             Me.navButtonSettings.Caption = Nothing
-            Me.navButtonSettings.ImageOptions.SvgImage = CType((resources.GetObject("navButtonSettings.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.navButtonSettings.ImageOptions.ImageUri.Uri = "windemoicons/applicationuimaindemo/applicationuimaindemo_tileitemelement28"
             Me.navButtonSettings.Name = "navButtonSettings"
             AddHandler Me.navButtonSettings.ElementClick, New DevExpress.XtraBars.Navigation.NavElementClickEventHandler(AddressOf Me.navButtonSettings_ElementClick)
             ' 
@@ -412,7 +411,7 @@ Namespace DevExpress.ApplicationUI.Demos
             ' 
             Me.navButtonHelp.Alignment = DevExpress.XtraBars.Navigation.NavButtonAlignment.Right
             Me.navButtonHelp.Caption = Nothing
-            Me.navButtonHelp.ImageOptions.SvgImage = CType((resources.GetObject("navButtonHelp.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.navButtonHelp.ImageOptions.ImageUri.Uri = "windemoicons/applicationuimaindemo/applicationuimaindemo_navbuttonhelp"
             Me.navButtonHelp.Name = "navButtonHelp"
             AddHandler Me.navButtonHelp.ElementClick, New DevExpress.XtraBars.Navigation.NavElementClickEventHandler(AddressOf Me.navButtonHelp_ElementClick)
             ' 
@@ -425,7 +424,7 @@ Namespace DevExpress.ApplicationUI.Demos
             ' 
             ' 
             Me.catSales.Tile.DropDownOptions.BeakColor = System.Drawing.Color.Empty
-            tileItemElement14.ImageOptions.SvgImage = CType((resources.GetObject("catSales.TileImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            tileItemElement14.ImageOptions.ImageUri.Uri = "windemoicons/applicationuimaindemo/applicationuimaindemo_tileitemelement14"
             tileItemElement14.Text = "Sales"
             Me.catSales.Tile.Elements.Add(tileItemElement14)
             Me.catSales.Tile.Name = "tileBarItem2"
@@ -440,7 +439,7 @@ Namespace DevExpress.ApplicationUI.Demos
             ' 
             ' 
             Me.tileNavItem1.Tile.DropDownOptions.BeakColor = System.Drawing.Color.Empty
-            tileItemElement9.ImageOptions.SvgImage = CType((resources.GetObject("tileNavItem1.TileImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            tileItemElement9.ImageOptions.ImageUri.Uri = "windemoicons/applicationuimaindemo/applicationuimaindemo_tileitemelement14"
             tileItemElement9.Text = "Dashboards"
             Me.tileNavItem1.Tile.Elements.Add(tileItemElement9)
             Me.tileNavItem1.Tile.Name = "tileBarItem1"
@@ -454,7 +453,7 @@ Namespace DevExpress.ApplicationUI.Demos
             ' 
             Me.tileNavSubItem1.Tile.DropDownOptions.BeakColor = System.Drawing.Color.Empty
             tileItemElement7.ImageOptions.ImageAlignment = DevExpress.XtraEditors.TileItemContentAlignment.TopRight
-            tileItemElement7.ImageOptions.SvgImage = CType((resources.GetObject("tileNavSubItem1.TileImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            tileItemElement7.ImageOptions.ImageUri.Uri = "windemoicons/applicationuimaindemo/applicationuimaindemo_tileitemelement7"
             tileItemElement7.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             tileItemElement7.Text = "Marketing Dashboard"
             Me.tileNavSubItem1.Tile.Elements.Add(tileItemElement7)
@@ -469,7 +468,7 @@ Namespace DevExpress.ApplicationUI.Demos
             ' 
             Me.tileNavSubItem2.Tile.DropDownOptions.BeakColor = System.Drawing.Color.Empty
             tileItemElement8.ImageOptions.ImageAlignment = DevExpress.XtraEditors.TileItemContentAlignment.TopRight
-            tileItemElement8.ImageOptions.SvgImage = CType((resources.GetObject("tileNavSubItem2.TileImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            tileItemElement8.ImageOptions.ImageUri.Uri = "windemoicons/applicationuimaindemo/applicationuimaindemo_tileitemelement14"
             tileItemElement8.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             tileItemElement8.Text = "Social Dashboard"
             Me.tileNavSubItem2.Tile.Elements.Add(tileItemElement8)
@@ -485,7 +484,7 @@ Namespace DevExpress.ApplicationUI.Demos
             Me.tileNavItem2.Tile.AppearanceItem.Normal.BackColor = System.Drawing.Color.FromArgb((CInt(((CByte((0)))))), (CInt(((CByte((133)))))), (CInt(((CByte((153)))))))
             Me.tileNavItem2.Tile.AppearanceItem.Normal.Options.UseBackColor = True
             Me.tileNavItem2.Tile.DropDownOptions.BeakColor = System.Drawing.Color.Empty
-            tileItemElement10.ImageOptions.SvgImage = CType((resources.GetObject("tileNavItem2.TileImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            tileItemElement10.ImageOptions.ImageUri.Uri = "windemoicons/applicationuimaindemo/applicationuimaindemo_tileitemelement10"
             tileItemElement10.Text = "What's new"
             Me.tileNavItem2.Tile.Elements.Add(tileItemElement10)
             Me.tileNavItem2.Tile.Name = "tileBarItem2"
@@ -500,7 +499,7 @@ Namespace DevExpress.ApplicationUI.Demos
             Me.tileNavItem3.Tile.AppearanceItem.Normal.BackColor = System.Drawing.Color.FromArgb((CInt(((CByte((82)))))), (CInt(((CByte((82)))))), (CInt(((CByte((82)))))))
             Me.tileNavItem3.Tile.AppearanceItem.Normal.Options.UseBackColor = True
             Me.tileNavItem3.Tile.DropDownOptions.BeakColor = System.Drawing.Color.Empty
-            tileItemElement11.ImageOptions.SvgImage = CType((resources.GetObject("tileNavItem3.TileImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            tileItemElement11.ImageOptions.ImageUri.Uri = "dashboards/editdatasource"
             tileItemElement11.Text = "Activities"
             Me.tileNavItem3.Tile.Elements.Add(tileItemElement11)
             Me.tileNavItem3.Tile.Name = "tileBarItem3"
@@ -515,7 +514,7 @@ Namespace DevExpress.ApplicationUI.Demos
             Me.tileNavItem4.Tile.AppearanceItem.Normal.BackColor = System.Drawing.Color.FromArgb((CInt(((CByte((204)))))), (CInt(((CByte((112)))))), (CInt(((CByte((0)))))))
             Me.tileNavItem4.Tile.AppearanceItem.Normal.Options.UseBackColor = True
             Me.tileNavItem4.Tile.DropDownOptions.BeakColor = System.Drawing.Color.Empty
-            tileItemElement12.ImageOptions.SvgImage = CType((resources.GetObject("tileNavItem4.TileImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            tileItemElement12.ImageOptions.ImageUri.Uri = "windemoicons/applicationuimaindemo/applicationuimaindemo_tileitemelement12"
             tileItemElement12.Text = "Accounts"
             Me.tileNavItem4.Tile.Elements.Add(tileItemElement12)
             Me.tileNavItem4.Tile.Name = "tileBarItem4"
@@ -530,7 +529,7 @@ Namespace DevExpress.ApplicationUI.Demos
             Me.tileNavItem5.Tile.AppearanceItem.Normal.BackColor = System.Drawing.Color.FromArgb((CInt(((CByte((62)))))), (CInt(((CByte((112)))))), (CInt(((CByte((56)))))))
             Me.tileNavItem5.Tile.AppearanceItem.Normal.Options.UseBackColor = True
             Me.tileNavItem5.Tile.DropDownOptions.BeakColor = System.Drawing.Color.Empty
-            tileItemElement13.ImageOptions.SvgImage = CType((resources.GetObject("tileNavItem5.TileImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            tileItemElement13.ImageOptions.ImageUri.Uri = "data/sortasc"
             tileItemElement13.Text = "Contacts"
             Me.tileNavItem5.Tile.Elements.Add(tileItemElement13)
             Me.tileNavItem5.Tile.Name = "tileBarItem5"
@@ -544,7 +543,7 @@ Namespace DevExpress.ApplicationUI.Demos
             ' 
             ' 
             Me.catServices.Tile.DropDownOptions.BeakColor = System.Drawing.Color.Empty
-            tileItemElement21.ImageOptions.SvgImage = CType((resources.GetObject("catServices.TileImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            tileItemElement21.ImageOptions.ImageUri.Uri = "windemoicons/applicationuimaindemo/applicationuimaindemo_tileitemelement21"
             tileItemElement21.Text = "Service"
             Me.catServices.Tile.Elements.Add(tileItemElement21)
             Me.catServices.Tile.Name = "tileBarItem3"
@@ -557,7 +556,7 @@ Namespace DevExpress.ApplicationUI.Demos
             ' 
             ' 
             Me.tileNavItem14.Tile.DropDownOptions.BeakColor = System.Drawing.Color.Empty
-            tileItemElement15.ImageOptions.SvgImage = CType((resources.GetObject("tileNavItem14.TileImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            tileItemElement15.ImageOptions.ImageUri.Uri = "windemoicons/applicationuimaindemo/applicationuimaindemo_tileitemelement15"
             tileItemElement15.Text = "Queues"
             Me.tileNavItem14.Tile.Elements.Add(tileItemElement15)
             Me.tileNavItem14.Tile.Name = "tileBarItem3"
@@ -572,7 +571,7 @@ Namespace DevExpress.ApplicationUI.Demos
             Me.tileNavItem13.Tile.AppearanceItem.Normal.BackColor = System.Drawing.Color.FromArgb((CInt(((CByte((118)))))), (CInt(((CByte((38)))))), (CInt(((CByte((140)))))))
             Me.tileNavItem13.Tile.AppearanceItem.Normal.Options.UseBackColor = True
             Me.tileNavItem13.Tile.DropDownOptions.BeakColor = System.Drawing.Color.Empty
-            tileItemElement16.ImageOptions.SvgImage = CType((resources.GetObject("tileNavItem13.TileImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            tileItemElement16.ImageOptions.ImageUri.Uri = "windemoicons/applicationuimaindemo/applicationuimaindemo_tileitemelement16"
             tileItemElement16.Text = "Service calendar"
             Me.tileNavItem13.Tile.Elements.Add(tileItemElement16)
             Me.tileNavItem13.Tile.Name = "tileBarItem2"
@@ -587,7 +586,7 @@ Namespace DevExpress.ApplicationUI.Demos
             ' 
             ' 
             Me.tileNavItem12.Tile.DropDownOptions.BeakColor = System.Drawing.Color.Empty
-            tileItemElement20.ImageOptions.SvgImage = CType((resources.GetObject("tileNavItem12.TileImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            tileItemElement20.ImageOptions.ImageUri.Uri = "windemoicons/applicationuimaindemo/applicationuimaindemo_tileitemelement24"
             tileItemElement20.Text = "Cases"
             Me.tileNavItem12.Tile.Elements.Add(tileItemElement20)
             Me.tileNavItem12.Tile.Name = "tileBarItem1"
@@ -637,7 +636,7 @@ Namespace DevExpress.ApplicationUI.Demos
             ' 
             ' 
             Me.catMarketing.Tile.DropDownOptions.BeakColor = System.Drawing.Color.Empty
-            tileItemElement24.ImageOptions.SvgImage = CType((resources.GetObject("catMarketing.TileImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            tileItemElement24.ImageOptions.ImageUri.Uri = "windemoicons/applicationuimaindemo/applicationuimaindemo_tileitemelement24"
             tileItemElement24.Text = "Marketing"
             Me.catMarketing.Tile.Elements.Add(tileItemElement24)
             Me.catMarketing.Tile.Name = "tileBarItem4"
@@ -650,7 +649,7 @@ Namespace DevExpress.ApplicationUI.Demos
             ' 
             ' 
             Me.tileNavItem15.Tile.DropDownOptions.BeakColor = System.Drawing.Color.Empty
-            tileItemElement22.ImageOptions.SvgImage = CType((resources.GetObject("tileNavItem15.TileImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            tileItemElement22.ImageOptions.ImageUri.Uri = "windemoicons/applicationuimaindemo/applicationuimaindemo_tileitemelement22"
             tileItemElement22.Text = "Leads"
             Me.tileNavItem15.Tile.Elements.Add(tileItemElement22)
             Me.tileNavItem15.Tile.Name = "tileBarItem1"
@@ -665,7 +664,7 @@ Namespace DevExpress.ApplicationUI.Demos
             Me.tileNavItem16.Tile.AppearanceItem.Normal.BackColor = System.Drawing.Color.FromArgb((CInt(((CByte((204)))))), (CInt(((CByte((112)))))), (CInt(((CByte((0)))))))
             Me.tileNavItem16.Tile.AppearanceItem.Normal.Options.UseBackColor = True
             Me.tileNavItem16.Tile.DropDownOptions.BeakColor = System.Drawing.Color.Empty
-            tileItemElement23.ImageOptions.SvgImage = CType((resources.GetObject("tileNavItem16.TileImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            tileItemElement23.ImageOptions.ImageUri.Uri = "windemoicons/applicationuimaindemo/applicationuimaindemo_tileitemelement23"
             tileItemElement23.Text = "Marketing lists"
             Me.tileNavItem16.Tile.Elements.Add(tileItemElement23)
             Me.tileNavItem16.Tile.Name = "tileBarItem2"
@@ -679,7 +678,7 @@ Namespace DevExpress.ApplicationUI.Demos
             ' 
             ' 
             Me.catSettings.Tile.DropDownOptions.BeakColor = System.Drawing.Color.Empty
-            tileItemElement28.ImageOptions.SvgImage = CType((resources.GetObject("catSettings.TileImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            tileItemElement28.ImageOptions.ImageUri.Uri = "windemoicons/applicationuimaindemo/applicationuimaindemo_tileitemelement28"
             tileItemElement28.Text = "Settings"
             Me.catSettings.Tile.Elements.Add(tileItemElement28)
             Me.catSettings.Tile.Name = "tileBarItem5"
@@ -692,7 +691,7 @@ Namespace DevExpress.ApplicationUI.Demos
             ' 
             ' 
             Me.tileNavItem17.Tile.DropDownOptions.BeakColor = System.Drawing.Color.Empty
-            tileItemElement25.ImageOptions.SvgImage = CType((resources.GetObject("tileNavItem17.TileImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            tileItemElement25.ImageOptions.ImageUri.Uri = "windemoicons/applicationuimaindemo/applicationuimaindemo_tileitemelement15"
             tileItemElement25.Text = "Templates"
             Me.tileNavItem17.Tile.Elements.Add(tileItemElement25)
             Me.tileNavItem17.Tile.Name = "tileBarItem1"
@@ -705,7 +704,7 @@ Namespace DevExpress.ApplicationUI.Demos
             ' 
             ' 
             Me.tileNavItem18.Tile.DropDownOptions.BeakColor = System.Drawing.Color.Empty
-            tileItemElement26.ImageOptions.SvgImage = CType((resources.GetObject("tileNavItem18.TileImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            tileItemElement26.ImageOptions.ImageUri.Uri = "dashboards/manual"
             tileItemElement26.Text = "Customizations"
             Me.tileNavItem18.Tile.Elements.Add(tileItemElement26)
             Me.tileNavItem18.Tile.Name = "tileBarItem2"
@@ -718,7 +717,7 @@ Namespace DevExpress.ApplicationUI.Demos
             ' 
             ' 
             Me.tileNavItem19.Tile.DropDownOptions.BeakColor = System.Drawing.Color.Empty
-            tileItemElement27.ImageOptions.SvgImage = CType((resources.GetObject("tileNavItem19.TileImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            tileItemElement27.ImageOptions.ImageUri.Uri = "windemoicons/applicationuimaindemo/applicationuimaindemo_tileitemelement27"
             tileItemElement27.Text = "Email configuration"
             Me.tileNavItem19.Tile.Elements.Add(tileItemElement27)
             Me.tileNavItem19.Tile.Name = "tileBarItem3"
@@ -731,7 +730,7 @@ Namespace DevExpress.ApplicationUI.Demos
             ' 
             ' 
             Me.catHelp.Tile.DropDownOptions.BeakColor = System.Drawing.Color.Empty
-            tileItemElement29.ImageOptions.SvgImage = CType((resources.GetObject("catHelp.TileImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            tileItemElement29.ImageOptions.ImageUri.Uri = "windemoicons/applicationuimaindemo/applicationuimaindemo_tileitemelement29"
             tileItemElement29.Text = "Help"
             Me.catHelp.Tile.Elements.Add(tileItemElement29)
             Me.catHelp.Tile.Name = "tileBarItem6"

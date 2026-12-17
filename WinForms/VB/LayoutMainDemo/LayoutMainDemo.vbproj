@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?><Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" DefaultTargets="Build" ToolsVersion="16.0">
+﻿<?xml version="1.0" encoding="utf-8"?><Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" DefaultTargets="Build" ToolsVersion="18.0">
   <Target Name="EmbedCodeExampleResources" BeforeTargets="PrepareForBuild">
     <ItemGroup>
       <EmbeddedResource Include="$(MSBuildProjectDirectory)\CodeExamples\*.*" />
@@ -17,7 +17,7 @@
     </RootNamespace>
     <BaseIntermediateOutputPath>obj_netFW</BaseIntermediateOutputPath>
     <DoNotCopyLocalIfInGac>true</DoNotCopyLocalIfInGac>
-    <ConvertToNet8Windows />
+    <ConvertToNet10Windows />
     <PlatformTarget>AnyCPU</PlatformTarget>
     <Prefer32Bit>true</Prefer32Bit>
     <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
@@ -58,88 +58,88 @@
     <Reference Include="Accessibility">
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.BonusSkins.v26.1">
+    <Reference Include="DevExpress.BonusSkins.v26.2">
       <SpecificVersion>False</SpecificVersion>
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.CodeParser.v26.1">
+    <Reference Include="DevExpress.CodeParser.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Office.v26.1.Core">
+    <Reference Include="DevExpress.Office.v26.2.Core">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Printing.v26.1.Core">
+    <Reference Include="DevExpress.Printing.v26.2.Core">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Sparkline.v26.1.Core">
+    <Reference Include="DevExpress.Sparkline.v26.2.Core">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraGrid.v26.1">
+    <Reference Include="DevExpress.XtraGrid.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Data.Desktop.v26.1">
+    <Reference Include="DevExpress.Data.Desktop.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Data.v26.1">
-      <Name>DevExpress.Data.v26.1</Name>
+    <Reference Include="DevExpress.Data.v26.2">
+      <Name>DevExpress.Data.v26.2</Name>
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Drawing.v26.1">
+    <Reference Include="DevExpress.Drawing.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Tutorials.v26.1">
-      <Name>DevExpress.Tutorials.v26.1</Name>
+    <Reference Include="DevExpress.Tutorials.v26.2">
+      <Name>DevExpress.Tutorials.v26.2</Name>
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Utils.v26.1">
-      <Name>DevExpress.Utils.v26.1</Name>
+    <Reference Include="DevExpress.Utils.v26.2">
+      <Name>DevExpress.Utils.v26.2</Name>
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Xpo.v26.1">
-      <Name>DevExpress.Xpo.v26.1</Name>
+    <Reference Include="DevExpress.Xpo.v26.2">
+      <Name>DevExpress.Xpo.v26.2</Name>
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraBars.v26.1">
-      <Name>DevExpress.XtraBars.v26.1</Name>
+    <Reference Include="DevExpress.XtraBars.v26.2">
+      <Name>DevExpress.XtraBars.v26.2</Name>
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.DemoData.v26.1">
+    <Reference Include="DevExpress.DemoData.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraEditors.v26.1">
-      <Name>DevExpress.XtraEditors.v26.1</Name>
+    <Reference Include="DevExpress.XtraEditors.v26.2">
+      <Name>DevExpress.XtraEditors.v26.2</Name>
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraLayout.v26.1">
-      <Name>DevExpress.XtraLayout.v26.1</Name>
+    <Reference Include="DevExpress.XtraLayout.v26.2">
+      <Name>DevExpress.XtraLayout.v26.2</Name>
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraNavBar.v26.1">
-      <Name>DevExpress.XtraNavBar.v26.1</Name>
+    <Reference Include="DevExpress.XtraNavBar.v26.2">
+      <Name>DevExpress.XtraNavBar.v26.2</Name>
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraTreeList.v26.1">
+    <Reference Include="DevExpress.XtraTreeList.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraVerticalGrid.v26.1">
+    <Reference Include="DevExpress.XtraVerticalGrid.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
@@ -172,11 +172,11 @@
       <Name>System.XML</Name>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.RichEdit.v26.1.Core">
+    <Reference Include="DevExpress.RichEdit.v26.2.Core">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraRichEdit.v26.1">
+    <Reference Include="DevExpress.XtraRichEdit.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
@@ -274,7 +274,6 @@
     <EmbeddedResource Include="Resources\3.jpg" />
     <EmbeddedResource Include="Resources\2.jpg" />
     <EmbeddedResource Include="Resources\1.jpg" />
-    <EmbeddedResource Include="Resources\print.svg" />
     <Compile Include="CodeExamples\SimpleClass.vb" />
     <Compile Include="CodeExamples\TableLayout.vb" />
     <Compile Include="dsOrder.Designer.vb">

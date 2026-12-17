@@ -142,7 +142,7 @@
     <value>labelControl4</value>
   </data>
   <data name="&gt;&gt;labelControl4.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.LabelControl, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.LabelControl, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;labelControl4.Parent" xml:space="preserve">
     <value>tablePanel</value>
@@ -169,7 +169,7 @@
     <value>checkEdit1</value>
   </data>
   <data name="&gt;&gt;checkEdit1.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.CheckEdit, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.CheckEdit, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;checkEdit1.Parent" xml:space="preserve">
     <value>tablePanel</value>
@@ -199,7 +199,7 @@
     <value>btnAdd</value>
   </data>
   <data name="&gt;&gt;btnAdd.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.SimpleButton, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.SimpleButton, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;btnAdd.Parent" xml:space="preserve">
     <value>tablePanel</value>
@@ -226,7 +226,7 @@
     <value>labelControl1</value>
   </data>
   <data name="&gt;&gt;labelControl1.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.LabelControl, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.LabelControl, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;labelControl1.Parent" xml:space="preserve">
     <value>tablePanel</value>
@@ -253,7 +253,7 @@
     <value>labelControl2</value>
   </data>
   <data name="&gt;&gt;labelControl2.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.LabelControl, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.LabelControl, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;labelControl2.Parent" xml:space="preserve">
     <value>tablePanel</value>
@@ -280,7 +280,7 @@
     <value>propertyGrid1</value>
   </data>
   <data name="&gt;&gt;propertyGrid1.Type" xml:space="preserve">
-    <value>DevExpress.XtraVerticalGrid.PropertyGridControl, DevExpress.XtraVerticalGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraVerticalGrid.PropertyGridControl, DevExpress.XtraVerticalGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;propertyGrid1.Parent" xml:space="preserve">
     <value>tablePanel</value>
@@ -297,8 +297,8 @@
   <data name="imageComboBoxEdit1.Margin" type="System.Windows.Forms.Padding, System.Windows.Forms">
     <value>0, 0, 0, 4</value>
   </data>
-  <assembly alias="DevExpress.Utils.v26.1" name="DevExpress.Utils.v26.1, Culture=neutral"></assembly>
-  <data name="imageComboBoxEdit1.Properties.Buttons" type="DevExpress.XtraEditors.Controls.ButtonPredefines, DevExpress.Utils.v26.1">
+  <assembly alias="DevExpress.Utils.v26.2" name="DevExpress.Utils.v26.2, Culture=neutral"></assembly>
+  <data name="imageComboBoxEdit1.Properties.Buttons" type="DevExpress.XtraEditors.Controls.ButtonPredefines, DevExpress.Utils.v26.2">
     <value>Combo</value>
   </data>
   <data name="imageComboBoxEdit1.Size" type="System.Drawing.Size, System.Drawing">
@@ -311,7 +311,7 @@
     <value>imageComboBoxEdit1</value>
   </data>
   <data name="&gt;&gt;imageComboBoxEdit1.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.ImageComboBoxEdit, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.ImageComboBoxEdit, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;imageComboBoxEdit1.Parent" xml:space="preserve">
     <value>tablePanel</value>
@@ -341,7 +341,7 @@
     <value>labelControl3</value>
   </data>
   <data name="&gt;&gt;labelControl3.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.LabelControl, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.LabelControl, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;labelControl3.Parent" xml:space="preserve">
     <value>tablePanel</value>
@@ -371,7 +371,7 @@
     <value>btnDelete</value>
   </data>
   <data name="&gt;&gt;btnDelete.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.SimpleButton, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.SimpleButton, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;btnDelete.Parent" xml:space="preserve">
     <value>tablePanel</value>
@@ -401,7 +401,7 @@
     <value>btnEdit</value>
   </data>
   <data name="&gt;&gt;btnEdit.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.SimpleButton, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.SimpleButton, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;btnEdit.Parent" xml:space="preserve">
     <value>tablePanel</value>
@@ -428,7 +428,7 @@
     <value>tablePanel</value>
   </data>
   <data name="&gt;&gt;tablePanel.Type" xml:space="preserve">
-    <value>DevExpress.Utils.Layout.TablePanel, DevExpress.Utils.v26.1, Culture=neutral</value>
+    <value>DevExpress.Utils.Layout.TablePanel, DevExpress.Utils.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;tablePanel.Parent" xml:space="preserve">
     <value>$this</value>
@@ -455,7 +455,7 @@
     <value>FormatItemList</value>
   </data>
   <data name="&gt;&gt;FormatItemList.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.ListBoxControl, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.ListBoxControl, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;FormatItemList.Parent" xml:space="preserve">
     <value>tablePanel</value>
@@ -466,7 +466,7 @@
   <data name="repositoryItemColorPickEdit1.AutoHeight" type="System.Boolean, mscorlib">
     <value>False</value>
   </data>
-  <data name="repositoryItemColorPickEdit1.Buttons" type="DevExpress.XtraEditors.Controls.ButtonPredefines, DevExpress.Utils.v26.1">
+  <data name="repositoryItemColorPickEdit1.Buttons" type="DevExpress.XtraEditors.Controls.ButtonPredefines, DevExpress.Utils.v26.2">
     <value>Combo</value>
   </data>
   <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
@@ -488,12 +488,12 @@
     <value>repositoryItemColorPickEdit1</value>
   </data>
   <data name="&gt;&gt;repositoryItemColorPickEdit1.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.Repository.RepositoryItemColorPickEdit, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.Repository.RepositoryItemColorPickEdit, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;$this.Name" xml:space="preserve">
     <value>ExpressionConditionsEditor</value>
   </data>
   <data name="&gt;&gt;$this.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.XtraUserControl, DevExpress.Utils.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.XtraUserControl, DevExpress.Utils.v26.2, Culture=neutral</value>
   </data>
 </root>

@@ -185,8 +185,7 @@ Namespace DevExpress.XtraGrid.Demos
             resources.ApplyResources(Me.Payments, "Payments")
             Me.Payments.ColumnEdit = Me.repositoryItemSparklineEdit1
             Me.Payments.FieldName = "colSparkline"
-            Me.Payments.ImageOptions.Image = CType((resources.GetObject("Payments.ImageOptions.Image")), System.Drawing.Image)
-            Me.Payments.ImageOptions.SvgImage = CType((resources.GetObject("Payments.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.Payments.ImageOptions.ImageUri.Uri = "chart/chart"
             Me.Payments.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.Payments.MaxWidth = 300
             Me.Payments.MinWidth = 50

@@ -173,16 +173,6 @@ Namespace DevExpress.XtraEditors.Demos.Properties
         End Property
 
         ''' <summary>
-        '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        ''' </summary>
-        Friend Shared ReadOnly Property customeremployees As DevExpress.Utils.Svg.SvgImage
-            Get
-                Dim obj As Object = DevExpress.XtraEditors.Demos.Properties.Resources.ResourceManager.GetObject("customeremployees", DevExpress.XtraEditors.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), DevExpress.Utils.Svg.SvgImage)
-            End Get
-        End Property
-
-        ''' <summary>
         '''   Looks up a localized string similar to Date Edit.
         ''' </summary>
         Friend Shared ReadOnly Property DateEdit As String
@@ -197,16 +187,6 @@ Namespace DevExpress.XtraEditors.Demos.Properties
         Friend Shared ReadOnly Property Discontinued As String
             Get
                 Return DevExpress.XtraEditors.Demos.Properties.Resources.ResourceManager.GetString("Discontinued", DevExpress.XtraEditors.Demos.Properties.Resources.resourceCulture)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        ''' </summary>
-        Friend Shared ReadOnly Property Doctor As DevExpress.Utils.Svg.SvgImage
-            Get
-                Dim obj As Object = DevExpress.XtraEditors.Demos.Properties.Resources.ResourceManager.GetObject("Doctor", DevExpress.XtraEditors.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), DevExpress.Utils.Svg.SvgImage)
             End Get
         End Property
 
@@ -372,36 +352,6 @@ Namespace DevExpress.XtraEditors.Demos.Properties
         Friend Shared ReadOnly Property MHTFilter As String
             Get
                 Return DevExpress.XtraEditors.Demos.Properties.Resources.ResourceManager.GetString("MHTFilter", DevExpress.XtraEditors.Demos.Properties.Resources.resourceCulture)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        ''' </summary>
-        Friend Shared ReadOnly Property Miss As DevExpress.Utils.Svg.SvgImage
-            Get
-                Dim obj As Object = DevExpress.XtraEditors.Demos.Properties.Resources.ResourceManager.GetObject("Miss", DevExpress.XtraEditors.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), DevExpress.Utils.Svg.SvgImage)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        ''' </summary>
-        Friend Shared ReadOnly Property Mr As DevExpress.Utils.Svg.SvgImage
-            Get
-                Dim obj As Object = DevExpress.XtraEditors.Demos.Properties.Resources.ResourceManager.GetObject("Mr", DevExpress.XtraEditors.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), DevExpress.Utils.Svg.SvgImage)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        ''' </summary>
-        Friend Shared ReadOnly Property Mrs As DevExpress.Utils.Svg.SvgImage
-            Get
-                Dim obj As Object = DevExpress.XtraEditors.Demos.Properties.Resources.ResourceManager.GetObject("Mrs", DevExpress.XtraEditors.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), DevExpress.Utils.Svg.SvgImage)
             End Get
         End Property
 

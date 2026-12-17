@@ -20,7 +20,6 @@
         /// </summary>
         private void InitializeComponent() {
             this.components = new System.ComponentModel.Container();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(OrgChartModule));
             DevExpress.Utils.SuperToolTip superToolTip1 = new DevExpress.Utils.SuperToolTip();
             DevExpress.Utils.ToolTipTitleItem toolTipTitleItem1 = new DevExpress.Utils.ToolTipTitleItem();
             DevExpress.Utils.SuperToolTip superToolTip2 = new DevExpress.Utils.SuperToolTip();
@@ -543,32 +542,24 @@
             // 
             this.diagramCommandOpenFileBarButtonItem1.Id = 2;
             this.diagramCommandOpenFileBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandOpenFileBarButtonItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandOpenFileBarButtonItem1.ImageOptions.Image")));
-            this.diagramCommandOpenFileBarButtonItem1.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("diagramCommandOpenFileBarButtonItem1.ImageOptions.LargeImage")));
             this.diagramCommandOpenFileBarButtonItem1.Name = "diagramCommandOpenFileBarButtonItem1";
             // 
             // diagramCommandSaveFileBarButtonItem1
             // 
             this.diagramCommandSaveFileBarButtonItem1.Id = 3;
             this.diagramCommandSaveFileBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandSaveFileBarButtonItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandSaveFileBarButtonItem1.ImageOptions.Image")));
-            this.diagramCommandSaveFileBarButtonItem1.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("diagramCommandSaveFileBarButtonItem1.ImageOptions.LargeImage")));
             this.diagramCommandSaveFileBarButtonItem1.Name = "diagramCommandSaveFileBarButtonItem1";
             // 
             // diagramCommandSaveFileAsBarButtonItem1
             // 
             this.diagramCommandSaveFileAsBarButtonItem1.Id = 4;
             this.diagramCommandSaveFileAsBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandSaveFileAsBarButtonItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandSaveFileAsBarButtonItem1.ImageOptions.Image")));
-            this.diagramCommandSaveFileAsBarButtonItem1.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("diagramCommandSaveFileAsBarButtonItem1.ImageOptions.LargeImage")));
             this.diagramCommandSaveFileAsBarButtonItem1.Name = "diagramCommandSaveFileAsBarButtonItem1";
             // 
             // diagramCommandShowPrintPreviewBarButtonItem1
             // 
             this.diagramCommandShowPrintPreviewBarButtonItem1.Id = 5;
             this.diagramCommandShowPrintPreviewBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandShowPrintPreviewBarButtonItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandShowPrintPreviewBarButtonItem1.ImageOptions.Image")));
-            this.diagramCommandShowPrintPreviewBarButtonItem1.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("diagramCommandShowPrintPreviewBarButtonItem1.ImageOptions.LargeImage")));
             this.diagramCommandShowPrintPreviewBarButtonItem1.Name = "diagramCommandShowPrintPreviewBarButtonItem1";
             // 
             // diagramCommandPrintMenuBarSplitButtonItem1
@@ -577,8 +568,6 @@
             this.diagramCommandPrintMenuBarSplitButtonItem1.DropDownControl = this.PrintMenuPopupMenu;
             this.diagramCommandPrintMenuBarSplitButtonItem1.Id = 6;
             this.diagramCommandPrintMenuBarSplitButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandPrintMenuBarSplitButtonItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandPrintMenuBarSplitButtonItem1.ImageOptions.Image")));
-            this.diagramCommandPrintMenuBarSplitButtonItem1.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("diagramCommandPrintMenuBarSplitButtonItem1.ImageOptions.LargeImage")));
             this.diagramCommandPrintMenuBarSplitButtonItem1.Name = "diagramCommandPrintMenuBarSplitButtonItem1";
             // 
             // PrintMenuPopupMenu
@@ -592,16 +581,12 @@
             // 
             this.diagramCommandPrintBarButtonItem1.Id = 7;
             this.diagramCommandPrintBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandPrintBarButtonItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandPrintBarButtonItem1.ImageOptions.Image")));
-            this.diagramCommandPrintBarButtonItem1.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("diagramCommandPrintBarButtonItem1.ImageOptions.LargeImage")));
             this.diagramCommandPrintBarButtonItem1.Name = "diagramCommandPrintBarButtonItem1";
             // 
             // diagramCommandQuickPrintBarButtonItem1
             // 
             this.diagramCommandQuickPrintBarButtonItem1.Id = 8;
             this.diagramCommandQuickPrintBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandQuickPrintBarButtonItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandQuickPrintBarButtonItem1.ImageOptions.Image")));
-            this.diagramCommandQuickPrintBarButtonItem1.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("diagramCommandQuickPrintBarButtonItem1.ImageOptions.LargeImage")));
             this.diagramCommandQuickPrintBarButtonItem1.Name = "diagramCommandQuickPrintBarButtonItem1";
             // 
             // diagramCommandExportAsBarSplitButtonItem1
@@ -610,8 +595,6 @@
             this.diagramCommandExportAsBarSplitButtonItem1.DropDownControl = this.ExportAsPopupMenu;
             this.diagramCommandExportAsBarSplitButtonItem1.Id = 9;
             this.diagramCommandExportAsBarSplitButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandExportAsBarSplitButtonItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandExportAsBarSplitButtonItem1.ImageOptions.Image")));
-            this.diagramCommandExportAsBarSplitButtonItem1.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("diagramCommandExportAsBarSplitButtonItem1.ImageOptions.LargeImage")));
             this.diagramCommandExportAsBarSplitButtonItem1.MenuDrawMode = DevExpress.XtraBars.MenuDrawMode.LargeImagesText;
             this.diagramCommandExportAsBarSplitButtonItem1.Name = "diagramCommandExportAsBarSplitButtonItem1";
             this.diagramCommandExportAsBarSplitButtonItem1.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.Large;
@@ -632,8 +615,6 @@
             // 
             this.diagramCommandExportDiagram_PNGBarButtonItem1.Id = 10;
             this.diagramCommandExportDiagram_PNGBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandExportDiagram_PNGBarButtonItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandExportDiagram_PNGBarButtonItem1.ImageOptions.Image")));
-            this.diagramCommandExportDiagram_PNGBarButtonItem1.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("diagramCommandExportDiagram_PNGBarButtonItem1.ImageOptions.LargeImage")));
             this.diagramCommandExportDiagram_PNGBarButtonItem1.Name = "diagramCommandExportDiagram_PNGBarButtonItem1";
             this.diagramCommandExportDiagram_PNGBarButtonItem1.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.Large;
             // 
@@ -641,8 +622,6 @@
             // 
             this.diagramCommandExportDiagram_JPEGBarButtonItem1.Id = 11;
             this.diagramCommandExportDiagram_JPEGBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandExportDiagram_JPEGBarButtonItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandExportDiagram_JPEGBarButtonItem1.ImageOptions.Image")));
-            this.diagramCommandExportDiagram_JPEGBarButtonItem1.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("diagramCommandExportDiagram_JPEGBarButtonItem1.ImageOptions.LargeImage")));
             this.diagramCommandExportDiagram_JPEGBarButtonItem1.Name = "diagramCommandExportDiagram_JPEGBarButtonItem1";
             this.diagramCommandExportDiagram_JPEGBarButtonItem1.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.Large;
             // 
@@ -650,8 +629,6 @@
             // 
             this.diagramCommandExportDiagram_BMPBarButtonItem1.Id = 12;
             this.diagramCommandExportDiagram_BMPBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandExportDiagram_BMPBarButtonItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandExportDiagram_BMPBarButtonItem1.ImageOptions.Image")));
-            this.diagramCommandExportDiagram_BMPBarButtonItem1.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("diagramCommandExportDiagram_BMPBarButtonItem1.ImageOptions.LargeImage")));
             this.diagramCommandExportDiagram_BMPBarButtonItem1.Name = "diagramCommandExportDiagram_BMPBarButtonItem1";
             this.diagramCommandExportDiagram_BMPBarButtonItem1.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.Large;
             // 
@@ -659,8 +636,6 @@
             // 
             this.diagramCommandExportDiagram_GIFBarButtonItem1.Id = 13;
             this.diagramCommandExportDiagram_GIFBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandExportDiagram_GIFBarButtonItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandExportDiagram_GIFBarButtonItem1.ImageOptions.Image")));
-            this.diagramCommandExportDiagram_GIFBarButtonItem1.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("diagramCommandExportDiagram_GIFBarButtonItem1.ImageOptions.LargeImage")));
             this.diagramCommandExportDiagram_GIFBarButtonItem1.Name = "diagramCommandExportDiagram_GIFBarButtonItem1";
             this.diagramCommandExportDiagram_GIFBarButtonItem1.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.Large;
             // 
@@ -668,8 +643,6 @@
             // 
             this.diagramCommandExportToSvgBarButtonItem1.Id = 199;
             this.diagramCommandExportToSvgBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandExportToSvgBarButtonItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandExportToSvgBarButtonItem1.ImageOptions.Image")));
-            this.diagramCommandExportToSvgBarButtonItem1.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("diagramCommandExportToSvgBarButtonItem1.ImageOptions.LargeImage")));
             this.diagramCommandExportToSvgBarButtonItem1.Name = "diagramCommandExportToSvgBarButtonItem1";
             this.diagramCommandExportToSvgBarButtonItem1.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.Large;
             // 
@@ -677,8 +650,6 @@
             // 
             this.diagramCommandExportToPdfBarButtonItem1.Id = 200;
             this.diagramCommandExportToPdfBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandExportToPdfBarButtonItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandExportToPdfBarButtonItem1.ImageOptions.Image")));
-            this.diagramCommandExportToPdfBarButtonItem1.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("diagramCommandExportToPdfBarButtonItem1.ImageOptions.LargeImage")));
             this.diagramCommandExportToPdfBarButtonItem1.Name = "diagramCommandExportToPdfBarButtonItem1";
             this.diagramCommandExportToPdfBarButtonItem1.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.Large;
             // 
@@ -686,22 +657,18 @@
             // 
             this.diagramCommandNewFileBarButtonItem1.Id = 1;
             this.diagramCommandNewFileBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandNewFileBarButtonItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandNewFileBarButtonItem1.ImageOptions.Image")));
-            this.diagramCommandNewFileBarButtonItem1.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("diagramCommandNewFileBarButtonItem1.ImageOptions.LargeImage")));
             this.diagramCommandNewFileBarButtonItem1.Name = "diagramCommandNewFileBarButtonItem1";
             // 
             // diagramCommandUndoBarButtonItem1
             // 
             this.diagramCommandUndoBarButtonItem1.Id = 14;
             this.diagramCommandUndoBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandUndoBarButtonItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandUndoBarButtonItem1.ImageOptions.Image")));
             this.diagramCommandUndoBarButtonItem1.Name = "diagramCommandUndoBarButtonItem1";
             // 
             // diagramCommandRedoBarButtonItem1
             // 
             this.diagramCommandRedoBarButtonItem1.Id = 15;
             this.diagramCommandRedoBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandRedoBarButtonItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandRedoBarButtonItem1.ImageOptions.Image")));
             this.diagramCommandRedoBarButtonItem1.Name = "diagramCommandRedoBarButtonItem1";
             // 
             // diagramStatusBarShapeInfoBarStaticItem1
@@ -863,80 +830,66 @@
             // 
             this.diagramCommandBringForwardBarButtonItem1.Id = 38;
             this.diagramCommandBringForwardBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandBringForwardBarButtonItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandBringForwardBarButtonItem1.ImageOptions.Image")));
             this.diagramCommandBringForwardBarButtonItem1.Name = "diagramCommandBringForwardBarButtonItem1";
             // 
             // diagramCommandBringToFrontBarButtonItem1
             // 
             this.diagramCommandBringToFrontBarButtonItem1.Id = 39;
             this.diagramCommandBringToFrontBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandBringToFrontBarButtonItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandBringToFrontBarButtonItem1.ImageOptions.Image")));
             this.diagramCommandBringToFrontBarButtonItem1.Name = "diagramCommandBringToFrontBarButtonItem1";
             // 
             // diagramCommandSendBackwardBarButtonItem1
             // 
             this.diagramCommandSendBackwardBarButtonItem1.Id = 40;
             this.diagramCommandSendBackwardBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandSendBackwardBarButtonItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandSendBackwardBarButtonItem1.ImageOptions.Image")));
             this.diagramCommandSendBackwardBarButtonItem1.Name = "diagramCommandSendBackwardBarButtonItem1";
             // 
             // diagramCommandSendToBackBarButtonItem1
             // 
             this.diagramCommandSendToBackBarButtonItem1.Id = 41;
             this.diagramCommandSendToBackBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandSendToBackBarButtonItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandSendToBackBarButtonItem1.ImageOptions.Image")));
             this.diagramCommandSendToBackBarButtonItem1.Name = "diagramCommandSendToBackBarButtonItem1";
             // 
             // diagramCommandRotate_Right90BarButtonItem1
             // 
             this.diagramCommandRotate_Right90BarButtonItem1.Id = 47;
             this.diagramCommandRotate_Right90BarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandRotate_Right90BarButtonItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandRotate_Right90BarButtonItem1.ImageOptions.Image")));
             this.diagramCommandRotate_Right90BarButtonItem1.Name = "diagramCommandRotate_Right90BarButtonItem1";
             // 
             // diagramCommandRotate_Left90BarButtonItem1
             // 
             this.diagramCommandRotate_Left90BarButtonItem1.Id = 48;
             this.diagramCommandRotate_Left90BarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandRotate_Left90BarButtonItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandRotate_Left90BarButtonItem1.ImageOptions.Image")));
             this.diagramCommandRotate_Left90BarButtonItem1.Name = "diagramCommandRotate_Left90BarButtonItem1";
             // 
             // diagramCommandFlipImage_VerticalBarButtonItem1
             // 
             this.diagramCommandFlipImage_VerticalBarButtonItem1.Id = 49;
             this.diagramCommandFlipImage_VerticalBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandFlipImage_VerticalBarButtonItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandFlipImage_VerticalBarButtonItem1.ImageOptions.Image")));
             this.diagramCommandFlipImage_VerticalBarButtonItem1.Name = "diagramCommandFlipImage_VerticalBarButtonItem1";
             // 
             // diagramCommandFlipImage_HorizontalBarButtonItem1
             // 
             this.diagramCommandFlipImage_HorizontalBarButtonItem1.Id = 50;
             this.diagramCommandFlipImage_HorizontalBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandFlipImage_HorizontalBarButtonItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandFlipImage_HorizontalBarButtonItem1.ImageOptions.Image")));
             this.diagramCommandFlipImage_HorizontalBarButtonItem1.Name = "diagramCommandFlipImage_HorizontalBarButtonItem1";
             // 
             // diagramCommandSetSelectedImagesStretchMode_StretchBarCheckItem1
             // 
             this.diagramCommandSetSelectedImagesStretchMode_StretchBarCheckItem1.Id = 51;
             this.diagramCommandSetSelectedImagesStretchMode_StretchBarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandSetSelectedImagesStretchMode_StretchBarCheckItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandSetSelectedImagesStretchMode_StretchBarCheckItem1.ImageOptions.Imag" +
-        "e")));
             this.diagramCommandSetSelectedImagesStretchMode_StretchBarCheckItem1.Name = "diagramCommandSetSelectedImagesStretchMode_StretchBarCheckItem1";
             // 
             // diagramCommandSetSelectedImagesStretchMode_UniformBarCheckItem1
             // 
             this.diagramCommandSetSelectedImagesStretchMode_UniformBarCheckItem1.Id = 52;
             this.diagramCommandSetSelectedImagesStretchMode_UniformBarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandSetSelectedImagesStretchMode_UniformBarCheckItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandSetSelectedImagesStretchMode_UniformBarCheckItem1.ImageOptions.Imag" +
-        "e")));
             this.diagramCommandSetSelectedImagesStretchMode_UniformBarCheckItem1.Name = "diagramCommandSetSelectedImagesStretchMode_UniformBarCheckItem1";
             // 
             // diagramCommandSetSelectedImagesStretchMode_UniformToFillBarCheckItem1
             // 
             this.diagramCommandSetSelectedImagesStretchMode_UniformToFillBarCheckItem1.Id = 53;
             this.diagramCommandSetSelectedImagesStretchMode_UniformToFillBarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandSetSelectedImagesStretchMode_UniformToFillBarCheckItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandSetSelectedImagesStretchMode_UniformToFillBarCheckItem1.ImageOption" +
-        "s.Image")));
             this.diagramCommandSetSelectedImagesStretchMode_UniformToFillBarCheckItem1.Name = "diagramCommandSetSelectedImagesStretchMode_UniformToFillBarCheckItem1";
             // 
             // diagramCommandImageToolsSetImageScale_0_25BarCheckItem1
@@ -1015,8 +968,6 @@
             // 
             this.diagramCommandFitToPageBarButtonItem1.Id = 67;
             this.diagramCommandFitToPageBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandFitToPageBarButtonItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandFitToPageBarButtonItem1.ImageOptions.Image")));
-            this.diagramCommandFitToPageBarButtonItem1.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("diagramCommandFitToPageBarButtonItem1.ImageOptions.LargeImage")));
             this.diagramCommandFitToPageBarButtonItem1.Name = "diagramCommandFitToPageBarButtonItem1";
             this.diagramCommandFitToPageBarButtonItem1.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithText;
             // 
@@ -1024,8 +975,6 @@
             // 
             this.diagramCommandFitToWidthBarButtonItem1.Id = 68;
             this.diagramCommandFitToWidthBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandFitToWidthBarButtonItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandFitToWidthBarButtonItem1.ImageOptions.Image")));
-            this.diagramCommandFitToWidthBarButtonItem1.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("diagramCommandFitToWidthBarButtonItem1.ImageOptions.LargeImage")));
             this.diagramCommandFitToWidthBarButtonItem1.Name = "diagramCommandFitToWidthBarButtonItem1";
             this.diagramCommandFitToWidthBarButtonItem1.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithText;
             // 
@@ -1033,8 +982,6 @@
             // 
             this.diagramCommandPageOrientation_HorizontalBarCheckItem1.Id = 72;
             this.diagramCommandPageOrientation_HorizontalBarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandPageOrientation_HorizontalBarCheckItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandPageOrientation_HorizontalBarCheckItem1.ImageOptions.Image")));
-            this.diagramCommandPageOrientation_HorizontalBarCheckItem1.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("diagramCommandPageOrientation_HorizontalBarCheckItem1.ImageOptions.LargeImage")));
             this.diagramCommandPageOrientation_HorizontalBarCheckItem1.Name = "diagramCommandPageOrientation_HorizontalBarCheckItem1";
             toolTipTitleItem23.Text = "Landscape";
             superToolTip23.Items.Add(toolTipTitleItem23);
@@ -1044,8 +991,6 @@
             // 
             this.diagramCommandPageOrientation_VerticalBarCheckItem1.Id = 73;
             this.diagramCommandPageOrientation_VerticalBarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandPageOrientation_VerticalBarCheckItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandPageOrientation_VerticalBarCheckItem1.ImageOptions.Image")));
-            this.diagramCommandPageOrientation_VerticalBarCheckItem1.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("diagramCommandPageOrientation_VerticalBarCheckItem1.ImageOptions.LargeImage")));
             this.diagramCommandPageOrientation_VerticalBarCheckItem1.Name = "diagramCommandPageOrientation_VerticalBarCheckItem1";
             toolTipTitleItem24.Text = "Portrait";
             superToolTip24.Items.Add(toolTipTitleItem24);
@@ -1056,8 +1001,6 @@
             this.diagramCommandPageSize_LetterBarCheckItem1.AllowHtmlText = DevExpress.Utils.DefaultBoolean.True;
             this.diagramCommandPageSize_LetterBarCheckItem1.Id = 74;
             this.diagramCommandPageSize_LetterBarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandPageSize_LetterBarCheckItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandPageSize_LetterBarCheckItem1.ImageOptions.Image")));
-            this.diagramCommandPageSize_LetterBarCheckItem1.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("diagramCommandPageSize_LetterBarCheckItem1.ImageOptions.LargeImage")));
             this.diagramCommandPageSize_LetterBarCheckItem1.ItemInMenuAppearance.Normal.Options.UseTextOptions = true;
             this.diagramCommandPageSize_LetterBarCheckItem1.ItemInMenuAppearance.Normal.TextOptions.WordWrap = DevExpress.Utils.WordWrap.Wrap;
             this.diagramCommandPageSize_LetterBarCheckItem1.ItemInMenuAppearance.Pressed.Options.UseTextOptions = true;
@@ -1073,8 +1016,6 @@
             this.diagramCommandPageSize_TabloidBarCheckItem1.AllowHtmlText = DevExpress.Utils.DefaultBoolean.True;
             this.diagramCommandPageSize_TabloidBarCheckItem1.Id = 75;
             this.diagramCommandPageSize_TabloidBarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandPageSize_TabloidBarCheckItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandPageSize_TabloidBarCheckItem1.ImageOptions.Image")));
-            this.diagramCommandPageSize_TabloidBarCheckItem1.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("diagramCommandPageSize_TabloidBarCheckItem1.ImageOptions.LargeImage")));
             this.diagramCommandPageSize_TabloidBarCheckItem1.ItemInMenuAppearance.Normal.Options.UseTextOptions = true;
             this.diagramCommandPageSize_TabloidBarCheckItem1.ItemInMenuAppearance.Normal.TextOptions.WordWrap = DevExpress.Utils.WordWrap.Wrap;
             this.diagramCommandPageSize_TabloidBarCheckItem1.ItemInMenuAppearance.Pressed.Options.UseTextOptions = true;
@@ -1090,8 +1031,6 @@
             this.diagramCommandPageSize_LegalBarCheckItem1.AllowHtmlText = DevExpress.Utils.DefaultBoolean.True;
             this.diagramCommandPageSize_LegalBarCheckItem1.Id = 76;
             this.diagramCommandPageSize_LegalBarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandPageSize_LegalBarCheckItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandPageSize_LegalBarCheckItem1.ImageOptions.Image")));
-            this.diagramCommandPageSize_LegalBarCheckItem1.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("diagramCommandPageSize_LegalBarCheckItem1.ImageOptions.LargeImage")));
             this.diagramCommandPageSize_LegalBarCheckItem1.ItemInMenuAppearance.Normal.Options.UseTextOptions = true;
             this.diagramCommandPageSize_LegalBarCheckItem1.ItemInMenuAppearance.Normal.TextOptions.WordWrap = DevExpress.Utils.WordWrap.Wrap;
             this.diagramCommandPageSize_LegalBarCheckItem1.ItemInMenuAppearance.Pressed.Options.UseTextOptions = true;
@@ -1107,8 +1046,6 @@
             this.diagramCommandPageSize_StatementBarCheckItem1.AllowHtmlText = DevExpress.Utils.DefaultBoolean.True;
             this.diagramCommandPageSize_StatementBarCheckItem1.Id = 77;
             this.diagramCommandPageSize_StatementBarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandPageSize_StatementBarCheckItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandPageSize_StatementBarCheckItem1.ImageOptions.Image")));
-            this.diagramCommandPageSize_StatementBarCheckItem1.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("diagramCommandPageSize_StatementBarCheckItem1.ImageOptions.LargeImage")));
             this.diagramCommandPageSize_StatementBarCheckItem1.ItemInMenuAppearance.Normal.Options.UseTextOptions = true;
             this.diagramCommandPageSize_StatementBarCheckItem1.ItemInMenuAppearance.Normal.TextOptions.WordWrap = DevExpress.Utils.WordWrap.Wrap;
             this.diagramCommandPageSize_StatementBarCheckItem1.ItemInMenuAppearance.Pressed.Options.UseTextOptions = true;
@@ -1124,8 +1061,6 @@
             this.diagramCommandPageSize_ExecutiveBarCheckItem1.AllowHtmlText = DevExpress.Utils.DefaultBoolean.True;
             this.diagramCommandPageSize_ExecutiveBarCheckItem1.Id = 78;
             this.diagramCommandPageSize_ExecutiveBarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandPageSize_ExecutiveBarCheckItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandPageSize_ExecutiveBarCheckItem1.ImageOptions.Image")));
-            this.diagramCommandPageSize_ExecutiveBarCheckItem1.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("diagramCommandPageSize_ExecutiveBarCheckItem1.ImageOptions.LargeImage")));
             this.diagramCommandPageSize_ExecutiveBarCheckItem1.ItemInMenuAppearance.Normal.Options.UseTextOptions = true;
             this.diagramCommandPageSize_ExecutiveBarCheckItem1.ItemInMenuAppearance.Normal.TextOptions.WordWrap = DevExpress.Utils.WordWrap.Wrap;
             this.diagramCommandPageSize_ExecutiveBarCheckItem1.ItemInMenuAppearance.Pressed.Options.UseTextOptions = true;
@@ -1141,8 +1076,6 @@
             this.diagramCommandPageSize_A3BarCheckItem1.AllowHtmlText = DevExpress.Utils.DefaultBoolean.True;
             this.diagramCommandPageSize_A3BarCheckItem1.Id = 79;
             this.diagramCommandPageSize_A3BarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandPageSize_A3BarCheckItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandPageSize_A3BarCheckItem1.ImageOptions.Image")));
-            this.diagramCommandPageSize_A3BarCheckItem1.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("diagramCommandPageSize_A3BarCheckItem1.ImageOptions.LargeImage")));
             this.diagramCommandPageSize_A3BarCheckItem1.ItemInMenuAppearance.Normal.Options.UseTextOptions = true;
             this.diagramCommandPageSize_A3BarCheckItem1.ItemInMenuAppearance.Normal.TextOptions.WordWrap = DevExpress.Utils.WordWrap.Wrap;
             this.diagramCommandPageSize_A3BarCheckItem1.ItemInMenuAppearance.Pressed.Options.UseTextOptions = true;
@@ -1158,8 +1091,6 @@
             this.diagramCommandPageSize_A4BarCheckItem1.AllowHtmlText = DevExpress.Utils.DefaultBoolean.True;
             this.diagramCommandPageSize_A4BarCheckItem1.Id = 80;
             this.diagramCommandPageSize_A4BarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandPageSize_A4BarCheckItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandPageSize_A4BarCheckItem1.ImageOptions.Image")));
-            this.diagramCommandPageSize_A4BarCheckItem1.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("diagramCommandPageSize_A4BarCheckItem1.ImageOptions.LargeImage")));
             this.diagramCommandPageSize_A4BarCheckItem1.ItemInMenuAppearance.Normal.Options.UseTextOptions = true;
             this.diagramCommandPageSize_A4BarCheckItem1.ItemInMenuAppearance.Normal.TextOptions.WordWrap = DevExpress.Utils.WordWrap.Wrap;
             this.diagramCommandPageSize_A4BarCheckItem1.ItemInMenuAppearance.Pressed.Options.UseTextOptions = true;
@@ -1175,8 +1106,6 @@
             this.diagramCommandPageSize_A5BarCheckItem1.AllowHtmlText = DevExpress.Utils.DefaultBoolean.True;
             this.diagramCommandPageSize_A5BarCheckItem1.Id = 81;
             this.diagramCommandPageSize_A5BarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandPageSize_A5BarCheckItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandPageSize_A5BarCheckItem1.ImageOptions.Image")));
-            this.diagramCommandPageSize_A5BarCheckItem1.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("diagramCommandPageSize_A5BarCheckItem1.ImageOptions.LargeImage")));
             this.diagramCommandPageSize_A5BarCheckItem1.ItemInMenuAppearance.Normal.Options.UseTextOptions = true;
             this.diagramCommandPageSize_A5BarCheckItem1.ItemInMenuAppearance.Normal.TextOptions.WordWrap = DevExpress.Utils.WordWrap.Wrap;
             this.diagramCommandPageSize_A5BarCheckItem1.ItemInMenuAppearance.Pressed.Options.UseTextOptions = true;
@@ -1192,8 +1121,6 @@
             this.diagramCommandPageSize_B4BarCheckItem1.AllowHtmlText = DevExpress.Utils.DefaultBoolean.True;
             this.diagramCommandPageSize_B4BarCheckItem1.Id = 82;
             this.diagramCommandPageSize_B4BarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandPageSize_B4BarCheckItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandPageSize_B4BarCheckItem1.ImageOptions.Image")));
-            this.diagramCommandPageSize_B4BarCheckItem1.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("diagramCommandPageSize_B4BarCheckItem1.ImageOptions.LargeImage")));
             this.diagramCommandPageSize_B4BarCheckItem1.ItemInMenuAppearance.Normal.Options.UseTextOptions = true;
             this.diagramCommandPageSize_B4BarCheckItem1.ItemInMenuAppearance.Normal.TextOptions.WordWrap = DevExpress.Utils.WordWrap.Wrap;
             this.diagramCommandPageSize_B4BarCheckItem1.ItemInMenuAppearance.Pressed.Options.UseTextOptions = true;
@@ -1209,8 +1136,6 @@
             this.diagramCommandPageSize_B5BarCheckItem1.AllowHtmlText = DevExpress.Utils.DefaultBoolean.True;
             this.diagramCommandPageSize_B5BarCheckItem1.Id = 83;
             this.diagramCommandPageSize_B5BarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandPageSize_B5BarCheckItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandPageSize_B5BarCheckItem1.ImageOptions.Image")));
-            this.diagramCommandPageSize_B5BarCheckItem1.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("diagramCommandPageSize_B5BarCheckItem1.ImageOptions.LargeImage")));
             this.diagramCommandPageSize_B5BarCheckItem1.ItemInMenuAppearance.Normal.Options.UseTextOptions = true;
             this.diagramCommandPageSize_B5BarCheckItem1.ItemInMenuAppearance.Normal.TextOptions.WordWrap = DevExpress.Utils.WordWrap.Wrap;
             this.diagramCommandPageSize_B5BarCheckItem1.ItemInMenuAppearance.Pressed.Options.UseTextOptions = true;
@@ -1225,8 +1150,6 @@
             // 
             this.diagramCommandFitToDrawingBarButtonItem1.Id = 84;
             this.diagramCommandFitToDrawingBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandFitToDrawingBarButtonItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandFitToDrawingBarButtonItem1.ImageOptions.Image")));
-            this.diagramCommandFitToDrawingBarButtonItem1.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("diagramCommandFitToDrawingBarButtonItem1.ImageOptions.LargeImage")));
             this.diagramCommandFitToDrawingBarButtonItem1.Name = "diagramCommandFitToDrawingBarButtonItem1";
             this.diagramCommandFitToDrawingBarButtonItem1.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithText;
             // 
@@ -1240,24 +1163,18 @@
             // 
             this.diagramCommandAutoSize_NoneBarCheckItem1.Id = 86;
             this.diagramCommandAutoSize_NoneBarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandAutoSize_NoneBarCheckItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandAutoSize_NoneBarCheckItem1.ImageOptions.Image")));
-            this.diagramCommandAutoSize_NoneBarCheckItem1.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("diagramCommandAutoSize_NoneBarCheckItem1.ImageOptions.LargeImage")));
             this.diagramCommandAutoSize_NoneBarCheckItem1.Name = "diagramCommandAutoSize_NoneBarCheckItem1";
             // 
             // diagramCommandAutoSize_AutoSizeBarCheckItem1
             // 
             this.diagramCommandAutoSize_AutoSizeBarCheckItem1.Id = 87;
             this.diagramCommandAutoSize_AutoSizeBarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandAutoSize_AutoSizeBarCheckItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandAutoSize_AutoSizeBarCheckItem1.ImageOptions.Image")));
-            this.diagramCommandAutoSize_AutoSizeBarCheckItem1.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("diagramCommandAutoSize_AutoSizeBarCheckItem1.ImageOptions.LargeImage")));
             this.diagramCommandAutoSize_AutoSizeBarCheckItem1.Name = "diagramCommandAutoSize_AutoSizeBarCheckItem1";
             // 
             // diagramCommandAutoSize_FillBarCheckItem1
             // 
             this.diagramCommandAutoSize_FillBarCheckItem1.Id = 88;
             this.diagramCommandAutoSize_FillBarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandAutoSize_FillBarCheckItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandAutoSize_FillBarCheckItem1.ImageOptions.Image")));
-            this.diagramCommandAutoSize_FillBarCheckItem1.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("diagramCommandAutoSize_FillBarCheckItem1.ImageOptions.LargeImage")));
             this.diagramCommandAutoSize_FillBarCheckItem1.Name = "diagramCommandAutoSize_FillBarCheckItem1";
             // 
             // diagramCommandThemesBarGalleryItem1
@@ -1277,8 +1194,6 @@
             // 
             this.diagramCommandReLayoutBarDropDownItem1.Id = 92;
             this.diagramCommandReLayoutBarDropDownItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandReLayoutBarDropDownItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandReLayoutBarDropDownItem1.ImageOptions.Image")));
-            this.diagramCommandReLayoutBarDropDownItem1.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("diagramCommandReLayoutBarDropDownItem1.ImageOptions.LargeImage")));
             this.diagramCommandReLayoutBarDropDownItem1.LinksPersistInfo.AddRange(new DevExpress.XtraBars.LinkPersistInfo[] {
             new DevExpress.XtraBars.LinkPersistInfo(this.diagramReLayoutTreeBarHeaderItem1),
             new DevExpress.XtraBars.LinkPersistInfo(this.diagramCommandTreeLayout_DownBarButtonItem1),
@@ -1307,32 +1222,24 @@
             // 
             this.diagramCommandTreeLayout_DownBarButtonItem1.Id = 94;
             this.diagramCommandTreeLayout_DownBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandTreeLayout_DownBarButtonItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandTreeLayout_DownBarButtonItem1.ImageOptions.Image")));
-            this.diagramCommandTreeLayout_DownBarButtonItem1.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("diagramCommandTreeLayout_DownBarButtonItem1.ImageOptions.LargeImage")));
             this.diagramCommandTreeLayout_DownBarButtonItem1.Name = "diagramCommandTreeLayout_DownBarButtonItem1";
             // 
             // diagramCommandTreeLayout_UpBarButtonItem1
             // 
             this.diagramCommandTreeLayout_UpBarButtonItem1.Id = 95;
             this.diagramCommandTreeLayout_UpBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandTreeLayout_UpBarButtonItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandTreeLayout_UpBarButtonItem1.ImageOptions.Image")));
-            this.diagramCommandTreeLayout_UpBarButtonItem1.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("diagramCommandTreeLayout_UpBarButtonItem1.ImageOptions.LargeImage")));
             this.diagramCommandTreeLayout_UpBarButtonItem1.Name = "diagramCommandTreeLayout_UpBarButtonItem1";
             // 
             // diagramCommandTreeLayout_RightBarButtonItem1
             // 
             this.diagramCommandTreeLayout_RightBarButtonItem1.Id = 96;
             this.diagramCommandTreeLayout_RightBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandTreeLayout_RightBarButtonItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandTreeLayout_RightBarButtonItem1.ImageOptions.Image")));
-            this.diagramCommandTreeLayout_RightBarButtonItem1.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("diagramCommandTreeLayout_RightBarButtonItem1.ImageOptions.LargeImage")));
             this.diagramCommandTreeLayout_RightBarButtonItem1.Name = "diagramCommandTreeLayout_RightBarButtonItem1";
             // 
             // diagramCommandTreeLayout_LeftBarButtonItem1
             // 
             this.diagramCommandTreeLayout_LeftBarButtonItem1.Id = 97;
             this.diagramCommandTreeLayout_LeftBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandTreeLayout_LeftBarButtonItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandTreeLayout_LeftBarButtonItem1.ImageOptions.Image")));
-            this.diagramCommandTreeLayout_LeftBarButtonItem1.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("diagramCommandTreeLayout_LeftBarButtonItem1.ImageOptions.LargeImage")));
             this.diagramCommandTreeLayout_LeftBarButtonItem1.Name = "diagramCommandTreeLayout_LeftBarButtonItem1";
             // 
             // diagramReLayoutTipOverTreeHeaderBarHeaderItem1
@@ -1344,18 +1251,12 @@
             // 
             this.diagramCommandTipOverTreeLayout_LeftToRightBarButtonItem1.Id = 99;
             this.diagramCommandTipOverTreeLayout_LeftToRightBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandTipOverTreeLayout_LeftToRightBarButtonItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandTipOverTreeLayout_LeftToRightBarButtonItem1.ImageOptions.Image")));
-            this.diagramCommandTipOverTreeLayout_LeftToRightBarButtonItem1.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("diagramCommandTipOverTreeLayout_LeftToRightBarButtonItem1.ImageOptions.LargeImage" +
-        "")));
             this.diagramCommandTipOverTreeLayout_LeftToRightBarButtonItem1.Name = "diagramCommandTipOverTreeLayout_LeftToRightBarButtonItem1";
             // 
             // diagramCommandTipOverTreeLayout_RightToLeftBarButtonItem1
             // 
             this.diagramCommandTipOverTreeLayout_RightToLeftBarButtonItem1.Id = 100;
             this.diagramCommandTipOverTreeLayout_RightToLeftBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandTipOverTreeLayout_RightToLeftBarButtonItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandTipOverTreeLayout_RightToLeftBarButtonItem1.ImageOptions.Image")));
-            this.diagramCommandTipOverTreeLayout_RightToLeftBarButtonItem1.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("diagramCommandTipOverTreeLayout_RightToLeftBarButtonItem1.ImageOptions.LargeImage" +
-        "")));
             this.diagramCommandTipOverTreeLayout_RightToLeftBarButtonItem1.Name = "diagramCommandTipOverTreeLayout_RightToLeftBarButtonItem1";
             // 
             // diagramReLayoutSugiyamaBarHeaderItem1
@@ -1367,32 +1268,24 @@
             // 
             this.diagramCommandSugiyamaLayout_DownBarButtonItem1.Id = 102;
             this.diagramCommandSugiyamaLayout_DownBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandSugiyamaLayout_DownBarButtonItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandSugiyamaLayout_DownBarButtonItem1.ImageOptions.Image")));
-            this.diagramCommandSugiyamaLayout_DownBarButtonItem1.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("diagramCommandSugiyamaLayout_DownBarButtonItem1.ImageOptions.LargeImage")));
             this.diagramCommandSugiyamaLayout_DownBarButtonItem1.Name = "diagramCommandSugiyamaLayout_DownBarButtonItem1";
             // 
             // diagramCommandSugiyamaLayout_UpBarButtonItem1
             // 
             this.diagramCommandSugiyamaLayout_UpBarButtonItem1.Id = 103;
             this.diagramCommandSugiyamaLayout_UpBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandSugiyamaLayout_UpBarButtonItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandSugiyamaLayout_UpBarButtonItem1.ImageOptions.Image")));
-            this.diagramCommandSugiyamaLayout_UpBarButtonItem1.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("diagramCommandSugiyamaLayout_UpBarButtonItem1.ImageOptions.LargeImage")));
             this.diagramCommandSugiyamaLayout_UpBarButtonItem1.Name = "diagramCommandSugiyamaLayout_UpBarButtonItem1";
             // 
             // diagramCommandSugiyamaLayout_RightBarButtonItem1
             // 
             this.diagramCommandSugiyamaLayout_RightBarButtonItem1.Id = 104;
             this.diagramCommandSugiyamaLayout_RightBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandSugiyamaLayout_RightBarButtonItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandSugiyamaLayout_RightBarButtonItem1.ImageOptions.Image")));
-            this.diagramCommandSugiyamaLayout_RightBarButtonItem1.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("diagramCommandSugiyamaLayout_RightBarButtonItem1.ImageOptions.LargeImage")));
             this.diagramCommandSugiyamaLayout_RightBarButtonItem1.Name = "diagramCommandSugiyamaLayout_RightBarButtonItem1";
             // 
             // diagramCommandSugiyamaLayout_LeftBarButtonItem1
             // 
             this.diagramCommandSugiyamaLayout_LeftBarButtonItem1.Id = 105;
             this.diagramCommandSugiyamaLayout_LeftBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandSugiyamaLayout_LeftBarButtonItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandSugiyamaLayout_LeftBarButtonItem1.ImageOptions.Image")));
-            this.diagramCommandSugiyamaLayout_LeftBarButtonItem1.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("diagramCommandSugiyamaLayout_LeftBarButtonItem1.ImageOptions.LargeImage")));
             this.diagramCommandSugiyamaLayout_LeftBarButtonItem1.Name = "diagramCommandSugiyamaLayout_LeftBarButtonItem1";
             // 
             // diagramReLayoutCircularHeaderBarHeaderItem1
@@ -1404,8 +1297,6 @@
             // 
             this.diagramCommandCircularLayoutBarButtonItem1.Id = 107;
             this.diagramCommandCircularLayoutBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandCircularLayoutBarButtonItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandCircularLayoutBarButtonItem1.ImageOptions.Image")));
-            this.diagramCommandCircularLayoutBarButtonItem1.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("diagramCommandCircularLayoutBarButtonItem1.ImageOptions.LargeImage")));
             this.diagramCommandCircularLayoutBarButtonItem1.Name = "diagramCommandCircularLayoutBarButtonItem1";
             // 
             // diagramCommandFontFamilyBarEditItem1
@@ -1442,7 +1333,6 @@
             // 
             this.diagramCommandIncreaseFontSizeBarButtonItem1.Id = 119;
             this.diagramCommandIncreaseFontSizeBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandIncreaseFontSizeBarButtonItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandIncreaseFontSizeBarButtonItem1.ImageOptions.Image")));
             this.diagramCommandIncreaseFontSizeBarButtonItem1.Name = "diagramCommandIncreaseFontSizeBarButtonItem1";
             this.diagramCommandIncreaseFontSizeBarButtonItem1.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithoutText;
             // 
@@ -1450,7 +1340,6 @@
             // 
             this.diagramCommandDecreaseFontSizeBarButtonItem1.Id = 120;
             this.diagramCommandDecreaseFontSizeBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandDecreaseFontSizeBarButtonItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandDecreaseFontSizeBarButtonItem1.ImageOptions.Image")));
             this.diagramCommandDecreaseFontSizeBarButtonItem1.Name = "diagramCommandDecreaseFontSizeBarButtonItem1";
             this.diagramCommandDecreaseFontSizeBarButtonItem1.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithoutText;
             // 
@@ -1458,7 +1347,6 @@
             // 
             this.diagramCommandToggleFontBoldBarCheckItem1.Id = 121;
             this.diagramCommandToggleFontBoldBarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandToggleFontBoldBarCheckItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandToggleFontBoldBarCheckItem1.ImageOptions.Image")));
             this.diagramCommandToggleFontBoldBarCheckItem1.Name = "diagramCommandToggleFontBoldBarCheckItem1";
             this.diagramCommandToggleFontBoldBarCheckItem1.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithoutText;
             // 
@@ -1466,7 +1354,6 @@
             // 
             this.diagramCommandToggleFontItalicBarCheckItem1.Id = 122;
             this.diagramCommandToggleFontItalicBarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandToggleFontItalicBarCheckItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandToggleFontItalicBarCheckItem1.ImageOptions.Image")));
             this.diagramCommandToggleFontItalicBarCheckItem1.Name = "diagramCommandToggleFontItalicBarCheckItem1";
             this.diagramCommandToggleFontItalicBarCheckItem1.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithoutText;
             // 
@@ -1474,7 +1361,6 @@
             // 
             this.diagramCommandToggleFontUnderlineBarCheckItem1.Id = 123;
             this.diagramCommandToggleFontUnderlineBarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandToggleFontUnderlineBarCheckItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandToggleFontUnderlineBarCheckItem1.ImageOptions.Image")));
             this.diagramCommandToggleFontUnderlineBarCheckItem1.Name = "diagramCommandToggleFontUnderlineBarCheckItem1";
             this.diagramCommandToggleFontUnderlineBarCheckItem1.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithoutText;
             // 
@@ -1482,7 +1368,6 @@
             // 
             this.diagramCommandToggleFontStrikethroughBarCheckItem1.Id = 124;
             this.diagramCommandToggleFontStrikethroughBarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandToggleFontStrikethroughBarCheckItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandToggleFontStrikethroughBarCheckItem1.ImageOptions.Image")));
             this.diagramCommandToggleFontStrikethroughBarCheckItem1.Name = "diagramCommandToggleFontStrikethroughBarCheckItem1";
             this.diagramCommandToggleFontStrikethroughBarCheckItem1.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithoutText;
             // 
@@ -1492,8 +1377,6 @@
             this.diagramCommandForegroundColorBarSplitButtonItem1.Color = System.Drawing.Color.Empty;
             this.diagramCommandForegroundColorBarSplitButtonItem1.Id = 125;
             this.diagramCommandForegroundColorBarSplitButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandForegroundColorBarSplitButtonItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandForegroundColorBarSplitButtonItem1.ImageOptions.Image")));
-            this.diagramCommandForegroundColorBarSplitButtonItem1.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("diagramCommandForegroundColorBarSplitButtonItem1.ImageOptions.LargeImage")));
             this.diagramCommandForegroundColorBarSplitButtonItem1.Name = "diagramCommandForegroundColorBarSplitButtonItem1";
             this.diagramCommandForegroundColorBarSplitButtonItem1.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithoutText;
             // 
@@ -1501,7 +1384,6 @@
             // 
             this.diagramCommandSetVerticalAlignment_TopBarCheckItem1.Id = 126;
             this.diagramCommandSetVerticalAlignment_TopBarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandSetVerticalAlignment_TopBarCheckItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandSetVerticalAlignment_TopBarCheckItem1.ImageOptions.Image")));
             this.diagramCommandSetVerticalAlignment_TopBarCheckItem1.Name = "diagramCommandSetVerticalAlignment_TopBarCheckItem1";
             this.diagramCommandSetVerticalAlignment_TopBarCheckItem1.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithoutText;
             // 
@@ -1509,7 +1391,6 @@
             // 
             this.diagramCommandSetVerticalAlignment_CenterBarCheckItem1.Id = 127;
             this.diagramCommandSetVerticalAlignment_CenterBarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandSetVerticalAlignment_CenterBarCheckItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandSetVerticalAlignment_CenterBarCheckItem1.ImageOptions.Image")));
             this.diagramCommandSetVerticalAlignment_CenterBarCheckItem1.Name = "diagramCommandSetVerticalAlignment_CenterBarCheckItem1";
             this.diagramCommandSetVerticalAlignment_CenterBarCheckItem1.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithoutText;
             // 
@@ -1517,7 +1398,6 @@
             // 
             this.diagramCommandSetVerticalAlignment_BottomBarCheckItem1.Id = 128;
             this.diagramCommandSetVerticalAlignment_BottomBarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandSetVerticalAlignment_BottomBarCheckItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandSetVerticalAlignment_BottomBarCheckItem1.ImageOptions.Image")));
             this.diagramCommandSetVerticalAlignment_BottomBarCheckItem1.Name = "diagramCommandSetVerticalAlignment_BottomBarCheckItem1";
             this.diagramCommandSetVerticalAlignment_BottomBarCheckItem1.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithoutText;
             // 
@@ -1525,7 +1405,6 @@
             // 
             this.diagramCommandSetHorizontalAlignment_LeftBarCheckItem1.Id = 129;
             this.diagramCommandSetHorizontalAlignment_LeftBarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandSetHorizontalAlignment_LeftBarCheckItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandSetHorizontalAlignment_LeftBarCheckItem1.ImageOptions.Image")));
             this.diagramCommandSetHorizontalAlignment_LeftBarCheckItem1.Name = "diagramCommandSetHorizontalAlignment_LeftBarCheckItem1";
             this.diagramCommandSetHorizontalAlignment_LeftBarCheckItem1.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithoutText;
             // 
@@ -1533,7 +1412,6 @@
             // 
             this.diagramCommandSetHorizontalAlignment_CenterBarCheckItem1.Id = 130;
             this.diagramCommandSetHorizontalAlignment_CenterBarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandSetHorizontalAlignment_CenterBarCheckItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandSetHorizontalAlignment_CenterBarCheckItem1.ImageOptions.Image")));
             this.diagramCommandSetHorizontalAlignment_CenterBarCheckItem1.Name = "diagramCommandSetHorizontalAlignment_CenterBarCheckItem1";
             this.diagramCommandSetHorizontalAlignment_CenterBarCheckItem1.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithoutText;
             // 
@@ -1541,7 +1419,6 @@
             // 
             this.diagramCommandSetHorizontalAlignment_RightBarCheckItem1.Id = 131;
             this.diagramCommandSetHorizontalAlignment_RightBarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandSetHorizontalAlignment_RightBarCheckItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandSetHorizontalAlignment_RightBarCheckItem1.ImageOptions.Image")));
             this.diagramCommandSetHorizontalAlignment_RightBarCheckItem1.Name = "diagramCommandSetHorizontalAlignment_RightBarCheckItem1";
             this.diagramCommandSetHorizontalAlignment_RightBarCheckItem1.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithoutText;
             // 
@@ -1549,7 +1426,6 @@
             // 
             this.diagramCommandSelectRectangleToolBarCheckItem1.Id = 135;
             this.diagramCommandSelectRectangleToolBarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandSelectRectangleToolBarCheckItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandSelectRectangleToolBarCheckItem1.ImageOptions.Image")));
             this.diagramCommandSelectRectangleToolBarCheckItem1.Name = "diagramCommandSelectRectangleToolBarCheckItem1";
             this.diagramCommandSelectRectangleToolBarCheckItem1.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithText;
             // 
@@ -1557,7 +1433,6 @@
             // 
             this.diagramCommandSelectEllipseToolBarCheckItem1.Id = 136;
             this.diagramCommandSelectEllipseToolBarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandSelectEllipseToolBarCheckItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandSelectEllipseToolBarCheckItem1.ImageOptions.Image")));
             this.diagramCommandSelectEllipseToolBarCheckItem1.Name = "diagramCommandSelectEllipseToolBarCheckItem1";
             this.diagramCommandSelectEllipseToolBarCheckItem1.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithText;
             // 
@@ -1565,7 +1440,6 @@
             // 
             this.diagramCommandSelectRightTriangleToolBarCheckItem1.Id = 137;
             this.diagramCommandSelectRightTriangleToolBarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandSelectRightTriangleToolBarCheckItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandSelectRightTriangleToolBarCheckItem1.ImageOptions.Image")));
             this.diagramCommandSelectRightTriangleToolBarCheckItem1.Name = "diagramCommandSelectRightTriangleToolBarCheckItem1";
             this.diagramCommandSelectRightTriangleToolBarCheckItem1.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithText;
             // 
@@ -1573,7 +1447,6 @@
             // 
             this.diagramCommandSelectHexagonToolBarCheckItem1.Id = 138;
             this.diagramCommandSelectHexagonToolBarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.diagramCommandSelectHexagonToolBarCheckItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("diagramCommandSelectHexagonToolBarCheckItem1.ImageOptions.Image")));
             this.diagramCommandSelectHexagonToolBarCheckItem1.Name = "diagramCommandSelectHexagonToolBarCheckItem1";
             this.diagramCommandSelectHexagonToolBarCheckItem1.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithText;
             // 

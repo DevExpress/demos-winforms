@@ -141,7 +141,6 @@
             this.wpSignature,
             this.wpPreview,
             this.completionWizardPage1});
-            this.wizardControl1.Size = new System.Drawing.Size(556, 361);
             this.wizardControl1.Text = "Birthday Card";
             this.wizardControl1.WizardStyle = DevExpress.XtraWizard.WizardStyle.WizardAero;
             this.wizardControl1.SelectedPageChanged += new DevExpress.XtraWizard.WizardPageChangedEventHandler(this.wizardControl1_SelectedPageChanged);

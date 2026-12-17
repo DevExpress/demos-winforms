@@ -1,3 +1,5 @@
+using DevExpress.IconLibrary;
+
 namespace DevExpress.DevAV {
     partial class ContactsControl {
         /// <summary> 
@@ -53,7 +55,7 @@ namespace DevExpress.DevAV {
             this.btnIncludeContacts.Checked = true;
             this.btnIncludeContacts.GroupIndex = 1;
             this.btnIncludeContacts.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.btnIncludeContacts.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.PrintIncludeEvaluations.svg";
+            this.btnIncludeContacts.ImageUri.Uri = "icon/document_page_columns";
             this.btnIncludeContacts.Location = new System.Drawing.Point(0, 0);
             this.btnIncludeContacts.MaximumSize = new System.Drawing.Size(0, 40);
             this.btnIncludeContacts.MinimumSize = new System.Drawing.Size(0, 40);
@@ -68,8 +70,7 @@ namespace DevExpress.DevAV {
             
             
             this.btnExcludeContacts.GroupIndex = 1;
-            this.btnExcludeContacts.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.btnExcludeContacts.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.PrintExcludeEvaluations.svg";
+            this.btnExcludeContacts.ImageUri.Uri = "icon/document_page_text;Neutral";
             this.btnExcludeContacts.Location = new System.Drawing.Point(0, 40);
             this.btnExcludeContacts.MaximumSize = new System.Drawing.Size(0, 40);
             this.btnExcludeContacts.MinimumSize = new System.Drawing.Size(0, 40);

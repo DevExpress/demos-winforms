@@ -52,8 +52,7 @@ namespace DevExpress.DevAV {
             
             this.btnIncludeEvaluations.Checked = true;
             this.btnIncludeEvaluations.GroupIndex = 1;
-            this.btnIncludeEvaluations.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.btnIncludeEvaluations.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.PrintIncludeEvaluations.svg";
+            this.btnIncludeEvaluations.ImageUri.Uri = "icon/document_page_columns";
             this.btnIncludeEvaluations.Location = new System.Drawing.Point(0, 0);
             this.btnIncludeEvaluations.MaximumSize = new System.Drawing.Size(0, 40);
             this.btnIncludeEvaluations.MinimumSize = new System.Drawing.Size(0, 40);
@@ -68,8 +67,7 @@ namespace DevExpress.DevAV {
             
             
             this.btnExcludeEvaluations.GroupIndex = 1;
-            this.btnExcludeEvaluations.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.btnExcludeEvaluations.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.PrintExcludeEvaluations.svg";
+            this.btnExcludeEvaluations.ImageUri.Uri = "icon/document_page_text;Neutral";
             this.btnExcludeEvaluations.Location = new System.Drawing.Point(0, 40);
             this.btnExcludeEvaluations.MaximumSize = new System.Drawing.Size(0, 40);
             this.btnExcludeEvaluations.MinimumSize = new System.Drawing.Size(0, 40);

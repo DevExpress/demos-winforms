@@ -79,7 +79,7 @@ Namespace DevExpress.AI.Demos
     Public Class AIChatOverviewModuleOptions
         Inherits AIChatModuleOptionsBase
 
-        Private showHeaderField As Boolean = True
+        Private showHeaderField As Boolean = False
 
         Public Property ShowHeader As Boolean
             Get

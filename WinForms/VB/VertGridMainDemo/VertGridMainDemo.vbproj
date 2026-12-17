@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?><Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" DefaultTargets="Build" ToolsVersion="16.0">
+﻿<?xml version="1.0" encoding="utf-8"?><Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" DefaultTargets="Build" ToolsVersion="18.0">
   <Target Name="EmbedCodeExampleResources" BeforeTargets="PrepareForBuild">
     <ItemGroup>
       <EmbeddedResource Include="$(MSBuildProjectDirectory)\CodeExamples\*.*" />
@@ -17,7 +17,7 @@
     </RootNamespace>
     <BaseIntermediateOutputPath>obj_netFW</BaseIntermediateOutputPath>
     <DoNotCopyLocalIfInGac>true</DoNotCopyLocalIfInGac>
-    <ConvertToNet8Windows />
+    <ConvertToNet10Windows />
     <PlatformTarget>AnyCPU</PlatformTarget>
     <Prefer32Bit>true</Prefer32Bit>
     <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
@@ -55,75 +55,75 @@
     <ErrorReport>prompt</ErrorReport>
   </PropertyGroup>
   <ItemGroup>
-    <Reference Include="DevExpress.BonusSkins.v26.1">
+    <Reference Include="DevExpress.BonusSkins.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Data.Desktop.v26.1">
+    <Reference Include="DevExpress.Data.Desktop.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Data.v26.1">
+    <Reference Include="DevExpress.Data.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Drawing.v26.1">
+    <Reference Include="DevExpress.Drawing.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Diagram.v26.1.Core">
+    <Reference Include="DevExpress.Diagram.v26.2.Core">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Images.v26.1">
+    <Reference Include="DevExpress.Images.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Printing.v26.1.Core">
+    <Reference Include="DevExpress.Printing.v26.2.Core">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraPrinting.v26.1">
+    <Reference Include="DevExpress.XtraPrinting.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.DemoData.v26.1">
+    <Reference Include="DevExpress.DemoData.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Tutorials.v26.1">
+    <Reference Include="DevExpress.Tutorials.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Utils.v26.1">
+    <Reference Include="DevExpress.Utils.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Utils.v26.1.UI">
+    <Reference Include="DevExpress.Utils.v26.2.UI">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraBars.v26.1">
+    <Reference Include="DevExpress.XtraBars.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraDiagram.v26.1">
+    <Reference Include="DevExpress.XtraDiagram.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraEditors.v26.1">
+    <Reference Include="DevExpress.XtraEditors.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraNavBar.v26.1">
+    <Reference Include="DevExpress.XtraNavBar.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraLayout.v26.1">
+    <Reference Include="DevExpress.XtraLayout.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraVerticalGrid.v26.1">
+    <Reference Include="DevExpress.XtraVerticalGrid.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
@@ -260,7 +260,6 @@
   </ItemGroup>
   <ItemGroup>
     <EmbeddedResource Include="Images\OfficeView\TextAlignmentRow\JustifyCenter.svg" />
-    <EmbeddedResource Include="Images\OfficeView\TextAlignmentRow\JustifyJustify.svg" />
     <EmbeddedResource Include="Images\OfficeView\TextAlignmentRow\JustifyLeft.svg" />
     <EmbeddedResource Include="Images\OfficeView\TextAlignmentRow\JustifyRight.svg" />
     <EmbeddedResource Include="Images\OfficeView\TextAlignmentRow\VertAlignBottom.svg" />

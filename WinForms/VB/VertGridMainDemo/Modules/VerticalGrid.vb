@@ -176,9 +176,9 @@ Namespace DevExpress.XtraVerticalGrid.Demos
             End Get
         End Property
 
-        Private maxDiscountCore As Double?
+        Private maxDiscountCore As Decimal?
 
-        Protected ReadOnly Property MaxDiscount As Double
+        Protected ReadOnly Property MaxDiscount As Decimal
             Get
                 If Not maxDiscountCore.HasValue Then
                     Dim orderItems = CType(vGridControl.DataSource, List(Of VehiclesData.OrderItem))

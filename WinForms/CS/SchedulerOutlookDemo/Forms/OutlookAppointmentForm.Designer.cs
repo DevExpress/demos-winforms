@@ -209,9 +209,7 @@ namespace DevExpress.XtraScheduler.Demos {
             resources.ApplyResources(this.btnSaveAndClose, "btnSaveAndClose");
             this.btnSaveAndClose.CategoryGuid = new System.Guid("6ffddb2b-9015-4d97-a4c1-91613e0ef537");
             this.btnSaveAndClose.Id = 3;
-            this.btnSaveAndClose.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("btnSaveAndClose.ImageOptions.Image")));
-            this.btnSaveAndClose.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("btnSaveAndClose.ImageOptions.LargeImage")));
-            this.btnSaveAndClose.ImageOptions.SvgImage = global::DevExpress.XtraScheduler.Demos.Properties.Resources.SaveAndClose2;
+            this.btnSaveAndClose.ImageOptions.ImageUri.Uri = "save/saveandclose2";
             this.btnSaveAndClose.Name = "btnSaveAndClose";
             this.btnSaveAndClose.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.btnSaveAndClose_ItemClick);
             // 
@@ -220,9 +218,7 @@ namespace DevExpress.XtraScheduler.Demos {
             resources.ApplyResources(this.btnDelete, "btnDelete");
             this.btnDelete.CategoryGuid = new System.Guid("6ffddb2b-9015-4d97-a4c1-91613e0ef537");
             this.btnDelete.Id = 4;
-            this.btnDelete.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("btnDelete.ImageOptions.Image")));
-            this.btnDelete.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("btnDelete.ImageOptions.LargeImage")));
-            this.btnDelete.ImageOptions.SvgImage = global::DevExpress.XtraScheduler.Demos.Properties.Resources.Delete;
+            this.btnDelete.ImageOptions.ImageUri.Uri = "dashboards/delete";
             this.btnDelete.Name = "btnDelete";
             this.btnDelete.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.barButtonDelete_ItemClick);
             // 
@@ -280,9 +276,7 @@ namespace DevExpress.XtraScheduler.Demos {
             resources.ApplyResources(this.btnRecurrence, "btnRecurrence");
             this.btnRecurrence.CategoryGuid = new System.Guid("6ffddb2b-9015-4d97-a4c1-91613e0ef537");
             this.btnRecurrence.Id = 17;
-            this.btnRecurrence.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("btnRecurrence.ImageOptions.Image")));
-            this.btnRecurrence.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("btnRecurrence.ImageOptions.LargeImage")));
-            this.btnRecurrence.ImageOptions.SvgImage = global::DevExpress.XtraScheduler.Demos.Properties.Resources.Recurrence;
+            this.btnRecurrence.ImageOptions.ImageUri.Uri = "scheduling/recurrence";
             this.btnRecurrence.Name = "btnRecurrence";
             this.btnRecurrence.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.barRecurrence_ItemClick);
             // 
@@ -291,8 +285,7 @@ namespace DevExpress.XtraScheduler.Demos {
             resources.ApplyResources(this.btnSave, "btnSave");
             this.btnSave.CategoryGuid = new System.Guid("6ffddb2b-9015-4d97-a4c1-91613e0ef537");
             this.btnSave.Id = 1;
-            this.btnSave.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("btnSave.ImageOptions.Image")));
-            this.btnSave.ImageOptions.SvgImage = global::DevExpress.XtraScheduler.Demos.Properties.Resources.Save;
+            this.btnSave.ImageOptions.ImageUri.Uri = "windemoicons/scheduleroutlookdemo/scheduleroutlookdemo_save";
             this.btnSave.Name = "btnSave";
             this.btnSave.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.btnSave_ItemClick);
             // 
@@ -301,9 +294,7 @@ namespace DevExpress.XtraScheduler.Demos {
             resources.ApplyResources(this.btnNext, "btnNext");
             this.btnNext.CategoryGuid = new System.Guid("6ffddb2b-9015-4d97-a4c1-91613e0ef537");
             this.btnNext.Id = 3;
-            this.btnNext.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("btnNext.ImageOptions.Image")));
-            this.btnNext.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("btnNext.ImageOptions.LargeImage")));
-            this.btnNext.ImageOptions.SvgImage = global::DevExpress.XtraScheduler.Demos.Properties.Resources.Down;
+            this.btnNext.ImageOptions.ImageUri.Uri = "windemoicons/scheduleroutlookdemo/scheduleroutlookdemo_down";
             this.btnNext.Name = "btnNext";
             this.btnNext.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.btnNext_ItemClick);
             // 
@@ -312,9 +303,7 @@ namespace DevExpress.XtraScheduler.Demos {
             resources.ApplyResources(this.btnPrevious, "btnPrevious");
             this.btnPrevious.CategoryGuid = new System.Guid("6ffddb2b-9015-4d97-a4c1-91613e0ef537");
             this.btnPrevious.Id = 4;
-            this.btnPrevious.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("btnPrevious.ImageOptions.Image")));
-            this.btnPrevious.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("btnPrevious.ImageOptions.LargeImage")));
-            this.btnPrevious.ImageOptions.SvgImage = global::DevExpress.XtraScheduler.Demos.Properties.Resources.Up;
+            this.btnPrevious.ImageOptions.ImageUri.Uri = "windemoicons/scheduleroutlookdemo/scheduleroutlookdemo_up";
             this.btnPrevious.Name = "btnPrevious";
             this.btnPrevious.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.btnPrevious_ItemClick);
             // 
@@ -324,9 +313,7 @@ namespace DevExpress.XtraScheduler.Demos {
             resources.ApplyResources(this.btnTimeZones, "btnTimeZones");
             this.btnTimeZones.CategoryGuid = new System.Guid("6ffddb2b-9015-4d97-a4c1-91613e0ef537");
             this.btnTimeZones.Id = 1;
-            this.btnTimeZones.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("btnTimeZones.ImageOptions.Image")));
-            this.btnTimeZones.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("btnTimeZones.ImageOptions.LargeImage")));
-            this.btnTimeZones.ImageOptions.SvgImage = global::DevExpress.XtraScheduler.Demos.Properties.Resources.Scheduler_TimeZones;
+            this.btnTimeZones.ImageOptions.ImageUri.Uri = "scheduling/timezones";
             this.btnTimeZones.Name = "btnTimeZones";
             this.btnTimeZones.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.btnTimeZones_ItemClick);
             // 
@@ -337,9 +324,7 @@ namespace DevExpress.XtraScheduler.Demos {
             resources.ApplyResources(this.bbiCategorize, "bbiCategorize");
             this.bbiCategorize.DropDownControl = this.pmCategorize;
             this.bbiCategorize.Id = 5;
-            this.bbiCategorize.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("bbiCategorize.ImageOptions.Image")));
-            this.bbiCategorize.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("bbiCategorize.ImageOptions.LargeImage")));
-            this.bbiCategorize.ImageOptions.SvgImage = global::DevExpress.XtraScheduler.Demos.Properties.Resources.Scheduler_Categorize;
+            this.bbiCategorize.ImageOptions.ImageUri.Uri = "scheduling/categorize";
             this.bbiCategorize.Name = "bbiCategorize";
             // 
             // pmCategorize
@@ -352,7 +337,7 @@ namespace DevExpress.XtraScheduler.Demos {
             this.btnIsPrivate.ButtonStyle = DevExpress.XtraBars.BarButtonStyle.Check;
             resources.ApplyResources(this.btnIsPrivate, "btnIsPrivate");
             this.btnIsPrivate.Id = 6;
-            this.btnIsPrivate.ImageOptions.SvgImage = global::DevExpress.XtraScheduler.Demos.Properties.Resources.Private;
+            this.btnIsPrivate.ImageOptions.ImageUri.Uri = "windemoicons/scheduleroutlookdemo/scheduleroutlookdemo_private";
             this.btnIsPrivate.Name = "btnIsPrivate";
             this.btnIsPrivate.RibbonStyle = ((DevExpress.XtraBars.Ribbon.RibbonItemStyles)((DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithText | DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithoutText)));
             this.btnIsPrivate.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.OnBtnIsPrivateItemClick);
@@ -362,7 +347,7 @@ namespace DevExpress.XtraScheduler.Demos {
             this.btnHighImportance.ButtonStyle = DevExpress.XtraBars.BarButtonStyle.Check;
             resources.ApplyResources(this.btnHighImportance, "btnHighImportance");
             this.btnHighImportance.Id = 7;
-            this.btnHighImportance.ImageOptions.SvgImage = global::DevExpress.XtraScheduler.Demos.Properties.Resources.HighImportance;
+            this.btnHighImportance.ImageOptions.ImageUri.Uri = "windemoicons/scheduleroutlookdemo/scheduleroutlookdemo_highimportance";
             this.btnHighImportance.Name = "btnHighImportance";
             this.btnHighImportance.RibbonStyle = ((DevExpress.XtraBars.Ribbon.RibbonItemStyles)((DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithText | DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithoutText)));
             this.btnHighImportance.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.OnBtnHightImportanceItemClick);
@@ -372,7 +357,7 @@ namespace DevExpress.XtraScheduler.Demos {
             this.btnLowImportance.ButtonStyle = DevExpress.XtraBars.BarButtonStyle.Check;
             resources.ApplyResources(this.btnLowImportance, "btnLowImportance");
             this.btnLowImportance.Id = 8;
-            this.btnLowImportance.ImageOptions.SvgImage = global::DevExpress.XtraScheduler.Demos.Properties.Resources.LowImportance;
+            this.btnLowImportance.ImageOptions.ImageUri.Uri = "windemoicons/scheduleroutlookdemo/scheduleroutlookdemo_lowimportance";
             this.btnLowImportance.Name = "btnLowImportance";
             this.btnLowImportance.RibbonStyle = ((DevExpress.XtraBars.Ribbon.RibbonItemStyles)((DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithText | DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithoutText)));
             this.btnLowImportance.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.OnBtnLowImportanceItemClick);

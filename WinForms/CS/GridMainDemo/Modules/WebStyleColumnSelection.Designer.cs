@@ -24,7 +24,6 @@
         /// </summary>
         private void InitializeComponent() {
             this.components = new System.ComponentModel.Container();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(WebStyleColumnSelection));
             this.repositoryItemTextEdit1 = new DevExpress.XtraEditors.Repository.RepositoryItemTextEdit();
             this.gridControl1 = new DevExpress.XtraGrid.GridControl();
             this.gridView1 = new DevExpress.XtraGrid.Views.Grid.GridView();
@@ -151,7 +150,7 @@
             // 
             this.colOrder.Caption = "Order #";
             this.colOrder.FieldName = "OrderID";
-            this.colOrder.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("colOrder.ImageOptions.SvgImage")));
+            this.colOrder.ImageOptions.ImageUri.Uri = "windemoicons/windemo_order_id";
             this.colOrder.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.colOrder.Name = "colOrder";
             this.colOrder.Width = 86;
@@ -257,11 +256,11 @@
             // 
             // svgImageCollection1
             // 
-            this.svgImageCollection1.Add("Discount", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Discount"))));
-            this.svgImageCollection1.Add("Sales", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Sales"))));
-            this.svgImageCollection1.Add("UnitPrice", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.UnitPrice"))));
-            this.svgImageCollection1.Add("Product", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Product"))));
-            this.svgImageCollection1.Add("Quantity", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Quantity"))));
+            this.svgImageCollection1.Add("Discount", "icon%20builder/shopping_percent");
+            this.svgImageCollection1.Add("Sales", "icon%20builder/shopping_shoppingcart");
+            this.svgImageCollection1.Add("UnitPrice", "dashboards/currency");
+            this.svgImageCollection1.Add("Product", "windemoicons/gridmaindemo/gridmaindemo_product");
+            this.svgImageCollection1.Add("Quantity", "icon%20builder/shopping_shoppingbasket");
             // 
             // cePrintSelectedRowsOnly
             // 

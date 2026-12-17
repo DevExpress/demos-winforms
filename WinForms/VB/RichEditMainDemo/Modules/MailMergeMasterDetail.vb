@@ -18,8 +18,6 @@ Namespace DevExpress.XtraRichEdit.Demos
     Public Partial Class MailMergeMasterDetailModule
         Inherits MailMergeModuleBase
 
-        Public Property HighlightRegions As Boolean
-
         Public Overrides ReadOnly Property RichEdit As RichEditControl
             Get
                 Return templateRichEditControl

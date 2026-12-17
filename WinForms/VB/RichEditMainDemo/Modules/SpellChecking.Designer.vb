@@ -26,7 +26,6 @@ Namespace DevExpress.XtraRichEdit.Demos
         ''' </summary>
         Private Sub InitializeComponent()
             Me.components = New System.ComponentModel.Container()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.XtraRichEdit.Demos.SpellCheckingModule))
             Dim galleryItemGroup1 As DevExpress.XtraBars.Ribbon.GalleryItemGroup = New DevExpress.XtraBars.Ribbon.GalleryItemGroup()
             Dim optionsSpelling1 As DevExpress.XtraSpellChecker.OptionsSpelling = New DevExpress.XtraSpellChecker.OptionsSpelling()
             Dim reduceOperation1 As DevExpress.XtraBars.Ribbon.ReduceOperation = New DevExpress.XtraBars.Ribbon.ReduceOperation()
@@ -127,7 +126,6 @@ Namespace DevExpress.XtraRichEdit.Demos
             ' stylesRibbonPageGroup1
             ' 
             Me.stylesRibbonPageGroup1.CaptionButtonVisible = DevExpress.Utils.DefaultBoolean.[True]
-            Me.stylesRibbonPageGroup1.ImageOptions.Image = CType((resources.GetObject("stylesRibbonPageGroup1.ImageOptions.Image")), System.Drawing.Image)
             Me.stylesRibbonPageGroup1.ItemLinks.Add(Me.galleryChangeStyleItem1)
             Me.stylesRibbonPageGroup1.Name = "stylesRibbonPageGroup1"
             ' 
@@ -563,7 +561,7 @@ Namespace DevExpress.XtraRichEdit.Demos
             Me.barCheckItem1.Caption = "Check As You Type"
             Me.barCheckItem1.Checked = True
             Me.barCheckItem1.Id = 69
-            Me.barCheckItem1.ImageOptions.SvgImage = CType((resources.GetObject("barCheckItem1.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.barCheckItem1.ImageOptions.ImageUri.Uri = "format/spellcheckasyoutype"
             Me.barCheckItem1.Name = "barCheckItem1"
             AddHandler Me.barCheckItem1.CheckedChanged, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.barCheckItem1_CheckedChanged)
             ' 

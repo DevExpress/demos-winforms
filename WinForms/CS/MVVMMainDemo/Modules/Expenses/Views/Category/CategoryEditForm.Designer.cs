@@ -258,7 +258,7 @@
             this.bbiSave.Caption = "Save";
             this.bbiSave.Enabled = false;
             this.bbiSave.Id = 2;
-            this.bbiSave.ImageOptions.SvgImage = global::DevExpress.MVVM.Demos.Properties.Resources.Save;
+            this.bbiSave.ImageOptions.ImageUri.Uri = "outlook%20inspired/save";
             this.bbiSave.Name = "bbiSave";
             // 
             // bbiSaveAndClose
@@ -266,7 +266,7 @@
             this.bbiSaveAndClose.Caption = "SaveAndClose";
             this.bbiSaveAndClose.Enabled = false;
             this.bbiSaveAndClose.Id = 3;
-            this.bbiSaveAndClose.ImageOptions.SvgImage = global::DevExpress.MVVM.Demos.Properties.Resources.saveandclose;
+            this.bbiSaveAndClose.ImageOptions.ImageUri.Uri = "outlook%20inspired/saveandclose";
             this.bbiSaveAndClose.Name = "bbiSaveAndClose";
             // 
             // bbiSaveAndNew
@@ -274,7 +274,7 @@
             this.bbiSaveAndNew.Caption = "SaveAndNew";
             this.bbiSaveAndNew.Enabled = false;
             this.bbiSaveAndNew.Id = 4;
-            this.bbiSaveAndNew.ImageOptions.SvgImage = global::DevExpress.MVVM.Demos.Properties.Resources.saveas;
+            this.bbiSaveAndNew.ImageOptions.ImageUri.Uri = "save/saveas";
             this.bbiSaveAndNew.Name = "bbiSaveAndNew";
             // 
             // bbiReset
@@ -282,7 +282,7 @@
             this.bbiReset.Caption = "Reset Changes";
             this.bbiReset.Enabled = false;
             this.bbiReset.Id = 5;
-            this.bbiReset.ImageOptions.SvgImage = global::DevExpress.MVVM.Demos.Properties.Resources.ResetView;
+            this.bbiReset.ImageOptions.ImageUri.Uri = "windemoicons/mvvmmaindemo/mvvmmaindemo_resetview";
             this.bbiReset.Name = "bbiReset";
             // 
             // bbiDelete
@@ -290,35 +290,35 @@
             this.bbiDelete.Caption = "Delete";
             this.bbiDelete.Enabled = false;
             this.bbiDelete.Id = 6;
-            this.bbiDelete.ImageOptions.SvgImage = global::DevExpress.MVVM.Demos.Properties.Resources.Action_Delete;
+            this.bbiDelete.ImageOptions.ImageUri.Uri = "xaf/action_delete";
             this.bbiDelete.Name = "bbiDelete";
             // 
             // bbiClose
             // 
             this.bbiClose.Caption = "Close";
             this.bbiClose.Id = 7;
-            this.bbiClose.ImageOptions.SvgImage = global::DevExpress.MVVM.Demos.Properties.Resources.clearheaderandfooter;
+            this.bbiClose.ImageOptions.ImageUri.Uri = "richedit/clearheaderandfooter";
             this.bbiClose.Name = "bbiClose";
             // 
             // bbiSaveLayout
             // 
             this.bbiSaveLayout.Caption = "Save Layout";
             this.bbiSaveLayout.Id = 8;
-            this.bbiSaveLayout.ImageOptions.SvgImage = global::DevExpress.MVVM.Demos.Properties.Resources.Save;
+            this.bbiSaveLayout.ImageOptions.ImageUri.Uri = "outlook%20inspired/save";
             this.bbiSaveLayout.Name = "bbiSaveLayout";
             // 
             // bbiResetLayout
             // 
             this.bbiResetLayout.Caption = "Reset Layout";
             this.bbiResetLayout.Id = 9;
-            this.bbiResetLayout.ImageOptions.SvgImage = global::DevExpress.MVVM.Demos.Properties.Resources.ResetView;
+            this.bbiResetLayout.ImageOptions.ImageUri.Uri = "windemoicons/mvvmmaindemo/mvvmmaindemo_resetview";
             this.bbiResetLayout.Name = "bbiResetLayout";
             // 
             // bbiCustomize
             // 
             this.bbiCustomize.Caption = "Customize";
             this.bbiCustomize.Id = 1;
-            this.bbiCustomize.ImageOptions.SvgImage = global::DevExpress.MVVM.Demos.Properties.Resources.Action_Printing_PageSetup;
+            this.bbiCustomize.ImageOptions.ImageUri.Uri = "windemoicons/mvvmmaindemo/mvvmmaindemo_action_printing_pagesetup";
             this.bbiCustomize.Name = "bbiCustomize";
             // 
             // ribbonControl1
@@ -405,7 +405,7 @@
             // 
             this.bbiTransaction_DetailsNew.Caption = "New";
             this.bbiTransaction_DetailsNew.Id = 0;
-            this.bbiTransaction_DetailsNew.ImageOptions.SvgImage = global::DevExpress.MVVM.Demos.Properties.Resources._new;
+            this.bbiTransaction_DetailsNew.ImageOptions.ImageUri.Uri = "windemoicons/windemo_new";
             this.bbiTransaction_DetailsNew.Name = "bbiTransaction_DetailsNew";
             this.bbiTransaction_DetailsNew.PaintStyle = DevExpress.XtraBars.BarItemPaintStyle.CaptionGlyph;
             // 
@@ -413,7 +413,7 @@
             // 
             this.bbiTransaction_DetailsEdit.Caption = "Edit";
             this.bbiTransaction_DetailsEdit.Id = 1;
-            this.bbiTransaction_DetailsEdit.ImageOptions.SvgImage = global::DevExpress.MVVM.Demos.Properties.Resources.Action_Edit;
+            this.bbiTransaction_DetailsEdit.ImageOptions.ImageUri.Uri = "xaf/action_edit";
             this.bbiTransaction_DetailsEdit.Name = "bbiTransaction_DetailsEdit";
             this.bbiTransaction_DetailsEdit.PaintStyle = DevExpress.XtraBars.BarItemPaintStyle.CaptionGlyph;
             // 
@@ -421,7 +421,7 @@
             // 
             this.bbiTransaction_DetailsDelete.Caption = "Delete";
             this.bbiTransaction_DetailsDelete.Id = 2;
-            this.bbiTransaction_DetailsDelete.ImageOptions.SvgImage = global::DevExpress.MVVM.Demos.Properties.Resources.Action_Delete;
+            this.bbiTransaction_DetailsDelete.ImageOptions.ImageUri.Uri = "xaf/action_delete";
             this.bbiTransaction_DetailsDelete.Name = "bbiTransaction_DetailsDelete";
             this.bbiTransaction_DetailsDelete.PaintStyle = DevExpress.XtraBars.BarItemPaintStyle.CaptionGlyph;
             // 
@@ -429,7 +429,7 @@
             // 
             this.bbiTransaction_DetailsRefresh.Caption = "Refresh";
             this.bbiTransaction_DetailsRefresh.Id = 3;
-            this.bbiTransaction_DetailsRefresh.ImageOptions.SvgImage = global::DevExpress.MVVM.Demos.Properties.Resources.Refresh;
+            this.bbiTransaction_DetailsRefresh.ImageOptions.ImageUri.Uri = "xaf/action_refresh";
             this.bbiTransaction_DetailsRefresh.Name = "bbiTransaction_DetailsRefresh";
             this.bbiTransaction_DetailsRefresh.PaintStyle = DevExpress.XtraBars.BarItemPaintStyle.CaptionGlyph;
             // 

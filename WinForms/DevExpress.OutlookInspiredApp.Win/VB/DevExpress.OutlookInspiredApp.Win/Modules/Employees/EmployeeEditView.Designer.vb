@@ -253,96 +253,79 @@ Namespace DevExpress.DevAV.Modules
             Me.biSave.Caption = "Save"
             Me.biSave.Id = 1
             Me.biSave.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.biSave.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.biSave.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Save.svg"
+            Me.biSave.ImageOptions.ImageUri.Uri = "icon/save;Neutral"
             Me.biSave.Name = "biSave"
             Me.biClose.Caption = "Close"
             Me.biClose.Id = 2
             Me.biClose.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.biClose.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.biClose.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Close.svg"
+            Me.biClose.ImageOptions.ImageUri.Uri = "icon/close_circle"
             Me.biClose.ItemShortcut = New DevExpress.XtraBars.BarShortcut(System.Windows.Forms.Keys.Escape)
             Me.biClose.Name = "biClose"
             Me.biSaveAndClose.Caption = "Save && Close"
             Me.biSaveAndClose.Id = 3
             Me.biSaveAndClose.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.biSaveAndClose.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.biSaveAndClose.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.SaveAndClose.svg"
+            Me.biSaveAndClose.ImageOptions.ImageUri.Uri = "icon/save_close"
             Me.biSaveAndClose.Name = "biSaveAndClose"
             Me.biDelete.Caption = "Delete"
             Me.biDelete.Id = 4
             Me.biDelete.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.biDelete.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.biDelete.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Delete.svg"
+            Me.biDelete.ImageOptions.ImageUri.Uri = "icon/close"
             Me.biDelete.Name = "biDelete"
             Me.biMailMerge.Caption = "Mail Merge"
             Me.biMailMerge.Id = 5
             Me.biMailMerge.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.biMailMerge.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.biMailMerge.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.MailMerge.svg"
+            Me.biMailMerge.ImageOptions.ImageUri.Uri = "icon/document_mail"
             Me.biMailMerge.Name = "biMailMerge"
             Me.biMeeting.Caption = "Meeting"
             Me.biMeeting.Id = 6
             Me.biMeeting.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.biMeeting.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.biMeeting.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Meeting.svg"
+            Me.biMeeting.ImageOptions.ImageUri.Uri = "icon/calendar_meeting_green"
             Me.biMeeting.Name = "biMeeting"
             Me.biPrintSubItem.Caption = "Print"
             Me.biPrintSubItem.Id = 8
             Me.biPrintSubItem.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.biPrintSubItem.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.biPrintSubItem.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Print.svg"
+            Me.biPrintSubItem.ImageOptions.ImageUri.Uri = "icon/printer"
             Me.biPrintSubItem.LinksPersistInfo.AddRange(New DevExpress.XtraBars.LinkPersistInfo() {New DevExpress.XtraBars.LinkPersistInfo(Me.bmiPrintProfile), New DevExpress.XtraBars.LinkPersistInfo(Me.bmiPrintSummary), New DevExpress.XtraBars.LinkPersistInfo(Me.bmiPrintDirectory), New DevExpress.XtraBars.LinkPersistInfo(Me.bmiPrintTaskList)})
             Me.biPrintSubItem.Name = "biPrintSubItem"
             Me.biPrintSubItem.ShowNavigationHeader = DevExpress.Utils.DefaultBoolean.[True]
             Me.bmiPrintProfile.Caption = "Employee Profile"
             Me.bmiPrintProfile.Id = 9
             Me.bmiPrintProfile.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.bmiPrintProfile.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.bmiPrintProfile.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.EmployeeCard.svg?Size=16x16"
+            Me.bmiPrintProfile.ImageOptions.ImageUri.Uri = "icon/document_page_person"
             Me.bmiPrintProfile.Name = "bmiPrintProfile"
             Me.bmiPrintSummary.Caption = "Summary Report"
             Me.bmiPrintSummary.Id = 10
             Me.bmiPrintSummary.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.bmiPrintSummary.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.bmiPrintSummary.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Summary.svg?Size=16x16"
+            Me.bmiPrintSummary.ImageOptions.ImageUri.Uri = "icon/document_data"
             Me.bmiPrintSummary.Name = "bmiPrintSummary"
             Me.bmiPrintDirectory.Caption = "Directory"
             Me.bmiPrintDirectory.Id = 12
             Me.bmiPrintDirectory.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.bmiPrintDirectory.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.bmiPrintDirectory.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.EmployeeDirectory.svg?Size=16x16"
+            Me.bmiPrintDirectory.ImageOptions.ImageUri.Uri = "icon/document_folder"
             Me.bmiPrintDirectory.Name = "bmiPrintDirectory"
             Me.bmiPrintTaskList.Caption = "Task List"
             Me.bmiPrintTaskList.Id = 13
             Me.bmiPrintTaskList.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.bmiPrintTaskList.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.bmiPrintTaskList.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.TaskList.svg?Size=16x16"
+            Me.bmiPrintTaskList.ImageOptions.ImageUri.Uri = "icon/task_list_square"
             Me.bmiPrintTaskList.Name = "bmiPrintTaskList"
             Me.biTask.Caption = "Task"
             Me.biTask.Id = 11
-            Me.biTask.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.biTask.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Task.svg"
+            Me.biTask.ImageOptions.ImageUri.Uri = "icon/clipboard_task_list"
             Me.biTask.Name = "biTask"
             Me.galleryQuickLetters.Caption = "Quick Letters"
             Me.galleryQuickLetters.Gallery.ColumnCount = 2
             Me.galleryQuickLetters.Gallery.DrawImageBackground = False
             galleryItemGroup1.Caption = "Group1"
             galleryItem1.Caption = "Thank You Note"
-            galleryItem1.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            galleryItem1.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.QuickItems.icon-employee-quick-thank-16.png"
+            galleryItem1.ImageOptions.ImageUri.Uri = "icon/thumb_like"
             galleryItem2.Caption = "Employee Award"
-            galleryItem2.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            galleryItem2.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.QuickItems.icon-employee-quick-award-16.png"
+            galleryItem2.ImageOptions.ImageUri.Uri = "icon/trophy"
             galleryItem3.Caption = "Service Excellence"
-            galleryItem3.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            galleryItem3.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.QuickItems.icon-employee-quick-exellece-16.png"
+            galleryItem3.ImageOptions.ImageUri.Uri = "icon/award"
             galleryItem4.Caption = "Probation Notice"
-            galleryItem4.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            galleryItem4.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.QuickItems.icon-employee-quick-probation-notice-16.png"
+            galleryItem4.ImageOptions.ImageUri.Uri = "icon/timer_chronometer_started"
             galleryItem5.Caption = "Welcome To DevAV"
-            galleryItem5.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            galleryItem5.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.QuickItems.icon-employee-quick-welcome-16.png"
+            galleryItem5.ImageOptions.ImageUri.Uri = "icon/handshake"
             galleryItemGroup1.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {galleryItem1, galleryItem2, galleryItem3, galleryItem4, galleryItem5})
             Me.galleryQuickLetters.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {galleryItemGroup1})
             Me.galleryQuickLetters.Gallery.ItemImageLocation = DevExpress.Utils.Locations.Left
@@ -354,19 +337,16 @@ Namespace DevExpress.DevAV.Modules
             Me.galleryQuickLetters.Gallery.ItemTextPadding = skinPaddingEdges2
             Me.galleryQuickLetters.Gallery.ShowItemText = True
             Me.galleryQuickLetters.Id = 14
-            Me.galleryQuickLetters.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.galleryQuickLetters.ImageOptions.ImageUri.Uri = "business%20objects/bo_document"
+            Me.galleryQuickLetters.ImageOptions.ImageUri.Uri = "icon/document;Neutral"
             Me.galleryQuickLetters.Name = "galleryQuickLetters"
             Me.biShowMap.Caption = "Map It"
             Me.biShowMap.Id = 15
             Me.biShowMap.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.biShowMap.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.biShowMap.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Mapit.svg"
+            Me.biShowMap.ImageOptions.ImageUri.Uri = "icon/location_red"
             Me.biShowMap.Name = "biShowMap"
             Me.biRefresh.Caption = "Reset Changes"
             Me.biRefresh.Id = 17
-            Me.biRefresh.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.biRefresh.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.icon-reset-changes-16.png"
+            Me.biRefresh.ImageOptions.ImageUri.Uri = "icon/arrow_reset"
             Me.biRefresh.Name = "biRefresh"
             Me.ribbonPage1.Groups.AddRange(New DevExpress.XtraBars.Ribbon.RibbonPageGroup() {Me.ribbonPageGroup1, Me.ribbonPageGroup7, Me.ribbonPageGroup2, Me.ribbonPageGroup4, Me.ribbonPageGroup5, Me.ribbonPageGroup6, Me.ribbonPageGroup3})
             Me.ribbonPage1.Name = "ribbonPage1"
@@ -646,8 +626,7 @@ Namespace DevExpress.DevAV.Modules
             Me.HomePhoneTextEdit.Location = New System.Drawing.Point(91, 315)
             Me.HomePhoneTextEdit.MenuManager = Me.ribbonControl
             Me.HomePhoneTextEdit.Name = "HomePhoneTextEdit"
-            editorButtonImageOptions1.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            editorButtonImageOptions1.ImageUri.Uri = "icon%20builder/business_phone;Size16x16"
+            editorButtonImageOptions1.ImageUri.Uri = "icon/phone_call"
             Me.HomePhoneTextEdit.Properties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Glyph, "", -1, True, True, False, editorButtonImageOptions1, New DevExpress.Utils.KeyShortcut(System.Windows.Forms.Keys.None), serializableAppearanceObject1, serializableAppearanceObject2, serializableAppearanceObject3, serializableAppearanceObject4, "", Nothing, Nothing, DevExpress.Utils.ToolTipAnchor.[Default])})
             Me.HomePhoneTextEdit.Properties.ValidateOnEnterKey = True
             Me.HomePhoneTextEdit.Size = New System.Drawing.Size(424, 28)
@@ -658,8 +637,7 @@ Namespace DevExpress.DevAV.Modules
             Me.MobilePhoneTextEdit.Location = New System.Drawing.Point(91, 349)
             Me.MobilePhoneTextEdit.MenuManager = Me.ribbonControl
             Me.MobilePhoneTextEdit.Name = "MobilePhoneTextEdit"
-            editorButtonImageOptions2.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            editorButtonImageOptions2.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.MobilePhone.svg"
+            editorButtonImageOptions2.ImageUri.Uri = "icon/smartphone;Neutral"
             editorButtonImageOptions2.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.MobilePhoneTextEdit.Properties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Glyph, "", -1, True, True, False, editorButtonImageOptions2, New DevExpress.Utils.KeyShortcut(System.Windows.Forms.Keys.None), serializableAppearanceObject5, serializableAppearanceObject6, serializableAppearanceObject7, serializableAppearanceObject8, "", Nothing, Nothing, DevExpress.Utils.ToolTipAnchor.[Default])})
             Me.MobilePhoneTextEdit.Properties.ValidateOnEnterKey = True
@@ -671,8 +649,7 @@ Namespace DevExpress.DevAV.Modules
             Me.EmailTextEdit.Location = New System.Drawing.Point(91, 383)
             Me.EmailTextEdit.MenuManager = Me.ribbonControl
             Me.EmailTextEdit.Name = "EmailTextEdit"
-            editorButtonImageOptions3.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            editorButtonImageOptions3.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Mail.svg"
+            editorButtonImageOptions3.ImageUri.Uri = "icon/mail;Neutral"
             editorButtonImageOptions3.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.EmailTextEdit.Properties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Glyph, "", -1, True, True, False, editorButtonImageOptions3, New DevExpress.Utils.KeyShortcut(System.Windows.Forms.Keys.None), serializableAppearanceObject9, serializableAppearanceObject10, serializableAppearanceObject11, serializableAppearanceObject12, "", Nothing, Nothing, DevExpress.Utils.ToolTipAnchor.[Default])})
             Me.EmailTextEdit.Properties.ValidateOnEnterKey = True

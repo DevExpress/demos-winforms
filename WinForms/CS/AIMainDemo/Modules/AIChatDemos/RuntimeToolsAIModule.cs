@@ -8,8 +8,10 @@ using System.Windows.Forms;
 using DevExpress.AIIntegration;
 using DevExpress.AIIntegration.Blazor.Chat;
 using DevExpress.AIIntegration.Blazor.Chat.WebView;
+using DevExpress.AIIntegration.Chat;
 using DevExpress.AIIntegration.Tools;
 using DevExpress.AIIntegration.WinForms;
+using DevExpress.AIIntegration.WinForms.Chat;
 using DevExpress.LookAndFeel;
 using DevExpress.Skins;
 using DevExpress.Utils.Behaviors;
@@ -47,7 +49,6 @@ Rules:
         public RuntimeToolsAIModule() {
             InitializeComponent();
             InitLayoutControl();
-            UpdatePaddings();
             SetPromptSuggestions();
             UpdatePanelControlBackColor();
 
@@ -56,14 +57,12 @@ Rules:
             gridControl1.DataSource = OrderDataHelper.GetData(10);
             gridView1.BestFitColumns();
 
-            aiChatControl1.IncludeFunctionCallInfo = Utils.DefaultBoolean.True;
+            aiChatControl1.VisibleContentType = AIChatVisibleContentTypes.All;
             aiChatControl1.LoadMessages([ new BlazorChatMessage(ChatRole.System, SystemMessage)]);
             aiChatControl1.ResponseReceived += AiChatControl1_ResponseReceived;
         }
 
-        protected override void UpdatePaddings() {
-            UpdateBottomSpacings(lciUcDisclaimerPanel1, ucDisclaimerPanel1.RoundedPanelOffset);
-        }
+        protected override AIChatControl ChatControl => aiChatControl1;
         void UpdatePanelControlBackColor() {
             panelControl2.BackColor = CommonSkins.GetSkin(LookAndFeel).TranslateColor(SystemColors.Window);
         }

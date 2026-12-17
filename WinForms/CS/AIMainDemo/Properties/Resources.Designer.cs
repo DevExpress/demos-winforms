@@ -83,29 +83,9 @@ namespace DevExpress.AI.Demos.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap ai_expression_Thumb {
-            get {
-                object obj = ResourceManager.GetObject("ai_expression_Thumb", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized resource of type System.Drawing.Bitmap.
-        /// </summary>
         internal static System.Drawing.Bitmap ai_reports_chatGuide {
             get {
                 object obj = ResourceManager.GetObject("ai_reports_chatGuide", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized resource of type System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap ai_reports_chatThumb {
-            get {
-                object obj = ResourceManager.GetObject("ai_reports_chatThumb", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -133,16 +113,6 @@ namespace DevExpress.AI.Demos.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap ai_reports_localizationThumb {
-            get {
-                object obj = ResourceManager.GetObject("ai_reports_localizationThumb", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized resource of type System.Drawing.Bitmap.
-        /// </summary>
         internal static System.Drawing.Bitmap ai_reports_test_dataGuide {
             get {
                 object obj = ResourceManager.GetObject("ai_reports_test_dataGuide", resourceCulture);
@@ -150,32 +120,75 @@ namespace DevExpress.AI.Demos.Properties {
             }
         }
         
-        /// <summary>
-        ///   Looks up a localized resource of type System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap ai_reports_test_dataThumb {
+        internal static System.Drawing.Bitmap ai_reports_troubleshooterGuide {
             get {
-                object obj = ResourceManager.GetObject("ai_reports_test_dataThumb", resourceCulture);
+                object obj = ResourceManager.GetObject("ai_reports_troubleshooterGuide", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+
+        internal static System.Drawing.Bitmap ai_reports_optimizerGuide {
+            get {
+                object obj = ResourceManager.GetObject("ai_reports_optimizerGuide", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
         
+        internal static System.Drawing.Bitmap ai_reports_localizationGuideDark {
+            get {
+                object obj = ResourceManager.GetObject("ai_reports_localizationGuideDark", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        internal static System.Drawing.Bitmap ai_reports_wizardGuideDark {
+            get {
+                object obj = ResourceManager.GetObject("ai_reports_wizardGuideDark", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        internal static System.Drawing.Bitmap ai_reports_chatGuideDark {
+            get {
+                object obj = ResourceManager.GetObject("ai_reports_chatGuideDark", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        internal static System.Drawing.Bitmap ai_reports_test_dataGuideDark {
+            get {
+                object obj = ResourceManager.GetObject("ai_reports_test_dataGuideDark", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        internal static System.Drawing.Bitmap ai_reports_expressionGuideDark {
+            get {
+                object obj = ResourceManager.GetObject("ai_reports_expressionGuideDark", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        internal static System.Drawing.Bitmap ai_reports_troubleshooterGuideDark {
+            get {
+                object obj = ResourceManager.GetObject("ai_reports_troubleshooterGuideDark", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        internal static System.Drawing.Bitmap ai_reports_optimizerGuideDark {
+            get {
+                object obj = ResourceManager.GetObject("ai_reports_optimizerGuideDark", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
         internal static System.Drawing.Bitmap ai_reports_wizardGuide {
             get {
                 object obj = ResourceManager.GetObject("ai_reports_wizardGuide", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized resource of type System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap ai_reports_wizardThumb {
-            get {
-                object obj = ResourceManager.GetObject("ai_reports_wizardThumb", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }

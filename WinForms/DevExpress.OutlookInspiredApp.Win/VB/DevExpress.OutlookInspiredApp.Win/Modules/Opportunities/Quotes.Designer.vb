@@ -178,59 +178,43 @@ Namespace DevExpress.DevAV.Modules
             Me.biNewQuote.Caption = "New Quote"
             Me.biNewQuote.Id = 1
             Me.biNewQuote.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.biNewQuote.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.biNewQuote.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.NewOpportunities.svg"
+            Me.biNewQuote.ImageOptions.ImageUri.Uri = "icon/trend_add"
             Me.biNewQuote.Name = "biNewQuote"
             Me.biNewGroup.Caption = "New Group"
             Me.biNewGroup.Id = 2
             Me.biNewGroup.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.biNewGroup.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.biNewGroup.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.group-dx_desktop-regular-green-16.svg"
+            Me.biNewGroup.ImageOptions.ImageUri.Uri = "icon/group;Neutral"
             Me.biNewGroup.Name = "biNewGroup"
             Me.biDelete.Caption = "Delete"
             Me.biDelete.Id = 3
             Me.biDelete.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.biDelete.ImageOptions.Image = Global.DevExpress.DevAV.Properties.Resources.icon_delete_16
-            Me.biDelete.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.biDelete.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Delete.svg"
-            Me.biDelete.ImageOptions.LargeImage = Global.DevExpress.DevAV.Properties.Resources.icon_delete_32
+            Me.biDelete.ImageOptions.ImageUri.Uri = "icon/close"
             Me.biDelete.Name = "biDelete"
             Me.biMap.Caption = "Opportunities Map"
             Me.biMap.Id = 8
             Me.biMap.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.biMap.ImageOptions.Image = Global.DevExpress.DevAV.Properties.Resources.icon_mapit_16
-            Me.biMap.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.biMap.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Mapit.svg"
-            Me.biMap.ImageOptions.LargeImage = Global.DevExpress.DevAV.Properties.Resources.icon_mapit_32
+            Me.biMap.ImageOptions.ImageUri.Uri = "icon/location_red"
             Me.biMap.Name = "biMap"
             Me.biNewSubItem.Caption = "New Items"
             Me.biNewSubItem.Id = 10
             Me.biNewSubItem.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.biNewSubItem.ImageOptions.Image = Global.DevExpress.DevAV.Properties.Resources.icon_new_item_16
-            Me.biNewSubItem.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.biNewSubItem.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.arrow-tranding-up-more-dx_desktop-regular-g" & "reen-16.svg"
-            Me.biNewSubItem.ImageOptions.LargeImage = Global.DevExpress.DevAV.Properties.Resources.icon_new_item_32
+            Me.biNewSubItem.ImageOptions.ImageUri.Uri = "icon/arrow_trending_up_more"
             Me.biNewSubItem.ImageOptions.LargeImageIndex = 29
             Me.biNewSubItem.LinksPersistInfo.AddRange(New DevExpress.XtraBars.LinkPersistInfo() {New DevExpress.XtraBars.LinkPersistInfo(Me.bmiNewQuote), New DevExpress.XtraBars.LinkPersistInfo(Me.bmiNewGroup)})
             Me.biNewSubItem.Name = "biNewSubItem"
             Me.biNewSubItem.ShowNavigationHeader = DevExpress.Utils.DefaultBoolean.[True]
             Me.bmiNewQuote.Caption = "New Quote"
             Me.bmiNewQuote.Id = 11
-            Me.bmiNewQuote.ImageOptions.Image = Global.DevExpress.DevAV.Properties.Resources.icon_new_opportunities_16
-            Me.bmiNewQuote.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.bmiNewQuote.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.NewOpportunities.svg?Size=16x16"
+            Me.bmiNewQuote.ImageOptions.ImageUri.Uri = "icon/trend_add"
             Me.bmiNewQuote.Name = "bmiNewQuote"
             Me.bmiNewGroup.Caption = "New Group"
             Me.bmiNewGroup.Id = 12
-            Me.bmiNewGroup.ImageOptions.Image = Global.DevExpress.DevAV.Properties.Resources.icon_new_group_16
-            Me.bmiNewGroup.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.bmiNewGroup.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.group-dx_desktop-regular-green-16.svg"
+            Me.bmiNewGroup.ImageOptions.ImageUri.Uri = "icon/group;Neutral"
             Me.bmiNewGroup.Name = "bmiNewGroup"
             Me.biChangeViewSubItem.Caption = "Change View"
             Me.biChangeViewSubItem.Id = 10
             Me.biChangeViewSubItem.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.biChangeViewSubItem.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.biChangeViewSubItem.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.ChangeView.svg"
+            Me.biChangeViewSubItem.ImageOptions.ImageUri.Uri = "icon/arrow_sync_blue"
             Me.biChangeViewSubItem.ImageOptions.LargeImageIndex = 40
             Me.biChangeViewSubItem.LinksPersistInfo.AddRange(New DevExpress.XtraBars.LinkPersistInfo() {New DevExpress.XtraBars.LinkPersistInfo(Me.bmiShowList)})
             Me.biChangeViewSubItem.Name = "biChangeViewSubItem"
@@ -238,14 +222,11 @@ Namespace DevExpress.DevAV.Modules
             Me.bmiShowList.Caption = "List"
             Me.bmiShowList.GroupIndex = 3
             Me.bmiShowList.Id = 4
-            Me.bmiShowList.ImageOptions.Image = Global.DevExpress.DevAV.Properties.Resources.icon_list_32
-            Me.bmiShowList.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.bmiShowList.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.icon-list-16.png"
+            Me.bmiShowList.ImageOptions.ImageUri.Uri = "icon/list_items"
             Me.bmiShowList.Name = "bmiShowList"
             Me.biDataPaneSubItem.Caption = "Data Pane"
             Me.biDataPaneSubItem.Id = 10
-            Me.biDataPaneSubItem.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.biDataPaneSubItem.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.icon-data-panel-16.png"
+            Me.biDataPaneSubItem.ImageOptions.ImageUri.Uri = "icon/panel_right_text_wide"
             Me.biDataPaneSubItem.ImageOptions.LargeImageIndex = 41
             Me.biDataPaneSubItem.LinksPersistInfo.AddRange(New DevExpress.XtraBars.LinkPersistInfo() {New DevExpress.XtraBars.LinkPersistInfo(Me.bmiHorizontalLayout), New DevExpress.XtraBars.LinkPersistInfo(Me.bmiVerticalLayout), New DevExpress.XtraBars.LinkPersistInfo(Me.bmiHideDetail)})
             Me.biDataPaneSubItem.Name = "biDataPaneSubItem"
@@ -254,58 +235,48 @@ Namespace DevExpress.DevAV.Modules
             Me.bmiHorizontalLayout.GroupIndex = 2
             Me.bmiHorizontalLayout.Id = 6
             Me.bmiHorizontalLayout.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.bmiHorizontalLayout.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.bmiHorizontalLayout.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.PanelRight.svg?Size=16x16"
+            Me.bmiHorizontalLayout.ImageOptions.ImageUri.Uri = "icon/panel_right_fill"
             Me.bmiHorizontalLayout.Name = "bmiHorizontalLayout"
             Me.bmiVerticalLayout.Caption = "Top"
             Me.bmiVerticalLayout.GroupIndex = 2
             Me.bmiVerticalLayout.Id = 7
             Me.bmiVerticalLayout.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.bmiVerticalLayout.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.bmiVerticalLayout.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.PanelBottom.svg?Size=16x16"
+            Me.bmiVerticalLayout.ImageOptions.ImageUri.Uri = "icon/panel_bottom_fill"
             Me.bmiVerticalLayout.Name = "bmiVerticalLayout"
             Me.bmiHideDetail.Caption = "Off"
             Me.bmiHideDetail.GroupIndex = 2
             Me.bmiHideDetail.Id = 7
             Me.bmiHideDetail.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.bmiHideDetail.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.bmiHideDetail.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.PanelOff.svg?Size=16x16"
+            Me.bmiHideDetail.ImageOptions.ImageUri.Uri = "icon/panel_right_eye_off"
             Me.bmiHideDetail.Name = "bmiHideDetail"
             Me.biResetView.Caption = "Reset View"
             Me.biResetView.Id = 9
             Me.biResetView.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.biResetView.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.biResetView.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.ResetView.svg"
+            Me.biResetView.ImageOptions.ImageUri.Uri = "icon/arrow_counterclockwise"
             Me.biResetView.Name = "biResetView"
             Me.biAddColumns.Caption = "Add Columns"
             Me.biAddColumns.Id = 5
             Me.biAddColumns.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.biAddColumns.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.biAddColumns.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.AddColumn.svg?Size=16x16"
+            Me.biAddColumns.ImageOptions.ImageUri.Uri = "icon/table_column_insert"
             Me.biAddColumns.Name = "biAddColumns"
             AddHandler Me.biAddColumns.CheckedChanged, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.biAddColumns_ItemCheckedChanged)
             Me.biReverseSort.Caption = "Reverse Sort"
             Me.biReverseSort.Id = 4
             Me.biReverseSort.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.biReverseSort.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.biReverseSort.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.ReversSort.svg?Size=16x16"
+            Me.biReverseSort.ImageOptions.ImageUri.Uri = "icon/sort_bidirectional"
             Me.biReverseSort.Name = "biReverseSort"
             AddHandler Me.biReverseSort.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.biReverseSort_ItemClick)
             Me.biExpandCollapse.Caption = "Expand/Collapse"
             Me.biExpandCollapse.Id = 6
             Me.biExpandCollapse.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.biExpandCollapse.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.biExpandCollapse.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.ExpandCollapse.svg?Size=16x16"
+            Me.biExpandCollapse.ImageOptions.ImageUri.Uri = "icon/circle_minus_plus"
             Me.biExpandCollapse.Name = "biExpandCollapse"
             AddHandler Me.biExpandCollapse.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.biExpandCollapse_ItemClick)
             Me.biPrintSubItem.Caption = "Print"
             Me.biPrintSubItem.Enabled = False
             Me.biPrintSubItem.Id = 10
             Me.biPrintSubItem.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.biPrintSubItem.ImageOptions.Image = Global.DevExpress.DevAV.Properties.Resources.icon_print_16
-            Me.biPrintSubItem.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.biPrintSubItem.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Print.svg"
-            Me.biPrintSubItem.ImageOptions.LargeImage = Global.DevExpress.DevAV.Properties.Resources.icon_print_32
+            Me.biPrintSubItem.ImageOptions.ImageUri.Uri = "icon/printer"
             Me.biPrintSubItem.ImageOptions.LargeImageIndex = 30
             Me.biPrintSubItem.LinksPersistInfo.AddRange(New DevExpress.XtraBars.LinkPersistInfo() {New DevExpress.XtraBars.LinkPersistInfo(Me.bmiPrintInvoice)})
             Me.biPrintSubItem.Name = "biPrintSubItem"
@@ -313,29 +284,21 @@ Namespace DevExpress.DevAV.Modules
             Me.bmiPrintInvoice.Caption = "Invoice"
             Me.bmiPrintInvoice.GroupIndex = 5
             Me.bmiPrintInvoice.Id = 6
-            Me.bmiPrintInvoice.ImageOptions.Image = Global.DevExpress.DevAV.Properties.Resources.icon_employee_task_list_16
             Me.bmiPrintInvoice.Name = "bmiPrintInvoice"
             Me.biEdit.Caption = "Edit"
             Me.biEdit.Id = 13
             Me.biEdit.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.biEdit.ImageOptions.Image = Global.DevExpress.DevAV.Properties.Resources.icon_edit_16
-            Me.biEdit.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.biEdit.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Edit.svg"
-            Me.biEdit.ImageOptions.LargeImage = Global.DevExpress.DevAV.Properties.Resources.icon_edit_32
+            Me.biEdit.ImageOptions.ImageUri.Uri = "icon/edit_pen"
             Me.biEdit.Name = "biEdit"
             Me.biViewSettings.Caption = "View Settings"
             Me.biViewSettings.Id = 3
             Me.biViewSettings.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.biViewSettings.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.biViewSettings.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.ViewSetting.svg"
+            Me.biViewSettings.ImageOptions.ImageUri.Uri = "icon/settings_gear"
             Me.biViewSettings.Name = "biViewSettings"
             Me.biNewCustomFilter.Caption = "Custom Filter"
             Me.biNewCustomFilter.Id = 8
             Me.biNewCustomFilter.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.biNewCustomFilter.ImageOptions.Image = Global.DevExpress.DevAV.Properties.Resources.icon_filter_16
-            Me.biNewCustomFilter.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.biNewCustomFilter.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Filter.svg"
-            Me.biNewCustomFilter.ImageOptions.LargeImage = Global.DevExpress.DevAV.Properties.Resources.icon_filter_32
+            Me.biNewCustomFilter.ImageOptions.ImageUri.Uri = "icon/filter_funnel_yellow"
             Me.biNewCustomFilter.Name = "biNewCustomFilter"
             Me.hiItemsCount.Caption = "Records: 0"
             Me.hiItemsCount.Id = 9
@@ -343,10 +306,7 @@ Namespace DevExpress.DevAV.Modules
             Me.biShowList.Caption = "List"
             Me.biShowList.Id = 10
             Me.biShowList.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.biShowList.ImageOptions.Image = Global.DevExpress.DevAV.Properties.Resources.icon_list_16
-            Me.biShowList.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.biShowList.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.List.svg"
-            Me.biShowList.ImageOptions.LargeImage = Global.DevExpress.DevAV.Properties.Resources.icon_list_32
+            Me.biShowList.ImageOptions.ImageUri.Uri = "icon/list_items"
             Me.biShowList.Name = "biShowList"
             Me.ribbonPage1.Groups.AddRange(New DevExpress.XtraBars.Ribbon.RibbonPageGroup() {Me.ribbonPageGroup1, Me.ribbonPageGroup2, Me.ribbonPageGroup3, Me.ribbonPageGroup4, Me.ribbonPageGroup6})
             Me.ribbonPage1.Name = "ribbonPage1"

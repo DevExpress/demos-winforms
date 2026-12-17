@@ -7,6 +7,7 @@ using DevExpress.XtraEditors;
 
 namespace DevExpress.XtraSpreadsheet.Demos {
     public class RangeAsDataSourceModule : SpreadSheetTutorialControlBase {
+        private const string dataSheetName = "Normal distribution";
         private Timer timer1;
         private IContainer components;
         private LabelControl labelControl2;
@@ -25,10 +26,14 @@ namespace DevExpress.XtraSpreadsheet.Demos {
         private XtraLayout.LayoutControlItem layoutControlItem4;
         private SeparatorControl separatorControl1;
         private double standardDeviation;
+        private Worksheet dataSheet;
 
         public RangeAsDataSourceModule() {
             InitializeComponent();
             spreadsheet.LoadDocument(DemoUtils.GetRelativePath("RangeAsDataSource_template.xlsx"));
+            spreadsheet.Options.Behavior.CreateNew = DocumentCapability.Disabled;
+            spreadsheet.Options.Behavior.Open = DocumentCapability.Disabled;
+            spreadsheet.PopupMenuShowing += Spreadsheet_PopupMenuShowing;
         }
 
         protected override void DoShow() {
@@ -44,9 +49,9 @@ namespace DevExpress.XtraSpreadsheet.Demos {
 
         private void Spreadsheet_DocumentLoaded(object sender, EventArgs e) {
             IWorkbook workbook = spreadsheet.Document;
-            Worksheet sheet = workbook.Worksheets[0];
+            dataSheet = workbook.Worksheets[dataSheetName];
 
-            chartControl1.DataSource = sheet["B3:D103"].GetDataSource();
+            chartControl1.DataSource = dataSheet["B3:D103"].GetDataSource();
             Series series = chartControl1.Series[0];
             series.ArgumentDataMember = "Column 0";
             series.ValueDataMembers.AddRange(new string[] { "Column 1" });
@@ -70,7 +75,14 @@ namespace DevExpress.XtraSpreadsheet.Demos {
             standardDeviation = trbStdDev.Value / 100.0;
         }
 
+        private void Spreadsheet_PopupMenuShowing(object sender, PopupMenuShowingEventArgs e) {
+            if(e.MenuType == SpreadsheetMenuType.SheetTab && dataSheet?.ActiveView.IsSelected == true)
+                e.Menu.DisableMenuItem(Commands.SpreadsheetCommandId.RemoveSheetContextMenuItem);
+        }
+
         private void Spreadsheet_CellValueChanged(object sender, SpreadsheetCellEventArgs e) {
+            if(e.Worksheet != dataSheet)
+                return;
             if(e.Cell.GetReferenceA1() == "F3")
                 trbMean.Value = (int)(e.Cell.Value.NumericValue * 10);
             else if(e.Cell.GetReferenceA1() == "F6")
@@ -80,11 +92,10 @@ namespace DevExpress.XtraSpreadsheet.Demos {
         private void Timer_Tick(object sender, EventArgs e) {
             spreadsheet.BeginUpdate();
             try {
-                Worksheet sheet = spreadsheet.Document.Worksheets[0];
-                if(sheet["F3"].Value.NumericValue != mean)
-                    sheet["F3"].Value = mean;
-                if(sheet["F6"].Value.NumericValue != standardDeviation)
-                    sheet["F6"].Value = standardDeviation;
+                if(dataSheet["F3"].Value.NumericValue != mean)
+                    dataSheet["F3"].Value = mean;
+                if(dataSheet["F6"].Value.NumericValue != standardDeviation)
+                    dataSheet["F6"].Value = standardDeviation;
             }
             finally {
                 spreadsheet.EndUpdate();

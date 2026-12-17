@@ -170,7 +170,6 @@ Namespace DevExpress.XtraMap.Demos
 #End Region
 #Region "initialize"
         Private Sub InitializeComponent()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(MapTutorialControl))
             ribbonControl1 = New RibbonControl()
             chkMiniMap = New BarCheckItem()
             chkShowNavPanel = New BarCheckItem()
@@ -197,7 +196,7 @@ Namespace DevExpress.XtraMap.Demos
             ' 
             chkMiniMap.Caption = "Show Minimap"
             chkMiniMap.Id = 1
-            chkMiniMap.ImageOptions.SvgImage = Global.DevExpress.XtraMap.Demos.Properties.Resources.Travel_Map
+            chkMiniMap.ImageOptions.ImageUri.Uri = "icon%20builder/travel_map"
             chkMiniMap.Name = "chkShowMiniMap"
             AddHandler chkMiniMap.CheckedChanged, New ItemClickEventHandler(AddressOf chkShowMiniMap_CheckedChanged)
             ' 
@@ -206,7 +205,7 @@ Namespace DevExpress.XtraMap.Demos
             chkShowNavPanel.BindableChecked = True
             chkShowNavPanel.Caption = "Show Navigation Panel"
             chkShowNavPanel.Checked = True
-            chkShowNavPanel.ImageOptions.SvgImage = Global.DevExpress.XtraMap.Demos.Properties.Resources.Action_NavigationBar
+            chkShowNavPanel.ImageOptions.ImageUri.Uri = "icon%20builder/actions_navigationbar"
             chkShowNavPanel.Id = 2
             chkShowNavPanel.Name = "chkShowNavPanel"
             AddHandler chkShowNavPanel.CheckedChanged, New ItemClickEventHandler(AddressOf chkShowNavPanel_CheckedChanged)
@@ -214,7 +213,7 @@ Namespace DevExpress.XtraMap.Demos
             ' chkLockNavigation
             ' 
             chkNavigation.Caption = "Lock Navigation"
-            chkNavigation.ImageOptions.SvgImage = Global.DevExpress.XtraMap.Demos.Properties.Resources.LockNavigation
+            chkNavigation.ImageOptions.ImageUri.Uri = "dashboards/locknavigation"
             chkNavigation.Id = 3
             chkNavigation.Name = "chkLockNavigation"
             AddHandler chkNavigation.CheckedChanged, New ItemClickEventHandler(AddressOf chkLockNavigation_CheckedChanged)
@@ -226,7 +225,7 @@ Namespace DevExpress.XtraMap.Demos
             bbiZoomIn.Id = 4
             bbiZoomIn.Name = "bbiZoomIn"
             AddHandler bbiZoomIn.ItemClick, New ItemClickEventHandler(AddressOf bbiZoomIn_ItemClick)
-            bbiZoomIn.ImageOptions.SvgImage = Global.DevExpress.XtraMap.Demos.Properties.Resources.ZoomIn
+            bbiZoomIn.ImageOptions.ImageUri.Uri = "windemoicons/mapmaindemo/mapmaindemo_zoomin"
             ' 
             ' bbiZoomOut
             ' 
@@ -234,13 +233,13 @@ Namespace DevExpress.XtraMap.Demos
             bbiZoomOut.Id = 5
             bbiZoomOut.Name = "bbiZoomOut"
             AddHandler bbiZoomOut.ItemClick, New ItemClickEventHandler(AddressOf bbiZoomOut_ItemClick)
-            bbiZoomOut.ImageOptions.SvgImage = Global.DevExpress.XtraMap.Demos.Properties.Resources.ZoomOut
+            bbiZoomOut.ImageOptions.ImageUri.Uri = "richedit/zoomout"
             ' 
             ' bbiInitialView
             ' 
             bbiInitialView.Caption = "Initial View"
             bbiInitialView.Id = 6
-            bbiInitialView.ImageOptions.SvgImage = Global.DevExpress.XtraMap.Demos.Properties.Resources.InitialView
+            bbiInitialView.ImageOptions.ImageUri.Uri = "windemoicons/mapmaindemo/mapmaindemo_initialview"
             bbiInitialView.Name = "bbiInitialView"
             AddHandler bbiInitialView.ItemClick, New ItemClickEventHandler(AddressOf bbiInitialView_ItemClick)
             ' 

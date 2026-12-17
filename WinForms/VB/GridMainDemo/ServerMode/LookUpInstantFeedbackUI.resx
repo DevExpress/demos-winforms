@@ -121,35 +121,7 @@
     <value>Has Attachment</value>
   </data>
   <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"></assembly>
-  <data name="colHasAttachment.ImageOptions.ImageIndex" type="System.Int32, mscorlib">
-    <value>0</value>
-  </data>
-  <assembly alias="DevExpress.Data.v26.1" name="DevExpress.Data.v26.1, Culture=neutral"></assembly>
-  <data name="colHasAttachment.ImageOptions.SvgImage" type="DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        AAEAAAD/////AQAAAAAAAAAMAgAAAFlEZXZFeHByZXNzLkRhdGEudjI0LjIsIFZlcnNpb249MjQuMi4w
-        LjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49Nzk4NjhiODE0N2I1ZWFlNAUBAAAAHURl
-        dkV4cHJlc3MuVXRpbHMuU3ZnLlN2Z0ltYWdlAQAAAAREYXRhBwICAAAACQMAAAAPAwAAAAcEAAAC77u/
-        PD94bWwgdmVyc2lvbj0nMS4wJyBlbmNvZGluZz0nVVRGLTgnPz4NCjxzdmcgeD0iMHB4IiB5PSIwcHgi
-        IHZpZXdCb3g9IjAgMCAzMiAzMiIgdmVyc2lvbj0iMS4xIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcv
-        MjAwMC9zdmciIHhtbG5zOnhsaW5rPSJodHRwOi8vd3d3LnczLm9yZy8xOTk5L3hsaW5rIiB4bWw6c3Bh
-        Y2U9InByZXNlcnZlIiBpZD0iTGF5ZXJfMSIgc3R5bGU9ImVuYWJsZS1iYWNrZ3JvdW5kOm5ldyAwIDAg
-        MzIgMzIiPg0KICA8c3R5bGUgdHlwZT0idGV4dC9jc3MiPgoJLkJsdWV7ZmlsbDojMTE3N0Q3O30KCS5Z
-        ZWxsb3d7ZmlsbDojRkZCMTE1O30KCS5SZWR7ZmlsbDojRDExQzFDO30KCS5HcmVlbntmaWxsOiMwMzlD
-        MjM7fQoJLkJsYWNre2ZpbGw6IzcyNzI3Mjt9CgkuV2hpdGV7ZmlsbDojRkZGRkZGO30KCS5zdDB7b3Bh
-        Y2l0eTowLjU7fQoJLnN0MXtvcGFjaXR5OjAuNzU7fQoJLnN0MntkaXNwbGF5Om5vbmU7fQoJLnN0M3tk
-        aXNwbGF5OmlubGluZTtmaWxsOiNGRkIxMTU7fQoJLnN0NHtkaXNwbGF5OmlubGluZTt9Cgkuc3Q1e2Rp
-        c3BsYXk6aW5saW5lO29wYWNpdHk6MC43NTt9Cgkuc3Q2e2Rpc3BsYXk6aW5saW5lO29wYWNpdHk6MC41
-        O30KCS5zdDd7ZGlzcGxheTppbmxpbmU7ZmlsbDojMDM5QzIzO30KCS5zdDh7ZGlzcGxheTppbmxpbmU7
-        ZmlsbDojRDExQzFDO30KCS5zdDl7ZGlzcGxheTppbmxpbmU7ZmlsbDojMTE3N0Q3O30KCS5zdDEwe2Rp
-        c3BsYXk6aW5saW5lO2ZpbGw6I0ZGRkZGRjt9Cjwvc3R5bGU+DQogIDxnIGlkPSJGaWxlQXR0YWNobWVu
-        dCI+DQogICAgPHBhdGggZD0iTTIwLDEwdjEzYzAsMi44LTIuMiw1LTUsNXMtNS0yLjItNS01VjdjMC0x
-        LjcsMS4zLTMsMy0zczMsMS4zLDMsM3YxNmMwLDAuNi0wLjQsMS0xLDFzLTEtMC40LTEtMVYxMGgtMnYx
-        MyAgIGMwLDEuNywxLjMsMywzLDNzMy0xLjMsMy0zVjdjMC0yLjgtMi4yLTUtNS01UzgsNC4yLDgsN3Yx
-        NmMwLDMuOSwzLjEsNyw3LDdzNy0zLjEsNy03VjEwSDIweiIgY2xhc3M9IkJsYWNrIiAvPg0KICA8L2c+
-        DQo8L3N2Zz4L
-</value>
-  </data>
+  <assembly alias="DevExpress.Data.v26.2" name="DevExpress.Data.v26.2, Culture=neutral"></assembly>
   <data name="colHasAttachment.Visible" type="System.Boolean, mscorlib">
     <value>True</value>
   </data>
@@ -176,7 +148,7 @@
     <value>pnlControl</value>
   </data>
   <data name="&gt;&gt;pnlControl.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.PanelControl, DevExpress.Utils.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.PanelControl, DevExpress.Utils.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;pnlControl.Parent" xml:space="preserve">
     <value>layoutControl1</value>
@@ -196,15 +168,15 @@
   <data name="dataNavigator1.Text" xml:space="preserve">
     <value>dataNavigator1</value>
   </data>
-  <assembly alias="DevExpress.XtraEditors.v26.1" name="DevExpress.XtraEditors.v26.1, Culture=neutral"></assembly>
-  <data name="dataNavigator1.TextLocation" type="DevExpress.XtraEditors.NavigatorButtonsTextLocation, DevExpress.XtraEditors.v26.1">
+  <assembly alias="DevExpress.XtraEditors.v26.2" name="DevExpress.XtraEditors.v26.2, Culture=neutral"></assembly>
+  <data name="dataNavigator1.TextLocation" type="DevExpress.XtraEditors.NavigatorButtonsTextLocation, DevExpress.XtraEditors.v26.2">
     <value>Center</value>
   </data>
   <data name="&gt;&gt;dataNavigator1.Name" xml:space="preserve">
     <value>dataNavigator1</value>
   </data>
   <data name="&gt;&gt;dataNavigator1.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.DataNavigator, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.DataNavigator, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;dataNavigator1.Parent" xml:space="preserve">
     <value>groupControl1</value>
@@ -218,14 +190,14 @@
   <data name="searchLookUpEdit1.Location" type="System.Drawing.Point, System.Drawing">
     <value>32, 72</value>
   </data>
-  <assembly alias="DevExpress.Utils.v26.1" name="DevExpress.Utils.v26.1, Culture=neutral"></assembly>
-  <data name="searchLookUpEdit1.Properties.Buttons" type="DevExpress.XtraEditors.Controls.ButtonPredefines, DevExpress.Utils.v26.1">
+  <assembly alias="DevExpress.Utils.v26.2" name="DevExpress.Utils.v26.2, Culture=neutral"></assembly>
+  <data name="searchLookUpEdit1.Properties.Buttons" type="DevExpress.XtraEditors.Controls.ButtonPredefines, DevExpress.Utils.v26.2">
     <value>Combo</value>
   </data>
   <data name="colOid.Caption" xml:space="preserve">
     <value>ID</value>
   </data>
-  <data name="colOid.Summary" type="DevExpress.Data.SummaryItemType, DevExpress.Data.v26.1">
+  <data name="colOid.Summary" type="DevExpress.Data.SummaryItemType, DevExpress.Data.v26.2">
     <value>Count</value>
   </data>
   <data name="colOid.Width" type="System.Int32, mscorlib">
@@ -234,7 +206,7 @@
   <data name="colSubject.Caption" xml:space="preserve">
     <value>Subject</value>
   </data>
-  <data name="colSubject.Summary" type="DevExpress.Data.SummaryItemType, DevExpress.Data.v26.1">
+  <data name="colSubject.Summary" type="DevExpress.Data.SummaryItemType, DevExpress.Data.v26.2">
     <value>Count</value>
   </data>
   <data name="colSubject.Summary1" xml:space="preserve">
@@ -291,7 +263,7 @@
   <data name="resource.Font" type="System.Drawing.Font, System.Drawing">
     <value>Tahoma, 8.25pt, style=Bold</value>
   </data>
-  <data name="gridLookUpEdit1View.GroupSummary" type="DevExpress.Data.SummaryItemType, DevExpress.Data.v26.1">
+  <data name="gridLookUpEdit1View.GroupSummary" type="DevExpress.Data.SummaryItemType, DevExpress.Data.v26.2">
     <value>Count</value>
   </data>
   <data name="gridLookUpEdit1View.GroupSummary1" xml:space="preserve">
@@ -338,7 +310,7 @@
     <value>groupControl1</value>
   </data>
   <data name="&gt;&gt;groupControl1.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.GroupControl, DevExpress.Utils.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.GroupControl, DevExpress.Utils.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;groupControl1.Parent" xml:space="preserve">
     <value>layoutControl1</value>
@@ -362,7 +334,7 @@
     <value>sbShowSQLConnection</value>
   </data>
   <data name="&gt;&gt;sbShowSQLConnection.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.SimpleButton, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.SimpleButton, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;sbShowSQLConnection.Parent" xml:space="preserve">
     <value>layoutControl1</value>
@@ -386,7 +358,7 @@
     <value>labelControl1</value>
   </data>
   <data name="&gt;&gt;labelControl1.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.LabelControl, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.LabelControl, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;labelControl1.Parent" xml:space="preserve">
     <value>panelControl1</value>
@@ -397,7 +369,7 @@
   <data name="icbAnimation.Location" type="System.Drawing.Point, System.Drawing">
     <value>146, 9</value>
   </data>
-  <data name="icbAnimation.Properties.Buttons" type="DevExpress.XtraEditors.Controls.ButtonPredefines, DevExpress.Utils.v26.1">
+  <data name="icbAnimation.Properties.Buttons" type="DevExpress.XtraEditors.Controls.ButtonPredefines, DevExpress.Utils.v26.2">
     <value>Combo</value>
   </data>
   <data name="icbAnimation.Size" type="System.Drawing.Size, System.Drawing">
@@ -410,7 +382,7 @@
     <value>icbAnimation</value>
   </data>
   <data name="&gt;&gt;icbAnimation.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.ImageComboBoxEdit, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.ImageComboBoxEdit, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;icbAnimation.Parent" xml:space="preserve">
     <value>panelControl1</value>
@@ -431,7 +403,7 @@
     <value>panelControl1</value>
   </data>
   <data name="&gt;&gt;panelControl1.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.PanelControl, DevExpress.Utils.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.PanelControl, DevExpress.Utils.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;panelControl1.Parent" xml:space="preserve">
     <value>layoutControl1</value>
@@ -488,7 +460,7 @@
     <value>layoutControl1</value>
   </data>
   <data name="&gt;&gt;layoutControl1.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControl, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControl, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControl1.Parent" xml:space="preserve">
     <value>$this</value>
@@ -509,97 +481,97 @@
     <value>colHasAttachment</value>
   </data>
   <data name="&gt;&gt;colHasAttachment.Type" xml:space="preserve">
-    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;xpAsyncServerModeSource1.Name" xml:space="preserve">
     <value>xpAsyncServerModeSource1</value>
   </data>
   <data name="&gt;&gt;xpAsyncServerModeSource1.Type" xml:space="preserve">
-    <value>DevExpress.Xpo.XPInstantFeedbackSource, DevExpress.Xpo.v26.1, Culture=neutral</value>
+    <value>DevExpress.Xpo.XPInstantFeedbackSource, DevExpress.Xpo.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;gridLookUpEdit1View.Name" xml:space="preserve">
     <value>gridLookUpEdit1View</value>
   </data>
   <data name="&gt;&gt;gridLookUpEdit1View.Type" xml:space="preserve">
-    <value>DevExpress.XtraGrid.Views.Grid.GridView, DevExpress.XtraGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraGrid.Views.Grid.GridView, DevExpress.XtraGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;colOid.Name" xml:space="preserve">
     <value>colOid</value>
   </data>
   <data name="&gt;&gt;colOid.Type" xml:space="preserve">
-    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;colSubject.Name" xml:space="preserve">
     <value>colSubject</value>
   </data>
   <data name="&gt;&gt;colSubject.Type" xml:space="preserve">
-    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;colFrom.Name" xml:space="preserve">
     <value>colFrom</value>
   </data>
   <data name="&gt;&gt;colFrom.Type" xml:space="preserve">
-    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;colSent.Name" xml:space="preserve">
     <value>colSent</value>
   </data>
   <data name="&gt;&gt;colSent.Type" xml:space="preserve">
-    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;colSize.Name" xml:space="preserve">
     <value>colSize</value>
   </data>
   <data name="&gt;&gt;colSize.Type" xml:space="preserve">
-    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControlItem5.Name" xml:space="preserve">
     <value>layoutControlItem5</value>
   </data>
   <data name="&gt;&gt;layoutControlItem5.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControlGroup1.Name" xml:space="preserve">
     <value>layoutControlGroup1</value>
   </data>
   <data name="&gt;&gt;layoutControlGroup1.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlGroup, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlGroup, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;lciWaitAnimationOptions.Name" xml:space="preserve">
     <value>lciWaitAnimationOptions</value>
   </data>
   <data name="&gt;&gt;lciWaitAnimationOptions.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;emptySpaceItem2.Name" xml:space="preserve">
     <value>emptySpaceItem2</value>
   </data>
   <data name="&gt;&gt;emptySpaceItem2.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.EmptySpaceItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.EmptySpaceItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControlItem2.Name" xml:space="preserve">
     <value>layoutControlItem2</value>
   </data>
   <data name="&gt;&gt;layoutControlItem2.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;emptySpaceItem1.Name" xml:space="preserve">
     <value>emptySpaceItem1</value>
   </data>
   <data name="&gt;&gt;emptySpaceItem1.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.EmptySpaceItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.EmptySpaceItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;emptySpaceItem3.Name" xml:space="preserve">
     <value>emptySpaceItem3</value>
   </data>
   <data name="&gt;&gt;emptySpaceItem3.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.EmptySpaceItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.EmptySpaceItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControlItem1.Name" xml:space="preserve">
     <value>layoutControlItem1</value>
   </data>
   <data name="&gt;&gt;layoutControlItem1.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;$this.Name" xml:space="preserve">
     <value>LookUpInstantFeedbackUI</value>

@@ -33,7 +33,7 @@
         }
         readonly static string[] DefaultTokens = new string[] {
                 "IChatClient",
-                "AzureOpenAIClient",
+                "OpenAIClient",
                 "ApiKeyCredential",
                 "IAIExtensionsContainer",
                 "AIExtensionsContainerDefault",

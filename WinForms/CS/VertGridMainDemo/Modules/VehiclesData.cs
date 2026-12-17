@@ -74,12 +74,12 @@ namespace DevExpress.XtraVerticalGrid.Demos {
                 TransmissionSpeeds = model.TransmissionSpeeds;
                 TransmissionType = model.TransmissionType;
                 SalesDate = TutorialConstants.Now.AddDays(-rnd.Next(days));
-                Discount = Math.Round(0.05 * rnd.Next(4), 2);
+                Discount = 0.05m * rnd.Next(4);
                 OrderID = id;
             }
             public int OrderID { get; set; }
             public DateTime SalesDate { get; set; }
-            public double Discount { get; set; }
+            public decimal Discount { get; set; }
             [DataType(DataType.Currency)]
             public decimal? ModelPrice { get; set; }
             public int Trademark { get; set; }

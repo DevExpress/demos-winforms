@@ -12,7 +12,6 @@ namespace DevExpress.DevAV {
                 if(mainViewModel != null)
                     BindCommands(mainViewModel);
             }
-            FluentIconHelper.SwapFluentIcons(this);
         }
         MainViewModel mainViewModel;
         protected override void OnLoad(System.EventArgs e) {

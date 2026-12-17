@@ -40,6 +40,7 @@ using DevExpress.Spreadsheet;
 using System;
 using System.Collections.Generic;
 using System.Linq;
+using DevExpress.Data.Helpers;
 using Range = DevExpress.Spreadsheet.CellRange;
 namespace DevExpress.DevAV.Reports.Spreadsheet {
 	public static class OrderPropertiesHelper {
@@ -57,7 +58,7 @@ namespace DevExpress.DevAV.Reports.Spreadsheet {
 			result.Add(CellsHelper.FindLeftCell(CellsKind.CustomerStoreName), (order, value, source) => UpdateCustomerStoreIfNeeded(order, value, source));
 			result.Add(CellsHelper.FindLeftCell(CellsKind.EmployeeName), (order, value, source) => UpdateEmployeeIfNeeded(order, value, source));
 			result.Add(CellsHelper.FindLeftCell(CellsKind.Comments), (order, value, source) => order.Comments = value.TextValue);
-			result.Add(CellsHelper.FindLeftCell(CellsKind.Shipping), (order, value, source) => order.ShippingAmount = (decimal)value.NumericValue);
+			result.Add(CellsHelper.FindLeftCell(CellsKind.Shipping), (order, value, source) => order.ShippingAmount = DecimalConverterWithRounding.FromDouble(value.NumericValue));
 			return result;
 		}
 		public static void UpdateCustomerIfNeeded(Order order, CellValue value, OrderCollections source) {

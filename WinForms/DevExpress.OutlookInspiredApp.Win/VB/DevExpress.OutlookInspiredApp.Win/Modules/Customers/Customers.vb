@@ -1,9 +1,9 @@
 Imports System
+Imports DevExpress.IconLibrary
 Imports System.Collections.Generic
 Imports System.Drawing
 Imports System.Linq
 Imports System.Windows.Forms
-Imports DevExpress.DevAV.Common.Utils
 Imports DevExpress.DevAV.Modules.Helpers
 Imports DevExpress.DevAV.Presenters
 Imports DevExpress.DevAV.ViewModels
@@ -48,8 +48,9 @@ Namespace DevExpress.DevAV.Modules
             InitViewKind()
             InitViewLayout()
             initialColumns = gridView.Columns.ToList()
-            colLogo.ImageOptions.ImageUri.Uri = GetFluentIconName("resource://DevExpress.DevAV.Resources.icon-brand-16.png")
-            SwapFluentIcons(Me)
+            Dim icon = Icons.Star
+            icon.Size = IconSize.Size16
+            colLogo.ImageOptions.ImageUri.Uri = icon
         End Sub
 
         Protected Overrides Sub OnDisposing()

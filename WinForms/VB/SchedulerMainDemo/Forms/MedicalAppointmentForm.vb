@@ -149,6 +149,7 @@ Namespace Modules
             End Get
         End Property
 
+        <DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)>
         Public Property [ReadOnly] As Boolean
             Get
                 Return Controller.ReadOnly
@@ -564,9 +565,9 @@ Namespace Modules
             OnSaveButton()
         End Sub
 
-        Protected Overrides Sub OnClosing(ByVal e As CancelEventArgs)
+        Protected Overrides Sub OnFormClosing(ByVal e As FormClosingEventArgs)
             e.Cancel = Not CancelCore()
-            MyBase.OnClosing(e)
+            MyBase.OnFormClosing(e)
         End Sub
 
         Private Sub btnNext_ItemClick(ByVal sender As Object, ByVal e As ItemClickEventArgs)

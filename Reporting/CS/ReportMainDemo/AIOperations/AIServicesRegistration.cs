@@ -1,5 +1,6 @@
 ﻿using System;
-using Azure.AI.OpenAI;
+using OpenAI;
+using DevExpress.AI.Demos;
 using DevExpress.AIIntegration;
 using Microsoft.Extensions.AI;
 
@@ -10,14 +11,10 @@ namespace XtraReportsDemos.AIOperations {
             if (isRegistered)
                 return;
             isRegistered = true;
-            var azureOpenAIEndpoint = new Uri("https://api.devexpress.com/demo-openai"); //DevExpress proxy-server
-            var azureOpenAIKey = new System.ClientModel.ApiKeyCredential("DEMO"); //Demo key
-            AzureOpenAIClient azureOpenAIClient = new AzureOpenAIClient(azureOpenAIEndpoint, azureOpenAIKey, new AzureOpenAIClientOptions() {
-                Transport = new PromoteHttpStatusErrorsPipelineTransport()
-            });
-            #pragma warning disable OPENAI001
+            OpenAIClient azureOpenAIClient = AzureOpenAIConnection.CreateClient(new PromoteHttpStatusErrorsPipelineTransport());
+#pragma warning disable OPENAI001 // Responses API is experimental
             IChatClient chatClient = azureOpenAIClient.GetResponsesClient().AsIChatClient("demo");
-            #pragma warning restore OPENAI001
+#pragma warning restore OPENAI001
             var container = AIExtensionsContainerDesktop.Default;
             container.RegisterChatClient(chatClient);
             container.RegisterAIExceptionHandler(new AIExceptionHandler());

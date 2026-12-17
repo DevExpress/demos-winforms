@@ -19,7 +19,6 @@ Namespace DevExpress.XtraCharts.Demos
         ''' </summary>
         Private Overloads Sub InitializeComponent()
             Me.components = New System.ComponentModel.Container()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.XtraCharts.Demos.FinancialViewsDemo))
             Dim xyDiagram1 As DevExpress.XtraCharts.XYDiagram = New DevExpress.XtraCharts.XYDiagram()
             Dim series1 As DevExpress.XtraCharts.Series = New DevExpress.XtraCharts.Series()
             Dim stockSeriesLabel1 As DevExpress.XtraCharts.StockSeriesLabel = New DevExpress.XtraCharts.StockSeriesLabel()
@@ -135,8 +134,7 @@ Namespace DevExpress.XtraCharts.Demos
             Me.documentCandleStick.ControlName = "dockPanelCandleStick"
             Me.documentCandleStick.FloatLocation = New System.Drawing.Point(0, 0)
             Me.documentCandleStick.FloatSize = New System.Drawing.Size(200, 200)
-            Me.documentCandleStick.ImageOptions.SvgImage = CType((resources.GetObject("documentCandleStick.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
-            Me.documentCandleStick.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
+            Me.documentCandleStick.ImageOptions.ImageUri.Uri = "chart/charttype_candlestick"
             Me.documentCandleStick.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.[False]
             Me.documentCandleStick.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.[True]
             Me.documentCandleStick.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.[False]
@@ -147,8 +145,7 @@ Namespace DevExpress.XtraCharts.Demos
             Me.documentStock.ControlName = "dockPanelStock"
             Me.documentStock.FloatLocation = New System.Drawing.Point(0, 0)
             Me.documentStock.FloatSize = New System.Drawing.Size(200, 200)
-            Me.documentStock.ImageOptions.SvgImage = CType((resources.GetObject("documentStock.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
-            Me.documentStock.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
+            Me.documentStock.ImageOptions.ImageUri.Uri = "chart/charttype_stock"
             Me.documentStock.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.[False]
             Me.documentStock.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.[True]
             Me.documentStock.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.[False]

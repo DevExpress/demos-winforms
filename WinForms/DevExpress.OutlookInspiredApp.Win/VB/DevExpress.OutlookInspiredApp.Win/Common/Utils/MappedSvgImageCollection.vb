@@ -1,6 +1,5 @@
 Imports System.ComponentModel
 Imports System.Drawing
-Imports DevExpress.DevAV.Common.Utils
 Imports DevExpress.Utils.Svg
 
 Namespace DevExpress.Utils
@@ -10,7 +9,6 @@ Namespace DevExpress.Utils
 
         Public Overrides Function Create(ByVal name As String, ByVal imageUri As DxImageUri, ByVal size As Size) As SvgImageInfo
             imageUri.ResourceType = GetType(DevAV.MainForm)
-            imageUri.Uri = GetFluentIconName(imageUri.Uri)
             Return MyBase.Create(name, imageUri, size)
         End Function
     End Class

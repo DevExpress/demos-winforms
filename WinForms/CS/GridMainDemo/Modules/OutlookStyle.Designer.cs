@@ -97,13 +97,13 @@ namespace DevExpress.XtraGrid.Demos {
             // 
             // svgImageCollection1
             // 
-            this.svgImageCollection1.Add("system.Drawing.Bitmap", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.system.Drawing.Bitmap"))));
-            this.svgImageCollection1.Add("system.Drawing.Bitmap_1", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.system.Drawing.Bitmap_1"))));
-            this.svgImageCollection1.Add("system.Drawing.Bitmap_2", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.system.Drawing.Bitmap_2"))));
-            this.svgImageCollection1.Add("system.Drawing.Bitmap_3", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.system.Drawing.Bitmap_3"))));
-            this.svgImageCollection1.Add("system.Drawing.Bitmap_4", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.system.Drawing.Bitmap_4"))));
-            this.svgImageCollection1.Add("system.Drawing.Bitmap_5", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.system.Drawing.Bitmap_5"))));
-            this.svgImageCollection1.Add("system.Drawing.Bitmap_7", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.system.Drawing.Bitmap_7"))));
+            this.svgImageCollection1.Add("system.Drawing.Bitmap", "icon%20builder/actions_arrow1down");
+            this.svgImageCollection1.Add("system.Drawing.Bitmap_1", "windemoicons/gridmaindemo/gridmaindemo_system_drawing_bitmap_1");
+            this.svgImageCollection1.Add("system.Drawing.Bitmap_2", "icon%20builder/actions_envelopeopen");
+            this.svgImageCollection1.Add("system.Drawing.Bitmap_3", "icon%20builder/actions_envelopeclose");
+            this.svgImageCollection1.Add("system.Drawing.Bitmap_4", "outlook%20inspired/attachfile");
+            this.svgImageCollection1.Add("system.Drawing.Bitmap_5", "windemoicons/gridmaindemo/gridmaindemo_system_drawing_bitmap_5");
+            this.svgImageCollection1.Add("system.Drawing.Bitmap_7", "windemoicons/gridmaindemo/gridmaindemo_system_drawing_bitmap_7");
             // 
             // alertControl1
             // 
@@ -113,11 +113,11 @@ namespace DevExpress.XtraGrid.Demos {
             alertButton1.Name = "Read";
             alertButton1.Style = DevExpress.XtraBars.Alerter.AlertButtonStyle.CheckButton;
             alertButton2.Hint = "Open Attachment";
-            alertButton2.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("resource.SvgImage")));
+            alertButton2.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_mailwithattach";
             alertButton2.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             alertButton2.Name = "Attachment";
             alertButton3.Hint = "Delete Item";
-            alertButton3.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("resource.SvgImage1")));
+            alertButton3.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_bidelete";
             alertButton3.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             alertButton3.Name = "Delete";
             this.alertControl1.Buttons.Add(alertButton1);
@@ -131,10 +131,10 @@ namespace DevExpress.XtraGrid.Demos {
             // 
             // svgImageCollection2
             // 
-            this.svgImageCollection2.Add("Icon", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection2.Icon"))));
-            this.svgImageCollection2.Add("system.Drawing.Bitmap_2", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection2.system.Drawing.Bitmap_2"))));
-            this.svgImageCollection2.Add("system.Drawing.Bitmap_3", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection2.system.Drawing.Bitmap_3"))));
-            this.svgImageCollection2.Add("system.Drawing.Bitmap_4", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection2.system.Drawing.Bitmap_4"))));
+            this.svgImageCollection2.Add("Icon", "icon%20builder/actions_flag");
+            this.svgImageCollection2.Add("system.Drawing.Bitmap_2", "icon%20builder/actions_envelopeopen");
+            this.svgImageCollection2.Add("system.Drawing.Bitmap_3", "icon%20builder/actions_envelopeclose");
+            this.svgImageCollection2.Add("system.Drawing.Bitmap_4", "outlook%20inspired/attachfile");
             // 
             // popupMenu1
             // 
@@ -158,7 +158,7 @@ namespace DevExpress.XtraGrid.Demos {
             // 
             resources.ApplyResources(this.biDelete, "biDelete");
             this.biDelete.Id = 1;
-            this.biDelete.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("biDelete.ImageOptions.SvgImage")));
+            this.biDelete.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_bidelete";
             this.biDelete.Name = "biDelete";
             this.biDelete.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.biDelete_ItemClick);
             // 
@@ -412,10 +412,10 @@ namespace DevExpress.XtraGrid.Demos {
             // 
             // svgImageColumns
             // 
-            this.svgImageColumns.Add("system.Drawing.Bitmap_1", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageColumns.system.Drawing.Bitmap_1"))));
-            this.svgImageColumns.Add("new1", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageColumns.new1"))));
-            this.svgImageColumns.Add("system.Drawing.Bitmap_4", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageColumns.system.Drawing.Bitmap_4"))));
-            this.svgImageColumns.Add("show", "image://devav/actions/show.svg");
+            this.svgImageColumns.Add("system.Drawing.Bitmap_1", "windemoicons/gridmaindemo/gridmaindemo_system_drawing_bitmap_1");
+            this.svgImageColumns.Add("new1", "windemoicons/windemo_new");
+            this.svgImageColumns.Add("system.Drawing.Bitmap_4", "outlook%20inspired/attachfile");
+            this.svgImageColumns.Add("show", "windemoicons/windemo_descriptioncolumn");
             // 
             // sidePanel1
             // 

@@ -78,7 +78,6 @@ Rules:
 
             LookAndFeel.StyleChanged += LookAndFeel_StyleChanged;
             bciShowChatControl.Checked = true;
-            FluentIconHelper.SwapFluentIcons(this);
         }
         void InitChatPanelControl() {
 #if NET
@@ -200,9 +199,9 @@ Rules:
             return $"{info}";
         }
         int TakeModuleInterval(int num) {
-            int x = 1;
-            if(num == 2) x = 2;
-            return 1000 * x;
+            const int baseIntervalMs = 1000;
+            bool useDoubleInterval = num == 0 || num == 2;
+            return useDoubleInterval ? baseIntervalMs * 2 : baseIntervalMs;
         }
         protected override void OnShown(EventArgs e) {
             base.OnShown(e);

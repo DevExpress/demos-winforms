@@ -135,7 +135,7 @@
             this.btnExport.Anchor = ((System.Windows.Forms.AnchorStyles)(((System.Windows.Forms.AnchorStyles.Top | System.Windows.Forms.AnchorStyles.Left) 
             | System.Windows.Forms.AnchorStyles.Right)));
             this.btnExport.ImageOptions.Location = DevExpress.XtraEditors.ImageLocation.MiddleLeft;
-            this.btnExport.ImageOptions.SvgImage = global::DevExpress.XtraSpreadsheet.Demos.Properties.Resources.Save;
+            this.btnExport.ImageOptions.ImageUri.Uri = "outlook%20inspired/save";
             this.btnExport.Location = new System.Drawing.Point(12, 66);
             this.btnExport.Name = "btnExport";
             this.btnExport.Size = new System.Drawing.Size(178, 36);

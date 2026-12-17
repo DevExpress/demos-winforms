@@ -19,7 +19,6 @@ namespace DevExpress.XtraNavBar.Demos {
         /// </summary>
         private void InitializeComponent() {
             this.components = new System.ComponentModel.Container();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(OutlookStyle));
             this.gridColumn2 = new DevExpress.XtraGrid.Columns.GridColumn();
             this.repositoryItemImageComboBox2 = new DevExpress.XtraEditors.Repository.RepositoryItemImageComboBox();
             this.svgImageCollection2 = new DevExpress.Utils.SvgImageCollection(this.components);
@@ -80,7 +79,7 @@ namespace DevExpress.XtraNavBar.Demos {
             this.svgImageCollection2.Add("movedown", "image://svgimages/arrows/movedown.svg");
             this.svgImageCollection2.Add("followup", "image://svgimages/outlook inspired/followup.svg");
             this.svgImageCollection2.Add("singlepageview", "image://svgimages/pdf viewer/singlepageview.svg");
-            this.svgImageCollection2.Add("Mail", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection2.Mail"))));
+            this.svgImageCollection2.Add("Mail", "windemoicons/windemo_contactus");
             this.svgImageCollection2.Add("actions_attach", "image://svgimages/icon builder/actions_attach.svg");
             // 
             // gridColumn1

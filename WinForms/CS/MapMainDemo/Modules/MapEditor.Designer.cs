@@ -166,7 +166,7 @@
             // 
             this.ExportBarButtonItem.Caption = "Save to KML";
             this.ExportBarButtonItem.Id = 7;
-            this.ExportBarButtonItem.ImageOptions.SvgImage = global::DevExpress.XtraMap.Demos.Properties.Resources.Export;
+            this.ExportBarButtonItem.ImageOptions.ImageUri.Uri = "export/export";
             this.ExportBarButtonItem.Name = "ExportBarButtonItem";
             this.ExportBarButtonItem.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.OnExportBarButtonItemClick);
             // 

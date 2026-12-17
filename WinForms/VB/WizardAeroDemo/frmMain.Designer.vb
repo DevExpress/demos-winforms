@@ -137,7 +137,6 @@ Namespace DevExpress.XtraWizard.Demos
             Me.wizardControl1.Dock = System.Windows.Forms.DockStyle.Fill
             Me.wizardControl1.Name = "wizardControl1"
             Me.wizardControl1.Pages.AddRange(New DevExpress.XtraWizard.BaseWizardPage() {Me.welcomeWizardPage1, Me.wpRecipientData, Me.wpCardTemplate, Me.wpSignature, Me.wpPreview, Me.completionWizardPage1})
-            Me.wizardControl1.Size = New System.Drawing.Size(556, 361)
             Me.wizardControl1.Text = "Birthday Card"
             Me.wizardControl1.WizardStyle = DevExpress.XtraWizard.WizardStyle.WizardAero
             AddHandler Me.wizardControl1.SelectedPageChanged, New DevExpress.XtraWizard.WizardPageChangedEventHandler(AddressOf Me.wizardControl1_SelectedPageChanged)

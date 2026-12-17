@@ -64,26 +64,6 @@ Namespace DevExpress.XtraDialogs.Demos.Properties
         ''' <summary>
         '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
         ''' </summary>
-        Friend Shared ReadOnly Property car As DevExpress.Utils.Svg.SvgImage
-            Get
-                Dim obj As Object = DevExpress.XtraDialogs.Demos.Properties.Resources.ResourceManager.GetObject("car", DevExpress.XtraDialogs.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), DevExpress.Utils.Svg.SvgImage)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        ''' </summary>
-        Friend Shared ReadOnly Property database As DevExpress.Utils.Svg.SvgImage
-            Get
-                Dim obj As Object = DevExpress.XtraDialogs.Demos.Properties.Resources.ResourceManager.GetObject("database", DevExpress.XtraDialogs.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), DevExpress.Utils.Svg.SvgImage)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        ''' </summary>
         Friend Shared ReadOnly Property f3 As DevExpress.Utils.Svg.SvgImage
             Get
                 Dim obj As Object = DevExpress.XtraDialogs.Demos.Properties.Resources.ResourceManager.GetObject("f3", DevExpress.XtraDialogs.Demos.Properties.Resources.resourceCulture)
@@ -137,76 +117,6 @@ Namespace DevExpress.XtraDialogs.Demos.Properties
         Friend Shared ReadOnly Property f8 As DevExpress.Utils.Svg.SvgImage
             Get
                 Dim obj As Object = DevExpress.XtraDialogs.Demos.Properties.Resources.ResourceManager.GetObject("f8", DevExpress.XtraDialogs.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), DevExpress.Utils.Svg.SvgImage)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        ''' </summary>
-        Friend Shared ReadOnly Property folder As DevExpress.Utils.Svg.SvgImage
-            Get
-                Dim obj As Object = DevExpress.XtraDialogs.Demos.Properties.Resources.ResourceManager.GetObject("folder", DevExpress.XtraDialogs.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), DevExpress.Utils.Svg.SvgImage)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        ''' </summary>
-        Friend Shared ReadOnly Property navigateBack As DevExpress.Utils.Svg.SvgImage
-            Get
-                Dim obj As Object = DevExpress.XtraDialogs.Demos.Properties.Resources.ResourceManager.GetObject("navigateBack", DevExpress.XtraDialogs.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), DevExpress.Utils.Svg.SvgImage)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        ''' </summary>
-        Friend Shared ReadOnly Property navigateForward As DevExpress.Utils.Svg.SvgImage
-            Get
-                Dim obj As Object = DevExpress.XtraDialogs.Demos.Properties.Resources.ResourceManager.GetObject("navigateForward", DevExpress.XtraDialogs.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), DevExpress.Utils.Svg.SvgImage)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        ''' </summary>
-        Friend Shared ReadOnly Property navigateUp As DevExpress.Utils.Svg.SvgImage
-            Get
-                Dim obj As Object = DevExpress.XtraDialogs.Demos.Properties.Resources.ResourceManager.GetObject("navigateUp", DevExpress.XtraDialogs.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), DevExpress.Utils.Svg.SvgImage)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        ''' </summary>
-        Friend Shared ReadOnly Property network As DevExpress.Utils.Svg.SvgImage
-            Get
-                Dim obj As Object = DevExpress.XtraDialogs.Demos.Properties.Resources.ResourceManager.GetObject("network", DevExpress.XtraDialogs.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), DevExpress.Utils.Svg.SvgImage)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        ''' </summary>
-        Friend Shared ReadOnly Property open As DevExpress.Utils.Svg.SvgImage
-            Get
-                Dim obj As Object = DevExpress.XtraDialogs.Demos.Properties.Resources.ResourceManager.GetObject("open", DevExpress.XtraDialogs.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), DevExpress.Utils.Svg.SvgImage)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        ''' </summary>
-        Friend Shared ReadOnly Property save As DevExpress.Utils.Svg.SvgImage
-            Get
-                Dim obj As Object = DevExpress.XtraDialogs.Demos.Properties.Resources.ResourceManager.GetObject("save", DevExpress.XtraDialogs.Demos.Properties.Resources.resourceCulture)
                 Return CType((obj), DevExpress.Utils.Svg.SvgImage)
             End Get
         End Property

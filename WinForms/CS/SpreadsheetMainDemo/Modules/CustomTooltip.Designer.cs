@@ -18,7 +18,6 @@
 
         private void InitializeComponent() {
             this.components = new System.ComponentModel.Container();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(CustomTooltipModule));
             this.toolTipController1 = new DevExpress.Utils.ToolTipController(this.components);
             this.nwindDataSet = new DevExpress.XtraSpreadsheet.Demos.nwindDataSet();
             this.employeesTableAdapter = new DevExpress.XtraSpreadsheet.Demos.nwindDataSetTableAdapters.EmployeesTableAdapter();

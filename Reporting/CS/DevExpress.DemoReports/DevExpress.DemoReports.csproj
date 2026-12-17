@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="16.0">
+<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="18.0">
   <PropertyGroup>
     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
     <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
@@ -7,14 +7,14 @@
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <RootNamespace>DevExpress.DemoReports</RootNamespace>
-    <AssemblyName>DevExpress.DemoReports.v26.1</AssemblyName>
+    <AssemblyName>DevExpress.DemoReports.v26.2</AssemblyName>
     <AssemblyOriginatorKeyFile>DemoReports.snk</AssemblyOriginatorKeyFile>
     <SignAssembly>true</SignAssembly>
     <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
     <BaseIntermediateOutputPath>obj_netFW</BaseIntermediateOutputPath>
     <SolutionDir Condition="$(SolutionDir) == '' Or $(SolutionDir) == '*Undefined*'">.\</SolutionDir>
     <RestorePackages>true</RestorePackages>
-    <LangVersion>7.3</LangVersion>
+    <LangVersion>9.0</LangVersion>
     <DXDisableCentral>true</DXDisableCentral>
     <ManagePackageVersionsCentrally>false</ManagePackageVersionsCentrally>
   </PropertyGroup>
@@ -38,84 +38,84 @@
     <DX_SKIP_CODE_ANALYSIS>true</DX_SKIP_CODE_ANALYSIS>
   </PropertyGroup>
   <ItemGroup>
-    <Reference Include="DevExpress.Charts.v26.1.Core">
+    <Reference Include="DevExpress.Charts.v26.2.Core">
       <HintPath>
       </HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.CodeParser.v26.1">
+    <Reference Include="DevExpress.CodeParser.v26.2">
       <HintPath>
       </HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Data.v26.1">
+    <Reference Include="DevExpress.Data.v26.2">
       <HintPath>
       </HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Drawing.v26.1">
+    <Reference Include="DevExpress.Drawing.v26.2">
       <HintPath>
       </HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.DataAccess.v26.1">
+    <Reference Include="DevExpress.DataAccess.v26.2">
       <HintPath>
       </HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.DemoData.v26.1">
+    <Reference Include="DevExpress.DemoData.v26.2">
       <HintPath>
       </HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Office.v26.1.Core">
+    <Reference Include="DevExpress.Office.v26.2.Core">
       <HintPath>
       </HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Pdf.v26.1.Core">
+    <Reference Include="DevExpress.Pdf.v26.2.Core">
       <HintPath>
       </HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Printing.v26.1.Core">
+    <Reference Include="DevExpress.Printing.v26.2.Core">
       <SpecificVersion>False</SpecificVersion>
       <HintPath>
       </HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.RichEdit.v26.1.Core">
+    <Reference Include="DevExpress.RichEdit.v26.2.Core">
       <HintPath>
       </HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Sparkline.v26.1.Core">
+    <Reference Include="DevExpress.Sparkline.v26.2.Core">
       <SpecificVersion>False</SpecificVersion>
       <HintPath>
       </HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Xpo.v26.1">
+    <Reference Include="DevExpress.Xpo.v26.2">
       <HintPath>
       </HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraCharts.v26.1">
+    <Reference Include="DevExpress.XtraCharts.v26.2">
       <HintPath>
       </HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.PivotGrid.v26.1.Core">
+    <Reference Include="DevExpress.PivotGrid.v26.2.Core">
       <HintPath>
       </HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraGauges.v26.1.Core">
+    <Reference Include="DevExpress.XtraGauges.v26.2.Core">
       <HintPath>
       </HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraReports.v26.1">
+    <Reference Include="DevExpress.XtraReports.v26.2">
       <HintPath>
       </HintPath>
       <Private>False</Private>
@@ -156,10 +156,10 @@
     <PackageReference Include="EntityFramework" Version="6.5.1">
       <netcore3ignore />
     </PackageReference>
-    <PackageReference Include="System.Data.SQLite" Version="2.0.2">
+    <PackageReference Include="System.Data.SQLite" Version="2.0.3">
       <netcore3ignore />
     </PackageReference>
-    <PackageReference Include="System.Data.SQLite.EF6" Version="2.0.2">
+    <PackageReference Include="System.Data.SQLite.EF6" Version="2.0.3">
       <netcore3ignore />
     </PackageReference>
   </ItemGroup>
@@ -718,17 +718,7 @@
     <Content Include="vehicles.db" />
     <Content Include="devav.sqlite3" />
   </ItemGroup>
-  <ItemGroup>
-    <Service Include="{508349B6-6B84-4DF5-91F0-309BEEBAD82D}" />
-  </ItemGroup>
   <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
-  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
-       Other similar extension points exist, see Microsoft.Common.targets.
-  <Target Name="BeforeBuild">
-  </Target>
-  <Target Name="AfterBuild">
-  </Target>
-  -->
   <!--ONLY NETCORE3  
   <PropertyGroup Condition=" '$(DebugType)' == 'full' ">
     <DebugType>portable</DebugType>

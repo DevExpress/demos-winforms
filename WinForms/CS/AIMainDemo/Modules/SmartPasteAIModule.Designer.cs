@@ -33,6 +33,7 @@
             DevExpress.XtraLayout.RowDefinition rowDefinition1 = new DevExpress.XtraLayout.RowDefinition();
             DevExpress.XtraLayout.RowDefinition rowDefinition2 = new DevExpress.XtraLayout.RowDefinition();
             DevExpress.XtraLayout.RowDefinition rowDefinition3 = new DevExpress.XtraLayout.RowDefinition();
+            DevExpress.XtraLayout.RowDefinition rowDefinition4 = new DevExpress.XtraLayout.RowDefinition();
             this.roundedSkinPanel1 = new DevExpress.XtraEditors.RoundedSkinPanel();
             this.panelControl1 = new DevExpress.XtraEditors.PanelControl();
             this.tabPane1 = new DevExpress.XtraBars.Navigation.TabPane();
@@ -54,6 +55,7 @@
             this.radioGroup1 = new DevExpress.XtraEditors.TextEdit();
             this.emailEdit1 = new DevExpress.XtraEditors.TextEdit();
             this.simpleButtonPaste = new DevExpress.XtraEditors.SimpleButton();
+            this.dateEdit1 = new DevExpress.XtraEditors.DateEdit();
             this.Root = new DevExpress.XtraLayout.LayoutControlGroup();
             this.layoutControlGroup3 = new DevExpress.XtraLayout.LayoutControlGroup();
             this.pasteButtonGroup = new DevExpress.XtraLayout.LayoutControlGroup();
@@ -88,16 +90,15 @@
             this.layoutControl2 = new DevExpress.XtraLayout.LayoutControl();
             this.labelControl3 = new DevExpress.XtraEditors.LabelControl();
             this.simpleButtonCopyGrid = new DevExpress.XtraEditors.SimpleButton();
+            this.checkEditValueParser = new DevExpress.XtraEditors.CheckEdit();
             this.layoutControlGroup4 = new DevExpress.XtraLayout.LayoutControlGroup();
             this.layoutControlItem15 = new DevExpress.XtraLayout.LayoutControlItem();
             this.layoutControlItem16 = new DevExpress.XtraLayout.LayoutControlItem();
+            this.layoutControlItem17 = new DevExpress.XtraLayout.LayoutControlItem();
             this.behaviorManager1 = new DevExpress.Utils.Behaviors.BehaviorManager(this.components);
             this.layoutControl3 = new DevExpress.XtraLayout.LayoutControl();
-            this.ucDisclaimerPanel1 = new DevExpress.AI.Demos.ucDisclaimerPanel();
             this.layoutControlGroup5 = new DevExpress.XtraLayout.LayoutControlGroup();
             this.lciRoundedSkinPanel1 = new DevExpress.XtraLayout.LayoutControlItem();
-            this.lciUcDisclaimerPanel1 = new DevExpress.XtraLayout.LayoutControlItem();
-            this.dateEdit1 = new DevExpress.XtraEditors.DateEdit();
             ((System.ComponentModel.ISupportInitialize)(this.roundedSkinPanel1)).BeginInit();
             this.roundedSkinPanel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.panelControl1)).BeginInit();
@@ -121,6 +122,8 @@
             ((System.ComponentModel.ISupportInitialize)(this.textEdit1.Properties)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.radioGroup1.Properties)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.emailEdit1.Properties)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.dateEdit1.Properties)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.dateEdit1.Properties.CalendarTimeProperties)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.Root)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.layoutControlGroup3)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pasteButtonGroup)).BeginInit();
@@ -154,25 +157,24 @@
             this.sidePanel2.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.layoutControl2)).BeginInit();
             this.layoutControl2.SuspendLayout();
+            ((System.ComponentModel.ISupportInitialize)(this.checkEditValueParser.Properties)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.layoutControlGroup4)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.layoutControlItem15)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.layoutControlItem16)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.layoutControlItem17)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.behaviorManager1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.layoutControl3)).BeginInit();
             this.layoutControl3.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.layoutControlGroup5)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.lciRoundedSkinPanel1)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.lciUcDisclaimerPanel1)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.dateEdit1.Properties)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.dateEdit1.Properties.CalendarTimeProperties)).BeginInit();
             this.SuspendLayout();
             // 
             // roundedSkinPanel1
             // 
             this.roundedSkinPanel1.Controls.Add(this.panelControl1);
-            this.roundedSkinPanel1.Location = new System.Drawing.Point(0, 103);
+            this.roundedSkinPanel1.Location = new System.Drawing.Point(0, 84);
             this.roundedSkinPanel1.Name = "roundedSkinPanel1";
-            this.roundedSkinPanel1.Size = new System.Drawing.Size(992, 418);
+            this.roundedSkinPanel1.Size = new System.Drawing.Size(992, 437);
             this.roundedSkinPanel1.TabIndex = 3;
             // 
             // panelControl1
@@ -181,10 +183,10 @@
             this.panelControl1.Controls.Add(this.tabPane1);
             this.panelControl1.Controls.Add(this.sidePanel1);
             this.panelControl1.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.panelControl1.Location = new System.Drawing.Point(17, 17);
+            this.panelControl1.Location = new System.Drawing.Point(9, 9);
             this.panelControl1.MinimumSize = new System.Drawing.Size(32, 32);
             this.panelControl1.Name = "panelControl1";
-            this.panelControl1.Size = new System.Drawing.Size(958, 384);
+            this.panelControl1.Size = new System.Drawing.Size(974, 419);
             this.panelControl1.TabIndex = 3;
             // 
             // tabPane1
@@ -193,16 +195,16 @@
             this.tabPane1.Controls.Add(this.layoutTabNavigationPage);
             this.tabPane1.Controls.Add(this.schedulerControlTabNavigationPage);
             this.tabPane1.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.tabPane1.Location = new System.Drawing.Point(300, 0);
+            this.tabPane1.Location = new System.Drawing.Point(335, 0);
             this.tabPane1.MinimumSize = new System.Drawing.Size(32, 32);
             this.tabPane1.Name = "tabPane1";
             this.tabPane1.Pages.AddRange(new DevExpress.XtraBars.Navigation.NavigationPageBase[] {
             this.layoutTabNavigationPage,
             this.gridTabNavigationPage,
             this.schedulerControlTabNavigationPage});
-            this.tabPane1.RegularSize = new System.Drawing.Size(658, 384);
+            this.tabPane1.RegularSize = new System.Drawing.Size(639, 419);
             this.tabPane1.SelectedPage = this.layoutTabNavigationPage;
-            this.tabPane1.Size = new System.Drawing.Size(658, 384);
+            this.tabPane1.Size = new System.Drawing.Size(639, 419);
             this.tabPane1.TabIndex = 2;
             this.tabPane1.Text = "SchedulerControl";
             this.tabPane1.SelectedPageIndexChanged += new System.EventHandler(this.tabPane1_SelectedPageIndexChanged);
@@ -242,7 +244,7 @@
             this.layoutTabNavigationPage.Caption = "LayoutControl";
             this.layoutTabNavigationPage.Controls.Add(this.layoutControl1);
             this.layoutTabNavigationPage.Name = "layoutTabNavigationPage";
-            this.layoutTabNavigationPage.Size = new System.Drawing.Size(658, 343);
+            this.layoutTabNavigationPage.Size = new System.Drawing.Size(639, 378);
             // 
             // layoutControl1
             // 
@@ -268,7 +270,7 @@
             this.layoutControl1.Name = "layoutControl1";
             this.layoutControl1.OptionsCustomizationForm.DesignTimeCustomizationFormPositionAndSize = new System.Drawing.Rectangle(909, 302, 922, 730);
             this.layoutControl1.Root = this.Root;
-            this.layoutControl1.Size = new System.Drawing.Size(658, 343);
+            this.layoutControl1.Size = new System.Drawing.Size(639, 378);
             this.layoutControl1.TabIndex = 0;
             this.layoutControl1.Text = "layoutControl1";
             // 
@@ -277,7 +279,7 @@
             this.labelControl2.Appearance.Options.UseTextOptions = true;
             this.labelControl2.Appearance.TextOptions.WordWrap = DevExpress.Utils.WordWrap.Wrap;
             this.labelControl2.AutoSizeMode = DevExpress.XtraEditors.LabelAutoSizeMode.Vertical;
-            this.labelControl2.Location = new System.Drawing.Point(92, 16);
+            this.labelControl2.Location = new System.Drawing.Point(90, 16);
             this.labelControl2.Name = "labelControl2";
             this.labelControl2.Size = new System.Drawing.Size(221, 26);
             this.labelControl2.StyleController = this.layoutControl1;
@@ -286,7 +288,7 @@
             // 
             // textEdit111
             // 
-            this.textEdit111.Location = new System.Drawing.Point(238, 155);
+            this.textEdit111.Location = new System.Drawing.Point(236, 155);
             this.textEdit111.Name = "textEdit111";
             this.textEdit111.Size = new System.Drawing.Size(64, 28);
             this.textEdit111.StyleController = this.layoutControl1;
@@ -294,39 +296,39 @@
             // 
             // textEdit112
             // 
-            this.textEdit112.Location = new System.Drawing.Point(438, 155);
+            this.textEdit112.Location = new System.Drawing.Point(436, 155);
             this.textEdit112.Name = "textEdit112";
-            this.textEdit112.Size = new System.Drawing.Size(95, 28);
+            this.textEdit112.Size = new System.Drawing.Size(97, 28);
             this.textEdit112.StyleController = this.layoutControl1;
             this.textEdit112.TabIndex = 5;
             // 
             // textEdit1121
             // 
-            this.textEdit1121.Location = new System.Drawing.Point(238, 189);
+            this.textEdit1121.Location = new System.Drawing.Point(236, 189);
             this.textEdit1121.Name = "textEdit1121";
-            this.textEdit1121.Size = new System.Drawing.Size(295, 28);
+            this.textEdit1121.Size = new System.Drawing.Size(297, 28);
             this.textEdit1121.StyleController = this.layoutControl1;
             this.textEdit1121.TabIndex = 6;
             // 
             // textEdit11
             // 
-            this.textEdit11.Location = new System.Drawing.Point(238, 310);
+            this.textEdit11.Location = new System.Drawing.Point(236, 310);
             this.textEdit11.Name = "textEdit11";
-            this.textEdit11.Size = new System.Drawing.Size(295, 28);
+            this.textEdit11.Size = new System.Drawing.Size(297, 28);
             this.textEdit11.StyleController = this.layoutControl1;
             this.textEdit11.TabIndex = 10;
             // 
             // textEdit21
             // 
-            this.textEdit21.Location = new System.Drawing.Point(238, 344);
+            this.textEdit21.Location = new System.Drawing.Point(236, 344);
             this.textEdit21.Name = "textEdit21";
-            this.textEdit21.Size = new System.Drawing.Size(295, 28);
+            this.textEdit21.Size = new System.Drawing.Size(297, 28);
             this.textEdit21.StyleController = this.layoutControl1;
             this.textEdit21.TabIndex = 11;
             // 
             // textEdit41
             // 
-            this.textEdit41.Location = new System.Drawing.Point(238, 412);
+            this.textEdit41.Location = new System.Drawing.Point(236, 412);
             this.textEdit41.Name = "textEdit41";
             this.textEdit41.Size = new System.Drawing.Size(64, 28);
             this.textEdit41.StyleController = this.layoutControl1;
@@ -334,51 +336,51 @@
             // 
             // textEdit31
             // 
-            this.textEdit31.Location = new System.Drawing.Point(238, 378);
+            this.textEdit31.Location = new System.Drawing.Point(236, 378);
             this.textEdit31.Name = "textEdit31";
-            this.textEdit31.Size = new System.Drawing.Size(295, 28);
+            this.textEdit31.Size = new System.Drawing.Size(297, 28);
             this.textEdit31.StyleController = this.layoutControl1;
             this.textEdit31.TabIndex = 13;
             // 
             // textEdit5
             // 
-            this.textEdit5.Location = new System.Drawing.Point(438, 412);
+            this.textEdit5.Location = new System.Drawing.Point(436, 412);
             this.textEdit5.Name = "textEdit5";
-            this.textEdit5.Size = new System.Drawing.Size(95, 28);
+            this.textEdit5.Size = new System.Drawing.Size(97, 28);
             this.textEdit5.StyleController = this.layoutControl1;
             this.textEdit5.TabIndex = 14;
             // 
             // textEdit1
             // 
-            this.textEdit1.Location = new System.Drawing.Point(469, 16);
+            this.textEdit1.Location = new System.Drawing.Point(467, 16);
             this.textEdit1.Name = "textEdit1";
-            this.textEdit1.Size = new System.Drawing.Size(80, 28);
+            this.textEdit1.Size = new System.Drawing.Size(82, 28);
             this.textEdit1.StyleController = this.layoutControl1;
             this.textEdit1.TabIndex = 15;
             // 
             // radioGroup1
             // 
-            this.radioGroup1.Location = new System.Drawing.Point(469, 84);
+            this.radioGroup1.Location = new System.Drawing.Point(467, 84);
             this.radioGroup1.Name = "radioGroup1";
-            this.radioGroup1.Size = new System.Drawing.Size(80, 28);
+            this.radioGroup1.Size = new System.Drawing.Size(82, 28);
             this.radioGroup1.StyleController = this.layoutControl1;
             this.radioGroup1.TabIndex = 16;
             // 
             // emailEdit1
             // 
             this.emailEdit1.EditValue = "";
-            this.emailEdit1.Location = new System.Drawing.Point(238, 223);
+            this.emailEdit1.Location = new System.Drawing.Point(236, 223);
             this.emailEdit1.MaximumSize = new System.Drawing.Size(400, 0);
             this.emailEdit1.MinimumSize = new System.Drawing.Size(250, 0);
             this.emailEdit1.Name = "emailEdit1";
-            this.emailEdit1.Size = new System.Drawing.Size(295, 28);
+            this.emailEdit1.Size = new System.Drawing.Size(297, 28);
             this.emailEdit1.StyleController = this.layoutControl1;
             this.emailEdit1.TabIndex = 7;
             // 
             // simpleButtonPaste
             // 
             this.simpleButtonPaste.AutoWidthInLayoutControl = true;
-            this.simpleButtonPaste.Location = new System.Drawing.Point(92, 48);
+            this.simpleButtonPaste.Location = new System.Drawing.Point(90, 48);
             this.simpleButtonPaste.Name = "simpleButtonPaste";
             this.simpleButtonPaste.Padding = new System.Windows.Forms.Padding(20, 0, 20, 0);
             this.simpleButtonPaste.Size = new System.Drawing.Size(171, 28);
@@ -386,6 +388,24 @@
             this.simpleButtonPaste.TabIndex = 18;
             this.simpleButtonPaste.Text = "AI-powered Smart Paste";
             this.simpleButtonPaste.Click += new System.EventHandler(this.simpleButtonPaste_Click);
+            // 
+            // dateEdit1
+            // 
+            this.dateEdit1.EditValue = null;
+            this.dateEdit1.Location = new System.Drawing.Point(467, 50);
+            this.dateEdit1.Name = "dateEdit1";
+            this.dateEdit1.Properties.CalendarTimeProperties.Buttons.AddRange(new DevExpress.XtraEditors.Controls.EditorButton[] {
+            new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)});
+            this.dateEdit1.Properties.DisplayFormat.FormatString = "";
+            this.dateEdit1.Properties.DisplayFormat.FormatType = DevExpress.Utils.FormatType.DateTime;
+            this.dateEdit1.Properties.EditFormat.FormatString = "";
+            this.dateEdit1.Properties.EditFormat.FormatType = DevExpress.Utils.FormatType.DateTime;
+            this.dateEdit1.Properties.MaskSettings.Set("mask", "d");
+            this.dateEdit1.Properties.MaskSettings.Set("MaskManagerType", typeof(DevExpress.Data.Mask.DateOnlyMaskManager));
+            this.dateEdit1.Properties.MaskSettings.Set("MaskManagerSignature", "allowNull=False");
+            this.dateEdit1.Size = new System.Drawing.Size(82, 28);
+            this.dateEdit1.StyleController = this.layoutControl1;
+            this.dateEdit1.TabIndex = 17;
             // 
             // Root
             // 
@@ -396,7 +416,7 @@
             this.emptySpaceItem5,
             this.emptySpaceItem6});
             this.Root.Name = "Root";
-            this.Root.Size = new System.Drawing.Size(641, 482);
+            this.Root.Size = new System.Drawing.Size(622, 482);
             this.Root.TextVisible = false;
             // 
             // layoutControlGroup3
@@ -408,9 +428,9 @@
             this.layoutControlGroup1,
             this.layoutControlGroup2,
             this.emptySpaceItem2});
-            this.layoutControlGroup3.Location = new System.Drawing.Point(76, 0);
+            this.layoutControlGroup3.Location = new System.Drawing.Point(74, 0);
             this.layoutControlGroup3.Name = "layoutControlGroup3";
-            this.layoutControlGroup3.Size = new System.Drawing.Size(463, 456);
+            this.layoutControlGroup3.Size = new System.Drawing.Size(465, 456);
             // 
             // pasteButtonGroup
             // 
@@ -458,7 +478,7 @@
             this.emptySpaceItem1});
             this.topLayoutGroup.Location = new System.Drawing.Point(227, 0);
             this.topLayoutGroup.Name = "topLayoutGroup";
-            this.topLayoutGroup.Size = new System.Drawing.Size(236, 102);
+            this.topLayoutGroup.Size = new System.Drawing.Size(238, 102);
             this.topLayoutGroup.TextVisible = false;
             // 
             // layoutControlItem12
@@ -466,7 +486,7 @@
             this.layoutControlItem12.Control = this.textEdit1;
             this.layoutControlItem12.Location = new System.Drawing.Point(20, 0);
             this.layoutControlItem12.Name = "layoutControlItem12";
-            this.layoutControlItem12.Size = new System.Drawing.Size(216, 34);
+            this.layoutControlItem12.Size = new System.Drawing.Size(218, 34);
             this.layoutControlItem12.Text = "Amount Due";
             this.layoutControlItem12.TextSize = new System.Drawing.Size(114, 13);
             // 
@@ -475,7 +495,7 @@
             this.layoutControlItem14.Control = this.dateEdit1;
             this.layoutControlItem14.Location = new System.Drawing.Point(20, 34);
             this.layoutControlItem14.Name = "layoutControlItem14";
-            this.layoutControlItem14.Size = new System.Drawing.Size(216, 34);
+            this.layoutControlItem14.Size = new System.Drawing.Size(218, 34);
             this.layoutControlItem14.Text = "Statement Date";
             this.layoutControlItem14.TextSize = new System.Drawing.Size(114, 13);
             // 
@@ -484,7 +504,7 @@
             this.layoutControlItem13.Control = this.radioGroup1;
             this.layoutControlItem13.Location = new System.Drawing.Point(20, 68);
             this.layoutControlItem13.Name = "layoutControlItem13";
-            this.layoutControlItem13.Size = new System.Drawing.Size(216, 34);
+            this.layoutControlItem13.Size = new System.Drawing.Size(218, 34);
             this.layoutControlItem13.Text = "Account Number";
             this.layoutControlItem13.TextSize = new System.Drawing.Size(114, 13);
             // 
@@ -508,7 +528,7 @@
             this.layoutControlItem7});
             this.layoutControlGroup1.Location = new System.Drawing.Point(0, 102);
             this.layoutControlGroup1.Name = "layoutControlGroup1";
-            this.layoutControlGroup1.Size = new System.Drawing.Size(463, 155);
+            this.layoutControlGroup1.Size = new System.Drawing.Size(465, 155);
             this.layoutControlGroup1.Text = "<b>Billing Information</b>";
             // 
             // layoutControlItem6
@@ -531,7 +551,7 @@
             this.layoutControlItem8.CustomizationFormText = "Phone Number";
             this.layoutControlItem8.Location = new System.Drawing.Point(0, 34);
             this.layoutControlItem8.Name = "layoutControlItem8";
-            this.layoutControlItem8.Size = new System.Drawing.Size(431, 34);
+            this.layoutControlItem8.Size = new System.Drawing.Size(433, 34);
             this.layoutControlItem8.Text = "Phone Number";
             this.layoutControlItem8.TextSize = new System.Drawing.Size(114, 13);
             // 
@@ -540,7 +560,7 @@
             this.layoutControlItem10.Control = this.emailEdit1;
             this.layoutControlItem10.Location = new System.Drawing.Point(0, 68);
             this.layoutControlItem10.Name = "layoutControlItem10";
-            this.layoutControlItem10.Size = new System.Drawing.Size(431, 34);
+            this.layoutControlItem10.Size = new System.Drawing.Size(433, 34);
             this.layoutControlItem10.Text = "Email";
             this.layoutControlItem10.TextSize = new System.Drawing.Size(114, 13);
             // 
@@ -552,7 +572,7 @@
             this.layoutControlItem7.CustomizationFormText = "Last Name:";
             this.layoutControlItem7.Location = new System.Drawing.Point(200, 0);
             this.layoutControlItem7.Name = "layoutControlItem7";
-            this.layoutControlItem7.Size = new System.Drawing.Size(231, 34);
+            this.layoutControlItem7.Size = new System.Drawing.Size(233, 34);
             this.layoutControlItem7.Text = "Last Name";
             this.layoutControlItem7.TextSize = new System.Drawing.Size(114, 13);
             // 
@@ -568,7 +588,7 @@
             this.layoutControlItem4});
             this.layoutControlGroup2.Location = new System.Drawing.Point(0, 257);
             this.layoutControlGroup2.Name = "layoutControlGroup2";
-            this.layoutControlGroup2.Size = new System.Drawing.Size(463, 189);
+            this.layoutControlGroup2.Size = new System.Drawing.Size(465, 189);
             this.layoutControlGroup2.Text = "<b>Billing Address</b>";
             // 
             // layoutControlItem1
@@ -579,7 +599,7 @@
             this.layoutControlItem1.CustomizationFormText = "Address line 1";
             this.layoutControlItem1.Location = new System.Drawing.Point(0, 0);
             this.layoutControlItem1.Name = "layoutControlItem1";
-            this.layoutControlItem1.Size = new System.Drawing.Size(431, 34);
+            this.layoutControlItem1.Size = new System.Drawing.Size(433, 34);
             this.layoutControlItem1.Text = "Line 1";
             this.layoutControlItem1.TextSize = new System.Drawing.Size(114, 13);
             // 
@@ -591,7 +611,7 @@
             this.layoutControlItem2.CustomizationFormText = "Address line 2:";
             this.layoutControlItem2.Location = new System.Drawing.Point(0, 34);
             this.layoutControlItem2.Name = "layoutControlItem2";
-            this.layoutControlItem2.Size = new System.Drawing.Size(431, 34);
+            this.layoutControlItem2.Size = new System.Drawing.Size(433, 34);
             this.layoutControlItem2.Text = "Line 2";
             this.layoutControlItem2.TextSize = new System.Drawing.Size(114, 13);
             // 
@@ -603,7 +623,7 @@
             this.layoutControlItem3.CustomizationFormText = "City:";
             this.layoutControlItem3.Location = new System.Drawing.Point(0, 68);
             this.layoutControlItem3.Name = "layoutControlItem3";
-            this.layoutControlItem3.Size = new System.Drawing.Size(431, 34);
+            this.layoutControlItem3.Size = new System.Drawing.Size(433, 34);
             this.layoutControlItem3.Text = "City";
             this.layoutControlItem3.TextSize = new System.Drawing.Size(114, 13);
             // 
@@ -615,7 +635,7 @@
             this.layoutControlItem5.CustomizationFormText = "ZIP";
             this.layoutControlItem5.Location = new System.Drawing.Point(200, 102);
             this.layoutControlItem5.Name = "layoutControlItem5";
-            this.layoutControlItem5.Size = new System.Drawing.Size(231, 34);
+            this.layoutControlItem5.Size = new System.Drawing.Size(233, 34);
             this.layoutControlItem5.Text = "ZIP";
             this.layoutControlItem5.TextSize = new System.Drawing.Size(114, 13);
             // 
@@ -635,19 +655,19 @@
             // 
             this.emptySpaceItem2.Location = new System.Drawing.Point(0, 446);
             this.emptySpaceItem2.Name = "emptySpaceItem2";
-            this.emptySpaceItem2.Size = new System.Drawing.Size(463, 10);
+            this.emptySpaceItem2.Size = new System.Drawing.Size(465, 10);
             // 
             // emptySpaceItem5
             // 
             this.emptySpaceItem5.Location = new System.Drawing.Point(0, 0);
             this.emptySpaceItem5.Name = "emptySpaceItem5";
-            this.emptySpaceItem5.Size = new System.Drawing.Size(76, 456);
+            this.emptySpaceItem5.Size = new System.Drawing.Size(74, 456);
             // 
             // emptySpaceItem6
             // 
             this.emptySpaceItem6.Location = new System.Drawing.Point(539, 0);
             this.emptySpaceItem6.Name = "emptySpaceItem6";
-            this.emptySpaceItem6.Size = new System.Drawing.Size(76, 456);
+            this.emptySpaceItem6.Size = new System.Drawing.Size(57, 456);
             // 
             // schedulerControlTabNavigationPage
             // 
@@ -704,19 +724,19 @@
             this.sidePanel1.MaximumSize = new System.Drawing.Size(500, 0);
             this.sidePanel1.MinimumSize = new System.Drawing.Size(300, 0);
             this.sidePanel1.Name = "sidePanel1";
-            this.sidePanel1.Size = new System.Drawing.Size(300, 384);
+            this.sidePanel1.Size = new System.Drawing.Size(335, 419);
             this.sidePanel1.TabIndex = 0;
             this.sidePanel1.Text = "sidePanel1";
             // 
             // memoEdit1
             // 
             this.memoEdit1.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.memoEdit1.Location = new System.Drawing.Point(0, 106);
+            this.memoEdit1.Location = new System.Drawing.Point(0, 119);
             this.memoEdit1.Name = "memoEdit1";
             this.memoEdit1.Properties.BorderStyle = DevExpress.XtraEditors.Controls.BorderStyles.NoBorder;
             this.memoEdit1.Properties.ReadOnly = true;
             this.memoEdit1.Properties.UseReadOnlyAppearance = false;
-            this.memoEdit1.Size = new System.Drawing.Size(299, 278);
+            this.memoEdit1.Size = new System.Drawing.Size(334, 300);
             this.memoEdit1.TabIndex = 0;
             // 
             // sidePanel2
@@ -725,7 +745,7 @@
             this.sidePanel2.Dock = System.Windows.Forms.DockStyle.Top;
             this.sidePanel2.Location = new System.Drawing.Point(0, 0);
             this.sidePanel2.Name = "sidePanel2";
-            this.sidePanel2.Size = new System.Drawing.Size(299, 106);
+            this.sidePanel2.Size = new System.Drawing.Size(334, 119);
             this.sidePanel2.TabIndex = 5;
             this.sidePanel2.Text = "sidePanel2";
             // 
@@ -734,12 +754,13 @@
             this.layoutControl2.AllowCustomization = false;
             this.layoutControl2.Controls.Add(this.labelControl3);
             this.layoutControl2.Controls.Add(this.simpleButtonCopyGrid);
+            this.layoutControl2.Controls.Add(this.checkEditValueParser);
             this.layoutControl2.Dock = System.Windows.Forms.DockStyle.Top;
             this.layoutControl2.Location = new System.Drawing.Point(0, 0);
             this.layoutControl2.Name = "layoutControl2";
             this.layoutControl2.OptionsCustomizationForm.DesignTimeCustomizationFormPositionAndSize = new System.Drawing.Rectangle(639, 0, 807, 791);
             this.layoutControl2.Root = this.layoutControlGroup4;
-            this.layoutControl2.Size = new System.Drawing.Size(299, 98);
+            this.layoutControl2.Size = new System.Drawing.Size(334, 132);
             this.layoutControl2.TabIndex = 4;
             this.layoutControl2.Text = "layoutControl2";
             // 
@@ -753,7 +774,7 @@
             this.labelControl3.LineOrientation = DevExpress.XtraEditors.LabelLineOrientation.Horizontal;
             this.labelControl3.Location = new System.Drawing.Point(16, 16);
             this.labelControl3.Name = "labelControl3";
-            this.labelControl3.Size = new System.Drawing.Size(267, 26);
+            this.labelControl3.Size = new System.Drawing.Size(302, 26);
             this.labelControl3.StyleController = this.layoutControl2;
             this.labelControl3.TabIndex = 0;
             this.labelControl3.Text = "Step 1: Copy Memo Editor text (you can modify memo text as desired).";
@@ -765,7 +786,7 @@
             this.simpleButtonCopyGrid.Appearance.BackColor = DevExpress.LookAndFeel.DXSkinColors.FillColors.Question;
             this.simpleButtonCopyGrid.Appearance.Options.UseBackColor = true;
             this.simpleButtonCopyGrid.AutoWidthInLayoutControl = true;
-            this.simpleButtonCopyGrid.Location = new System.Drawing.Point(100, 54);
+            this.simpleButtonCopyGrid.Location = new System.Drawing.Point(117, 56);
             this.simpleButtonCopyGrid.Name = "simpleButtonCopyGrid";
             this.simpleButtonCopyGrid.Padding = new System.Windows.Forms.Padding(20, 0, 20, 0);
             this.simpleButtonCopyGrid.Size = new System.Drawing.Size(98, 28);
@@ -774,19 +795,31 @@
             this.simpleButtonCopyGrid.Text = "Copy Text";
             this.simpleButtonCopyGrid.Click += new System.EventHandler(this.simpleButtonCopy_Click);
             // 
+            // checkEditValueParser
+            // 
+            this.checkEditValueParser.EditValue = true;
+            this.checkEditValueParser.Location = new System.Drawing.Point(35, 90);
+            this.checkEditValueParser.Name = "checkEditValueParser";
+            this.checkEditValueParser.Properties.Caption = "Use custom SmartPaste value parser";
+            this.checkEditValueParser.Size = new System.Drawing.Size(263, 22);
+            this.checkEditValueParser.StyleController = this.layoutControl2;
+            this.checkEditValueParser.TabIndex = 2;
+            this.checkEditValueParser.CheckedChanged += new System.EventHandler(this.checkEditValueParser_CheckedChanged);
+            // 
             // layoutControlGroup4
             // 
             this.layoutControlGroup4.EnableIndentsWithoutBorders = DevExpress.Utils.DefaultBoolean.True;
             this.layoutControlGroup4.GroupBordersVisible = false;
             this.layoutControlGroup4.Items.AddRange(new DevExpress.XtraLayout.BaseLayoutItem[] {
             this.layoutControlItem15,
-            this.layoutControlItem16});
+            this.layoutControlItem16,
+            this.layoutControlItem17});
             this.layoutControlGroup4.LayoutMode = DevExpress.XtraLayout.Utils.LayoutMode.Table;
             this.layoutControlGroup4.Name = "Root";
             columnDefinition1.SizeType = System.Windows.Forms.SizeType.Percent;
             columnDefinition1.Width = 50D;
             columnDefinition2.SizeType = System.Windows.Forms.SizeType.AutoSize;
-            columnDefinition2.Width = 104D;
+            columnDefinition2.Width = 269D;
             columnDefinition3.SizeType = System.Windows.Forms.SizeType.Percent;
             columnDefinition3.Width = 50D;
             this.layoutControlGroup4.OptionsTableLayoutGroup.ColumnDefinitions.AddRange(new DevExpress.XtraLayout.ColumnDefinition[] {
@@ -795,15 +828,18 @@
             columnDefinition3});
             rowDefinition1.Height = 32D;
             rowDefinition1.SizeType = System.Windows.Forms.SizeType.AutoSize;
-            rowDefinition2.Height = 100D;
-            rowDefinition2.SizeType = System.Windows.Forms.SizeType.Percent;
-            rowDefinition3.Height = 34D;
+            rowDefinition2.Height = 42D;
+            rowDefinition2.SizeType = System.Windows.Forms.SizeType.AutoSize;
+            rowDefinition3.Height = 28D;
             rowDefinition3.SizeType = System.Windows.Forms.SizeType.AutoSize;
+            rowDefinition4.Height = 100D;
+            rowDefinition4.SizeType = System.Windows.Forms.SizeType.Percent;
             this.layoutControlGroup4.OptionsTableLayoutGroup.RowDefinitions.AddRange(new DevExpress.XtraLayout.RowDefinition[] {
             rowDefinition1,
             rowDefinition2,
-            rowDefinition3});
-            this.layoutControlGroup4.Size = new System.Drawing.Size(299, 98);
+            rowDefinition3,
+            rowDefinition4});
+            this.layoutControlGroup4.Size = new System.Drawing.Size(334, 132);
             this.layoutControlGroup4.TextVisible = false;
             // 
             // layoutControlItem15
@@ -812,7 +848,7 @@
             this.layoutControlItem15.Location = new System.Drawing.Point(0, 0);
             this.layoutControlItem15.Name = "layoutControlItem15";
             this.layoutControlItem15.OptionsTableLayoutItem.ColumnSpan = 3;
-            this.layoutControlItem15.Size = new System.Drawing.Size(273, 32);
+            this.layoutControlItem15.Size = new System.Drawing.Size(308, 32);
             this.layoutControlItem15.TextVisible = false;
             // 
             // layoutControlItem16
@@ -820,17 +856,29 @@
             this.layoutControlItem16.ContentHorzAlignment = DevExpress.Utils.HorzAlignment.Center;
             this.layoutControlItem16.ContentVertAlignment = DevExpress.Utils.VertAlignment.Center;
             this.layoutControlItem16.Control = this.simpleButtonCopyGrid;
-            this.layoutControlItem16.Location = new System.Drawing.Point(84, 38);
+            this.layoutControlItem16.Location = new System.Drawing.Point(19, 32);
             this.layoutControlItem16.Name = "layoutControlItem16";
             this.layoutControlItem16.OptionsTableLayoutItem.ColumnIndex = 1;
-            this.layoutControlItem16.OptionsTableLayoutItem.RowIndex = 2;
-            this.layoutControlItem16.Size = new System.Drawing.Size(104, 34);
+            this.layoutControlItem16.OptionsTableLayoutItem.RowIndex = 1;
+            this.layoutControlItem16.Size = new System.Drawing.Size(269, 42);
+            this.layoutControlItem16.Spacing = new DevExpress.XtraLayout.Utils.Padding(0, 0, 8, 0);
             this.layoutControlItem16.TextVisible = false;
+            // 
+            // layoutControlItem17
+            // 
+            this.layoutControlItem17.ContentHorzAlignment = DevExpress.Utils.HorzAlignment.Center;
+            this.layoutControlItem17.ContentVertAlignment = DevExpress.Utils.VertAlignment.Center;
+            this.layoutControlItem17.Control = this.checkEditValueParser;
+            this.layoutControlItem17.Location = new System.Drawing.Point(19, 74);
+            this.layoutControlItem17.Name = "layoutControlItem17";
+            this.layoutControlItem17.OptionsTableLayoutItem.ColumnIndex = 1;
+            this.layoutControlItem17.OptionsTableLayoutItem.RowIndex = 2;
+            this.layoutControlItem17.Size = new System.Drawing.Size(269, 28);
+            this.layoutControlItem17.TextVisible = false;
             // 
             // layoutControl3
             // 
             this.layoutControl3.AllowCustomization = false;
-            this.layoutControl3.Controls.Add(this.ucDisclaimerPanel1);
             this.layoutControl3.Controls.Add(this.roundedSkinPanel1);
             this.layoutControl3.Dock = System.Windows.Forms.DockStyle.Fill;
             this.layoutControl3.Location = new System.Drawing.Point(0, 0);
@@ -841,21 +889,12 @@
             this.layoutControl3.TabIndex = 4;
             this.layoutControl3.Text = "layoutControl3";
             // 
-            // ucDisclaimerPanel1
-            // 
-            this.ucDisclaimerPanel1.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            this.ucDisclaimerPanel1.Location = new System.Drawing.Point(0, 0);
-            this.ucDisclaimerPanel1.Name = "ucDisclaimerPanel1";
-            this.ucDisclaimerPanel1.Size = new System.Drawing.Size(992, 103);
-            this.ucDisclaimerPanel1.TabIndex = 7;
-            // 
             // layoutControlGroup5
             // 
             this.layoutControlGroup5.EnableIndentsWithoutBorders = DevExpress.Utils.DefaultBoolean.False;
             this.layoutControlGroup5.GroupBordersVisible = false;
             this.layoutControlGroup5.Items.AddRange(new DevExpress.XtraLayout.BaseLayoutItem[] {
-            this.lciRoundedSkinPanel1,
-            this.lciUcDisclaimerPanel1});
+            this.lciRoundedSkinPanel1});
             this.layoutControlGroup5.Name = "Root";
             this.layoutControlGroup5.Size = new System.Drawing.Size(992, 521);
             this.layoutControlGroup5.TextVisible = false;
@@ -863,36 +902,11 @@
             // lciRoundedSkinPanel1
             // 
             this.lciRoundedSkinPanel1.Control = this.roundedSkinPanel1;
-            this.lciRoundedSkinPanel1.Location = new System.Drawing.Point(0, 103);
+            this.lciRoundedSkinPanel1.Location = new System.Drawing.Point(0, 0);
             this.lciRoundedSkinPanel1.Name = "lciRoundedSkinPanel1";
             this.lciRoundedSkinPanel1.Padding = new DevExpress.XtraLayout.Utils.Padding(0, 0, 0, 0);
-            this.lciRoundedSkinPanel1.Size = new System.Drawing.Size(992, 418);
+            this.lciRoundedSkinPanel1.Size = new System.Drawing.Size(992, 521);
             this.lciRoundedSkinPanel1.TextVisible = false;
-            // 
-            // lciUcDisclaimerPanel1
-            // 
-            this.lciUcDisclaimerPanel1.Control = this.ucDisclaimerPanel1;
-            this.lciUcDisclaimerPanel1.Location = new System.Drawing.Point(0, 0);
-            this.lciUcDisclaimerPanel1.Name = "lciUcDisclaimerPanel1";
-            this.lciUcDisclaimerPanel1.Padding = new DevExpress.XtraLayout.Utils.Padding(0, 0, 0, 0);
-            this.lciUcDisclaimerPanel1.Size = new System.Drawing.Size(992, 103);
-            this.lciUcDisclaimerPanel1.TextVisible = false;
-            // 
-            // dateEdit1
-            // 
-            this.dateEdit1.EditValue = null;
-            this.dateEdit1.Location = new System.Drawing.Point(469, 50);
-            this.dateEdit1.Name = "dateEdit1";
-            this.dateEdit1.Properties.CalendarTimeProperties.Buttons.AddRange(new DevExpress.XtraEditors.Controls.EditorButton[] {
-            new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Combo)});
-            this.dateEdit1.Properties.DisplayFormat.FormatString = "";
-            this.dateEdit1.Properties.EditFormat.FormatString = "";
-            this.dateEdit1.Properties.MaskSettings.Set("mask", "d");
-            this.dateEdit1.Properties.MaskSettings.Set("MaskManagerType", typeof(DevExpress.Data.Mask.DateOnlyMaskManager));
-            this.dateEdit1.Properties.MaskSettings.Set("MaskManagerSignature", "allowNull=False");
-            this.dateEdit1.Size = new System.Drawing.Size(80, 28);
-            this.dateEdit1.StyleController = this.layoutControl1;
-            this.dateEdit1.TabIndex = 17;
             // 
             // SmartPasteAIModule
             // 
@@ -926,6 +940,8 @@
             ((System.ComponentModel.ISupportInitialize)(this.textEdit1.Properties)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.radioGroup1.Properties)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.emailEdit1.Properties)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.dateEdit1.Properties.CalendarTimeProperties)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.dateEdit1.Properties)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.Root)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.layoutControlGroup3)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pasteButtonGroup)).EndInit();
@@ -959,17 +975,16 @@
             this.sidePanel2.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.layoutControl2)).EndInit();
             this.layoutControl2.ResumeLayout(false);
+            ((System.ComponentModel.ISupportInitialize)(this.checkEditValueParser.Properties)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.layoutControlGroup4)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.layoutControlItem15)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.layoutControlItem16)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.layoutControlItem17)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.behaviorManager1)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.layoutControl3)).EndInit();
             this.layoutControl3.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.layoutControlGroup5)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.lciRoundedSkinPanel1)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.lciUcDisclaimerPanel1)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.dateEdit1.Properties.CalendarTimeProperties)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.dateEdit1.Properties)).EndInit();
             this.ResumeLayout(false);
 
         }
@@ -1034,12 +1049,12 @@
         private XtraLayout.LayoutControl layoutControl3;
         private XtraLayout.LayoutControlGroup layoutControlGroup5;
         private XtraLayout.LayoutControlItem lciRoundedSkinPanel1;
-        private ucDisclaimerPanel ucDisclaimerPanel1;
-        private XtraLayout.LayoutControlItem lciUcDisclaimerPanel1;
         private XtraEditors.PanelControl panelControl1;
         private XtraBars.Navigation.TabNavigationPage schedulerControlTabNavigationPage;
         private XtraScheduler.SchedulerControl schedulerControl1;
         private XtraScheduler.SchedulerDataStorage schedulerDataStorage1;
         private XtraEditors.DateEdit dateEdit1;
+        private XtraEditors.CheckEdit checkEditValueParser;
+        private XtraLayout.LayoutControlItem layoutControlItem17;
     }
 }

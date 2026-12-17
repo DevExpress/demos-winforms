@@ -15,7 +15,6 @@ namespace DevExpress.XtraEditors.Demos {
         /// the contents of this method with the code editor.
         /// </summary>
         private void InitializeComponent() {
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ModuleHyperLinkEdit));
             DevExpress.XtraEditors.Controls.EditorButtonImageOptions editorButtonImageOptions1 = new DevExpress.XtraEditors.Controls.EditorButtonImageOptions();
             DevExpress.Utils.SerializableAppearanceObject serializableAppearanceObject1 = new DevExpress.Utils.SerializableAppearanceObject();
             DevExpress.Utils.SerializableAppearanceObject serializableAppearanceObject2 = new DevExpress.Utils.SerializableAppearanceObject();
@@ -217,8 +216,7 @@ namespace DevExpress.XtraEditors.Demos {
             this.hyperLinkEditSample.Location = new System.Drawing.Point(32, 190);
             this.hyperLinkEditSample.Name = "hyperLinkEditSample";
             this.hyperLinkEditSample.Properties.Caption = "DevExpress on the Web";
-            this.hyperLinkEditSample.Properties.ContextImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("hyperLinkEditSample.Properties.ContextImageOptions.SvgImage")));
-            this.hyperLinkEditSample.Properties.ContextImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
+            this.hyperLinkEditSample.Properties.ContextImageOptions.ImageUri.Uri = "business%20objects/bo_address";
             this.hyperLinkEditSample.Size = new System.Drawing.Size(216, 20);
             this.hyperLinkEditSample.StyleController = this.layoutControl1;
             this.hyperLinkEditSample.TabIndex = 0;
@@ -447,8 +445,7 @@ namespace DevExpress.XtraEditors.Demos {
             this.hyperLinkEdit2.Properties.Buttons.AddRange(new DevExpress.XtraEditors.Controls.EditorButton[] {
             new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Glyph, "Online Order", -1, true, true, false, editorButtonImageOptions1, new DevExpress.Utils.KeyShortcut(System.Windows.Forms.Keys.None), serializableAppearanceObject1, serializableAppearanceObject2, serializableAppearanceObject3, serializableAppearanceObject4, "", null, null, DevExpress.Utils.ToolTipAnchor.Default)});
             this.hyperLinkEdit2.Properties.Caption = "Technologies";
-            this.hyperLinkEdit2.Properties.ContextImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("hyperLinkEdit2.Properties.ContextImageOptions.SvgImage")));
-            this.hyperLinkEdit2.Properties.ContextImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
+            this.hyperLinkEdit2.Properties.ContextImageOptions.ImageUri.Uri = "windemoicons/editorsmaindemo/editorsmaindemo_hyperlinkedit2";
             this.hyperLinkEdit2.Size = new System.Drawing.Size(216, 22);
             this.hyperLinkEdit2.StyleController = this.layoutControl2;
             this.hyperLinkEdit2.TabIndex = 8;
@@ -466,8 +463,7 @@ namespace DevExpress.XtraEditors.Demos {
             this.hyperLinkEdit1.Properties.BorderStyle = DevExpress.XtraEditors.Controls.BorderStyles.UltraFlat;
             this.hyperLinkEdit1.Properties.Caption = "Mail message to support";
             this.hyperLinkEdit1.Properties.ContextImageOptions.Alignment = DevExpress.XtraEditors.ContextImageAlignment.Far;
-            this.hyperLinkEdit1.Properties.ContextImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("hyperLinkEdit1.Properties.ContextImageOptions.SvgImage")));
-            this.hyperLinkEdit1.Properties.ContextImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
+            this.hyperLinkEdit1.Properties.ContextImageOptions.ImageUri.Uri = "windemoicons/windemo_contactus";
             this.hyperLinkEdit1.Properties.LinkColor = System.Drawing.Color.OrangeRed;
             this.hyperLinkEdit1.Size = new System.Drawing.Size(216, 20);
             this.hyperLinkEdit1.StyleController = this.layoutControl2;

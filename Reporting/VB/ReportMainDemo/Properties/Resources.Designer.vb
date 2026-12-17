@@ -72,16 +72,6 @@ Namespace XtraReportsDemos.Properties
         End Property
 
         ''' <summary>
-        '''   Looks up a localized resource of type System.Drawing.Bitmap.
-        ''' </summary>
-        Friend Shared ReadOnly Property continent As System.Drawing.Bitmap
-            Get
-                Dim obj As Object = XtraReportsDemos.Properties.Resources.ResourceManager.GetObject("continent", XtraReportsDemos.Properties.Resources.resourceCulture)
-                Return CType((obj), System.Drawing.Bitmap)
-            End Get
-        End Property
-
-        ''' <summary>
         '''   Looks up a localized string similar to {\rtf1\ansi\ansicpg1251\deff0\deflang1049{\fonttbl{\f0\fswiss\fprq2\fcharset0 Tahoma;}{\f1\fnil\fprq2\fcharset2 Wingdings;}{\f2\fswiss\fcharset0 Arial;}}
         ''' {\colortbl ;\red0\green0\blue0;}
         ''' {\*\generator Msftedit 5.41.15.1507;}\viewkind4\uc1\pard\nowidctlpar\sb100\sa120\lang1033\b\f0\fs22 XtraReports Suite Main Features\par

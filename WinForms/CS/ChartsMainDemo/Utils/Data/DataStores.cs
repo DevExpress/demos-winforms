@@ -77,23 +77,23 @@ namespace DevExpress.XtraCharts.Demos {
             DataTable table = new DataTable();
             table.Columns.AddRange(new DataColumn[] { new DataColumn("Year", typeof(int)), new DataColumn("Region", typeof(string)), new DataColumn("Sales", typeof(decimal)) });
 
-            table.Rows.Add(prevYear - 2, "Asia", 4.2372D);
-            table.Rows.Add(prevYear - 2, "Australia", 1.7871D);
-            table.Rows.Add(prevYear - 2, "Europe", 3.0884D);
-            table.Rows.Add(prevYear - 2, "North America", 3.4855D);
-            table.Rows.Add(prevYear - 2, "South America", 1.6027D);
+            table.Rows.Add(prevYear - 2, "Asia", 4.2372M);
+            table.Rows.Add(prevYear - 2, "Australia", 1.7871M);
+            table.Rows.Add(prevYear - 2, "Europe", 3.0884M);
+            table.Rows.Add(prevYear - 2, "North America", 3.4855M);
+            table.Rows.Add(prevYear - 2, "South America", 1.6027M);
 
-            table.Rows.Add(prevYear - 1, "Asia", 4.7685D);
-            table.Rows.Add(prevYear - 1, "Australia", 1.9576D);
-            table.Rows.Add(prevYear - 1, "Europe", 3.3579D);
-            table.Rows.Add(prevYear - 1, "North America", 3.7477D);
-            table.Rows.Add(prevYear - 1, "South America", 1.8237D);
+            table.Rows.Add(prevYear - 1, "Asia", 4.7685M);
+            table.Rows.Add(prevYear - 1, "Australia", 1.9576M);
+            table.Rows.Add(prevYear - 1, "Europe", 3.3579M);
+            table.Rows.Add(prevYear - 1, "North America", 3.7477M);
+            table.Rows.Add(prevYear - 1, "South America", 1.8237M);
 
-            table.Rows.Add(prevYear, "Asia", 5.2890D);
-            table.Rows.Add(prevYear, "Australia", 2.2727D);
-            table.Rows.Add(prevYear, "Europe", 3.7257D);
-            table.Rows.Add(prevYear, "North America", 4.1825D);
-            table.Rows.Add(prevYear, "South America", 2.1172D);
+            table.Rows.Add(prevYear, "Asia", 5.2890M);
+            table.Rows.Add(prevYear, "Australia", 2.2727M);
+            table.Rows.Add(prevYear, "Europe", 3.7257M);
+            table.Rows.Add(prevYear, "North America", 4.1825M);
+            table.Rows.Add(prevYear, "South America", 2.1172M);
 
             return table;
         }
@@ -101,35 +101,35 @@ namespace DevExpress.XtraCharts.Demos {
             DataTable table = new DataTable();
             table.Columns.AddRange(new DataColumn[] { new DataColumn("ProductCategory", typeof(string)), new DataColumn("Region", typeof(string)), new DataColumn("Sales", typeof(decimal)) });
 
-            table.Rows.Add("Video players", "Asia", 853D);
-            table.Rows.Add("Video players", "Australia", 321D);
-            table.Rows.Add("Video players", "Europe", 655D);
-            table.Rows.Add("Video players", "North America", 1325D);
-            table.Rows.Add("Video players", "South America", 653D);
+            table.Rows.Add("Video players", "Asia", 853M);
+            table.Rows.Add("Video players", "Australia", 321M);
+            table.Rows.Add("Video players", "Europe", 655M);
+            table.Rows.Add("Video players", "North America", 1325M);
+            table.Rows.Add("Video players", "South America", 653M);
 
-            table.Rows.Add("Automation", "Asia", 172D);
-            table.Rows.Add("Automation", "Australia", 255D);
-            table.Rows.Add("Automation", "Europe", 981D);
-            table.Rows.Add("Automation", "North America", 963D);
-            table.Rows.Add("Automation", "South America", 123D);
+            table.Rows.Add("Automation", "Asia", 172M);
+            table.Rows.Add("Automation", "Australia", 255M);
+            table.Rows.Add("Automation", "Europe", 981M);
+            table.Rows.Add("Automation", "North America", 963M);
+            table.Rows.Add("Automation", "South America", 123M);
 
-            table.Rows.Add("Monitors", "Asia", 1011D);
-            table.Rows.Add("Monitors", "Australia", 359D);
-            table.Rows.Add("Monitors", "Europe", 721D);
-            table.Rows.Add("Monitors", "North America", 565D);
-            table.Rows.Add("Monitors", "South America", 532D);
+            table.Rows.Add("Monitors", "Asia", 1011M);
+            table.Rows.Add("Monitors", "Australia", 359M);
+            table.Rows.Add("Monitors", "Europe", 721M);
+            table.Rows.Add("Monitors", "North America", 565M);
+            table.Rows.Add("Monitors", "South America", 532M);
 
-            table.Rows.Add("Projectors", "Asia", 998D);
-            table.Rows.Add("Projectors", "Australia", 222D);
-            table.Rows.Add("Projectors", "Europe", 865D);
-            table.Rows.Add("Projectors", "North America", 787D);
-            table.Rows.Add("Projectors", "South America", 332D);
+            table.Rows.Add("Projectors", "Asia", 998M);
+            table.Rows.Add("Projectors", "Australia", 222M);
+            table.Rows.Add("Projectors", "Europe", 865M);
+            table.Rows.Add("Projectors", "North America", 787M);
+            table.Rows.Add("Projectors", "South America", 332M);
 
-            table.Rows.Add("Televisions", "Asia", 1356D);
-            table.Rows.Add("Televisions", "Australia", 232D);
-            table.Rows.Add("Televisions", "Europe", 1323D);
-            table.Rows.Add("Televisions", "North America", 1125D);
-            table.Rows.Add("Televisions", "South America", 865D);
+            table.Rows.Add("Televisions", "Asia", 1356M);
+            table.Rows.Add("Televisions", "Australia", 232M);
+            table.Rows.Add("Televisions", "Europe", 1323M);
+            table.Rows.Add("Televisions", "North America", 1125M);
+            table.Rows.Add("Televisions", "South America", 865M);
 
             return table;
         }
@@ -144,62 +144,62 @@ namespace DevExpress.XtraCharts.Demos {
                 new DataColumn("Penalties", typeof(decimal)),
             });
 
-            table.Rows.Add(new DateTime(lastYear - 10, 12, 31), "DevAV North", 1.010, 0.430, 0);
-            table.Rows.Add(new DateTime(lastYear - 10, 12, 31), "DevAV Central", 3.032, 0.412, 0);
-            table.Rows.Add(new DateTime(lastYear - 10, 12, 31), "DevAV South", 1.31, 0.312, 0);
+            table.Rows.Add(new DateTime(lastYear - 10, 12, 31), "DevAV North", 1.010M, 0.430M, 0);
+            table.Rows.Add(new DateTime(lastYear - 10, 12, 31), "DevAV Central", 3.032M, 0.412M, 0);
+            table.Rows.Add(new DateTime(lastYear - 10, 12, 31), "DevAV South", 1.31M, 0.312M, 0);
 
-            table.Rows.Add(new DateTime(lastYear - 9, 12, 31), "DevAV North", 1.512, 0.351, 0.0012);
-            table.Rows.Add(new DateTime(lastYear - 9, 12, 31), "DevAV Central", 3.050, 0.411, 0);
-            table.Rows.Add(new DateTime(lastYear - 9, 12, 31), "DevAV South", 1.34, 0.333, 0);
+            table.Rows.Add(new DateTime(lastYear - 9, 12, 31), "DevAV North", 1.512M, 0.351M, 0.0012M);
+            table.Rows.Add(new DateTime(lastYear - 9, 12, 31), "DevAV Central", 3.050M, 0.411M, 0);
+            table.Rows.Add(new DateTime(lastYear - 9, 12, 31), "DevAV South", 1.34M, 0.333M, 0);
 
-            table.Rows.Add(new DateTime(lastYear - 8, 12, 31), "DevAV North", 1.723, 0.431, 0.0027);
-            table.Rows.Add(new DateTime(lastYear - 8, 12, 31), "DevAV West", 0.005, 0.215, 0.00021);
-            table.Rows.Add(new DateTime(lastYear - 8, 12, 31), "DevAV Central", 3.054, 0.315, 0.001);
-            table.Rows.Add(new DateTime(lastYear - 8, 12, 31), "DevAV South", 1.30, 0.410, 0);
+            table.Rows.Add(new DateTime(lastYear - 8, 12, 31), "DevAV North", 1.723M, 0.431M, 0.0027M);
+            table.Rows.Add(new DateTime(lastYear - 8, 12, 31), "DevAV West", 0.005M, 0.215M, 0.00021M);
+            table.Rows.Add(new DateTime(lastYear - 8, 12, 31), "DevAV Central", 3.054M, 0.315M, 0.001M);
+            table.Rows.Add(new DateTime(lastYear - 8, 12, 31), "DevAV South", 1.30M, 0.410M, 0);
 
-            table.Rows.Add(new DateTime(lastYear - 7, 12, 31), "DevAV West", 0.31, 0.412, 0);
-            table.Rows.Add(new DateTime(lastYear - 7, 12, 31), "DevAV North", 2.001, 0.321, 0);
-            table.Rows.Add(new DateTime(lastYear - 7, 12, 31), "DevAV Central", 2.975, 0.327, 0);
-            table.Rows.Add(new DateTime(lastYear - 7, 12, 31), "DevAV South", 1.283, 0.412, 0);
+            table.Rows.Add(new DateTime(lastYear - 7, 12, 31), "DevAV West", 0.31M, 0.412M, 0);
+            table.Rows.Add(new DateTime(lastYear - 7, 12, 31), "DevAV North", 2.001M, 0.321M, 0);
+            table.Rows.Add(new DateTime(lastYear - 7, 12, 31), "DevAV Central", 2.975M, 0.327M, 0);
+            table.Rows.Add(new DateTime(lastYear - 7, 12, 31), "DevAV South", 1.283M, 0.412M, 0);
 
-            table.Rows.Add(new DateTime(lastYear - 6, 12, 31), "DevAV West", 0.41, 0.323, 0);
-            table.Rows.Add(new DateTime(lastYear - 6, 12, 31), "DevAV North", 2.612, 0.411, 0);
-            table.Rows.Add(new DateTime(lastYear - 6, 12, 31), "DevAV Central", 2.066, 0.442, 0);
-            table.Rows.Add(new DateTime(lastYear - 6, 12, 31), "DevAV South", 0.88, 0.398, 0);
+            table.Rows.Add(new DateTime(lastYear - 6, 12, 31), "DevAV West", 0.41M, 0.323M, 0);
+            table.Rows.Add(new DateTime(lastYear - 6, 12, 31), "DevAV North", 2.612M, 0.411M, 0);
+            table.Rows.Add(new DateTime(lastYear - 6, 12, 31), "DevAV Central", 2.066M, 0.442M, 0);
+            table.Rows.Add(new DateTime(lastYear - 6, 12, 31), "DevAV South", 0.88M, 0.398M, 0);
 
-            table.Rows.Add(new DateTime(lastYear - 5, 12, 31), "DevAV West", 0.95, 0398, 0);
-            table.Rows.Add(new DateTime(lastYear - 5, 12, 31), "DevAV North", 2.666, 0.389, 0.012);
-            table.Rows.Add(new DateTime(lastYear - 5, 12, 31), "DevAV Central", 2.078, 0.421, 0.124);
-            table.Rows.Add(new DateTime(lastYear - 5, 12, 31), "DevAV South", 1.09, 0.401, 0);
+            table.Rows.Add(new DateTime(lastYear - 5, 12, 31), "DevAV West", 0.95M, 0398, 0);
+            table.Rows.Add(new DateTime(lastYear - 5, 12, 31), "DevAV North", 2.666M, 0.389M, 0.012M);
+            table.Rows.Add(new DateTime(lastYear - 5, 12, 31), "DevAV Central", 2.078M, 0.421M, 0.124M);
+            table.Rows.Add(new DateTime(lastYear - 5, 12, 31), "DevAV South", 1.09M, 0.401M, 0);
 
-            table.Rows.Add(new DateTime(lastYear - 4, 12, 31), "DevAV West", 1.53, 0.435, 0);
-            table.Rows.Add(new DateTime(lastYear - 4, 12, 31), "DevAV North", 3.665, 0.444, 0);
-            table.Rows.Add(new DateTime(lastYear - 4, 12, 31), "DevAV Central", 3.888, 0.381, 0);
-            table.Rows.Add(new DateTime(lastYear - 4, 12, 31), "DevAV South", 1.01, 0.412, 0);
+            table.Rows.Add(new DateTime(lastYear - 4, 12, 31), "DevAV West", 1.53M, 0.435M, 0);
+            table.Rows.Add(new DateTime(lastYear - 4, 12, 31), "DevAV North", 3.665M, 0.444M, 0);
+            table.Rows.Add(new DateTime(lastYear - 4, 12, 31), "DevAV Central", 3.888M, 0.381M, 0);
+            table.Rows.Add(new DateTime(lastYear - 4, 12, 31), "DevAV South", 1.01M, 0.412M, 0);
 
-            table.Rows.Add(new DateTime(lastYear - 3, 12, 31), "DevAV East", 0.003, 0.332, 0);
-            table.Rows.Add(new DateTime(lastYear - 3, 12, 31), "DevAV West", 1.75, 0.412, 0);
-            table.Rows.Add(new DateTime(lastYear - 3, 12, 31), "DevAV North", 3.555, 0.229, 0.0012);
-            table.Rows.Add(new DateTime(lastYear - 3, 12, 31), "DevAV Central", 3.008, 0.431, 0);
-            table.Rows.Add(new DateTime(lastYear - 3, 12, 31), "DevAV South", 1.11, 0.223, 0.0012);
+            table.Rows.Add(new DateTime(lastYear - 3, 12, 31), "DevAV East", 0.003M, 0.332M, 0);
+            table.Rows.Add(new DateTime(lastYear - 3, 12, 31), "DevAV West", 1.75M, 0.412M, 0);
+            table.Rows.Add(new DateTime(lastYear - 3, 12, 31), "DevAV North", 3.555M, 0.229M, 0.0012M);
+            table.Rows.Add(new DateTime(lastYear - 3, 12, 31), "DevAV Central", 3.008M, 0.431M, 0);
+            table.Rows.Add(new DateTime(lastYear - 3, 12, 31), "DevAV South", 1.11M, 0.223M, 0.0012M);
 
-            table.Rows.Add(new DateTime(lastYear - 2, 12, 31), "DevAV East", 0.32, 0.450, 0);
-            table.Rows.Add(new DateTime(lastYear - 2, 12, 31), "DevAV West", 1.31, 0.413, 0);
-            table.Rows.Add(new DateTime(lastYear - 2, 12, 31), "DevAV North", 3.485, 0.426, 0);
-            table.Rows.Add(new DateTime(lastYear - 2, 12, 31), "DevAV Central", 3.088, 0.385, 0);
-            table.Rows.Add(new DateTime(lastYear - 2, 12, 31), "DevAV South", 1.12, 0.338, 0);
+            table.Rows.Add(new DateTime(lastYear - 2, 12, 31), "DevAV East", 0.32M, 0.450M, 0);
+            table.Rows.Add(new DateTime(lastYear - 2, 12, 31), "DevAV West", 1.31M, 0.413M, 0);
+            table.Rows.Add(new DateTime(lastYear - 2, 12, 31), "DevAV North", 3.485M, 0.426M, 0);
+            table.Rows.Add(new DateTime(lastYear - 2, 12, 31), "DevAV Central", 3.088M, 0.385M, 0);
+            table.Rows.Add(new DateTime(lastYear - 2, 12, 31), "DevAV South", 1.12M, 0.338M, 0);
 
-            table.Rows.Add(new DateTime(lastYear - 1, 12, 31), "DevAV East", 0.51, 0.325, 0);
-            table.Rows.Add(new DateTime(lastYear - 1, 12, 31), "DevAV West", 1.31, 0.421, 0);
-            table.Rows.Add(new DateTime(lastYear - 1, 12, 31), "DevAV North", 3.747, 0.324, 0);
-            table.Rows.Add(new DateTime(lastYear - 1, 12, 31), "DevAV Central", 3.357, 0.441, 0);
-            table.Rows.Add(new DateTime(lastYear - 1, 12, 31), "DevAV South", 1.12, 0.524, 0);
+            table.Rows.Add(new DateTime(lastYear - 1, 12, 31), "DevAV East", 0.51M, 0.325M, 0);
+            table.Rows.Add(new DateTime(lastYear - 1, 12, 31), "DevAV West", 1.31M, 0.421M, 0);
+            table.Rows.Add(new DateTime(lastYear - 1, 12, 31), "DevAV North", 3.747M, 0.324M, 0);
+            table.Rows.Add(new DateTime(lastYear - 1, 12, 31), "DevAV Central", 3.357M, 0.441M, 0);
+            table.Rows.Add(new DateTime(lastYear - 1, 12, 31), "DevAV South", 1.12M, 0.524M, 0);
 
-            table.Rows.Add(new DateTime(lastYear, 12, 31), "DevAV East", 1.71, 0.998, 0);
-            table.Rows.Add(new DateTime(lastYear, 12, 31), "DevAV West", 1.22, 0.324, 0);
-            table.Rows.Add(new DateTime(lastYear, 12, 31), "DevAV North", 4.182, 0.325, 0);
-            table.Rows.Add(new DateTime(lastYear, 12, 31), "DevAV Central", 3.725, 0.341, 0);
-            table.Rows.Add(new DateTime(lastYear, 12, 31), "DevAV South", 1.111, 0.439, 0);
+            table.Rows.Add(new DateTime(lastYear, 12, 31), "DevAV East", 1.71M, 0.998M, 0);
+            table.Rows.Add(new DateTime(lastYear, 12, 31), "DevAV West", 1.22M, 0.324M, 0);
+            table.Rows.Add(new DateTime(lastYear, 12, 31), "DevAV North", 4.182M, 0.325M, 0);
+            table.Rows.Add(new DateTime(lastYear, 12, 31), "DevAV Central", 3.725M, 0.341M, 0);
+            table.Rows.Add(new DateTime(lastYear, 12, 31), "DevAV South", 1.111M, 0.439M, 0);
 
             return table;
         }
@@ -449,32 +449,32 @@ namespace DevExpress.XtraCharts.Demos {
         internal static DataTable GetCoalProduction() {
             DataTable table = new DataTable();
             table.Columns.AddRange(new DataColumn[] { new DataColumn("Date", typeof(DateTime)), new DataColumn("South Africa", typeof(decimal)), new DataColumn("Poland", typeof(decimal)) });
-            table.Rows.Add(new DateTime(2015, 12, 31, 0, 0, 0), 252.099, 135.523);
-            table.Rows.Add(new DateTime(2014, 12, 31, 0, 0, 0), 261.523, 137.148);
-            table.Rows.Add(new DateTime(2013, 12, 31, 0, 0, 0), 256.562, 142.906);
-            table.Rows.Add(new DateTime(2012, 12, 31, 0, 0, 0), 258.575, 144.093);
-            table.Rows.Add(new DateTime(2011, 12, 31, 0, 0, 0), 252.756, 139.289);
-            table.Rows.Add(new DateTime(2010, 12, 31, 0, 0, 0), 254.521, 133.238);
-            table.Rows.Add(new DateTime(2009, 12, 31, 0, 0, 0), 247.820, 135.172);
-            table.Rows.Add(new DateTime(2008, 12, 31, 0, 0, 0), 252.213, 144.013);
-            table.Rows.Add(new DateTime(2007, 12, 31, 0, 0, 0), 247.666, 145.850);
-            table.Rows.Add(new DateTime(2006, 12, 31, 0, 0, 0), 244.774, 156.065);
-            table.Rows.Add(new DateTime(2005, 12, 31, 0, 0, 0), 244.985, 159.540);
-            table.Rows.Add(new DateTime(2004, 12, 31, 0, 0, 0), 242.821, 161.284);
-            table.Rows.Add(new DateTime(2003, 12, 31, 0, 0, 0), 238.751, 163.790);
-            table.Rows.Add(new DateTime(2002, 12, 31, 0, 0, 0), 220.212, 161.920);
-            table.Rows.Add(new DateTime(2001, 12, 31, 0, 0, 0), 223.560, 163.540);
-            table.Rows.Add(new DateTime(2000, 12, 31, 0, 0, 0), 224.199, 162.820);
-            table.Rows.Add(new DateTime(1999, 12, 31, 0, 0, 0), 223.514, 172.730);
-            table.Rows.Add(new DateTime(1998, 12, 31, 0, 0, 0), 222.976, 178.550);
-            table.Rows.Add(new DateTime(1997, 12, 31, 0, 0, 0), 220.072, 200.930);
-            table.Rows.Add(new DateTime(1996, 12, 31, 0, 0, 0), 206.362, 201.720);
-            table.Rows.Add(new DateTime(1995, 12, 31, 0, 0, 0), 206.210, 200.720);
-            table.Rows.Add(new DateTime(1994, 12, 31, 0, 0, 0), 195.805, 200.700);
-            table.Rows.Add(new DateTime(1993, 12, 31, 0, 0, 0), 188.214, 198.580);
-            table.Rows.Add(new DateTime(1992, 12, 31, 0, 0, 0), 184.045, 198.380);
-            table.Rows.Add(new DateTime(1991, 12, 31, 0, 0, 0), 178.390, 209.790);
-            table.Rows.Add(new DateTime(1990, 12, 31, 0, 0, 0), 174.780, 215.320);
+            table.Rows.Add(new DateTime(2015, 12, 31, 0, 0, 0), 252.099M, 135.523M);
+            table.Rows.Add(new DateTime(2014, 12, 31, 0, 0, 0), 261.523M, 137.148M);
+            table.Rows.Add(new DateTime(2013, 12, 31, 0, 0, 0), 256.562M, 142.906M);
+            table.Rows.Add(new DateTime(2012, 12, 31, 0, 0, 0), 258.575M, 144.093M);
+            table.Rows.Add(new DateTime(2011, 12, 31, 0, 0, 0), 252.756M, 139.289M);
+            table.Rows.Add(new DateTime(2010, 12, 31, 0, 0, 0), 254.521M, 133.238M);
+            table.Rows.Add(new DateTime(2009, 12, 31, 0, 0, 0), 247.820M, 135.172M);
+            table.Rows.Add(new DateTime(2008, 12, 31, 0, 0, 0), 252.213M, 144.013M);
+            table.Rows.Add(new DateTime(2007, 12, 31, 0, 0, 0), 247.666M, 145.850M);
+            table.Rows.Add(new DateTime(2006, 12, 31, 0, 0, 0), 244.774M, 156.065M);
+            table.Rows.Add(new DateTime(2005, 12, 31, 0, 0, 0), 244.985M, 159.540M);
+            table.Rows.Add(new DateTime(2004, 12, 31, 0, 0, 0), 242.821M, 161.284M);
+            table.Rows.Add(new DateTime(2003, 12, 31, 0, 0, 0), 238.751M, 163.790M);
+            table.Rows.Add(new DateTime(2002, 12, 31, 0, 0, 0), 220.212M, 161.920M);
+            table.Rows.Add(new DateTime(2001, 12, 31, 0, 0, 0), 223.560M, 163.540M);
+            table.Rows.Add(new DateTime(2000, 12, 31, 0, 0, 0), 224.199M, 162.820M);
+            table.Rows.Add(new DateTime(1999, 12, 31, 0, 0, 0), 223.514M, 172.730M);
+            table.Rows.Add(new DateTime(1998, 12, 31, 0, 0, 0), 222.976M, 178.550M);
+            table.Rows.Add(new DateTime(1997, 12, 31, 0, 0, 0), 220.072M, 200.930M);
+            table.Rows.Add(new DateTime(1996, 12, 31, 0, 0, 0), 206.362M, 201.720M);
+            table.Rows.Add(new DateTime(1995, 12, 31, 0, 0, 0), 206.210M, 200.720M);
+            table.Rows.Add(new DateTime(1994, 12, 31, 0, 0, 0), 195.805M, 200.700M);
+            table.Rows.Add(new DateTime(1993, 12, 31, 0, 0, 0), 188.214M, 198.580M);
+            table.Rows.Add(new DateTime(1992, 12, 31, 0, 0, 0), 184.045M, 198.380M);
+            table.Rows.Add(new DateTime(1991, 12, 31, 0, 0, 0), 178.390M, 209.790M);
+            table.Rows.Add(new DateTime(1990, 12, 31, 0, 0, 0), 174.780M, 215.320M);
             return table;
         }
     }

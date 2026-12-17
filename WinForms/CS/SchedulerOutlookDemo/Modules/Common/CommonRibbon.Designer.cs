@@ -24,7 +24,6 @@
         /// </summary>
         private void InitializeComponent() {
             this.components = new System.ComponentModel.Container();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(CommonRibbon));
             DevExpress.XtraEditors.Controls.EditorButtonImageOptions editorButtonImageOptions1 = new DevExpress.XtraEditors.Controls.EditorButtonImageOptions();
             DevExpress.Utils.SerializableAppearanceObject serializableAppearanceObject1 = new DevExpress.Utils.SerializableAppearanceObject();
             DevExpress.Utils.SerializableAppearanceObject serializableAppearanceObject2 = new DevExpress.Utils.SerializableAppearanceObject();
@@ -252,7 +251,7 @@
             this.openScheduleItem1.Caption = "Import";
             this.openScheduleItem1.Enabled = false;
             this.openScheduleItem1.Id = 1;
-            this.openScheduleItem1.ImageOptions.SvgImage = global::DevExpress.XtraScheduler.Demos.Properties.Resources.Scheduler_Import;
+            this.openScheduleItem1.ImageOptions.ImageUri.Uri = "scheduling/import";
             this.openScheduleItem1.Name = "openScheduleItem1";
             // 
             // saveScheduleItem1
@@ -260,9 +259,7 @@
             this.saveScheduleItem1.Caption = "iCalendar";
             this.saveScheduleItem1.Enabled = false;
             this.saveScheduleItem1.Id = 2;
-            this.saveScheduleItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("saveScheduleItem1.ImageOptions.Image")));
-            this.saveScheduleItem1.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("saveScheduleItem1.ImageOptions.LargeImage")));
-            this.saveScheduleItem1.ImageOptions.SvgImage = global::DevExpress.XtraScheduler.Demos.Properties.Resources.Export1;
+            this.saveScheduleItem1.ImageOptions.ImageUri.Uri = "export/export";
             this.saveScheduleItem1.Name = "saveScheduleItem1";
             // 
             // printPreviewItem1
@@ -270,9 +267,7 @@
             this.printPreviewItem1.Caption = "Print";
             this.printPreviewItem1.Enabled = false;
             this.printPreviewItem1.Id = 3;
-            this.printPreviewItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("printPreviewItem1.ImageOptions.Image")));
-            this.printPreviewItem1.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("printPreviewItem1.ImageOptions.LargeImage")));
-            this.printPreviewItem1.ImageOptions.SvgImage = global::DevExpress.XtraScheduler.Demos.Properties.Resources.Scheduler_Print;
+            this.printPreviewItem1.ImageOptions.ImageUri.Uri = "dashboards/print";
             this.printPreviewItem1.Name = "printPreviewItem1";
             // 
             // printItem1
@@ -536,9 +531,7 @@
             this.changeAppointmentLabelItem1.ColorizeGlyph = false;
             this.changeAppointmentLabelItem1.Enabled = false;
             this.changeAppointmentLabelItem1.Id = 39;
-            this.changeAppointmentLabelItem1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("changeAppointmentLabelItem1.ImageOptions.Image")));
-            this.changeAppointmentLabelItem1.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("changeAppointmentLabelItem1.ImageOptions.LargeImage")));
-            this.changeAppointmentLabelItem1.ImageOptions.SvgImage = global::DevExpress.XtraScheduler.Demos.Properties.Resources.Scheduler_Categorize;
+            this.changeAppointmentLabelItem1.ImageOptions.ImageUri.Uri = "scheduling/categorize";
             this.changeAppointmentLabelItem1.Name = "changeAppointmentLabelItem1";
             // 
             // toggleRecurrenceItem1
@@ -572,16 +565,14 @@
             this.bbiOpenCalendar.ButtonStyle = DevExpress.XtraBars.BarButtonStyle.DropDown;
             this.bbiOpenCalendar.Caption = "View";
             this.bbiOpenCalendar.Id = 42;
-            this.bbiOpenCalendar.ImageOptions.SvgImage = global::DevExpress.XtraScheduler.Demos.Properties.Resources.Calendar;
+            this.bbiOpenCalendar.ImageOptions.ImageUri.Uri = "scheduling/calendar";
             this.bbiOpenCalendar.Name = "bbiOpenCalendar";
             // 
             // bbiNext7Days
             // 
             this.bbiNext7Days.Caption = "Next 7 Days";
             this.bbiNext7Days.Id = 43;
-            this.bbiNext7Days.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("bbiNext7Days.ImageOptions.Image")));
-            this.bbiNext7Days.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("bbiNext7Days.ImageOptions.LargeImage")));
-            this.bbiNext7Days.ImageOptions.SvgImage = global::DevExpress.XtraScheduler.Demos.Properties.Resources.Scheduler_Next7Days;
+            this.bbiNext7Days.ImageOptions.ImageUri.Uri = "scheduling/next7days";
             this.bbiNext7Days.Name = "bbiNext7Days";
             this.bbiNext7Days.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.OnBbiNext7DaysItemClick);
             // 
@@ -589,7 +580,7 @@
             // 
             this.bbiOutlookImport.Caption = "Outlook Import";
             this.bbiOutlookImport.Id = 44;
-            this.bbiOutlookImport.ImageOptions.SvgImage = global::DevExpress.XtraScheduler.Demos.Properties.Resources.Scheduler_OutlookImport;
+            this.bbiOutlookImport.ImageOptions.ImageUri.Uri = "scheduling/outlookimport";
             this.bbiOutlookImport.Name = "bbiOutlookImport";
             this.bbiOutlookImport.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.OnBbiOutlookImportItemClick);
             // 
@@ -597,7 +588,7 @@
             // 
             this.bbiViewSettings.Caption = "View Settings";
             this.bbiViewSettings.Id = 46;
-            this.bbiViewSettings.ImageOptions.SvgImage = global::DevExpress.XtraScheduler.Demos.Properties.Resources.Scheduler_ViewSettings;
+            this.bbiViewSettings.ImageOptions.ImageUri.Uri = "scheduling/viewsettings";
             this.bbiViewSettings.Name = "bbiViewSettings";
             this.bbiViewSettings.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.OnBbiViewSettingsItemClick);
             // 
@@ -605,7 +596,7 @@
             // 
             this.bbiResetViewSettings.Caption = "Reset View";
             this.bbiResetViewSettings.Id = 47;
-            this.bbiResetViewSettings.ImageOptions.SvgImage = global::DevExpress.XtraScheduler.Demos.Properties.Resources.Scheduler_ResetView;
+            this.bbiResetViewSettings.ImageOptions.ImageUri.Uri = "scheduling/resetview";
             this.bbiResetViewSettings.Name = "bbiResetViewSettings";
             this.bbiResetViewSettings.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.OnBbiResetViewSettingsItemClick);
             // 
@@ -615,7 +606,7 @@
             this.bbiShowOptionsPane.Caption = "Options";
             this.bbiShowOptionsPane.DropDownEnabled = false;
             this.bbiShowOptionsPane.Id = 48;
-            this.bbiShowOptionsPane.ImageOptions.SvgImage = global::DevExpress.XtraScheduler.Demos.Properties.Resources.Scheduler_Properties;
+            this.bbiShowOptionsPane.ImageOptions.ImageUri.Uri = "dashboards/scatterchartlabeloptions";
             this.bbiShowOptionsPane.Name = "bbiShowOptionsPane";
             this.bbiShowOptionsPane.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.OnBbiShowOptionsPaneItemClick);
             // 
@@ -624,9 +615,7 @@
             this.btnIsPrivate.ButtonStyle = DevExpress.XtraBars.BarButtonStyle.Check;
             this.btnIsPrivate.Caption = "Private";
             this.btnIsPrivate.Id = 50;
-            this.btnIsPrivate.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("btnIsPrivate.ImageOptions.Image")));
-            this.btnIsPrivate.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("btnIsPrivate.ImageOptions.LargeImage")));
-            this.btnIsPrivate.ImageOptions.SvgImage = global::DevExpress.XtraScheduler.Demos.Properties.Resources.Private;
+            this.btnIsPrivate.ImageOptions.ImageUri.Uri = "windemoicons/scheduleroutlookdemo/scheduleroutlookdemo_private";
             this.btnIsPrivate.Name = "btnIsPrivate";
             this.btnIsPrivate.RibbonStyle = ((DevExpress.XtraBars.Ribbon.RibbonItemStyles)((DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithText | DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithoutText)));
             this.btnIsPrivate.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.OnBtnIsPrivateItemClick);
@@ -637,9 +626,7 @@
             this.bbiHighImportance.Caption = "High Importance";
             this.bbiHighImportance.Hint = "Set this item as high priority.";
             this.bbiHighImportance.Id = 51;
-            this.bbiHighImportance.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("bbiHighImportance.ImageOptions.Image")));
-            this.bbiHighImportance.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("bbiHighImportance.ImageOptions.LargeImage")));
-            this.bbiHighImportance.ImageOptions.SvgImage = global::DevExpress.XtraScheduler.Demos.Properties.Resources.HighImportance;
+            this.bbiHighImportance.ImageOptions.ImageUri.Uri = "windemoicons/scheduleroutlookdemo/scheduleroutlookdemo_highimportance";
             this.bbiHighImportance.Name = "bbiHighImportance";
             this.bbiHighImportance.RibbonStyle = ((DevExpress.XtraBars.Ribbon.RibbonItemStyles)((DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithText | DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithoutText)));
             this.bbiHighImportance.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.OnBbiHightImportanceItemClick);
@@ -650,9 +637,7 @@
             this.bbiLowImportance.Caption = "Low Importance";
             this.bbiLowImportance.Hint = "Set this item as low priority.";
             this.bbiLowImportance.Id = 52;
-            this.bbiLowImportance.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("bbiLowImportance.ImageOptions.Image")));
-            this.bbiLowImportance.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("bbiLowImportance.ImageOptions.LargeImage")));
-            this.bbiLowImportance.ImageOptions.SvgImage = global::DevExpress.XtraScheduler.Demos.Properties.Resources.LowImportance;
+            this.bbiLowImportance.ImageOptions.ImageUri.Uri = "windemoicons/scheduleroutlookdemo/scheduleroutlookdemo_lowimportance";
             this.bbiLowImportance.Name = "bbiLowImportance";
             this.bbiLowImportance.RibbonStyle = ((DevExpress.XtraBars.Ribbon.RibbonItemStyles)((DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithText | DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithoutText)));
             this.bbiLowImportance.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.OnBbiLowImportanceItemClick);
@@ -661,9 +646,7 @@
             // 
             this.bbiForwardLetter.Caption = "Forward";
             this.bbiForwardLetter.Id = 53;
-            this.bbiForwardLetter.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("bbiForwardLetter.ImageOptions.Image")));
-            this.bbiForwardLetter.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("bbiForwardLetter.ImageOptions.LargeImage")));
-            this.bbiForwardLetter.ImageOptions.SvgImage = global::DevExpress.XtraScheduler.Demos.Properties.Resources.Scheduler_Forward;
+            this.bbiForwardLetter.ImageOptions.ImageUri.Uri = "windemoicons/scheduleroutlookdemo/scheduleroutlookdemo_scheduler_forward";
             this.bbiForwardLetter.Name = "bbiForwardLetter";
             this.bbiForwardLetter.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.barButtonItem1_ItemClick);
             // 
@@ -673,7 +656,7 @@
             this.bbiCopyDemoLink.Caption = "Copy Demo Link";
             this.bbiCopyDemoLink.DropDownControl = this.pmShareModule;
             this.bbiCopyDemoLink.Id = 54;
-            this.bbiCopyDemoLink.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("bbiCopyDemoLink.ImageOptions.SvgImage")));
+            this.bbiCopyDemoLink.ImageOptions.ImageUri.Uri = "icon%20builder/actions_hyperlink";
             this.bbiCopyDemoLink.Name = "bbiCopyDemoLink";
             this.bbiCopyDemoLink.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.OnBbiCopyDemoLinkItemClick);
             // 
@@ -688,7 +671,7 @@
             // 
             this.bbiChCopyDemoLink.Caption = "Copy Link";
             this.bbiChCopyDemoLink.Id = 3;
-            this.bbiChCopyDemoLink.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("bbiChCopyDemoLink.ImageOptions.SvgImage")));
+            this.bbiChCopyDemoLink.ImageOptions.ImageUri.Uri = "icon%20builder/actions_hyperlink";
             this.bbiChCopyDemoLink.Name = "bbiChCopyDemoLink";
             this.bbiChCopyDemoLink.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.OnBbiChCopyDemoLinkItemClick);
             // 
@@ -696,7 +679,7 @@
             // 
             this.bbiChCopyHtmlDemoLink.Caption = "Copy HTML Link";
             this.bbiChCopyHtmlDemoLink.Id = 4;
-            this.bbiChCopyHtmlDemoLink.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("bbiChCopyHtmlDemoLink.ImageOptions.SvgImage")));
+            this.bbiChCopyHtmlDemoLink.ImageOptions.ImageUri.Uri = "icon%20builder/actions_hyperlink";
             this.bbiChCopyHtmlDemoLink.Name = "bbiChCopyHtmlDemoLink";
             this.bbiChCopyHtmlDemoLink.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.OnBbiChCopyHtmlDemoLinkItemClick);
             // 
@@ -864,7 +847,7 @@
             this.repositoryItemRibbonSearchEdit4.AllowFocused = false;
             this.repositoryItemRibbonSearchEdit4.AutoHeight = false;
             editorButtonImageOptions1.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.True;
-            editorButtonImageOptions1.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("editorButtonImageOptions1.SvgImage")));
+            editorButtonImageOptions1.ImageUri.Uri = "windemoicons/scheduleroutlookdemo/scheduleroutlookdemo_editorbuttonimageoptions1";
             this.repositoryItemRibbonSearchEdit4.Buttons.AddRange(new DevExpress.XtraEditors.Controls.EditorButton[] {
             new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Search, "", -1, true, true, true, editorButtonImageOptions1, new DevExpress.Utils.KeyShortcut(System.Windows.Forms.Keys.None), serializableAppearanceObject1, serializableAppearanceObject2, serializableAppearanceObject3, serializableAppearanceObject4, "", null, null, DevExpress.Utils.ToolTipAnchor.Default),
             new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Clear, "", -1, true, false, false, editorButtonImageOptions2, new DevExpress.Utils.KeyShortcut(System.Windows.Forms.Keys.None), serializableAppearanceObject5, serializableAppearanceObject6, serializableAppearanceObject7, serializableAppearanceObject8, "", null, null, DevExpress.Utils.ToolTipAnchor.Default)});
@@ -876,7 +859,7 @@
             this.repositoryItemRibbonSearchEdit3.AllowFocused = false;
             this.repositoryItemRibbonSearchEdit3.AutoHeight = false;
             editorButtonImageOptions3.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.True;
-            editorButtonImageOptions3.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("editorButtonImageOptions3.SvgImage")));
+            editorButtonImageOptions3.ImageUri.Uri = "windemoicons/scheduleroutlookdemo/scheduleroutlookdemo_editorbuttonimageoptions1";
             this.repositoryItemRibbonSearchEdit3.Buttons.AddRange(new DevExpress.XtraEditors.Controls.EditorButton[] {
             new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Search, "", -1, true, true, true, editorButtonImageOptions3, new DevExpress.Utils.KeyShortcut(System.Windows.Forms.Keys.None), serializableAppearanceObject9, serializableAppearanceObject10, serializableAppearanceObject11, serializableAppearanceObject12, "", null, null, DevExpress.Utils.ToolTipAnchor.Default),
             new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Clear, "", -1, true, false, false, editorButtonImageOptions4, new DevExpress.Utils.KeyShortcut(System.Windows.Forms.Keys.None), serializableAppearanceObject13, serializableAppearanceObject14, serializableAppearanceObject15, serializableAppearanceObject16, "", null, null, DevExpress.Utils.ToolTipAnchor.Default)});
@@ -888,7 +871,7 @@
             this.repositoryItemRibbonSearchEdit2.AllowFocused = false;
             this.repositoryItemRibbonSearchEdit2.AutoHeight = false;
             editorButtonImageOptions5.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.True;
-            editorButtonImageOptions5.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("editorButtonImageOptions5.SvgImage")));
+            editorButtonImageOptions5.ImageUri.Uri = "windemoicons/scheduleroutlookdemo/scheduleroutlookdemo_editorbuttonimageoptions1";
             this.repositoryItemRibbonSearchEdit2.Buttons.AddRange(new DevExpress.XtraEditors.Controls.EditorButton[] {
             new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Search, "", -1, true, true, true, editorButtonImageOptions5, new DevExpress.Utils.KeyShortcut(System.Windows.Forms.Keys.None), serializableAppearanceObject17, serializableAppearanceObject18, serializableAppearanceObject19, serializableAppearanceObject20, "", null, null, DevExpress.Utils.ToolTipAnchor.Default),
             new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Clear, "", -1, true, false, false, editorButtonImageOptions6, new DevExpress.Utils.KeyShortcut(System.Windows.Forms.Keys.None), serializableAppearanceObject21, serializableAppearanceObject22, serializableAppearanceObject23, serializableAppearanceObject24, "", null, null, DevExpress.Utils.ToolTipAnchor.Default)});
@@ -900,7 +883,7 @@
             this.repositoryItemRibbonSearchEdit1.AllowFocused = false;
             this.repositoryItemRibbonSearchEdit1.AutoHeight = false;
             editorButtonImageOptions7.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.True;
-            editorButtonImageOptions7.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("editorButtonImageOptions7.SvgImage")));
+            editorButtonImageOptions7.ImageUri.Uri = "windemoicons/scheduleroutlookdemo/scheduleroutlookdemo_editorbuttonimageoptions1";
             this.repositoryItemRibbonSearchEdit1.Buttons.AddRange(new DevExpress.XtraEditors.Controls.EditorButton[] {
             new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Search, "", -1, true, true, true, editorButtonImageOptions7, new DevExpress.Utils.KeyShortcut(System.Windows.Forms.Keys.None), serializableAppearanceObject25, serializableAppearanceObject26, serializableAppearanceObject27, serializableAppearanceObject28, "", null, null, DevExpress.Utils.ToolTipAnchor.Default),
             new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Clear, "", -1, true, false, false, editorButtonImageOptions8, new DevExpress.Utils.KeyShortcut(System.Windows.Forms.Keys.None), serializableAppearanceObject29, serializableAppearanceObject30, serializableAppearanceObject31, serializableAppearanceObject32, "", null, null, DevExpress.Utils.ToolTipAnchor.Default)});

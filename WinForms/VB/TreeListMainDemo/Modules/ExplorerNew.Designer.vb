@@ -24,7 +24,6 @@ Namespace DevExpress.XtraTreeList.Demos
         ''' </summary>
         Private Sub InitializeComponent()
             Me.components = New System.ComponentModel.Container()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.XtraTreeList.Demos.ExplorerNew))
             Me.navigationTreeList = New DevExpress.XtraTreeList.TreeList()
             Me.navNameCol = New DevExpress.XtraTreeList.Columns.TreeListColumn()
             Me.svgImageCollection1 = New DevExpress.Utils.SvgImageCollection(Me.components)
@@ -138,8 +137,8 @@ Namespace DevExpress.XtraTreeList.Demos
             ' 
             Me.backButton.AllowFocus = False
             Me.backButton.ButtonStyle = DevExpress.XtraEditors.Controls.BorderStyles.NoBorder
+            Me.backButton.ImageOptions.ImageUri.Uri = "windemoicons/treelistmaindemo/treelistmaindemo_backbutton"
             Me.backButton.ImageOptions.Location = DevExpress.XtraEditors.ImageLocation.MiddleCenter
-            Me.backButton.ImageOptions.SvgImage = CType((resources.GetObject("backButton.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
             Me.backButton.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.backButton.Location = New System.Drawing.Point(7, 3)
             Me.backButton.MinimumSize = New System.Drawing.Size(26, 26)
@@ -154,8 +153,8 @@ Namespace DevExpress.XtraTreeList.Demos
             ' 
             Me.forwardButton.AllowFocus = False
             Me.forwardButton.ButtonStyle = DevExpress.XtraEditors.Controls.BorderStyles.NoBorder
+            Me.forwardButton.ImageOptions.ImageUri.Uri = "windemoicons/treelistmaindemo/treelistmaindemo_forwardbutton"
             Me.forwardButton.ImageOptions.Location = DevExpress.XtraEditors.ImageLocation.MiddleCenter
-            Me.forwardButton.ImageOptions.SvgImage = CType((resources.GetObject("forwardButton.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
             Me.forwardButton.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.forwardButton.Location = New System.Drawing.Point(41, 3)
             Me.forwardButton.MinimumSize = New System.Drawing.Size(26, 26)
@@ -171,8 +170,8 @@ Namespace DevExpress.XtraTreeList.Demos
             Me.recentButton.AllowFocus = False
             Me.recentButton.ButtonStyle = DevExpress.XtraEditors.Controls.BorderStyles.NoBorder
             Me.recentButton.Enabled = False
+            Me.recentButton.ImageOptions.ImageUri.Uri = "windemoicons/windemo_arrow2down"
             Me.recentButton.ImageOptions.Location = DevExpress.XtraEditors.ImageLocation.MiddleCenter
-            Me.recentButton.ImageOptions.SvgImage = CType((resources.GetObject("recentButton.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
             Me.recentButton.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.recentButton.Location = New System.Drawing.Point(75, 3)
             Me.recentButton.MinimumSize = New System.Drawing.Size(26, 26)
@@ -188,8 +187,8 @@ Namespace DevExpress.XtraTreeList.Demos
             ' 
             Me.upButton.AllowFocus = False
             Me.upButton.ButtonStyle = DevExpress.XtraEditors.Controls.BorderStyles.NoBorder
+            Me.upButton.ImageOptions.ImageUri.Uri = "windemoicons/windemo_btnupto"
             Me.upButton.ImageOptions.Location = DevExpress.XtraEditors.ImageLocation.MiddleCenter
-            Me.upButton.ImageOptions.SvgImage = CType((resources.GetObject("upButton.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
             Me.upButton.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.upButton.Location = New System.Drawing.Point(109, 3)
             Me.upButton.MinimumSize = New System.Drawing.Size(26, 26)

@@ -62,10 +62,10 @@ namespace DevExpress.HTML.Demos {
             // 
             this.codeViewerPanel.Controls.Add(this.templateViewer);
             this.codeViewerPanel.Dock = System.Windows.Forms.DockStyle.Right;
-            this.codeViewerPanel.Location = new System.Drawing.Point(582, 0);
+            this.codeViewerPanel.Location = new System.Drawing.Point(446, 0);
             this.codeViewerPanel.Margin = new System.Windows.Forms.Padding(0);
             this.codeViewerPanel.Name = "codeViewerPanel";
-            this.codeViewerPanel.Size = new System.Drawing.Size(495, 612);
+            this.codeViewerPanel.Size = new System.Drawing.Size(495, 575);
             this.codeViewerPanel.TabIndex = 1;
             this.codeViewerPanel.Text = "sidePanel1";
             // 
@@ -75,7 +75,7 @@ namespace DevExpress.HTML.Demos {
             this.templateViewer.Location = new System.Drawing.Point(1, 0);
             this.templateViewer.Margin = new System.Windows.Forms.Padding(6);
             this.templateViewer.Name = "templateViewer";
-            this.templateViewer.Size = new System.Drawing.Size(494, 612);
+            this.templateViewer.Size = new System.Drawing.Size(494, 575);
             this.templateViewer.TabIndex = 0;
             // 
             // alertControl1
@@ -127,7 +127,7 @@ namespace DevExpress.HTML.Demos {
             // 
             this.buttonPanel.SetColumn(this.showAlertButton, 1);
             this.showAlertButton.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.showAlertButton.Location = new System.Drawing.Point(184, 2);
+            this.showAlertButton.Location = new System.Drawing.Point(116, 2);
             this.showAlertButton.Margin = new System.Windows.Forms.Padding(2);
             this.showAlertButton.Name = "showAlertButton";
             this.buttonPanel.SetRow(this.showAlertButton, 0);
@@ -154,29 +154,29 @@ namespace DevExpress.HTML.Demos {
             new DevExpress.Utils.Layout.TablePanelRow(DevExpress.Utils.Layout.TablePanelEntityStyle.Relative, 36F),
             new DevExpress.Utils.Layout.TablePanelRow(DevExpress.Utils.Layout.TablePanelEntityStyle.AutoSize, 26F),
             new DevExpress.Utils.Layout.TablePanelRow(DevExpress.Utils.Layout.TablePanelEntityStyle.Absolute, 177F)});
-            this.mainPanel.Size = new System.Drawing.Size(582, 612);
+            this.mainPanel.Size = new System.Drawing.Size(446, 575);
             this.mainPanel.TabIndex = 6;
             // 
             // propertiesSeparator
             // 
             this.mainPanel.SetColumn(this.propertiesSeparator, 0);
-            this.propertiesSeparator.Location = new System.Drawing.Point(0, 434);
+            this.propertiesSeparator.Location = new System.Drawing.Point(0, 396);
             this.propertiesSeparator.Margin = new System.Windows.Forms.Padding(0);
             this.propertiesSeparator.Name = "propertiesSeparator";
             this.propertiesSeparator.Padding = new System.Windows.Forms.Padding(0);
             this.mainPanel.SetRow(this.propertiesSeparator, 3);
-            this.propertiesSeparator.Size = new System.Drawing.Size(582, 2);
+            this.propertiesSeparator.Size = new System.Drawing.Size(446, 2);
             this.propertiesSeparator.TabIndex = 11;
             // 
             // htmlPreview
             // 
             this.mainPanel.SetColumn(this.htmlPreview, 0);
             this.htmlPreview.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.htmlPreview.Location = new System.Drawing.Point(2, 32);
+            this.htmlPreview.Location = new System.Drawing.Point(2, 29);
             this.htmlPreview.Margin = new System.Windows.Forms.Padding(2);
             this.htmlPreview.Name = "htmlPreview";
             this.mainPanel.SetRow(this.htmlPreview, 1);
-            this.htmlPreview.Size = new System.Drawing.Size(578, 293);
+            this.htmlPreview.Size = new System.Drawing.Size(442, 267);
             this.htmlPreview.TabIndex = 10;
             // 
             // buttonPanel
@@ -188,14 +188,14 @@ namespace DevExpress.HTML.Demos {
             new DevExpress.Utils.Layout.TablePanelColumn(DevExpress.Utils.Layout.TablePanelEntityStyle.Relative, 26F)});
             this.buttonPanel.Controls.Add(this.showAlertButton);
             this.buttonPanel.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.buttonPanel.Location = new System.Drawing.Point(2, 327);
+            this.buttonPanel.Location = new System.Drawing.Point(2, 298);
             this.buttonPanel.Margin = new System.Windows.Forms.Padding(2, 0, 2, 2);
             this.buttonPanel.Name = "buttonPanel";
             this.mainPanel.SetRow(this.buttonPanel, 2);
             this.buttonPanel.Rows.AddRange(new DevExpress.Utils.Layout.TablePanelRow[] {
             new DevExpress.Utils.Layout.TablePanelRow(DevExpress.Utils.Layout.TablePanelEntityStyle.AutoSize, 40F),
             new DevExpress.Utils.Layout.TablePanelRow(DevExpress.Utils.Layout.TablePanelEntityStyle.Relative, 50F)});
-            this.buttonPanel.Size = new System.Drawing.Size(578, 105);
+            this.buttonPanel.Size = new System.Drawing.Size(442, 96);
             this.buttonPanel.TabIndex = 9;
             // 
             // propertiesPanel
@@ -207,23 +207,23 @@ namespace DevExpress.HTML.Demos {
             this.propertiesPanel.Controls.Add(this.alertInfoProperties);
             this.propertiesPanel.Controls.Add(this.alertControlProperties);
             this.propertiesPanel.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.propertiesPanel.Location = new System.Drawing.Point(2, 438);
+            this.propertiesPanel.Location = new System.Drawing.Point(2, 400);
             this.propertiesPanel.Margin = new System.Windows.Forms.Padding(2);
             this.propertiesPanel.Name = "propertiesPanel";
             this.mainPanel.SetRow(this.propertiesPanel, 4);
             this.propertiesPanel.Rows.AddRange(new DevExpress.Utils.Layout.TablePanelRow[] {
             new DevExpress.Utils.Layout.TablePanelRow(DevExpress.Utils.Layout.TablePanelEntityStyle.AutoSize, 26F)});
-            this.propertiesPanel.Size = new System.Drawing.Size(578, 172);
+            this.propertiesPanel.Size = new System.Drawing.Size(442, 173);
             this.propertiesPanel.TabIndex = 8;
             // 
             // alertInfoProperties
             // 
             this.propertiesPanel.SetColumn(this.alertInfoProperties, 1);
             this.alertInfoProperties.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.alertInfoProperties.Location = new System.Drawing.Point(292, 3);
+            this.alertInfoProperties.Location = new System.Drawing.Point(224, 3);
             this.alertInfoProperties.Name = "alertInfoProperties";
             this.propertiesPanel.SetRow(this.alertInfoProperties, 0);
-            this.alertInfoProperties.Size = new System.Drawing.Size(283, 166);
+            this.alertInfoProperties.Size = new System.Drawing.Size(215, 167);
             this.alertInfoProperties.TabIndex = 0;
             // 
             // alertControlProperties
@@ -233,7 +233,7 @@ namespace DevExpress.HTML.Demos {
             this.alertControlProperties.Location = new System.Drawing.Point(3, 3);
             this.alertControlProperties.Name = "alertControlProperties";
             this.propertiesPanel.SetRow(this.alertControlProperties, 0);
-            this.alertControlProperties.Size = new System.Drawing.Size(283, 166);
+            this.alertControlProperties.Size = new System.Drawing.Size(215, 167);
             this.alertControlProperties.TabIndex = 0;
             // 
             // AlertControlModule
@@ -245,7 +245,7 @@ namespace DevExpress.HTML.Demos {
             this.Controls.Add(this.codeViewerPanel);
             this.Margin = new System.Windows.Forms.Padding(4);
             this.Name = "AlertControlModule";
-            this.Size = new System.Drawing.Size(1077, 612);
+            this.Size = new System.Drawing.Size(941, 575);
             this.codeViewerPanel.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.svgImageCollection2)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.mainPanel)).EndInit();

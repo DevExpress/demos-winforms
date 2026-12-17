@@ -29,7 +29,6 @@ Namespace DevExpress.XtraLayout.Demos
             Dim gridFormatRule1 As DevExpress.XtraGrid.GridFormatRule = New DevExpress.XtraGrid.GridFormatRule()
             Dim formatConditionRule3ColorScale1 As DevExpress.XtraEditors.FormatConditionRule3ColorScale = New DevExpress.XtraEditors.FormatConditionRule3ColorScale()
             Dim lineSparklineView1 As DevExpress.Sparkline.LineSparklineView = New DevExpress.Sparkline.LineSparklineView()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.XtraLayout.Demos.EmployeeSales))
             Dim buttonImageOptions1 As DevExpress.XtraEditors.ButtonsPanelControl.ButtonImageOptions = New DevExpress.XtraEditors.ButtonsPanelControl.ButtonImageOptions()
             Me.dsOrder = New DevExpress.XtraLayout.Demos.dsOrder()
             Me.bandGridControl = New DevExpress.XtraGrid.GridControl()
@@ -368,8 +367,7 @@ Namespace DevExpress.XtraLayout.Demos
             Me.repositoryItemHypertextLabel1.BorderStyle = DevExpress.XtraEditors.Controls.BorderStyles.NoBorder
             Me.repositoryItemHypertextLabel1.ButtonsStyle = DevExpress.XtraEditors.Controls.BorderStyles.NoBorder
             Me.repositoryItemHypertextLabel1.ContextImageOptions.Alignment = DevExpress.XtraEditors.ContextImageAlignment.Far
-            Me.repositoryItemHypertextLabel1.ContextImageOptions.SvgImage = CType((resources.GetObject("repositoryItemHypertextLabel1.ContextImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
-            Me.repositoryItemHypertextLabel1.ContextImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
+            Me.repositoryItemHypertextLabel1.ContextImageOptions.ImageUri.Uri = "icon%20builder/actions_edit"
             Me.repositoryItemHypertextLabel1.Name = "repositoryItemHypertextLabel1"
             AddHandler Me.repositoryItemHypertextLabel1.Click, New System.EventHandler(AddressOf Me.repositoryItemHypertextLabel1_Click)
             ' 
@@ -601,7 +599,7 @@ Namespace DevExpress.XtraLayout.Demos
             ' 
             ' layoutControlGroup2
             ' 
-            buttonImageOptions1.SvgImage = CType((resources.GetObject("buttonImageOptions1.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            buttonImageOptions1.ImageUri.Uri = "dashboards/gridresetcolumnwidths"
             buttonImageOptions1.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.layoutControlGroup2.CustomHeaderButtons.AddRange(New DevExpress.XtraEditors.ButtonPanel.IBaseButton() {New DevExpress.XtraEditors.ButtonsPanelControl.GroupBoxButton("Reset", False, buttonImageOptions1, DevExpress.XtraBars.Docking2010.ButtonStyle.PushButton, "Reset", -1, True, Nothing, True, False, True, Nothing, -1)})
             Me.layoutControlGroup2.GroupStyle = DevExpress.Utils.GroupStyle.Title

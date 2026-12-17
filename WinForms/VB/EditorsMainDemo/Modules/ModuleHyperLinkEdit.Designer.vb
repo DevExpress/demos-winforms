@@ -18,7 +18,6 @@ Namespace DevExpress.XtraEditors.Demos
         ''' the contents of this method with the code editor.
         ''' </summary>
         Private Sub InitializeComponent()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.XtraEditors.Demos.ModuleHyperLinkEdit))
             Dim editorButtonImageOptions1 As DevExpress.XtraEditors.Controls.EditorButtonImageOptions = New DevExpress.XtraEditors.Controls.EditorButtonImageOptions()
             Dim serializableAppearanceObject1 As DevExpress.Utils.SerializableAppearanceObject = New DevExpress.Utils.SerializableAppearanceObject()
             Dim serializableAppearanceObject2 As DevExpress.Utils.SerializableAppearanceObject = New DevExpress.Utils.SerializableAppearanceObject()
@@ -217,8 +216,7 @@ Namespace DevExpress.XtraEditors.Demos
             Me.hyperLinkEditSample.Location = New System.Drawing.Point(32, 190)
             Me.hyperLinkEditSample.Name = "hyperLinkEditSample"
             Me.hyperLinkEditSample.Properties.Caption = "DevExpress on the Web"
-            Me.hyperLinkEditSample.Properties.ContextImageOptions.SvgImage = CType((resources.GetObject("hyperLinkEditSample.Properties.ContextImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
-            Me.hyperLinkEditSample.Properties.ContextImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
+            Me.hyperLinkEditSample.Properties.ContextImageOptions.ImageUri.Uri = "business%20objects/bo_address"
             Me.hyperLinkEditSample.Size = New System.Drawing.Size(216, 20)
             Me.hyperLinkEditSample.StyleController = Me.layoutControl1
             Me.hyperLinkEditSample.TabIndex = 0
@@ -432,8 +430,7 @@ Namespace DevExpress.XtraEditors.Demos
             editorButtonImageOptions1.EnableTransparency = False
             Me.hyperLinkEdit2.Properties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Glyph, "Online Order", -1, True, True, False, editorButtonImageOptions1, New DevExpress.Utils.KeyShortcut(System.Windows.Forms.Keys.None), serializableAppearanceObject1, serializableAppearanceObject2, serializableAppearanceObject3, serializableAppearanceObject4, "", Nothing, Nothing, DevExpress.Utils.ToolTipAnchor.[Default])})
             Me.hyperLinkEdit2.Properties.Caption = "Technologies"
-            Me.hyperLinkEdit2.Properties.ContextImageOptions.SvgImage = CType((resources.GetObject("hyperLinkEdit2.Properties.ContextImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
-            Me.hyperLinkEdit2.Properties.ContextImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
+            Me.hyperLinkEdit2.Properties.ContextImageOptions.ImageUri.Uri = "windemoicons/editorsmaindemo/editorsmaindemo_hyperlinkedit2"
             Me.hyperLinkEdit2.Size = New System.Drawing.Size(216, 22)
             Me.hyperLinkEdit2.StyleController = Me.layoutControl2
             Me.hyperLinkEdit2.TabIndex = 8
@@ -451,8 +448,7 @@ Namespace DevExpress.XtraEditors.Demos
             Me.hyperLinkEdit1.Properties.BorderStyle = DevExpress.XtraEditors.Controls.BorderStyles.UltraFlat
             Me.hyperLinkEdit1.Properties.Caption = "Mail message to support"
             Me.hyperLinkEdit1.Properties.ContextImageOptions.Alignment = DevExpress.XtraEditors.ContextImageAlignment.Far
-            Me.hyperLinkEdit1.Properties.ContextImageOptions.SvgImage = CType((resources.GetObject("hyperLinkEdit1.Properties.ContextImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
-            Me.hyperLinkEdit1.Properties.ContextImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
+            Me.hyperLinkEdit1.Properties.ContextImageOptions.ImageUri.Uri = "windemoicons/windemo_contactus"
             Me.hyperLinkEdit1.Properties.LinkColor = System.Drawing.Color.OrangeRed
             Me.hyperLinkEdit1.Size = New System.Drawing.Size(216, 20)
             Me.hyperLinkEdit1.StyleController = Me.layoutControl2

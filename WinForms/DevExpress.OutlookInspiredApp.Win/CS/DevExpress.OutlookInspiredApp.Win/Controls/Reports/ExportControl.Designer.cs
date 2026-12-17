@@ -56,8 +56,7 @@ namespace DevExpress.DevAV {
             
             
             
-            this.btnExport.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.btnExport.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.icon-export-40.png";
+            this.btnExport.ImageOptions.ImageUri.Uri = "icon/save_export";
             this.btnExport.ImageOptions.Location = DevExpress.XtraEditors.ImageLocation.TopCenter;
             this.btnExport.Location = new System.Drawing.Point(40, 89);
             this.btnExport.MaximumSize = new System.Drawing.Size(75, 75);

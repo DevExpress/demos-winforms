@@ -1,11 +1,11 @@
 Imports System.Drawing
+Imports DevExpress.IconLibrary
 Imports System.Windows.Forms
 Imports DevExpress.DevAV.Presenters
 Imports DevExpress.DevAV.ViewModels
 Imports DevExpress.DXperience.Demos
 Imports System
 Imports DevExpress.DevAV.Modules.Helpers
-Imports DevExpress.DevAV.Common.Utils
 
 Namespace DevExpress.DevAV.Modules
 
@@ -31,7 +31,6 @@ Namespace DevExpress.DevAV.Modules
             InitViewKind()
             InitViewLayout()
             InitEditors()
-            SwapFluentIcons(Me)
         End Sub
 
         Protected Overrides Sub OnDisposing()
@@ -172,14 +171,14 @@ Namespace DevExpress.DevAV.Modules
                 .Build();
         }
 #End If
-        Const statusResourcePath As String = "DevExpress.DevAV.Resources.Orders."
-
         Private Sub InitEditors()
-            colPaymentStatus.ImageOptions.ImageUri.ResourceType = GetType(MainForm)
-            colPaymentStatus.ImageOptions.ImageUri.Uri = GetFluentIconName(statusResourcePath & "Payment.svg")
+            Dim paymentIcon = Icons.Wallet
+            paymentIcon.Size = IconSize.Size16
+            colPaymentStatus.ImageOptions.ImageUri.Uri = paymentIcon
             colPaymentStatus.ColumnEdit = EditorHelpers.CreatePaymentStatusImageComboBox(LookAndFeel, Nothing, gridControl.RepositoryItems)
-            colShipmentStatus.ImageOptions.ImageUri.ResourceType = GetType(MainForm)
-            colShipmentStatus.ImageOptions.ImageUri.Uri = GetFluentIconName(statusResourcePath & "Shipment.svg")
+            Dim shipmentIcon = Icons.DeliveryTruck
+            shipmentIcon.Size = IconSize.Size16
+            colShipmentStatus.ImageOptions.ImageUri.Uri = shipmentIcon
             colShipmentStatus.ColumnEdit = EditorHelpers.CreateShipmentStatusImageComboBox(LookAndFeel, Nothing, gridControl.RepositoryItems)
         End Sub
 

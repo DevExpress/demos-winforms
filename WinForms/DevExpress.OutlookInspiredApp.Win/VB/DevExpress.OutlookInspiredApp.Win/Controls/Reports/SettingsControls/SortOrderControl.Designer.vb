@@ -48,8 +48,7 @@ Namespace DevExpress.DevAV
             Me.settingsLayout.TabIndex = 3
             Me.btnAscendingOrder.Checked = True
             Me.btnAscendingOrder.GroupIndex = 1
-            Me.btnAscendingOrder.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.btnAscendingOrder.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.SortDesc.svg"
+            Me.btnAscendingOrder.ImageUri.Uri = "icon/content_sort_descending;Neutral"
             Me.btnAscendingOrder.Location = New System.Drawing.Point(0, 0)
             Me.btnAscendingOrder.MaximumSize = New System.Drawing.Size(0, 40)
             Me.btnAscendingOrder.MinimumSize = New System.Drawing.Size(0, 40)
@@ -61,8 +60,7 @@ Namespace DevExpress.DevAV
             Me.btnAscendingOrder.Text = "Ascending Order"
             AddHandler Me.btnAscendingOrder.CheckedChanged, New System.EventHandler(AddressOf Me.btnAscendingOrder_CheckedChanged)
             Me.btnDescendingOrder.GroupIndex = 1
-            Me.btnDescendingOrder.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.btnDescendingOrder.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.SortAsc.svg"
+            Me.btnDescendingOrder.ImageUri.Uri = "icon/content_sort_ascending;Neutral"
             Me.btnDescendingOrder.Location = New System.Drawing.Point(0, 40)
             Me.btnDescendingOrder.MaximumSize = New System.Drawing.Size(0, 40)
             Me.btnDescendingOrder.MinimumSize = New System.Drawing.Size(0, 40)

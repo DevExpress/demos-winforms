@@ -22,16 +22,11 @@ Namespace DevExpress.AI.Demos
             behavior = SmartSearchBehavior.Create(GetType(SmartSearchRibbonBehaviorSource))
             AddHandler behavior.Properties.Events.OperationFailed, AddressOf OnOperationFailed
             behaviorManager1.SetBehaviors(ribbonControl, New Utils.Behaviors.Behavior() {behavior})
-            UpdatePaddings()
         End Sub
 
         Protected Overrides Sub OnLookAndFeelChanged()
             MyBase.OnLookAndFeelChanged()
             pictureEdit1.BackColor = tablePanel1.BackColor
-        End Sub
-
-        Protected Overrides Sub UpdatePaddings()
-            UpdateBottomSpacings(layoutControlItem2, ucDisclaimerPanel1.RoundedPanelOffset)
         End Sub
 
         Private Sub RibbonControl_UnMerge(ByVal sender As Object, ByVal e As RibbonMergeEventArgs)

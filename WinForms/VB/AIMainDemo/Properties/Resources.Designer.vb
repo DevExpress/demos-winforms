@@ -84,29 +84,9 @@ Namespace DevExpress.AI.Demos.Properties
         ''' <summary>
         '''   Looks up a localized resource of type System.Drawing.Bitmap.
         ''' </summary>
-        Friend Shared ReadOnly Property ai_expression_Thumb As System.Drawing.Bitmap
-            Get
-                Dim obj As Object = DevExpress.AI.Demos.Properties.Resources.ResourceManager.GetObject("ai_expression_Thumb", DevExpress.AI.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), System.Drawing.Bitmap)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type System.Drawing.Bitmap.
-        ''' </summary>
         Friend Shared ReadOnly Property ai_reports_chatGuide As System.Drawing.Bitmap
             Get
                 Dim obj As Object = DevExpress.AI.Demos.Properties.Resources.ResourceManager.GetObject("ai_reports_chatGuide", DevExpress.AI.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), System.Drawing.Bitmap)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type System.Drawing.Bitmap.
-        ''' </summary>
-        Friend Shared ReadOnly Property ai_reports_chatThumb As System.Drawing.Bitmap
-            Get
-                Dim obj As Object = DevExpress.AI.Demos.Properties.Resources.ResourceManager.GetObject("ai_reports_chatThumb", DevExpress.AI.Demos.Properties.Resources.resourceCulture)
                 Return CType((obj), System.Drawing.Bitmap)
             End Get
         End Property
@@ -134,16 +114,6 @@ Namespace DevExpress.AI.Demos.Properties
         ''' <summary>
         '''   Looks up a localized resource of type System.Drawing.Bitmap.
         ''' </summary>
-        Friend Shared ReadOnly Property ai_reports_localizationThumb As System.Drawing.Bitmap
-            Get
-                Dim obj As Object = DevExpress.AI.Demos.Properties.Resources.ResourceManager.GetObject("ai_reports_localizationThumb", DevExpress.AI.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), System.Drawing.Bitmap)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type System.Drawing.Bitmap.
-        ''' </summary>
         Friend Shared ReadOnly Property ai_reports_test_dataGuide As System.Drawing.Bitmap
             Get
                 Dim obj As Object = DevExpress.AI.Demos.Properties.Resources.ResourceManager.GetObject("ai_reports_test_dataGuide", DevExpress.AI.Demos.Properties.Resources.resourceCulture)
@@ -151,12 +121,65 @@ Namespace DevExpress.AI.Demos.Properties
             End Get
         End Property
 
-        ''' <summary>
-        '''   Looks up a localized resource of type System.Drawing.Bitmap.
-        ''' </summary>
-        Friend Shared ReadOnly Property ai_reports_test_dataThumb As System.Drawing.Bitmap
+        Friend Shared ReadOnly Property ai_reports_troubleshooterGuide As System.Drawing.Bitmap
             Get
-                Dim obj As Object = DevExpress.AI.Demos.Properties.Resources.ResourceManager.GetObject("ai_reports_test_dataThumb", DevExpress.AI.Demos.Properties.Resources.resourceCulture)
+                Dim obj As Object = DevExpress.AI.Demos.Properties.Resources.ResourceManager.GetObject("ai_reports_troubleshooterGuide", DevExpress.AI.Demos.Properties.Resources.resourceCulture)
+                Return CType((obj), System.Drawing.Bitmap)
+            End Get
+        End Property
+
+        Friend Shared ReadOnly Property ai_reports_optimizerGuide As System.Drawing.Bitmap
+            Get
+                Dim obj As Object = DevExpress.AI.Demos.Properties.Resources.ResourceManager.GetObject("ai_reports_optimizerGuide", DevExpress.AI.Demos.Properties.Resources.resourceCulture)
+                Return CType((obj), System.Drawing.Bitmap)
+            End Get
+        End Property
+
+        Friend Shared ReadOnly Property ai_reports_localizationGuideDark As System.Drawing.Bitmap
+            Get
+                Dim obj As Object = DevExpress.AI.Demos.Properties.Resources.ResourceManager.GetObject("ai_reports_localizationGuideDark", DevExpress.AI.Demos.Properties.Resources.resourceCulture)
+                Return CType((obj), System.Drawing.Bitmap)
+            End Get
+        End Property
+
+        Friend Shared ReadOnly Property ai_reports_wizardGuideDark As System.Drawing.Bitmap
+            Get
+                Dim obj As Object = DevExpress.AI.Demos.Properties.Resources.ResourceManager.GetObject("ai_reports_wizardGuideDark", DevExpress.AI.Demos.Properties.Resources.resourceCulture)
+                Return CType((obj), System.Drawing.Bitmap)
+            End Get
+        End Property
+
+        Friend Shared ReadOnly Property ai_reports_chatGuideDark As System.Drawing.Bitmap
+            Get
+                Dim obj As Object = DevExpress.AI.Demos.Properties.Resources.ResourceManager.GetObject("ai_reports_chatGuideDark", DevExpress.AI.Demos.Properties.Resources.resourceCulture)
+                Return CType((obj), System.Drawing.Bitmap)
+            End Get
+        End Property
+
+        Friend Shared ReadOnly Property ai_reports_test_dataGuideDark As System.Drawing.Bitmap
+            Get
+                Dim obj As Object = DevExpress.AI.Demos.Properties.Resources.ResourceManager.GetObject("ai_reports_test_dataGuideDark", DevExpress.AI.Demos.Properties.Resources.resourceCulture)
+                Return CType((obj), System.Drawing.Bitmap)
+            End Get
+        End Property
+
+        Friend Shared ReadOnly Property ai_reports_expressionGuideDark As System.Drawing.Bitmap
+            Get
+                Dim obj As Object = DevExpress.AI.Demos.Properties.Resources.ResourceManager.GetObject("ai_reports_expressionGuideDark", DevExpress.AI.Demos.Properties.Resources.resourceCulture)
+                Return CType((obj), System.Drawing.Bitmap)
+            End Get
+        End Property
+
+        Friend Shared ReadOnly Property ai_reports_troubleshooterGuideDark As System.Drawing.Bitmap
+            Get
+                Dim obj As Object = DevExpress.AI.Demos.Properties.Resources.ResourceManager.GetObject("ai_reports_troubleshooterGuideDark", DevExpress.AI.Demos.Properties.Resources.resourceCulture)
+                Return CType((obj), System.Drawing.Bitmap)
+            End Get
+        End Property
+
+        Friend Shared ReadOnly Property ai_reports_optimizerGuideDark As System.Drawing.Bitmap
+            Get
+                Dim obj As Object = DevExpress.AI.Demos.Properties.Resources.ResourceManager.GetObject("ai_reports_optimizerGuideDark", DevExpress.AI.Demos.Properties.Resources.resourceCulture)
                 Return CType((obj), System.Drawing.Bitmap)
             End Get
         End Property
@@ -167,16 +190,6 @@ Namespace DevExpress.AI.Demos.Properties
         Friend Shared ReadOnly Property ai_reports_wizardGuide As System.Drawing.Bitmap
             Get
                 Dim obj As Object = DevExpress.AI.Demos.Properties.Resources.ResourceManager.GetObject("ai_reports_wizardGuide", DevExpress.AI.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), System.Drawing.Bitmap)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type System.Drawing.Bitmap.
-        ''' </summary>
-        Friend Shared ReadOnly Property ai_reports_wizardThumb As System.Drawing.Bitmap
-            Get
-                Dim obj As Object = DevExpress.AI.Demos.Properties.Resources.ResourceManager.GetObject("ai_reports_wizardThumb", DevExpress.AI.Demos.Properties.Resources.resourceCulture)
                 Return CType((obj), System.Drawing.Bitmap)
             End Get
         End Property

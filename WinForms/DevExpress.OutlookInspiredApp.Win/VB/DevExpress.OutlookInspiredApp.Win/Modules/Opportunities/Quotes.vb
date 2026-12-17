@@ -2,7 +2,6 @@ Imports System
 Imports System.Drawing
 Imports System.Linq
 Imports System.Windows.Forms
-Imports DevExpress.DevAV.Common.Utils
 Imports DevExpress.DevAV.Modules.Helpers
 Imports DevExpress.DevAV.ViewModels
 Imports DevExpress.Utils.MVVM
@@ -33,7 +32,6 @@ Namespace DevExpress.DevAV.Modules
             InitViewKind()
             InitViewLayout()
             InitEditors()
-            SwapFluentIcons(Me)
         End Sub
 
         Private Sub ConfigurePivot()

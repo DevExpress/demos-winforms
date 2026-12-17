@@ -130,15 +130,15 @@ namespace DevExpress.XtraDialogs.Demos {
         void CreateVirtualHierarchy(List<VehiclesData.Model> models, NodesCollection nodes) {
             var fromDataBaseNode = new VirtualFolderNode(@"(DevAVDb)\Vehicles (SQL Server)");
             fromDataBaseNode.AutoExpand = false;
-            fromDataBaseNode.ImageOptions.SvgImage = Properties.Resources.database;
+            fromDataBaseNode.ImageOptions.ImageUri.Uri = "icon%20builder/actions_database";
             var fromWebAPINode = new VirtualFolderNode(@"https:\\api.devav.com\getVehicles (Web API)");
             fromWebAPINode.AutoExpand = true;
-            fromWebAPINode.ImageOptions.SvgImage = Properties.Resources.network;
+            fromWebAPINode.ImageOptions.ImageUri.Uri = "business%20objects/bo_category";
             foreach(var model in models) {
                 VirtualFolderNode trademarkNode = null;
                 if(!trademarkNodes.TryGetValue(model.TrademarkName, out trademarkNode)) {
                     trademarkNode = new VirtualFolderNode(model.TrademarkName);
-                    trademarkNode.ImageOptions.SvgImage = Properties.Resources.folder;
+                    trademarkNode.ImageOptions.ImageUri.Uri = "icon%20builder/actions_folderclose";
                     trademarkNode.TypeName = "Trademark";
                     trademarkNode.Tag = model.Trademarks[model.Trademark - 1];
                     fromDataBaseNode.Nodes.Add(trademarkNode);
@@ -147,14 +147,14 @@ namespace DevExpress.XtraDialogs.Demos {
                 VirtualFolderNode styleNode = null;
                 if(!stylesNodes.TryGetValue(model.BodyStyleName, out styleNode)) {
                     styleNode = new VirtualFolderNode(model.BodyStyleName);
-                    styleNode.ImageOptions.SvgImage = Properties.Resources.folder;
+                    styleNode.ImageOptions.ImageUri.Uri = "icon%20builder/actions_folderclose";
                     styleNode.TypeName = "Category";
                     styleNode.Tag = model.BodyStyles[model.BodyStyle - 1];
                     fromWebAPINode.Nodes.Add(styleNode);
                     stylesNodes.Add(model.BodyStyleName, styleNode);
                 }
                 var carNode = new VirtualItemNode(model.Name + ".car");
-                carNode.ImageOptions.SvgImage = Properties.Resources.car;
+                carNode.ImageOptions.ImageUri.Uri = "icon%20builder/travel_car";
                 carNode.TypeName = "Car";
                 carNode.Tag = model;
                 trademarkNode.Nodes.Add(carNode);

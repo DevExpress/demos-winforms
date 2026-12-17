@@ -17,7 +17,6 @@
         /// </summary>
         private void InitializeComponent() {
             this.components = new System.ComponentModel.Container();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Pie3DDoughnut3DFunnel3DViewsDemo));
             DevExpress.XtraCharts.SimpleDiagram3D simpleDiagram3D1 = new DevExpress.XtraCharts.SimpleDiagram3D();
             DevExpress.XtraCharts.Series series1 = new DevExpress.XtraCharts.Series();
             DevExpress.XtraCharts.Pie3DSeriesLabel pie3DSeriesLabel1 = new DevExpress.XtraCharts.Pie3DSeriesLabel();
@@ -206,8 +205,7 @@
             this.documentPie3D.ControlName = "dockPanelPie3D";
             this.documentPie3D.FloatLocation = new System.Drawing.Point(0, 0);
             this.documentPie3D.FloatSize = new System.Drawing.Size(200, 200);
-            this.documentPie3D.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("documentPie3D.ImageOptions.SvgImage")));
-            this.documentPie3D.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
+            this.documentPie3D.ImageOptions.ImageUri.Uri = "chart/charttype_pie3d";
             this.documentPie3D.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.False;
             this.documentPie3D.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.True;
             this.documentPie3D.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.False;
@@ -218,8 +216,7 @@
             this.documentDoughnut3D.ControlName = "dockPanelDoughnut3D";
             this.documentDoughnut3D.FloatLocation = new System.Drawing.Point(0, 0);
             this.documentDoughnut3D.FloatSize = new System.Drawing.Size(200, 200);
-            this.documentDoughnut3D.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("documentDoughnut3D.ImageOptions.SvgImage")));
-            this.documentDoughnut3D.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
+            this.documentDoughnut3D.ImageOptions.ImageUri.Uri = "chart/charttype_doughnut3d";
             this.documentDoughnut3D.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.False;
             this.documentDoughnut3D.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.True;
             this.documentDoughnut3D.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.False;
@@ -230,8 +227,7 @@
             this.documentFunnel3D.ControlName = "dockPanelFunnel3D";
             this.documentFunnel3D.FloatLocation = new System.Drawing.Point(0, 0);
             this.documentFunnel3D.FloatSize = new System.Drawing.Size(200, 200);
-            this.documentFunnel3D.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("documentFunnel3D.ImageOptions.SvgImage")));
-            this.documentFunnel3D.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
+            this.documentFunnel3D.ImageOptions.ImageUri.Uri = "chart/charttype_funnel3d";
             this.documentFunnel3D.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.False;
             this.documentFunnel3D.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.True;
             this.documentFunnel3D.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.False;

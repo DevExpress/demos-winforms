@@ -1,5 +1,6 @@
 namespace DevExpress.DevAV.Modules {
     using System;
+    using DevExpress.IconLibrary;
     using System.Drawing;
     using DevExpress.DevAV;
     using DevExpress.DevAV.Common.Utils;
@@ -46,6 +47,7 @@ namespace DevExpress.DevAV.Modules {
             cbMailTemplate.EditValue = mailTemplate;
             LoadTemplate(mailTemplate);
             SynchronizeCurrentRecordWithRichEdit();
+            richEditControl.Document.Fields.Update();
         }
         void LoadTemplate(EmployeeMailTemplate mailTemplate) {
             string template = (mailTemplate.ToFileName() + ".docx");
@@ -85,7 +87,6 @@ namespace DevExpress.DevAV.Modules {
             gridView.FocusedRowObjectChanged += gridView_FocusedRowObjectChanged;
 
             cbMailTemplate.Properties.Items.AddEnum<EmployeeMailTemplate>();
-            
             cbMailTemplate.Properties.SmallImages = CreateSvgImageCollection();
             foreach(DevExpress.XtraEditors.Controls.ImageComboBoxItem item in cbMailTemplate.Properties.Items)
                 item.ImageIndex = (int)(EmployeeMailTemplate)item.Value;
@@ -95,21 +96,11 @@ namespace DevExpress.DevAV.Modules {
         static SvgImageCollection CreateSvgImageCollection() {
             SvgImageCollection ret = new SvgImageCollection();
             ret.ImageSize = new Size(16, 16);
-            ret.Add(SvgImage.FromResources(FluentIconHelper.GetFluentIconName("icon_employee_quick_award_16"), typeof(MainForm).Assembly));
-            ret.Add(SvgImage.FromResources(FluentIconHelper.GetFluentIconName("icon_employee_quick_probation_notice_16"), typeof(MainForm).Assembly));
-            ret.Add(SvgImage.FromResources(FluentIconHelper.GetFluentIconName("icon_employee_quick_excellence_16"), typeof(MainForm).Assembly));
-            ret.Add(SvgImage.FromResources(FluentIconHelper.GetFluentIconName("icon_employee_quick_thank_16"), typeof(MainForm).Assembly));
-            ret.Add(SvgImage.FromResources(FluentIconHelper.GetFluentIconName("icon_employee_quick_welcome_16"), typeof(MainForm).Assembly));
-            return ret;
-        }
-        static ImageCollection CreateImageCollection() {
-            ImageCollection ret = new ImageCollection();
-            ret.ImageSize = new Size(16, 16);
-            ret.AddImage(Properties.Resources.icon_employee_quick_thank_16);
-            ret.AddImage(Properties.Resources.icon_employee_quick_probation_notice_16);
-            ret.AddImage(Properties.Resources.icon_employee_quick_excellence_16);
-            ret.AddImage(Properties.Resources.icon_employee_quick_award_16);
-            ret.AddImage(Properties.Resources.icon_employee_quick_welcome_16);
+            ret.Add("award", (string)Icons.Trophy);
+            ret.Add("probation_notice", (string)Icons.TimerChronometerStarted);
+            ret.Add("excellence", (string)Icons.Award);
+            ret.Add("thank", (string)Icons.ThumbLike);
+            ret.Add("welcome", (string)Icons.Handshake);
             return ret;
         }
         void gridView_FocusedRowObjectChanged(object sender, FocusedRowObjectChangedEventArgs e) {

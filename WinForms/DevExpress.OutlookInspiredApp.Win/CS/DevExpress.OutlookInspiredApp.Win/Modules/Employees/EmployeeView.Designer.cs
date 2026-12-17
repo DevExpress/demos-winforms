@@ -391,7 +391,6 @@ namespace DevExpress.DevAV.Modules {
             this.tvTasks.TileSpans.Add(tableSpan3);
             this.tvTasks.TileSpans.Add(tableSpan4);
             tileViewItemElement1.ColumnIndex = 2;
-            tileViewItemElement1.ImageOptions.Image = global::DevExpress.DevAV.Properties.Resources.MediumPriority;
             tileViewItemElement1.ImageOptions.ImageAlignment = DevExpress.XtraEditors.TileItemContentAlignment.MiddleRight;
             tileViewItemElement1.Name = "PriorityImage";
             tileViewItemElement1.Text = "";
@@ -676,7 +675,6 @@ namespace DevExpress.DevAV.Modules {
             tileViewItemElement16.Appearance.Normal.Options.UseFont = true;
             tileViewItemElement16.Appearance.Normal.Options.UseForeColor = true;
             tileViewItemElement16.ColumnIndex = 2;
-            tileViewItemElement16.ImageOptions.Image = global::DevExpress.DevAV.Properties.Resources.icon_about_16;
             tileViewItemElement16.ImageOptions.ImageAlignment = DevExpress.XtraEditors.TileItemContentAlignment.MiddleRight;
             tileViewItemElement16.ImageOptions.ImageToTextAlignment = DevExpress.XtraEditors.TileControlImageToTextAlignment.Top;
             tileViewItemElement16.Name = "RaiseImage";
@@ -689,10 +687,8 @@ namespace DevExpress.DevAV.Modules {
             tileViewItemElement17.Appearance.Normal.Options.UseFont = true;
             tileViewItemElement17.Appearance.Normal.Options.UseForeColor = true;
             tileViewItemElement17.ColumnIndex = 3;
-            tileViewItemElement17.ImageOptions.Image = global::DevExpress.DevAV.Properties.Resources.icon_about_16;
             tileViewItemElement17.ImageOptions.ImageAlignment = DevExpress.XtraEditors.TileItemContentAlignment.MiddleLeft;
             tileViewItemElement17.ImageOptions.ImageToTextAlignment = DevExpress.XtraEditors.TileControlImageToTextAlignment.Top;
-            tileViewItemElement17.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
             tileViewItemElement17.Name = "BonusImage";
             tileViewItemElement17.RowIndex = 2;
             tileViewItemElement17.Text = "Bonus";
@@ -800,10 +796,10 @@ namespace DevExpress.DevAV.Modules {
             
             
             
-            this.images.Add("glyph_message", "image://svgimages/outlook inspired/glyph_message.svg");
-            this.images.Add("glyph_phone", "image://svgimages/outlook inspired/glyph_phone.svg");
-            this.images.Add("electronics_video", "image://svgimages/icon builder/electronics_video.svg");
-            this.images.Add("glyph_mail", "image://svgimages/outlook inspired/glyph_mail.svg");
+            this.images.Add("glyph_message", "icon/comment;Neutral");
+            this.images.Add("glyph_phone", "icon/phone_call;Neutral");
+            this.images.Add("electronics_video", "icon/video_camera;Neutral");
+            this.images.Add("glyph_mail", "icon/mail;Neutral");
             
             
             

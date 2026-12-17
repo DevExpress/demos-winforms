@@ -1,6 +1,8 @@
 ﻿using System.Collections.Generic;
 #if NET
+using DevExpress.AIIntegration.Blazor.Chat;
 using DevExpress.AIIntegration.Blazor.Chat.WebView;
+using DevExpress.AIIntegration.Chat;
 #endif
 
 namespace DevExpress.AI.Demos {
@@ -10,7 +12,7 @@ namespace DevExpress.AI.Demos {
 
         public ToolCallingAgentModule() {
             InitializeComponent();
-            ChatControl.IncludeFunctionCallInfo = Utils.DefaultBoolean.True;
+            ChatControl.VisibleContentType = AIChatVisibleContentTypes.FunctionCallInfo;
         }
 
         protected override string ChatClientServiceKey => ServiceKey;
@@ -20,7 +22,7 @@ namespace DevExpress.AI.Demos {
             new PromptSuggestion("Reverse Text", "String Function", "Reverse the text 'Hello, World!'.", false)
         ];
         protected override string Icon => "&#x1F527;";
-        protected override string Title => "AI Agent with Tool Calling";
+        protected override string Title => "Tool Call Visualization";
         protected override string Description =>
             """
             This simple <strong>AI Agent</strong> is equipped with tools to retrieve the current time,

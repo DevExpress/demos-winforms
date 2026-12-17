@@ -479,35 +479,35 @@ namespace DevExpress.DevAV.Modules {
             
             this.biSave.Caption = "Save";
             this.biSave.Id = 348;
-            this.biSave.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("biSave.ImageOptions.SvgImage")));
+            this.biSave.ImageOptions.ImageUri.Uri = "icon/save";
             this.biSave.Name = "biSave";
             
             
             
             this.biSaveAndClose.Caption = "Save && Close";
             this.biSaveAndClose.Id = 349;
-            this.biSaveAndClose.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("biSaveAndClose.ImageOptions.SvgImage")));
+            this.biSaveAndClose.ImageOptions.ImageUri.Uri = "icon/save_close";
             this.biSaveAndClose.Name = "biSaveAndClose";
             
             
             
             this.biReset.Caption = "Reset";
             this.biReset.Id = 350;
-            this.biReset.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("biReset.ImageOptions.SvgImage")));
+            this.biReset.ImageOptions.ImageUri.Uri = "icon/arrow_reset";
             this.biReset.Name = "biReset";
             
             
             
             this.biDelete.Caption = "Delete";
             this.biDelete.Id = 351;
-            this.biDelete.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("biDelete.ImageOptions.SvgImage")));
+            this.biDelete.ImageOptions.ImageUri.Uri = "icon/delete";
             this.biDelete.Name = "biDelete";
             
             
             
             this.biClose.Caption = "Close";
             this.biClose.Id = 352;
-            this.biClose.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("biClose.ImageOptions.SvgImage")));
+            this.biClose.ImageOptions.ImageUri.Uri = "icon/close";
             this.biClose.Name = "biClose";
             
             

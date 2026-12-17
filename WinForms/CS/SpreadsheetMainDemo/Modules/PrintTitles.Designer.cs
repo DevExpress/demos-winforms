@@ -111,7 +111,7 @@ namespace DevExpress.XtraSpreadsheet.Demos {
             // btnManyPages
             // 
             this.btnManyPages.ImageOptions.Location = DevExpress.XtraEditors.ImageLocation.MiddleCenter;
-            this.btnManyPages.ImageOptions.SvgImage = global::DevExpress.XtraSpreadsheet.Demos.Properties.Resources.ManyPages;
+            this.btnManyPages.ImageOptions.ImageUri.Uri = "windemoicons/windemo_page_";
             this.btnManyPages.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.btnManyPages.Location = new System.Drawing.Point(167, 8);
             this.btnManyPages.Name = "btnManyPages";
@@ -123,7 +123,7 @@ namespace DevExpress.XtraSpreadsheet.Demos {
             // btnWholePage
             // 
             this.btnWholePage.ImageOptions.Location = DevExpress.XtraEditors.ImageLocation.MiddleCenter;
-            this.btnWholePage.ImageOptions.SvgImage = global::DevExpress.XtraSpreadsheet.Demos.Properties.Resources.WholePage;
+            this.btnWholePage.ImageOptions.ImageUri.Uri = "richedit/pagemarginsmoderate";
             this.btnWholePage.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.btnWholePage.Location = new System.Drawing.Point(138, 8);
             this.btnWholePage.Name = "btnWholePage";

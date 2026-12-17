@@ -25,9 +25,7 @@ Namespace DevExpress.XtraEditors.Demos
         ''' the contents of this method with the code editor.
         ''' </summary>
         Private Sub InitializeComponent()
-            Me.components = New System.ComponentModel.Container()
             Dim buttonImageOptions1 As DevExpress.XtraEditors.ButtonsPanelControl.ButtonImageOptions = New DevExpress.XtraEditors.ButtonsPanelControl.ButtonImageOptions()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.XtraEditors.Demos.ModuleBeakForm))
             Dim superToolTip1 As DevExpress.Utils.SuperToolTip = New DevExpress.Utils.SuperToolTip()
             Dim toolTipItem1 As DevExpress.Utils.ToolTipItem = New DevExpress.Utils.ToolTipItem()
             Me.cbeBeakLocation = New DevExpress.XtraEditors.ImageComboBoxEdit()
@@ -59,7 +57,6 @@ Namespace DevExpress.XtraEditors.Demos
             Me.layoutControlItem10 = New DevExpress.XtraLayout.LayoutControlItem()
             Me.flyoutPanel = New DevExpress.Utils.FlyoutPanel()
             Me.flyoutPanelHintLabel = New DevExpress.XtraEditors.LabelControl()
-            Me.svgImageCollection1 = New DevExpress.Utils.SvgImageCollection(Me.components)
             CType((Me.cbeBeakLocation.Properties), System.ComponentModel.ISupportInitialize).BeginInit()
             CType((Me.layoutControl1), System.ComponentModel.ISupportInitialize).BeginInit()
             Me.layoutControl1.SuspendLayout()
@@ -88,7 +85,6 @@ Namespace DevExpress.XtraEditors.Demos
             CType((Me.layoutControlItem10), System.ComponentModel.ISupportInitialize).BeginInit()
             CType((Me.flyoutPanel), System.ComponentModel.ISupportInitialize).BeginInit()
             Me.flyoutPanel.SuspendLayout()
-            CType((Me.svgImageCollection1), System.ComponentModel.ISupportInitialize).BeginInit()
             Me.SuspendLayout()
             ' 
             ' cbeBeakLocation
@@ -385,7 +381,7 @@ Namespace DevExpress.XtraEditors.Demos
             Me.flyoutPanel.Name = "flyoutPanel"
             Me.flyoutPanel.OptionsButtonPanel.AllowGlyphSkinning = True
             Me.flyoutPanel.OptionsButtonPanel.ButtonPanelHeight = 36
-            buttonImageOptions1.SvgImage = CType((resources.GetObject("buttonImageOptions1.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            buttonImageOptions1.ImageUri.Uri = "dashboards/delete"
             buttonImageOptions1.SvgImageSize = New System.Drawing.Size(16, 16)
             toolTipItem1.Text = "Exit"
             superToolTip1.Items.Add(toolTipItem1)
@@ -405,10 +401,6 @@ Namespace DevExpress.XtraEditors.Demos
             Me.flyoutPanelHintLabel.Size = New System.Drawing.Size(152, 13)
             Me.flyoutPanelHintLabel.TabIndex = 0
             Me.flyoutPanelHintLabel.Text = "You can place any content here"
-            ' 
-            ' svgImageCollection1
-            ' 
-            Me.svgImageCollection1.Add("properties", "image://svgimages/setup/properties.svg")
             ' 
             ' ModuleBeakForm
             ' 
@@ -446,7 +438,6 @@ Namespace DevExpress.XtraEditors.Demos
             CType((Me.flyoutPanel), System.ComponentModel.ISupportInitialize).EndInit()
             Me.flyoutPanel.ResumeLayout(False)
             Me.flyoutPanel.PerformLayout()
-            CType((Me.svgImageCollection1), System.ComponentModel.ISupportInitialize).EndInit()
             Me.ResumeLayout(False)
         End Sub
 
@@ -508,7 +499,5 @@ Namespace DevExpress.XtraEditors.Demos
         Private layoutControlItem10 As DevExpress.XtraLayout.LayoutControlItem
 
         Private emptySpaceItem1 As DevExpress.XtraLayout.EmptySpaceItem
-
-        Private svgImageCollection1 As DevExpress.Utils.SvgImageCollection
     End Class
 End Namespace

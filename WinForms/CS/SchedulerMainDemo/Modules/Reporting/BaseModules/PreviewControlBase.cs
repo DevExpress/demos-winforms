@@ -55,7 +55,6 @@ namespace DevExpress.XtraScheduler.Demos.Reporting {
         /// 
         private void InitializeComponent() {
             this.components = new System.ComponentModel.Container();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ReportPreviewControlBase));
             this.printControl = new DevExpress.XtraPrinting.Control.PrintControl();
             this.fStoragePrintAdapter = new DevExpress.XtraScheduler.Reporting.SchedulerStoragePrintAdapter();
             this.fSchedulerStorage = new DevExpress.XtraScheduler.SchedulerStorage(this.components);

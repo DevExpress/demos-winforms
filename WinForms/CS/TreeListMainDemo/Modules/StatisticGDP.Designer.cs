@@ -132,8 +132,8 @@
             this.tlcGDPGrowth.OptionsColumn.AllowFocus = false;
             this.tlcGDPGrowth.OptionsColumn.ShowInCustomizationForm = false;
             this.tlcGDPGrowth.ShowUnboundExpressionMenu = true;
+            this.tlcGDPGrowth.UnboundDataType = typeof(double);
             this.tlcGDPGrowth.UnboundExpression = "([GDPBy2015] - [GDPBy2014]) / [GDPBy2015]";
-            this.tlcGDPGrowth.UnboundType = DevExpress.XtraTreeList.Data.UnboundColumnType.Decimal;
             this.tlcGDPGrowth.Visible = true;
             this.tlcGDPGrowth.VisibleIndex = 9;
             // 

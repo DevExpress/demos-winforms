@@ -88,7 +88,7 @@ Namespace DevExpress.XtraVerticalGrid.Demos
                 TransmissionSpeeds = model.TransmissionSpeeds
                 TransmissionType = model.TransmissionType
                 SalesDate = TutorialConstants.Now.AddDays(-rnd.Next(days))
-                Discount = Math.Round(0.05 * rnd.Next(4), 2)
+                Discount = 0.05D * rnd.Next(4)
                 OrderID = id
             End Sub
 
@@ -96,7 +96,7 @@ Namespace DevExpress.XtraVerticalGrid.Demos
 
             Public Property SalesDate As Date
 
-            Public Property Discount As Double
+            Public Property Discount As Decimal
 
             <DataType(DataType.Currency)>
             Public Property ModelPrice As Decimal?

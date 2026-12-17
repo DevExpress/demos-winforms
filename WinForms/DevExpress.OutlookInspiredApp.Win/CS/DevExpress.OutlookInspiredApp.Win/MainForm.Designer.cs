@@ -24,11 +24,11 @@ namespace DevExpress.DevAV {
         /// </summary>
         private void InitializeComponent() {
             this.components = new System.ComponentModel.Container();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(MainForm));
             DevExpress.Utils.SuperToolTip superToolTip1 = new DevExpress.Utils.SuperToolTip();
             DevExpress.Utils.ToolTipTitleItem toolTipTitleItem1 = new DevExpress.Utils.ToolTipTitleItem();
             DevExpress.Utils.Animation.Transition transition1 = new DevExpress.Utils.Animation.Transition();
             DevExpress.Utils.Animation.SlideFadeTransition slideFadeTransition1 = new DevExpress.Utils.Animation.SlideFadeTransition();
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(MainForm));
             this.modulesContainer = new DevExpress.XtraEditors.XtraUserControl();
             this.notificationManager = new DevExpress.XtraBars.ToastNotifications.ToastNotificationsManager(this.components);
             this.overviewControl = new DevExpress.DevAV.Modules.OverviewControl();
@@ -116,13 +116,13 @@ namespace DevExpress.DevAV {
             this.overviewControl.Dock = System.Windows.Forms.DockStyle.Fill;
             this.overviewControl.Location = new System.Drawing.Point(0, 0);
             this.overviewControl.Name = "overviewControl";
-            this.overviewControl.Size = new System.Drawing.Size(878, 577);
+            this.overviewControl.Size = new System.Drawing.Size(879, 579);
             this.overviewControl.TabIndex = 0;
             
             
             
             this.ribbonControl.ApplicationButtonDropDownControl = this.backstageViewControl;
-            this.ribbonControl.ApplicationButtonImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("ribbonControl.ApplicationButtonImageOptions.SvgImage")));
+            this.ribbonControl.ApplicationButtonImageOptions.ImageUri.Uri = "icon/menu_hamburger";
             this.ribbonControl.ApplicationButtonImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             toolTipTitleItem1.Text = "Hide navigation pane";
             superToolTip1.Items.Add(toolTipTitleItem1);
@@ -195,23 +195,17 @@ namespace DevExpress.DevAV {
             
             
             this.backstageViewClientControl1.Controls.Add(this.overviewControl);
-            this.backstageViewClientControl1.Location = new System.Drawing.Point(132, 63);
             this.backstageViewClientControl1.Name = "backstageViewClientControl1";
-            this.backstageViewClientControl1.Size = new System.Drawing.Size(878, 577);
             this.backstageViewClientControl1.TabIndex = 0;
             
             
             
-            this.backstageViewClientControl2.Location = new System.Drawing.Point(132, 62);
             this.backstageViewClientControl2.Name = "backstageViewClientControl2";
-            this.backstageViewClientControl2.Size = new System.Drawing.Size(979, 579);
             this.backstageViewClientControl2.TabIndex = 1;
             
             
             
-            this.backstageViewClientControl3.Location = new System.Drawing.Point(132, 62);
             this.backstageViewClientControl3.Name = "backstageViewClientControl3";
-            this.backstageViewClientControl3.Size = new System.Drawing.Size(979, 579);
             this.backstageViewClientControl3.TabIndex = 2;
             
             
@@ -262,17 +256,16 @@ namespace DevExpress.DevAV {
             
             this.bciShowChatControl.Caption = "AI Assistant";
             this.bciShowChatControl.Id = 22;
-            this.bciShowChatControl.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("bciShowChatControl.ImageOptions.SvgImage")));
-            this.bciShowChatControl.Name = "bciShowChatControl";
+            this.bciShowChatControl.ImageOptions.ImageUri.Uri = "icon/sparkle_multiple";
             this.bciShowChatControl.CheckedChanged += bciShowChatControl_CheckedChanged;
+            this.bciShowChatControl.Name = "bciShowChatControl";
             
             
             
             this.barNavigationItem.Caption = "Navigation";
             this.barNavigationItem.Id = 2;
             this.barNavigationItem.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.barNavigationItem.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.barNavigationItem.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Navigation.svg";
+            this.barNavigationItem.ImageOptions.ImageUri.Uri = "icon/compass";
             this.barNavigationItem.ImageOptions.LargeImageIndex = 43;
             this.barNavigationItem.Name = "barNavigationItem";
             this.barNavigationItem.ShowNavigationHeader = DevExpress.Utils.DefaultBoolean.True;
@@ -282,8 +275,7 @@ namespace DevExpress.DevAV {
             this.biFolderPaneSubItem.Caption = "Folder Pane";
             this.biFolderPaneSubItem.Id = 10;
             this.biFolderPaneSubItem.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.biFolderPaneSubItem.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.biFolderPaneSubItem.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.FolderPanel2.svg";
+            this.biFolderPaneSubItem.ImageOptions.ImageUri.Uri = "icon/panel_tree_view";
             this.biFolderPaneSubItem.ImageOptions.LargeImageIndex = 42;
             this.biFolderPaneSubItem.LinksPersistInfo.AddRange(new DevExpress.XtraBars.LinkPersistInfo[] {
             new DevExpress.XtraBars.LinkPersistInfo(this.bmiFolderNormal),
@@ -297,9 +289,7 @@ namespace DevExpress.DevAV {
             this.bmiFolderNormal.Caption = "Normal";
             this.bmiFolderNormal.GroupIndex = 4;
             this.bmiFolderNormal.Id = 6;
-            this.bmiFolderNormal.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.bmiFolderNormal.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.panel-left-fill-dx_desktop-regular-blue-16." +
-    "svg";
+            this.bmiFolderNormal.ImageOptions.ImageUri.Uri = "icon/panel_left_fill";
             this.bmiFolderNormal.Name = "bmiFolderNormal";
             
             
@@ -307,9 +297,7 @@ namespace DevExpress.DevAV {
             this.bmiFolderMinimized.Caption = "Minimized";
             this.bmiFolderMinimized.GroupIndex = 4;
             this.bmiFolderMinimized.Id = 7;
-            this.bmiFolderMinimized.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.bmiFolderMinimized.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.panel-left-minimized-fill-dx_desktop-regula" +
-    "r-blue-16.svg";
+            this.bmiFolderMinimized.ImageOptions.ImageUri.Uri = "icon/panel_left_minimized_fill";
             this.bmiFolderMinimized.Name = "bmiFolderMinimized";
             
             
@@ -317,9 +305,7 @@ namespace DevExpress.DevAV {
             this.bmiFolderOff.Caption = "Off";
             this.bmiFolderOff.GroupIndex = 4;
             this.bmiFolderOff.Id = 7;
-            this.bmiFolderOff.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.bmiFolderOff.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.panel-left-eye-off-dx_desktop-regular-black" +
-    "-16.svg";
+            this.bmiFolderOff.ImageOptions.ImageUri.Uri = "icon/panel_left_eye_off";
             this.bmiFolderOff.Name = "bmiFolderOff";
             
             
@@ -327,8 +313,7 @@ namespace DevExpress.DevAV {
             this.biGetStarted.Caption = "Getting Started";
             this.biGetStarted.Id = 3;
             this.biGetStarted.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.biGetStarted.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.biGetStarted.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.GettingStarted.svg";
+            this.biGetStarted.ImageOptions.ImageUri.Uri = "icon/getting_started;Neutral";
             this.biGetStarted.Name = "biGetStarted";
             
             
@@ -336,8 +321,7 @@ namespace DevExpress.DevAV {
             this.biGetSupport.Caption = "Support";
             this.biGetSupport.Id = 4;
             this.biGetSupport.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.biGetSupport.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.biGetSupport.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Support.svg";
+            this.biGetSupport.ImageOptions.ImageUri.Uri = "icon/support_agent";
             this.biGetSupport.Name = "biGetSupport";
             
             
@@ -345,8 +329,7 @@ namespace DevExpress.DevAV {
             this.biBuyNow.Caption = "Buy Now";
             this.biBuyNow.Id = 5;
             this.biBuyNow.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.biBuyNow.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.biBuyNow.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Buy.svg";
+            this.biBuyNow.ImageOptions.ImageUri.Uri = "icon/cart;Neutral";
             this.biBuyNow.Name = "biBuyNow";
             
             
@@ -354,8 +337,7 @@ namespace DevExpress.DevAV {
             this.biAbout.Caption = "About";
             this.biAbout.Id = 6;
             this.biAbout.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.biAbout.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.biAbout.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.About.svg";
+            this.biAbout.ImageOptions.ImageUri.Uri = "icon/info";
             this.biAbout.ItemShortcut = new DevExpress.XtraBars.BarShortcut(System.Windows.Forms.Keys.F1);
             this.biAbout.Name = "biAbout";
             
@@ -367,8 +349,7 @@ namespace DevExpress.DevAV {
             this.bbiNormal.Checked = true;
             this.bbiNormal.Id = 8;
             this.bbiNormal.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.True;
-            this.bbiNormal.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.bbiNormal.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.icon-normal-bottom-16.png";
+            this.bbiNormal.ImageOptions.ImageUri.Uri = "icon/panel_left_fill";
             this.bbiNormal.Name = "bbiNormal";
             this.bbiNormal.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithoutText;
             
@@ -398,8 +379,7 @@ namespace DevExpress.DevAV {
             this.bbiReading.Caption = "Reading";
             this.bbiReading.Id = 10;
             this.bbiReading.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.True;
-            this.bbiReading.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.bbiReading.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.icon-reading-bottom-16.png";
+            this.bbiReading.ImageOptions.ImageUri.Uri = "icon/panel_bottom_text";
             this.bbiReading.Name = "bbiReading";
             this.bbiReading.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithoutText;
             

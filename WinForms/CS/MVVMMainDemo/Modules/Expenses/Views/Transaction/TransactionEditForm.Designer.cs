@@ -262,7 +262,7 @@
             this.bbiSave.Caption = "Save";
             this.bbiSave.Enabled = false;
             this.bbiSave.Id = 2;
-            this.bbiSave.ImageOptions.SvgImage = global::DevExpress.MVVM.Demos.Properties.Resources.Save;
+            this.bbiSave.ImageOptions.ImageUri.Uri = "outlook%20inspired/save";
             this.bbiSave.Name = "bbiSave";
             // 
             // bbiSaveAndClose
@@ -270,7 +270,7 @@
             this.bbiSaveAndClose.Caption = "SaveAndClose";
             this.bbiSaveAndClose.Enabled = false;
             this.bbiSaveAndClose.Id = 3;
-            this.bbiSaveAndClose.ImageOptions.SvgImage = global::DevExpress.MVVM.Demos.Properties.Resources.saveandclose;
+            this.bbiSaveAndClose.ImageOptions.ImageUri.Uri = "outlook%20inspired/saveandclose";
             this.bbiSaveAndClose.Name = "bbiSaveAndClose";
             // 
             // bbiSaveAndNew
@@ -278,7 +278,7 @@
             this.bbiSaveAndNew.Caption = "SaveAndNew";
             this.bbiSaveAndNew.Enabled = false;
             this.bbiSaveAndNew.Id = 4;
-            this.bbiSaveAndNew.ImageOptions.SvgImage = global::DevExpress.MVVM.Demos.Properties.Resources.saveas;
+            this.bbiSaveAndNew.ImageOptions.ImageUri.Uri = "save/saveas";
             this.bbiSaveAndNew.Name = "bbiSaveAndNew";
             // 
             // bbiReset
@@ -286,7 +286,7 @@
             this.bbiReset.Caption = "Reset Changes";
             this.bbiReset.Enabled = false;
             this.bbiReset.Id = 5;
-            this.bbiReset.ImageOptions.SvgImage = global::DevExpress.MVVM.Demos.Properties.Resources.ResetView;
+            this.bbiReset.ImageOptions.ImageUri.Uri = "windemoicons/mvvmmaindemo/mvvmmaindemo_resetview";
             this.bbiReset.Name = "bbiReset";
             // 
             // bbiDelete
@@ -294,34 +294,34 @@
             this.bbiDelete.Caption = "Delete";
             this.bbiDelete.Enabled = false;
             this.bbiDelete.Id = 6;
-            this.bbiDelete.ImageOptions.SvgImage = global::DevExpress.MVVM.Demos.Properties.Resources.Action_Delete;
+            this.bbiDelete.ImageOptions.ImageUri.Uri = "xaf/action_delete";
             this.bbiDelete.Name = "bbiDelete";
             // 
             // bbiClose
             // 
             this.bbiClose.Caption = "Close";
             this.bbiClose.Id = 7;
-            this.bbiClose.ImageOptions.SvgImage = global::DevExpress.MVVM.Demos.Properties.Resources.clearheaderandfooter;
+            this.bbiClose.ImageOptions.ImageUri.Uri = "richedit/clearheaderandfooter";
             this.bbiClose.Name = "bbiClose";
             // 
             // bbiCustomize
             // 
             this.bbiCustomize.Caption = "Customize";
             this.bbiCustomize.Id = 1;
-            this.bbiCustomize.ImageOptions.SvgImage = global::DevExpress.MVVM.Demos.Properties.Resources.Action_Printing_PageSetup;
+            this.bbiCustomize.ImageOptions.ImageUri.Uri = "windemoicons/mvvmmaindemo/mvvmmaindemo_action_printing_pagesetup";
             this.bbiCustomize.Name = "bbiCustomize";
             // bbiSaveLayout
             // 
             this.bbiSaveLayout.Caption = "Save Layout";
             this.bbiSaveLayout.Id = 8;
-            this.bbiSaveLayout.ImageOptions.SvgImage = global::DevExpress.MVVM.Demos.Properties.Resources.Save;
+            this.bbiSaveLayout.ImageOptions.ImageUri.Uri = "outlook%20inspired/save";
             this.bbiSaveLayout.Name = "bbiSaveLayout";
             // 
             // bbiResetLayout
             // 
             this.bbiResetLayout.Caption = "Reset Layout";
             this.bbiResetLayout.Id = 9;
-            this.bbiResetLayout.ImageOptions.SvgImage = global::DevExpress.MVVM.Demos.Properties.Resources.ResetView;
+            this.bbiResetLayout.ImageOptions.ImageUri.Uri = "windemoicons/mvvmmaindemo/mvvmmaindemo_resetview";
             this.bbiResetLayout.Name = "bbiResetLayout";
             // 
             // ribbonControl1

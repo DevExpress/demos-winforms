@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?><Project ToolsVersion="16.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+﻿<?xml version="1.0" encoding="utf-8"?><Project ToolsVersion="18.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
   <Target Name="EmbedCodeExampleResources" BeforeTargets="PrepareForBuild">
     <ItemGroup>
       <EmbeddedResource Include="$(MSBuildProjectDirectory)\CodeExamples\*.*" />
@@ -22,7 +22,7 @@
     <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
     <Deterministic>true</Deterministic>
     <DoNotCopyLocalIfInGac>true</DoNotCopyLocalIfInGac>
-    <ConvertToNet8Windows />
+    <ConvertToNet10Windows />
     <PlatformTarget>AnyCPU</PlatformTarget>
     <Prefer32Bit>true</Prefer32Bit>
     <BaseIntermediateOutputPath>obj_netFW</BaseIntermediateOutputPath>
@@ -52,112 +52,112 @@
     <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
   </PropertyGroup>
   <ItemGroup>
-    <Reference Include="DevExpress.DevAV.v26.1.Data">
+    <Reference Include="DevExpress.DevAV.v26.2.Data">
       <SpecificVersion>False</SpecificVersion>
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Printing.v26.1.Core">
+    <Reference Include="DevExpress.Printing.v26.2.Core">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.BonusSkins.v26.1">
+    <Reference Include="DevExpress.BonusSkins.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Charts.v26.1.Core">
+    <Reference Include="DevExpress.Charts.v26.2.Core">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Data.Desktop.v26.1">
+    <Reference Include="DevExpress.Data.Desktop.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Data.v26.1">
+    <Reference Include="DevExpress.Data.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.DemoData.v26.1">
+    <Reference Include="DevExpress.DemoData.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Drawing.v26.1">
+    <Reference Include="DevExpress.Drawing.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Office.v26.1.Core">
+    <Reference Include="DevExpress.Office.v26.2.Core">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.RichEdit.v26.1.Core">
+    <Reference Include="DevExpress.RichEdit.v26.2.Core">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Tutorials.v26.1">
+    <Reference Include="DevExpress.Tutorials.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Utils.v26.1">
+    <Reference Include="DevExpress.Utils.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Mvvm.v26.1">
+    <Reference Include="DevExpress.Mvvm.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Xpo.v26.1">
+    <Reference Include="DevExpress.Xpo.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraBars.v26.1">
+    <Reference Include="DevExpress.XtraBars.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraEditors.v26.1">
+    <Reference Include="DevExpress.XtraEditors.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraGantt.v26.1">
+    <Reference Include="DevExpress.XtraGantt.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraGrid.v26.1">
+    <Reference Include="DevExpress.XtraGrid.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraPrinting.v26.1">
+    <Reference Include="DevExpress.XtraPrinting.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraLayout.v26.1">
+    <Reference Include="DevExpress.XtraLayout.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraNavBar.v26.1">
+    <Reference Include="DevExpress.XtraNavBar.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraRichEdit.v26.1">
+    <Reference Include="DevExpress.XtraRichEdit.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraScheduler.v26.1">
+    <Reference Include="DevExpress.XtraScheduler.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraScheduler.v26.1.Core">
+    <Reference Include="DevExpress.XtraScheduler.v26.2.Core">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraScheduler.v26.1.Core.Desktop">
+    <Reference Include="DevExpress.XtraScheduler.v26.2.Core.Desktop">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraTreeList.v26.1">
+    <Reference Include="DevExpress.XtraTreeList.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraVerticalGrid.v26.1">
+    <Reference Include="DevExpress.XtraVerticalGrid.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
@@ -550,12 +550,6 @@
       <DesignTime>True</DesignTime>
       <DependentUpon>Resources.resx</DependentUpon>
     </Compile>
-    <EmbeddedResource Include="CodeExamples.Modules\Css.resx">
-      <DependentUpon>Css.vb</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="CodeExamples.Modules\Layout.resx">
-      <DependentUpon>Layout.vb</DependentUpon>
-    </EmbeddedResource>
     <EmbeddedResource Include="Modules\AccordionControl\AccordionControlModule.resx">
       <DependentUpon>AccordionControlModule.vb</DependentUpon>
       <SubType>Designer</SubType>

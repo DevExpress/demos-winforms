@@ -77,8 +77,7 @@ Namespace DevExpress.XtraGrid.Demos
             ' 
             resources.ApplyResources(Me.colHasAttachment, "colHasAttachment")
             Me.colHasAttachment.FieldName = "HasAttachment"
-            Me.colHasAttachment.ImageOptions.ImageIndex =(CInt((resources.GetObject("colHasAttachment.ImageOptions.ImageIndex"))))
-            Me.colHasAttachment.ImageOptions.SvgImage = CType((resources.GetObject("colHasAttachment.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.colHasAttachment.ImageOptions.ImageUri.Uri = "business%20objects/bo_fileattachment"
             Me.colHasAttachment.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.colHasAttachment.Name = "colHasAttachment"
             ' 

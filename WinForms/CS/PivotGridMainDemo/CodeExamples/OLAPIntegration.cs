@@ -5,8 +5,9 @@ namespace DevExpress.XtraPivotGrid.Demos.CodeExamples {
     using DevExpress.XtraEditors;
     using DevExpress.XtraPivotGrid;
     using DevExpress.Utils;
-    using DevExpress.XtraPivotGrid.Demos.Helpers;
-    using DevExpress.XtraPivotGrid.Demos.Modules;
+    using DevExpress.XtraGrid;
+    using DevExpress.XtraGrid.Views.Grid;
+    using DevExpress.XtraPivotGrid.Data;
     using System;
     using System.IO;
     using DevExpress.Data.PivotGrid;
@@ -37,8 +38,8 @@ using System.ComponentModel;
             (sampleHost.Controls[0] as PivotGridControl).Dispose();
         }
 #if !NET
-        [CodeExampleCase("OLAP Drill Down")]
-        [CodeExampleUnderlineTokens("CreateDrillDownDataSource", "DrillDownForm")]
+        [CodeExampleCase("OLAP Drill Down", new Type[] { typeof(OLAPHelper), typeof(OLAPDrillDownForm) })]
+        [CodeExampleUnderlineTokens("CreateDrillDownDataSource", "OLAPDrillDownForm")]
         public static void OLAPDrillDown(PivotGridControl pivotGridControl) {
             // To run this example, you should have Microsoft SQL Server Analysis Services OLE DB 8.0 (or later) 
             // installed on your system. You can get the latest version of this provider here: 
@@ -48,17 +49,18 @@ using System.ComponentModel;
                     pivotGridControl.LoadingPanelVisible = true;
                     PivotDrillDownDataSource ds = await e.CreateDrillDownDataSourceAsync();
                     pivotGridControl.LoadingPanelVisible = false;
-                    using(DrillDownForm form = new DrillDownForm(ds))
+                    using(OLAPDrillDownForm form = new OLAPDrillDownForm(ds))
                         form.ShowDialog();
                 } catch(Exception ex) {
                     pivotGridControl.LoadingPanelVisible = false;
                     XtraMessageBox.Show(ex.Message);
                 }
             };
-            OLAPConfigurator.ConnectToAdventureWorks(pivotGridControl, true);
+            if(!OLAPHelper.ConnectToAdventureWorks(pivotGridControl, true))
+                return;
         }
 #endif
-        [CodeExampleCase("OLAP KPI")]
+        [CodeExampleCase("OLAP KPI", new Type[] { typeof(OLAPHelper) })]
         [CodeExampleUnderlineTokens("KPIGraphic")]
         public static void OLAPKPI(PivotGridControl pivotGridControl) {
             // To run this example, you should have Microsoft SQL Server Analysis Services OLE DB 8.0 (or later) 
@@ -68,7 +70,8 @@ using System.ComponentModel;
             PivotGridField quarterField = new PivotGridField() { DataBinding = new DataSourceColumnBinding("[Date].[Fiscal].[Fiscal Quarter]"), Area = PivotArea.RowArea, AreaIndex = 2, Caption = "Fiscal Quarter", Name = "pivotGridField" };
             pivotGridControl.Fields.AddRange(new[] { quarterField, statusField });
 
-            OLAPConfigurator.ConnectToAdventureWorks(pivotGridControl, false);
+            if(!OLAPHelper.ConnectToAdventureWorks(pivotGridControl, false))
+                return;
 
             ComboBoxEdit ddlStatusGraphics = new ComboBoxEdit() { Parent = pivotGridControl.Parent, Dock = DockStyle.Top };
             ddlStatusGraphics.Properties.Items.AddRange(new[] { PivotKPIGraphic.None, PivotKPIGraphic.Cylinder, PivotKPIGraphic.ReversedGauge, PivotKPIGraphic.Faces });
@@ -80,14 +83,14 @@ using System.ComponentModel;
                     field.KPIGraphic = (PivotKPIGraphic)ddlStatusGraphics.SelectedItem;
             };
         }
-        [CodeExampleCase("OLAP Custom Totals")]
+        [CodeExampleCase("OLAP Custom Totals", new Type[] { typeof(OLAPHelper) })]
         [CodeExampleUnderlineTokens("CustomTotals", "PivotSummaryType")]
         public static void OlapCustomTotals(PivotGridControl pivotGridControl) {
             // To run this example, you should have Microsoft SQL Server Analysis Services OLE DB 8.0 (or later) 
             // installed on your system. You can get the latest version of this provider here: 
             // http://www.microsoft.com/en-us/download/details.aspx?id=16978#ASOLEDB
-            if(OLAPConfigurator.ConnectToAdventureWorks(pivotGridControl, true)) {
-                var categoriesField = pivotGridControl.Fields[OLAPConfigurator.CategoriesFieldName];
+            if(OLAPHelper.ConnectToAdventureWorks(pivotGridControl, true)) {
+                var categoriesField = pivotGridControl.Fields[OLAPHelper.CategoriesFieldName];
                 categoriesField.TotalsVisibility = PivotTotalsVisibility.CustomTotals;
                 categoriesField.CustomTotals.Add(PivotSummaryType.Max);
                 categoriesField.CustomTotals.Add(PivotSummaryType.Min);
@@ -95,5 +98,84 @@ using System.ComponentModel;
                 categoriesField.ExpandValueAsync("Beverages");
             }
         }
+        #region Helpers
+        [CodeExampleNestedClass]
+        public static class OLAPHelper {
+            public const string CategoriesFieldName = "[Product].[Product Categories].[Category]";
+            public const string OrderQuantityFieldName = "[Measures].[Order Quantity]";
+            const string AdventureWorksConnectionString = "Provider=msolap;Data Source=https://demos.devexpress.com/Services/OLAP/msmdpump.dll;" +
+                "Initial Catalog=Adventure Works DW Standard Edition 2026;Cube Name=Adventure Works;";
+
+            public static bool ConnectToAdventureWorks(PivotGridControl pivotGridControl, bool configureFields) {
+                bool connectionError = false;
+                PivotQueryExceptionEventHandler onQueryException = (s, e) => {
+                    connectionError = connectionError || e.Exception is OLAPConnectionException;
+                };
+                pivotGridControl.QueryException += onQueryException;
+                try {
+                    pivotGridControl.BeginUpdate();
+                    pivotGridControl.OLAPDataProvider = OLAPDataProvider.Xmla;
+                    pivotGridControl.OLAPConnectionString = AdventureWorksConnectionString;
+                    pivotGridControl.EndUpdate();
+                } finally {
+                    pivotGridControl.QueryException -= onQueryException;
+                }
+                if(connectionError) {
+                    pivotGridControl.OLAPConnectionString = null;
+                    pivotGridControl.Enabled = false;
+                    return false;
+                }
+                if(configureFields)
+                    ConfigureSampleFields(pivotGridControl);
+                return true;
+            }
+            static void ConfigureSampleFields(PivotGridControl pivotGridControl) {
+                pivotGridControl.BeginUpdate();
+                pivotGridControl.RetrieveFields(PivotArea.FilterArea, false);
+                foreach(PivotGridField field in pivotGridControl.Fields)
+                    field.SortMode = PivotSortMode.None;
+                pivotGridControl.EndUpdate();
+                PivotGridField fieldQuantity = pivotGridControl.Fields[OrderQuantityFieldName];
+                if(fieldQuantity != null) {
+                    fieldQuantity.Visible = true;
+                    fieldQuantity.Area = PivotArea.DataArea;
+                }
+                PivotGridField fieldCategories = pivotGridControl.Fields[CategoriesFieldName];
+                if(fieldCategories != null) {
+                    fieldCategories.Visible = true;
+                    fieldCategories.Area = PivotArea.RowArea;
+                }
+                if(fieldCategories != null && fieldQuantity != null)
+                    fieldCategories.ExpandAll();
+            }
+        }
+        [CodeExampleNestedClass]
+        public class OLAPDrillDownForm : XtraForm {
+            readonly PivotDrillDownDataSource dataSource;
+            public OLAPDrillDownForm(PivotDrillDownDataSource dataSource) {
+                this.dataSource = dataSource;
+                Text = "Drill Down";
+                SuspendLayout();
+                AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+                AutoScaleMode = AutoScaleMode.Font;
+                ClientSize = new System.Drawing.Size(720, 480);
+                ShowInTaskbar = false;
+                StartPosition = FormStartPosition.CenterParent;
+                GridControl gridControl = new GridControl() { Dock = DockStyle.Fill };
+                GridView gridView = new GridView(gridControl);
+                gridView.OptionsView.ShowGroupPanel = false;
+                gridControl.MainView = gridView;
+                gridControl.DataSource = dataSource;
+                Controls.Add(gridControl);
+                ResumeLayout(false);
+            }
+            public new void ShowDialog() {
+                if(dataSource.RowCount == 0)
+                    XtraMessageBox.Show("DrillDown doesn't contain results");
+                else
+                    base.ShowDialog();
+            }
+        }
+        #endregion
     }
 }

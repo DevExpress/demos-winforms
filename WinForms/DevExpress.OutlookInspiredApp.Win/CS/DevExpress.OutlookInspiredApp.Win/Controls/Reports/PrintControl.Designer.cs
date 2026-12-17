@@ -80,8 +80,7 @@ namespace DevExpress.DevAV {
             
             
             this.btnPrint.Enabled = false; 
-            this.btnPrint.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.btnPrint.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.icon-print-42x40.png";
+            this.btnPrint.ImageOptions.ImageUri.Uri = "icon/printer";
             this.btnPrint.ImageLocation = DevExpress.XtraEditors.ImageLocation.TopCenter;
             this.btnPrint.Location = new System.Drawing.Point(40, 89);
             this.btnPrint.MaximumSize = new System.Drawing.Size(75, 75);

@@ -33,8 +33,7 @@ Namespace DevExpress.DevAV.Modules
             Me.navigationContainer.SuspendLayout()
             Me.SuspendLayout()
             Me.btnNewOrder.Dock = System.Windows.Forms.DockStyle.Top
-            Me.btnNewOrder.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.btnNewOrder.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.NewOrder.svg?Size=16x16"
+            Me.btnNewOrder.ImageOptions.ImageUri.Uri = "icon/cart_add"
             Me.btnNewOrder.Location = New System.Drawing.Point(0, 0)
             Me.btnNewOrder.Name = "btnNewOrder"
             Me.btnNewOrder.Size = New System.Drawing.Size(150, 28)

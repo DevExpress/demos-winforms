@@ -195,8 +195,7 @@ namespace DevExpress.XtraGrid.Demos {
             resources.ApplyResources(this.Payments, "Payments");
             this.Payments.ColumnEdit = this.repositoryItemSparklineEdit1;
             this.Payments.FieldName = "colSparkline";
-            this.Payments.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("Payments.ImageOptions.Image")));
-            this.Payments.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("Payments.ImageOptions.SvgImage")));
+            this.Payments.ImageOptions.ImageUri.Uri = "chart/chart";
             this.Payments.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.Payments.MaxWidth = 300;
             this.Payments.MinWidth = 50;

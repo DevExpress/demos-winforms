@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.ComponentModel;
 using System.Drawing;
 using System.IO;
@@ -103,6 +103,7 @@ namespace Modules {
         protected internal Icon RecurringIcon { get { return _recurringIcon; } }
         protected internal Icon NormalIcon { get { return _normalIcon; } }
         protected internal bool OpenRecurrenceForm { get { return _openRecurrenceForm; } }
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public bool ReadOnly {
             get { return Controller.ReadOnly; }
             set {
@@ -508,9 +509,9 @@ namespace Modules {
             OnSaveButton();
         }
 
-        protected override void OnClosing(CancelEventArgs e) {
+        protected override void OnFormClosing(FormClosingEventArgs e) {
             e.Cancel = !CancelCore();
-            base.OnClosing(e);
+            base.OnFormClosing(e);
         }
 
         private void btnNext_ItemClick(object sender, ItemClickEventArgs e) {

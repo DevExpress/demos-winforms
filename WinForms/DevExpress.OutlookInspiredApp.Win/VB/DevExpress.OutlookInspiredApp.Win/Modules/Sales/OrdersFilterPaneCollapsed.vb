@@ -1,4 +1,3 @@
-Imports DevExpress.DevAV.Common.Utils
 Imports DevExpress.DevAV.Presenters
 Imports DevExpress.DevAV.ViewModels
 Imports DevExpress.XtraLayout.Utils
@@ -16,7 +15,6 @@ Namespace DevExpress.DevAV.Modules
             InitializeComponent()
             presenterCore = CreatePresenter()
             BindCommands()
-            SwapFluentIcons(Me)
         End Sub
 
         Protected Overrides Sub OnDisposing()

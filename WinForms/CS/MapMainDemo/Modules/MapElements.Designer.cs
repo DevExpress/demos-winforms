@@ -27,7 +27,6 @@ namespace DevExpress.XtraMap.Demos {
             DevExpress.XtraMap.MapItemAttributeMapping mapItemAttributeMapping1 = new DevExpress.XtraMap.MapItemAttributeMapping();
             DevExpress.XtraMap.MapItemAttributeMapping mapItemAttributeMapping2 = new DevExpress.XtraMap.MapItemAttributeMapping();
             DevExpress.XtraMap.MapItemAttributeMapping mapItemAttributeMapping3 = new DevExpress.XtraMap.MapItemAttributeMapping();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(MapElements));
             this.TilesLayer = new DevExpress.XtraMap.ImageLayer();
             this.AzureMapDataProvider = new DevExpress.XtraMap.AzureMapDataProvider();
             this.PathsLayer = new DevExpress.XtraMap.VectorItemsLayer();
@@ -149,7 +148,7 @@ namespace DevExpress.XtraMap.Demos {
             this.ShowPlanesCheckItem.Caption = "Show Planes";
             this.ShowPlanesCheckItem.Checked = true;
             this.ShowPlanesCheckItem.Id = 9;
-            this.ShowPlanesCheckItem.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("ShowPlanesCheckItem.ImageOptions.SvgImage")));
+            this.ShowPlanesCheckItem.ImageOptions.ImageUri.Uri = "icon%20builder/travel_plane";
             this.ShowPlanesCheckItem.Name = "ShowPlanesCheckItem";
             this.ShowPlanesCheckItem.CheckedChanged += new DevExpress.XtraBars.ItemClickEventHandler(this.OnPlanesVisibilityCheckedChanged);
             // 

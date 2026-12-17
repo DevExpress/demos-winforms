@@ -71,7 +71,7 @@ Namespace DevExpress.XtraEditors.Demos
                 imageCollection.ImageSize = GetImageSize(ScaleDPI)
                 Dim imageIndex As Integer = 0
                 For Each style As CheckBoxStyle In [Enum].GetValues(GetType(CheckBoxStyle))
-                    Dim image As Image = GetCheckBoxImage(LookAndFeel, style, ScaleDPI)
+                    Dim image As Image = GetCheckBoxImage(LookAndFeel, style, ScaleDPI, lbStyle)
                     If image Is Nothing Then Continue For
                     imageCollection.Images.Add(image)
                     If createItems Then lbStyle.Items.Add(style, Math.Min(Threading.Interlocked.Increment(imageIndex), imageIndex - 1))
@@ -278,10 +278,10 @@ Namespace DevExpress.XtraEditors.Demos
             Return info
         End Function
 
-        Public Function GetCheckBoxImage(ByVal lookAndFeel As UserLookAndFeel, ByVal style As CheckBoxStyle, ByVal scaleDPI As ScaleHelper) As Image
+        Public Function GetCheckBoxImage(ByVal lookAndFeel As UserLookAndFeel, ByVal style As CheckBoxStyle, ByVal scaleDPI As ScaleHelper, ByVal Optional sizeProvider As IDXImageUriIconSizeProvider = Nothing) As Image
             If style = CheckBoxStyle.Default OrElse style = CheckBoxStyle.Custom Then Return Nothing
-            Dim checkedImage As Image = GetCheckBoxImage(style, CheckState.Checked, lookAndFeel, scaleDPI)
-            Dim uncheckedImage As Image = GetCheckBoxImage(style, CheckState.Unchecked, lookAndFeel, scaleDPI)
+            Dim checkedImage As Image = GetCheckBoxImage(style, CheckState.Checked, lookAndFeel, scaleDPI, sizeProvider)
+            Dim uncheckedImage As Image = GetCheckBoxImage(style, CheckState.Unchecked, lookAndFeel, scaleDPI, sizeProvider)
             If checkedImage Is Nothing OrElse uncheckedImage Is Nothing Then Return Nothing
             Dim imageSize As Size = GetImageSize(scaleDPI)
             Dim bmp As Bitmap = New Bitmap(imageSize.Width, imageSize.Height)
@@ -295,7 +295,7 @@ Namespace DevExpress.XtraEditors.Demos
             Return bmp
         End Function
 
-        Private Function GetCheckBoxImage(ByVal style As CheckBoxStyle, ByVal state As CheckState, ByVal lookAndFeel As UserLookAndFeel, ByVal scaleDPI As ScaleHelper) As Image
+        Private Function GetCheckBoxImage(ByVal style As CheckBoxStyle, ByVal state As CheckState, ByVal lookAndFeel As UserLookAndFeel, ByVal scaleDPI As ScaleHelper, ByVal Optional sizeProvider As IDXImageUriIconSizeProvider = Nothing) As Image
             If style = CheckBoxStyle.CheckBox OrElse style = CheckBoxStyle.Radio Then
                 Dim imageSize As Size = GetImageSizeCore(scaleDPI)
                 Dim checkBoxBitmap As Bitmap = New Bitmap(imageSize.Width, imageSize.Height)
@@ -309,7 +309,7 @@ Namespace DevExpress.XtraEditors.Demos
             End If
 
             Dim resourceName As String = String.Format("DevExpress.XtraEditors.Images.SVG.CheckEdit.{0}_{1}.svg", style, state)
-            Dim svgImage = ResourceImageHelperCore.CreateSvgImageFromResources(resourceName, GetType(CheckEdit).GetAssembly())
+            Dim svgImage = ResourceImageHelperCore.CreateSvgImageFromResources(resourceName, GetType(CheckEdit).Assembly, sizeProvider)
             If svgImage Is Nothing Then Return Nothing
             Dim svgBitmap = New SvgBitmap(svgImage)
             Dim palette = SvgPaletteHelper.GetSvgPalette(lookAndFeel, ObjectState.Normal)

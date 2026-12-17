@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?><Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" DefaultTargets="Build" ToolsVersion="16.0">
+﻿<?xml version="1.0" encoding="utf-8"?><Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" DefaultTargets="Build" ToolsVersion="18.0">
   <PropertyGroup>
     <OptionInfer>On</OptionInfer>
     <ProjectGuid>{F33E6A6B-811E-4A2B-8D60-A35B15D4ADC9}</ProjectGuid>
@@ -13,7 +13,7 @@
     </RootNamespace>
     <BaseIntermediateOutputPath>obj_netFW</BaseIntermediateOutputPath>
     <DoNotCopyLocalIfInGac>true</DoNotCopyLocalIfInGac>
-    <ConvertToNet8Windows />
+    <ConvertToNet10Windows />
     <PlatformTarget>AnyCPU</PlatformTarget>
     <Prefer32Bit>true</Prefer32Bit>
     <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
@@ -54,145 +54,145 @@
     <Reference Include="Accessibility">
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.BonusSkins.v26.1">
-      <Name>DevExpress.BonusSkins.v26.1</Name>
+    <Reference Include="DevExpress.BonusSkins.v26.2">
+      <Name>DevExpress.BonusSkins.v26.2</Name>
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Data.Desktop.v26.1">
+    <Reference Include="DevExpress.Data.Desktop.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Data.v26.1">
-      <Name>DevExpress.Data.v26.1</Name>
+    <Reference Include="DevExpress.Data.v26.2">
+      <Name>DevExpress.Data.v26.2</Name>
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Drawing.v26.1">
+    <Reference Include="DevExpress.Drawing.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Printing.v26.1.Core">
+    <Reference Include="DevExpress.Printing.v26.2.Core">
       <SpecificVersion>False</SpecificVersion>
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Sparkline.v26.1.Core">
+    <Reference Include="DevExpress.Sparkline.v26.2.Core">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Tutorials.v26.1">
-      <Name>DevExpress.Tutorials.v26.1</Name>
+    <Reference Include="DevExpress.Tutorials.v26.2">
+      <Name>DevExpress.Tutorials.v26.2</Name>
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Utils.v26.1">
-      <Name>DevExpress.Utils.v26.1</Name>
+    <Reference Include="DevExpress.Utils.v26.2">
+      <Name>DevExpress.Utils.v26.2</Name>
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Xpo.v26.1">
-      <Name>DevExpress.Xpo.v26.1</Name>
+    <Reference Include="DevExpress.Xpo.v26.2">
+      <Name>DevExpress.Xpo.v26.2</Name>
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraBars.v26.1">
-      <Name>DevExpress.XtraBars.v26.1</Name>
+    <Reference Include="DevExpress.XtraBars.v26.2">
+      <Name>DevExpress.XtraBars.v26.2</Name>
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraEditors.v26.1">
-      <Name>DevExpress.XtraEditors.v26.1</Name>
+    <Reference Include="DevExpress.XtraEditors.v26.2">
+      <Name>DevExpress.XtraEditors.v26.2</Name>
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraGrid.v26.1">
-      <Name>DevExpress.XtraGrid.v26.1</Name>
+    <Reference Include="DevExpress.XtraGrid.v26.2">
+      <Name>DevExpress.XtraGrid.v26.2</Name>
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraLayout.v26.1">
+    <Reference Include="DevExpress.XtraLayout.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraNavBar.v26.1">
-      <Name>DevExpress.XtraNavBar.v26.1</Name>
+    <Reference Include="DevExpress.XtraNavBar.v26.2">
+      <Name>DevExpress.XtraNavBar.v26.2</Name>
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraPrinting.v26.1">
+    <Reference Include="DevExpress.XtraPrinting.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Charts.v26.1.Core">
+    <Reference Include="DevExpress.Charts.v26.2.Core">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraCharts.v26.1">
+    <Reference Include="DevExpress.XtraCharts.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.PivotGrid.v26.1.Core">
+    <Reference Include="DevExpress.PivotGrid.v26.2.Core">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraPivotGrid.v26.1">
+    <Reference Include="DevExpress.XtraPivotGrid.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraReports.v26.1">
+    <Reference Include="DevExpress.XtraReports.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraReports.v26.1.Extensions">
+    <Reference Include="DevExpress.XtraReports.v26.2.Extensions">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraScheduler.v26.1">
-      <Name>DevExpress.XtraScheduler.v26.1</Name>
+    <Reference Include="DevExpress.XtraScheduler.v26.2">
+      <Name>DevExpress.XtraScheduler.v26.2</Name>
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraScheduler.v26.1.Core">
-      <Name>DevExpress.XtraScheduler.v26.1.Core</Name>
+    <Reference Include="DevExpress.XtraScheduler.v26.2.Core">
+      <Name>DevExpress.XtraScheduler.v26.2.Core</Name>
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraScheduler.v26.1.Core.Desktop">
-      <Name>DevExpress.XtraScheduler.v26.1.Core.Desktop</Name>
+    <Reference Include="DevExpress.XtraScheduler.v26.2.Core.Desktop">
+      <Name>DevExpress.XtraScheduler.v26.2.Core.Desktop</Name>
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraScheduler.v26.1.Extensions">
+    <Reference Include="DevExpress.XtraScheduler.v26.2.Extensions">
       <SpecificVersion>False</SpecificVersion>
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraScheduler.v26.1.Reporting">
+    <Reference Include="DevExpress.XtraScheduler.v26.2.Reporting">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraScheduler.v26.1.Reporting.Extensions">
+    <Reference Include="DevExpress.XtraScheduler.v26.2.Reporting.Extensions">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.SpellChecker.v26.1.Core">
+    <Reference Include="DevExpress.SpellChecker.v26.2.Core">
       <SpecificVersion>False</SpecificVersion>
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraSpellChecker.v26.1">
+    <Reference Include="DevExpress.XtraSpellChecker.v26.2">
       <SpecificVersion>False</SpecificVersion>
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraVerticalGrid.v26.1">
-      <Name>DevExpress.XtraVerticalGrid.v26.1</Name>
+    <Reference Include="DevExpress.XtraVerticalGrid.v26.2">
+      <Name>DevExpress.XtraVerticalGrid.v26.2</Name>
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraTreeList.v26.1">
-      <Name>DevExpress.XtraTreeList.v26.1</Name>
+    <Reference Include="DevExpress.XtraTreeList.v26.2">
+      <Name>DevExpress.XtraTreeList.v26.2</Name>
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
@@ -200,7 +200,7 @@
       <Name>System</Name>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Mvvm.v26.1">
+    <Reference Include="DevExpress.Mvvm.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
@@ -616,11 +616,8 @@
     <EmbeddedResource Include="Images\Overview-Logo.png" />
     <EmbeddedResource Include="Images\Overview-Support-Normal.png" />
     <EmbeddedResource Include="Images\Private.svg" />
-    <EmbeddedResource Include="Images\HighImportance.svg" />
-    <EmbeddedResource Include="Images\LowImportance.svg" />
     <EmbeddedResource Include="Images\Categorize.svg" />
     <EmbeddedResource Include="Images\Dinner.svg" />
-    <Content Include="Images\Export.svg" />
     <EmbeddedResource Include="Images\Forward.svg" />
     <Content Include="Images\recurrence.bmp" />
     <Content Include="Images\recurrence_except.bmp" />
@@ -653,7 +650,6 @@
       <Generator>SettingsSingleFileGenerator</Generator>
       <LastGenOutput>Settings.Designer.vb</LastGenOutput>
     </Content>
-    <Content Include="Resources\Calendar.svg" />
     <Content Include="Resources\icon-page-next-16.png" />
     <Content Include="Resources\icon-page-prev-16.png" />
     <Content Include="Resources\icon-pages-16.png" />
@@ -662,39 +658,11 @@
     <Content Include="Resources\icon-fittopage-16.png" />
     <Content Include="Resources\icon-print-42x40.png" />
     <EmbeddedResource Include="Resources\Events.ics" />
-    <Content Include="Resources\Private.svg" />
-    <Content Include="Resources\HighImportance.svg" />
-    <Content Include="Resources\LowImportance.svg" />
-    <Content Include="Resources\Export.svg" />
-    <Content Include="Resources\ResetChanges.svg" />
-    <Content Include="Resources\Scheduler_Import.svg" />
-    <Content Include="Resources\Scheduler_Next7Days.svg" />
-    <Content Include="Resources\Scheduler_OutlookImport.svg" />
-    <Content Include="Resources\Scheduler_Forward.svg" />
-    <Content Include="Resources\Scheduler_Print.svg" />
-    <Content Include="Resources\Scheduler_Properties.svg" />
-    <Content Include="Resources\Scheduler_ViewSettings.svg" />
-    <Content Include="Resources\Scheduler_ResetView.svg" />
     <Content Include="Resources\small_calendar.svg" />
     <Content Include="Resources\small_dayonepage.svg" />
-    <Content Include="Resources\small_memo.svg" />
     <Content Include="Resources\small_monthonepage.svg" />
-    <Content Include="Resources\small_monthtwopage.svg" />
     <Content Include="Resources\small_trifold.svg" />
-    <Content Include="Resources\small_weeklefttorightonepage.svg" />
-    <Content Include="Resources\small_weeklefttorightwopage.svg" />
     <Content Include="Resources\small_weekonepage.svg" />
-    <Content Include="Resources\small_weektwopage.svg" />
-    <Content Include="Resources\ViewSetting.svg" />
-    <Content Include="Resources\Scheduler_Categorize.svg" />
-    <Content Include="Resources\Scheduler_TimeZones.svg" />
-    <Content Include="Resources\Recurrence.svg" />
-    <Content Include="Resources\Delete.svg" />
-    <Content Include="Resources\SaveAndClose2.svg" />
-    <Content Include="Resources\Save.svg" />
-    <Content Include="Resources\Up.svg" />
-    <Content Include="Resources\Down.svg" />
-    <Content Include="Resources\Delete1.svg" />
     <Content Include="TasksDataSet1.xsd">
       <Generator>MSDataSetGenerator</Generator>
       <LastGenOutput>TasksDataSet1.Designer.vb</LastGenOutput>

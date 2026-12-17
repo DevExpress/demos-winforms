@@ -33,8 +33,7 @@ Namespace DevExpress.DevAV.Modules
             Me.navigationContainer.SuspendLayout()
             Me.SuspendLayout()
             Me.btnNewEmployee.Dock = System.Windows.Forms.DockStyle.Top
-            Me.btnNewEmployee.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.btnNewEmployee.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.NewEmploye.svg?Size=16x16"
+            Me.btnNewEmployee.ImageOptions.ImageUri.Uri = "icon/user_add;Size16"
             Me.btnNewEmployee.Location = New System.Drawing.Point(0, 0)
             Me.btnNewEmployee.MaximumSize = New System.Drawing.Size(170, 28)
             Me.btnNewEmployee.Name = "btnNewEmployee"

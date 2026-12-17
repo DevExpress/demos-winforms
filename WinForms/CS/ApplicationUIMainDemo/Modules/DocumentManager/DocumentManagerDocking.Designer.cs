@@ -16,7 +16,6 @@
 
         private void InitializeComponent() {
             this.components = new System.ComponentModel.Container();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(DocumentManagerDocking));
             this.documentManager = new DevExpress.XtraBars.Docking2010.DocumentManager(this.components);
             this.barAndDockingController1 = new DevExpress.XtraBars.BarAndDockingController(this.components);
             this.barManager1 = new DevExpress.XtraBars.BarManager(this.components);
@@ -33,7 +32,6 @@
             this.dockPanel3 = new DevExpress.XtraBars.Docking.DockPanel();
             this.dockPanel3_Container = new DevExpress.XtraBars.Docking.ControlContainer();
             this.tabbedView = new DevExpress.XtraBars.Docking2010.Views.Tabbed.TabbedView(this.components);
-            this.svgImageCollection1 = new DevExpress.Utils.SvgImageCollection(this.components);
             ((System.ComponentModel.ISupportInitialize)(this.documentManager)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.barAndDockingController1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.barManager1)).BeginInit();
@@ -43,7 +41,6 @@
             this.dockPanel1.SuspendLayout();
             this.dockPanel3.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.tabbedView)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.svgImageCollection1)).BeginInit();
             this.SuspendLayout();
             // 
             // documentManager
@@ -202,14 +199,6 @@
             this.dockPanel3_Container.Size = new System.Drawing.Size(253, 419);
             this.dockPanel3_Container.TabIndex = 0;
             // 
-            // svgImageCollection1
-            // 
-            this.svgImageCollection1.Add("Document4", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Document4"))));
-            this.svgImageCollection1.Add("Document", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Document"))));
-            this.svgImageCollection1.Add("Document1", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Document1"))));
-            this.svgImageCollection1.Add("Document2", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Document2"))));
-            this.svgImageCollection1.Add("Document5", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Document5"))));
-            // 
             // DocumentManagerDocking
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -233,7 +222,6 @@
             this.dockPanel1.ResumeLayout(false);
             this.dockPanel3.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.tabbedView)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.svgImageCollection1)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -257,6 +245,5 @@
         private DevExpress.XtraBars.Docking.DockPanel dockPanel3;
         private DevExpress.XtraBars.Docking.ControlContainer dockPanel3_Container;
         private DevExpress.XtraBars.Docking.DockPanel panelContainer1;
-        private Utils.SvgImageCollection svgImageCollection1;
     }
 }

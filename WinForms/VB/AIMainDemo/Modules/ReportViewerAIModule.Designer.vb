@@ -261,9 +261,7 @@ Namespace DevExpress.AI.Demos
             Me.repositoryItemProgressBar1 = New DevExpress.XtraEditors.Repository.RepositoryItemProgressBar()
             Me.behaviorManager1 = New DevExpress.Utils.Behaviors.BehaviorManager(Me.components)
             Me.layoutControl1 = New DevExpress.XtraLayout.LayoutControl()
-            Me.ucDisclaimerPanel1 = New DevExpress.AI.Demos.ucDisclaimerPanel()
             Me.Root = New DevExpress.XtraLayout.LayoutControlGroup()
-            Me.lciUcDisclaimerPanel1 = New DevExpress.XtraLayout.LayoutControlItem()
             Me.layoutControlItem1 = New DevExpress.XtraLayout.LayoutControlItem()
             CType((Me.roundedSkinPanel1), System.ComponentModel.ISupportInitialize).BeginInit()
             Me.roundedSkinPanel1.SuspendLayout()
@@ -277,7 +275,6 @@ Namespace DevExpress.AI.Demos
             CType((Me.layoutControl1), System.ComponentModel.ISupportInitialize).BeginInit()
             Me.layoutControl1.SuspendLayout()
             CType((Me.Root), System.ComponentModel.ISupportInitialize).BeginInit()
-            CType((Me.lciUcDisclaimerPanel1), System.ComponentModel.ISupportInitialize).BeginInit()
             CType((Me.layoutControlItem1), System.ComponentModel.ISupportInitialize).BeginInit()
             Me.SuspendLayout()
             ' 
@@ -1431,7 +1428,6 @@ Namespace DevExpress.AI.Demos
             ' layoutControl1
             ' 
             Me.layoutControl1.AllowCustomization = False
-            Me.layoutControl1.Controls.Add(Me.ucDisclaimerPanel1)
             Me.layoutControl1.Controls.Add(Me.roundedSkinPanel1)
             Me.layoutControl1.Dock = System.Windows.Forms.DockStyle.Fill
             Me.layoutControl1.Location = New System.Drawing.Point(0, 202)
@@ -1442,39 +1438,22 @@ Namespace DevExpress.AI.Demos
             Me.layoutControl1.TabIndex = 4
             Me.layoutControl1.Text = "layoutControl1"
             ' 
-            ' ucDisclaimerPanel1
-            ' 
-            Me.ucDisclaimerPanel1.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink
-            Me.ucDisclaimerPanel1.Location = New System.Drawing.Point(0, 0)
-            Me.ucDisclaimerPanel1.Name = "ucDisclaimerPanel1"
-            Me.ucDisclaimerPanel1.Size = New System.Drawing.Size(804, 103)
-            Me.ucDisclaimerPanel1.TabIndex = 9
-            ' 
             ' Root
             ' 
             Me.Root.EnableIndentsWithoutBorders = DevExpress.Utils.DefaultBoolean.[False]
             Me.Root.GroupBordersVisible = False
-            Me.Root.Items.AddRange(New DevExpress.XtraLayout.BaseLayoutItem() {Me.lciUcDisclaimerPanel1, Me.layoutControlItem1})
+            Me.Root.Items.AddRange(New DevExpress.XtraLayout.BaseLayoutItem() {Me.layoutControlItem1})
             Me.Root.Name = "Root"
             Me.Root.Size = New System.Drawing.Size(804, 250)
             Me.Root.TextVisible = False
             ' 
-            ' lciUcDisclaimerPanel1
-            ' 
-            Me.lciUcDisclaimerPanel1.Control = Me.ucDisclaimerPanel1
-            Me.lciUcDisclaimerPanel1.Location = New System.Drawing.Point(0, 0)
-            Me.lciUcDisclaimerPanel1.Name = "lciUcDisclaimerPanel1"
-            Me.lciUcDisclaimerPanel1.Padding = New DevExpress.XtraLayout.Utils.Padding(0, 0, 0, 0)
-            Me.lciUcDisclaimerPanel1.Size = New System.Drawing.Size(804, 103)
-            Me.lciUcDisclaimerPanel1.TextVisible = False
-            ' 
             ' layoutControlItem1
             ' 
             Me.layoutControlItem1.Control = Me.roundedSkinPanel1
-            Me.layoutControlItem1.Location = New System.Drawing.Point(0, 103)
+            Me.layoutControlItem1.Location = New System.Drawing.Point(0, 0)
             Me.layoutControlItem1.Name = "layoutControlItem1"
             Me.layoutControlItem1.Padding = New DevExpress.XtraLayout.Utils.Padding(0, 0, 0, 0)
-            Me.layoutControlItem1.Size = New System.Drawing.Size(804, 147)
+            Me.layoutControlItem1.Size = New System.Drawing.Size(804, 250)
             Me.layoutControlItem1.TextVisible = False
             ' 
             ' ReportViewerAIModule
@@ -1499,7 +1478,6 @@ Namespace DevExpress.AI.Demos
             CType((Me.layoutControl1), System.ComponentModel.ISupportInitialize).EndInit()
             Me.layoutControl1.ResumeLayout(False)
             CType((Me.Root), System.ComponentModel.ISupportInitialize).EndInit()
-            CType((Me.lciUcDisclaimerPanel1), System.ComponentModel.ISupportInitialize).EndInit()
             CType((Me.layoutControlItem1), System.ComponentModel.ISupportInitialize).EndInit()
             Me.ResumeLayout(False)
             Me.PerformLayout()
@@ -1655,10 +1633,6 @@ Namespace DevExpress.AI.Demos
         Private layoutControl1 As DevExpress.XtraLayout.LayoutControl
 
         Private Root As DevExpress.XtraLayout.LayoutControlGroup
-
-        Private ucDisclaimerPanel1 As DevExpress.AI.Demos.ucDisclaimerPanel
-
-        Private lciUcDisclaimerPanel1 As DevExpress.XtraLayout.LayoutControlItem
 
         Private layoutControlItem1 As DevExpress.XtraLayout.LayoutControlItem
 

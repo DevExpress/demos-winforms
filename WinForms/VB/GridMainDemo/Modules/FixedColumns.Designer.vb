@@ -204,17 +204,17 @@ Namespace DevExpress.XtraGrid.Demos
             ' 
             ' svgImageCollection1
             ' 
-            Me.svgImageCollection1.Add("ContactName", CType((resources.GetObject("svgImageCollection1.ContactName")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Home", CType((resources.GetObject("svgImageCollection1.Home")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Company", CType((resources.GetObject("svgImageCollection1.Company")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("NotFixed", CType((resources.GetObject("svgImageCollection1.NotFixed")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("FixedLeft", CType((resources.GetObject("svgImageCollection1.FixedLeft")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("FixedRight", CType((resources.GetObject("svgImageCollection1.FixedRight")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("City", CType((resources.GetObject("svgImageCollection1.City")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Country", CType((resources.GetObject("svgImageCollection1.Country")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Fax", CType((resources.GetObject("svgImageCollection1.Fax")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("PostalCode", CType((resources.GetObject("svgImageCollection1.PostalCode")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Region", CType((resources.GetObject("svgImageCollection1.Region")), DevExpress.Utils.Svg.SvgImage))
+            Me.svgImageCollection1.Add("ContactName", "icon%20builder/security_personalid")
+            Me.svgImageCollection1.Add("Home", "windemoicons/gridmaindemo/gridmaindemo_home")
+            Me.svgImageCollection1.Add("Company", "icon%20builder/business_bank")
+            Me.svgImageCollection1.Add("NotFixed", "windemoicons/gridmaindemo/gridmaindemo_notfixed")
+            Me.svgImageCollection1.Add("FixedLeft", "windemoicons/gridmaindemo/gridmaindemo_fixedleft")
+            Me.svgImageCollection1.Add("FixedRight", "windemoicons/gridmaindemo/gridmaindemo_fixedright")
+            Me.svgImageCollection1.Add("City", "windemoicons/gridmaindemo/gridmaindemo_city")
+            Me.svgImageCollection1.Add("Country", "windemoicons/gridmaindemo/gridmaindemo_country")
+            Me.svgImageCollection1.Add("Fax", "windemoicons/gridmaindemo/gridmaindemo_fax")
+            Me.svgImageCollection1.Add("PostalCode", "windemoicons/gridmaindemo/gridmaindemo_postalcode")
+            Me.svgImageCollection1.Add("Region", "windemoicons/gridmaindemo/gridmaindemo_region")
             Me.svgImageCollection1.Add("glyph_phone", "image://svgimages/outlook inspired/glyph_phone.svg")
             ' 
             ' numFixedLineWidth1

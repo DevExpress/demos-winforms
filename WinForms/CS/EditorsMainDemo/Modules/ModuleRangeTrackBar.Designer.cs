@@ -15,7 +15,6 @@ namespace DevExpress.XtraEditors.Demos {
         /// the contents of this method with the code editor.
         /// </summary>
         private void InitializeComponent() {
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ModuleRangeTrackBar));
             this.layoutControl1 = new DevExpress.XtraLayout.LayoutControl();
             this.lbValue = new DevExpress.XtraEditors.LabelControl();
             this.seTickFrequency = new DevExpress.XtraEditors.SpinEdit();
@@ -408,7 +407,7 @@ namespace DevExpress.XtraEditors.Demos {
             // 
             // layoutControlGroup4
             // 
-            this.layoutControlGroup4.CaptionImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("layoutControlGroup4.CaptionImageOptions.SvgImage")));
+            this.layoutControlGroup4.CaptionImageOptions.ImageUri.Uri = "icon%20builder/actions_info";
             this.layoutControlGroup4.CaptionImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.layoutControlGroup4.Items.AddRange(new DevExpress.XtraLayout.BaseLayoutItem[] {
             this.layoutControlItem11});

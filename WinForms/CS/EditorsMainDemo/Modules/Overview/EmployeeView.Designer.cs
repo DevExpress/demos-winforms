@@ -621,7 +621,7 @@
             this.HomePhoneTextEdit.Location = new System.Drawing.Point(87, 220);
             this.HomePhoneTextEdit.MenuManager = this.ribbonControl1;
             this.HomePhoneTextEdit.Name = "HomePhoneTextEdit";
-            editorButtonImageOptions1.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("editorButtonImageOptions1.SvgImage")));
+            editorButtonImageOptions1.ImageUri.Uri = "business%20objects/bo_phone";
             editorButtonImageOptions1.SvgImageSize = new System.Drawing.Size(16, 16);
             this.HomePhoneTextEdit.Properties.Buttons.AddRange(new DevExpress.XtraEditors.Controls.EditorButton[] {
             new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Glyph, "", -1, true, true, false, editorButtonImageOptions1, new DevExpress.Utils.KeyShortcut(System.Windows.Forms.Keys.None), serializableAppearanceObject1, serializableAppearanceObject2, serializableAppearanceObject3, serializableAppearanceObject4, "", null, null, DevExpress.Utils.ToolTipAnchor.Default)});
@@ -637,7 +637,7 @@
             this.MobilePhoneTextEdit.Location = new System.Drawing.Point(87, 248);
             this.MobilePhoneTextEdit.MenuManager = this.ribbonControl1;
             this.MobilePhoneTextEdit.Name = "MobilePhoneTextEdit";
-            editorButtonImageOptions2.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("editorButtonImageOptions2.SvgImage")));
+            editorButtonImageOptions2.ImageUri.Uri = "windemoicons/editorsmaindemo/editorsmaindemo_editorbuttonimageoptions2";
             editorButtonImageOptions2.SvgImageSize = new System.Drawing.Size(16, 16);
             this.MobilePhoneTextEdit.Properties.Buttons.AddRange(new DevExpress.XtraEditors.Controls.EditorButton[] {
             new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Glyph, "", -1, true, true, false, editorButtonImageOptions2, new DevExpress.Utils.KeyShortcut(System.Windows.Forms.Keys.None), serializableAppearanceObject5, serializableAppearanceObject6, serializableAppearanceObject7, serializableAppearanceObject8, "", null, null, DevExpress.Utils.ToolTipAnchor.Default)});
@@ -653,7 +653,7 @@
             this.EmailTextEdit.Location = new System.Drawing.Point(87, 276);
             this.EmailTextEdit.MenuManager = this.ribbonControl1;
             this.EmailTextEdit.Name = "EmailTextEdit";
-            editorButtonImageOptions3.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("editorButtonImageOptions3.SvgImage")));
+            editorButtonImageOptions3.ImageUri.Uri = "windemoicons/windemo_contactus";
             editorButtonImageOptions3.SvgImageSize = new System.Drawing.Size(16, 16);
             this.EmailTextEdit.Properties.Buttons.AddRange(new DevExpress.XtraEditors.Controls.EditorButton[] {
             new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Glyph, "", -1, true, true, false, editorButtonImageOptions3, new DevExpress.Utils.KeyShortcut(System.Windows.Forms.Keys.None), serializableAppearanceObject9, serializableAppearanceObject10, serializableAppearanceObject11, serializableAppearanceObject12, "", null, null, DevExpress.Utils.ToolTipAnchor.Default)});

@@ -1652,64 +1652,52 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             spreadsheetCommandGalleryItem1.CommandName = "ConditionalFormattingDataBarGradientBlue"
             spreadsheetCommandGalleryItem1.Description = "View a colored data bar in the cell. The length of the data bar represents the va" & "lue in the cell. A longer bar represents a higher value."
             spreadsheetCommandGalleryItem1.Hint = "View a colored data bar in the cell. The length of the data bar represents the va" & "lue in the cell. A longer bar represents a higher value."
-            spreadsheetCommandGalleryItem1.ImageOptions.Image = CType((resources.GetObject("resource.Image")), System.Drawing.Image)
             spreadsheetCommandGalleryItem2.Caption = "Green Data Bar (Gradient)"
             spreadsheetCommandGalleryItem2.CommandName = "ConditionalFormattingDataBarGradientGreen"
             spreadsheetCommandGalleryItem2.Description = "View a colored data bar in the cell. The length of the data bar represents the va" & "lue in the cell. A longer bar represents a higher value."
             spreadsheetCommandGalleryItem2.Hint = "View a colored data bar in the cell. The length of the data bar represents the va" & "lue in the cell. A longer bar represents a higher value."
-            spreadsheetCommandGalleryItem2.ImageOptions.Image = CType((resources.GetObject("resource.Image1")), System.Drawing.Image)
             spreadsheetCommandGalleryItem3.Caption = "Red Data Bar (Gradient)"
             spreadsheetCommandGalleryItem3.CommandName = "ConditionalFormattingDataBarGradientRed"
             spreadsheetCommandGalleryItem3.Description = "View a colored data bar in the cell. The length of the data bar represents the va" & "lue in the cell. A longer bar represents a higher value."
             spreadsheetCommandGalleryItem3.Hint = "View a colored data bar in the cell. The length of the data bar represents the va" & "lue in the cell. A longer bar represents a higher value."
-            spreadsheetCommandGalleryItem3.ImageOptions.Image = CType((resources.GetObject("resource.Image2")), System.Drawing.Image)
             spreadsheetCommandGalleryItem4.Caption = "Orange Data Bar (Gradient)"
             spreadsheetCommandGalleryItem4.CommandName = "ConditionalFormattingDataBarGradientOrange"
             spreadsheetCommandGalleryItem4.Description = "View a colored data bar in the cell. The length of the data bar represents the va" & "lue in the cell. A longer bar represents a higher value."
             spreadsheetCommandGalleryItem4.Hint = "View a colored data bar in the cell. The length of the data bar represents the va" & "lue in the cell. A longer bar represents a higher value."
-            spreadsheetCommandGalleryItem4.ImageOptions.Image = CType((resources.GetObject("resource.Image3")), System.Drawing.Image)
             spreadsheetCommandGalleryItem5.Caption = "Light Blue Data Bar (Gradient)"
             spreadsheetCommandGalleryItem5.CommandName = "ConditionalFormattingDataBarGradientLightBlue"
             spreadsheetCommandGalleryItem5.Description = "View a colored data bar in the cell. The length of the data bar represents the va" & "lue in the cell. A longer bar represents a higher value."
             spreadsheetCommandGalleryItem5.Hint = "View a colored data bar in the cell. The length of the data bar represents the va" & "lue in the cell. A longer bar represents a higher value."
-            spreadsheetCommandGalleryItem5.ImageOptions.Image = CType((resources.GetObject("resource.Image4")), System.Drawing.Image)
             spreadsheetCommandGalleryItem6.Caption = "Purple Data Bar (Gradient)"
             spreadsheetCommandGalleryItem6.CommandName = "ConditionalFormattingDataBarGradientPurple"
             spreadsheetCommandGalleryItem6.Description = "View a colored data bar in the cell. The length of the data bar represents the va" & "lue in the cell. A longer bar represents a higher value."
             spreadsheetCommandGalleryItem6.Hint = "View a colored data bar in the cell. The length of the data bar represents the va" & "lue in the cell. A longer bar represents a higher value."
-            spreadsheetCommandGalleryItem6.ImageOptions.Image = CType((resources.GetObject("resource.Image5")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup1.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem1, spreadsheetCommandGalleryItem2, spreadsheetCommandGalleryItem3, spreadsheetCommandGalleryItem4, spreadsheetCommandGalleryItem5, spreadsheetCommandGalleryItem6})
             spreadsheetCommandGalleryItemGroup2.CommandName = "ConditionalFormattingDataBarsSolidFillCommandGroup"
             spreadsheetCommandGalleryItem7.Caption = "Blue Data Bar (Solid)"
             spreadsheetCommandGalleryItem7.CommandName = "ConditionalFormattingDataBarSolidBlue"
             spreadsheetCommandGalleryItem7.Description = "View a colored data bar in the cell. The length of the data bar represents the va" & "lue in the cell. A longer bar represents a higher value."
             spreadsheetCommandGalleryItem7.Hint = "View a colored data bar in the cell. The length of the data bar represents the va" & "lue in the cell. A longer bar represents a higher value."
-            spreadsheetCommandGalleryItem7.ImageOptions.Image = CType((resources.GetObject("resource.Image6")), System.Drawing.Image)
             spreadsheetCommandGalleryItem8.Caption = "Green Data Bar (Solid)"
             spreadsheetCommandGalleryItem8.CommandName = "ConditionalFormattingDataBarSolidGreen"
             spreadsheetCommandGalleryItem8.Description = "View a colored data bar in the cell. The length of the data bar represents the va" & "lue in the cell. A longer bar represents a higher value."
             spreadsheetCommandGalleryItem8.Hint = "View a colored data bar in the cell. The length of the data bar represents the va" & "lue in the cell. A longer bar represents a higher value."
-            spreadsheetCommandGalleryItem8.ImageOptions.Image = CType((resources.GetObject("resource.Image7")), System.Drawing.Image)
             spreadsheetCommandGalleryItem9.Caption = "Red Data Bar (Solid)"
             spreadsheetCommandGalleryItem9.CommandName = "ConditionalFormattingDataBarSolidRed"
             spreadsheetCommandGalleryItem9.Description = "View a colored data bar in the cell. The length of the data bar represents the va" & "lue in the cell. A longer bar represents a higher value."
             spreadsheetCommandGalleryItem9.Hint = "View a colored data bar in the cell. The length of the data bar represents the va" & "lue in the cell. A longer bar represents a higher value."
-            spreadsheetCommandGalleryItem9.ImageOptions.Image = CType((resources.GetObject("resource.Image8")), System.Drawing.Image)
             spreadsheetCommandGalleryItem10.Caption = "Orange Data Bar (Solid)"
             spreadsheetCommandGalleryItem10.CommandName = "ConditionalFormattingDataBarSolidOrange"
             spreadsheetCommandGalleryItem10.Description = "View a colored data bar in the cell. The length of the data bar represents the va" & "lue in the cell. A longer bar represents a higher value."
             spreadsheetCommandGalleryItem10.Hint = "View a colored data bar in the cell. The length of the data bar represents the va" & "lue in the cell. A longer bar represents a higher value."
-            spreadsheetCommandGalleryItem10.ImageOptions.Image = CType((resources.GetObject("resource.Image9")), System.Drawing.Image)
             spreadsheetCommandGalleryItem11.Caption = "Light Blue Data Bar (Solid)"
             spreadsheetCommandGalleryItem11.CommandName = "ConditionalFormattingDataBarSolidLightBlue"
             spreadsheetCommandGalleryItem11.Description = "View a colored data bar in the cell. The length of the data bar represents the va" & "lue in the cell. A longer bar represents a higher value."
             spreadsheetCommandGalleryItem11.Hint = "View a colored data bar in the cell. The length of the data bar represents the va" & "lue in the cell. A longer bar represents a higher value."
-            spreadsheetCommandGalleryItem11.ImageOptions.Image = CType((resources.GetObject("resource.Image10")), System.Drawing.Image)
             spreadsheetCommandGalleryItem12.Caption = "Purple Data Bar (Solid)"
             spreadsheetCommandGalleryItem12.CommandName = "ConditionalFormattingDataBarSolidPurple"
             spreadsheetCommandGalleryItem12.Description = "View a colored data bar in the cell. The length of the data bar represents the va" & "lue in the cell. A longer bar represents a higher value."
             spreadsheetCommandGalleryItem12.Hint = "View a colored data bar in the cell. The length of the data bar represents the va" & "lue in the cell. A longer bar represents a higher value."
-            spreadsheetCommandGalleryItem12.ImageOptions.Image = CType((resources.GetObject("resource.Image11")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup2.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem7, spreadsheetCommandGalleryItem8, spreadsheetCommandGalleryItem9, spreadsheetCommandGalleryItem10, spreadsheetCommandGalleryItem11, spreadsheetCommandGalleryItem12})
             Me.commandBarGalleryDropDown50.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup1, spreadsheetCommandGalleryItemGroup2})
             Me.commandBarGalleryDropDown50.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -5701,62 +5689,50 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             spreadsheetCommandGalleryItem206.CommandName = "ConditionalFormattingColorScaleGreenYellowRed"
             spreadsheetCommandGalleryItem206.Description = "Displays a two or three color gradient in a range of cells. The shade of the colo" & "r represents the value in the cell."
             spreadsheetCommandGalleryItem206.Hint = "Displays a two or three color gradient in a range of cells. The shade of the colo" & "r represents the value in the cell."
-            spreadsheetCommandGalleryItem206.ImageOptions.Image = CType((resources.GetObject("resource.Image12")), System.Drawing.Image)
             spreadsheetCommandGalleryItem207.Caption = "Red - Yellow - Green Color Scale"
             spreadsheetCommandGalleryItem207.CommandName = "ConditionalFormattingColorScaleRedYellowGreen"
             spreadsheetCommandGalleryItem207.Description = "Displays a two or three color gradient in a range of cells. The shade of the colo" & "r represents the value in the cell."
             spreadsheetCommandGalleryItem207.Hint = "Displays a two or three color gradient in a range of cells. The shade of the colo" & "r represents the value in the cell."
-            spreadsheetCommandGalleryItem207.ImageOptions.Image = CType((resources.GetObject("resource.Image13")), System.Drawing.Image)
             spreadsheetCommandGalleryItem208.Caption = "Green - White - Red Color Scale"
             spreadsheetCommandGalleryItem208.CommandName = "ConditionalFormattingColorScaleGreenWhiteRed"
             spreadsheetCommandGalleryItem208.Description = "Displays a two or three color gradient in a range of cells. The shade of the colo" & "r represents the value in the cell."
             spreadsheetCommandGalleryItem208.Hint = "Displays a two or three color gradient in a range of cells. The shade of the colo" & "r represents the value in the cell."
-            spreadsheetCommandGalleryItem208.ImageOptions.Image = CType((resources.GetObject("resource.Image14")), System.Drawing.Image)
             spreadsheetCommandGalleryItem209.Caption = "Red - White - Green Color Scale"
             spreadsheetCommandGalleryItem209.CommandName = "ConditionalFormattingColorScaleRedWhiteGreen"
             spreadsheetCommandGalleryItem209.Description = "Displays a two or three color gradient in a range of cells. The shade of the colo" & "r represents the value in the cell."
             spreadsheetCommandGalleryItem209.Hint = "Displays a two or three color gradient in a range of cells. The shade of the colo" & "r represents the value in the cell."
-            spreadsheetCommandGalleryItem209.ImageOptions.Image = CType((resources.GetObject("resource.Image15")), System.Drawing.Image)
             spreadsheetCommandGalleryItem210.Caption = "Blue - White - Red Color Scale"
             spreadsheetCommandGalleryItem210.CommandName = "ConditionalFormattingColorScaleBlueWhiteRed"
             spreadsheetCommandGalleryItem210.Description = "Displays a two or three color gradient in a range of cells. The shade of the colo" & "r represents the value in the cell."
             spreadsheetCommandGalleryItem210.Hint = "Displays a two or three color gradient in a range of cells. The shade of the colo" & "r represents the value in the cell."
-            spreadsheetCommandGalleryItem210.ImageOptions.Image = CType((resources.GetObject("resource.Image16")), System.Drawing.Image)
             spreadsheetCommandGalleryItem211.Caption = "Red - White - Blue Color Scale"
             spreadsheetCommandGalleryItem211.CommandName = "ConditionalFormattingColorScaleRedWhiteBlue"
             spreadsheetCommandGalleryItem211.Description = "Displays a two or three color gradient in a range of cells. The shade of the colo" & "r represents the value in the cell."
             spreadsheetCommandGalleryItem211.Hint = "Displays a two or three color gradient in a range of cells. The shade of the colo" & "r represents the value in the cell."
-            spreadsheetCommandGalleryItem211.ImageOptions.Image = CType((resources.GetObject("resource.Image17")), System.Drawing.Image)
             spreadsheetCommandGalleryItem212.Caption = "White - Red Color Scale"
             spreadsheetCommandGalleryItem212.CommandName = "ConditionalFormattingColorScaleWhiteRed"
             spreadsheetCommandGalleryItem212.Description = "Displays a two or three color gradient in a range of cells. The shade of the colo" & "r represents the value in the cell."
             spreadsheetCommandGalleryItem212.Hint = "Displays a two or three color gradient in a range of cells. The shade of the colo" & "r represents the value in the cell."
-            spreadsheetCommandGalleryItem212.ImageOptions.Image = CType((resources.GetObject("resource.Image18")), System.Drawing.Image)
             spreadsheetCommandGalleryItem213.Caption = "Red - White Color Scale"
             spreadsheetCommandGalleryItem213.CommandName = "ConditionalFormattingColorScaleRedWhite"
             spreadsheetCommandGalleryItem213.Description = "Displays a two or three color gradient in a range of cells. The shade of the colo" & "r represents the value in the cell."
             spreadsheetCommandGalleryItem213.Hint = "Displays a two or three color gradient in a range of cells. The shade of the colo" & "r represents the value in the cell."
-            spreadsheetCommandGalleryItem213.ImageOptions.Image = CType((resources.GetObject("resource.Image19")), System.Drawing.Image)
             spreadsheetCommandGalleryItem214.Caption = "Green - White Color Scale"
             spreadsheetCommandGalleryItem214.CommandName = "ConditionalFormattingColorScaleGreenWhite"
             spreadsheetCommandGalleryItem214.Description = "Displays a two or three color gradient in a range of cells. The shade of the colo" & "r represents the value in the cell."
             spreadsheetCommandGalleryItem214.Hint = "Displays a two or three color gradient in a range of cells. The shade of the colo" & "r represents the value in the cell."
-            spreadsheetCommandGalleryItem214.ImageOptions.Image = CType((resources.GetObject("resource.Image20")), System.Drawing.Image)
             spreadsheetCommandGalleryItem215.Caption = "White - Green Color Scale"
             spreadsheetCommandGalleryItem215.CommandName = "ConditionalFormattingColorScaleWhiteGreen"
             spreadsheetCommandGalleryItem215.Description = "Displays a two or three color gradient in a range of cells. The shade of the colo" & "r represents the value in the cell."
             spreadsheetCommandGalleryItem215.Hint = "Displays a two or three color gradient in a range of cells. The shade of the colo" & "r represents the value in the cell."
-            spreadsheetCommandGalleryItem215.ImageOptions.Image = CType((resources.GetObject("resource.Image21")), System.Drawing.Image)
             spreadsheetCommandGalleryItem216.Caption = "Green - Yellow Color Scale"
             spreadsheetCommandGalleryItem216.CommandName = "ConditionalFormattingColorScaleGreenYellow"
             spreadsheetCommandGalleryItem216.Description = "Displays a two or three color gradient in a range of cells. The shade of the colo" & "r represents the value in the cell."
             spreadsheetCommandGalleryItem216.Hint = "Displays a two or three color gradient in a range of cells. The shade of the colo" & "r represents the value in the cell."
-            spreadsheetCommandGalleryItem216.ImageOptions.Image = CType((resources.GetObject("resource.Image22")), System.Drawing.Image)
             spreadsheetCommandGalleryItem217.Caption = "Yellow - Green Color Scale"
             spreadsheetCommandGalleryItem217.CommandName = "ConditionalFormattingColorScaleYellowGreen"
             spreadsheetCommandGalleryItem217.Description = "Displays a two or three color gradient in a range of cells. The shade of the colo" & "r represents the value in the cell."
             spreadsheetCommandGalleryItem217.Hint = "Displays a two or three color gradient in a range of cells. The shade of the colo" & "r represents the value in the cell."
-            spreadsheetCommandGalleryItem217.ImageOptions.Image = CType((resources.GetObject("resource.Image23")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup49.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem206, spreadsheetCommandGalleryItem207, spreadsheetCommandGalleryItem208, spreadsheetCommandGalleryItem209, spreadsheetCommandGalleryItem210, spreadsheetCommandGalleryItem211, spreadsheetCommandGalleryItem212, spreadsheetCommandGalleryItem213, spreadsheetCommandGalleryItem214, spreadsheetCommandGalleryItem215, spreadsheetCommandGalleryItem216, spreadsheetCommandGalleryItem217})
             Me.commandBarGalleryDropDown51.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup49})
             Me.commandBarGalleryDropDown51.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -5775,108 +5751,88 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             spreadsheetCommandGalleryItem218.CommandName = "ConditionalFormattingIconSetArrows3Colored"
             spreadsheetCommandGalleryItem218.Description = "Display an icon from the above icon set in each cell. Each icon represents a valu" & "e in the cell."
             spreadsheetCommandGalleryItem218.Hint = "Display an icon from the above icon set in each cell. Each icon represents a valu" & "e in the cell."
-            spreadsheetCommandGalleryItem218.ImageOptions.Image = CType((resources.GetObject("resource.Image24")), System.Drawing.Image)
             spreadsheetCommandGalleryItem219.Caption = "3 Arrows (Gray)"
             spreadsheetCommandGalleryItem219.CommandName = "ConditionalFormattingIconSetArrows3Grayed"
             spreadsheetCommandGalleryItem219.Description = "Display an icon from the above icon set in each cell. Each icon represents a valu" & "e in the cell."
             spreadsheetCommandGalleryItem219.Hint = "Display an icon from the above icon set in each cell. Each icon represents a valu" & "e in the cell."
-            spreadsheetCommandGalleryItem219.ImageOptions.Image = CType((resources.GetObject("resource.Image25")), System.Drawing.Image)
             spreadsheetCommandGalleryItem220.Caption = "4 Arrows (Colored)"
             spreadsheetCommandGalleryItem220.CommandName = "ConditionalFormattingIconSetArrows4Colored"
             spreadsheetCommandGalleryItem220.Description = "Display an icon from the above icon set in each cell. Each icon represents a valu" & "e in the cell."
             spreadsheetCommandGalleryItem220.Hint = "Display an icon from the above icon set in each cell. Each icon represents a valu" & "e in the cell."
-            spreadsheetCommandGalleryItem220.ImageOptions.Image = CType((resources.GetObject("resource.Image26")), System.Drawing.Image)
             spreadsheetCommandGalleryItem221.Caption = "4 Arrows (Gray)"
             spreadsheetCommandGalleryItem221.CommandName = "ConditionalFormattingIconSetArrows4Grayed"
             spreadsheetCommandGalleryItem221.Description = "Display an icon from the above icon set in each cell. Each icon represents a valu" & "e in the cell."
             spreadsheetCommandGalleryItem221.Hint = "Display an icon from the above icon set in each cell. Each icon represents a valu" & "e in the cell."
-            spreadsheetCommandGalleryItem221.ImageOptions.Image = CType((resources.GetObject("resource.Image27")), System.Drawing.Image)
             spreadsheetCommandGalleryItem222.Caption = "5 Arrows (Colored)"
             spreadsheetCommandGalleryItem222.CommandName = "ConditionalFormattingIconSetArrows5Colored"
             spreadsheetCommandGalleryItem222.Description = "Display an icon from the above icon set in each cell. Each icon represents a valu" & "e in the cell."
             spreadsheetCommandGalleryItem222.Hint = "Display an icon from the above icon set in each cell. Each icon represents a valu" & "e in the cell."
-            spreadsheetCommandGalleryItem222.ImageOptions.Image = CType((resources.GetObject("resource.Image28")), System.Drawing.Image)
             spreadsheetCommandGalleryItem223.Caption = "5 Arrows (Gray)"
             spreadsheetCommandGalleryItem223.CommandName = "ConditionalFormattingIconSetArrows5Grayed"
             spreadsheetCommandGalleryItem223.Description = "Display an icon from the above icon set in each cell. Each icon represents a valu" & "e in the cell."
             spreadsheetCommandGalleryItem223.Hint = "Display an icon from the above icon set in each cell. Each icon represents a valu" & "e in the cell."
-            spreadsheetCommandGalleryItem223.ImageOptions.Image = CType((resources.GetObject("resource.Image29")), System.Drawing.Image)
             spreadsheetCommandGalleryItem224.Caption = "3 Triangles"
             spreadsheetCommandGalleryItem224.CommandName = "ConditionalFormattingIconSetTriangles3"
             spreadsheetCommandGalleryItem224.Description = "Display an icon from the above icon set in each cell. Each icon represents a valu" & "e in the cell."
             spreadsheetCommandGalleryItem224.Hint = "Display an icon from the above icon set in each cell. Each icon represents a valu" & "e in the cell."
-            spreadsheetCommandGalleryItem224.ImageOptions.Image = CType((resources.GetObject("resource.Image30")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup50.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem218, spreadsheetCommandGalleryItem219, spreadsheetCommandGalleryItem220, spreadsheetCommandGalleryItem221, spreadsheetCommandGalleryItem222, spreadsheetCommandGalleryItem223, spreadsheetCommandGalleryItem224})
             spreadsheetCommandGalleryItemGroup51.CommandName = "ConditionalFormattingIconSetsShapesCommandGroup"
             spreadsheetCommandGalleryItem225.Caption = "3 Traffic Lights (Unrimmed)"
             spreadsheetCommandGalleryItem225.CommandName = "ConditionalFormattingIconSetTrafficLights3"
             spreadsheetCommandGalleryItem225.Description = "Display an icon from the above icon set in each cell. Each icon represents a valu" & "e in the cell."
             spreadsheetCommandGalleryItem225.Hint = "Display an icon from the above icon set in each cell. Each icon represents a valu" & "e in the cell."
-            spreadsheetCommandGalleryItem225.ImageOptions.Image = CType((resources.GetObject("resource.Image31")), System.Drawing.Image)
             spreadsheetCommandGalleryItem226.Caption = "3 Traffic Lights (Rimmed)"
             spreadsheetCommandGalleryItem226.CommandName = "ConditionalFormattingIconSetTrafficLights3Rimmed"
             spreadsheetCommandGalleryItem226.Description = "Display an icon from the above icon set in each cell. Each icon represents a valu" & "e in the cell."
             spreadsheetCommandGalleryItem226.Hint = "Display an icon from the above icon set in each cell. Each icon represents a valu" & "e in the cell."
-            spreadsheetCommandGalleryItem226.ImageOptions.Image = CType((resources.GetObject("resource.Image32")), System.Drawing.Image)
             spreadsheetCommandGalleryItem227.Caption = "4 Traffic Lights"
             spreadsheetCommandGalleryItem227.CommandName = "ConditionalFormattingIconSetTrafficLights4"
             spreadsheetCommandGalleryItem227.Description = "Display an icon from the above icon set in each cell. Each icon represents a valu" & "e in the cell."
             spreadsheetCommandGalleryItem227.Hint = "Display an icon from the above icon set in each cell. Each icon represents a valu" & "e in the cell."
-            spreadsheetCommandGalleryItem227.ImageOptions.Image = CType((resources.GetObject("resource.Image33")), System.Drawing.Image)
             spreadsheetCommandGalleryItem228.Caption = "3 Signs"
             spreadsheetCommandGalleryItem228.CommandName = "ConditionalFormattingIconSetSigns3"
             spreadsheetCommandGalleryItem228.Description = "Display an icon from the above icon set in each cell. Each icon represents a valu" & "e in the cell."
             spreadsheetCommandGalleryItem228.Hint = "Display an icon from the above icon set in each cell. Each icon represents a valu" & "e in the cell."
-            spreadsheetCommandGalleryItem228.ImageOptions.Image = CType((resources.GetObject("resource.Image34")), System.Drawing.Image)
             spreadsheetCommandGalleryItem229.Caption = "Red To Black"
             spreadsheetCommandGalleryItem229.CommandName = "ConditionalFormattingIconSetRedToBlack"
             spreadsheetCommandGalleryItem229.Description = "Display an icon from the above icon set in each cell. Each icon represents a valu" & "e in the cell."
             spreadsheetCommandGalleryItem229.Hint = "Display an icon from the above icon set in each cell. Each icon represents a valu" & "e in the cell."
-            spreadsheetCommandGalleryItem229.ImageOptions.Image = CType((resources.GetObject("resource.Image35")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup51.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem225, spreadsheetCommandGalleryItem226, spreadsheetCommandGalleryItem227, spreadsheetCommandGalleryItem228, spreadsheetCommandGalleryItem229})
             spreadsheetCommandGalleryItemGroup52.CommandName = "ConditionalFormattingIconSetsIndicatorsCommandGroup"
             spreadsheetCommandGalleryItem230.Caption = "3 Symbols (Circled)"
             spreadsheetCommandGalleryItem230.CommandName = "ConditionalFormattingIconSetSymbols3Circled"
             spreadsheetCommandGalleryItem230.Description = "Display an icon from the above icon set in each cell. Each icon represents a valu" & "e in the cell."
             spreadsheetCommandGalleryItem230.Hint = "Display an icon from the above icon set in each cell. Each icon represents a valu" & "e in the cell."
-            spreadsheetCommandGalleryItem230.ImageOptions.Image = CType((resources.GetObject("resource.Image36")), System.Drawing.Image)
             spreadsheetCommandGalleryItem231.Caption = "3 Symbols (Uncircled)"
             spreadsheetCommandGalleryItem231.CommandName = "ConditionalFormattingIconSetSymbols3"
             spreadsheetCommandGalleryItem231.Description = "Display an icon from the above icon set in each cell. Each icon represents a valu" & "e in the cell."
             spreadsheetCommandGalleryItem231.Hint = "Display an icon from the above icon set in each cell. Each icon represents a valu" & "e in the cell."
-            spreadsheetCommandGalleryItem231.ImageOptions.Image = CType((resources.GetObject("resource.Image37")), System.Drawing.Image)
             spreadsheetCommandGalleryItem232.Caption = "3 Flags"
             spreadsheetCommandGalleryItem232.CommandName = "ConditionalFormattingIconSetFlags3"
             spreadsheetCommandGalleryItem232.Description = "Display an icon from the above icon set in each cell. Each icon represents a valu" & "e in the cell."
             spreadsheetCommandGalleryItem232.Hint = "Display an icon from the above icon set in each cell. Each icon represents a valu" & "e in the cell."
-            spreadsheetCommandGalleryItem232.ImageOptions.Image = CType((resources.GetObject("resource.Image38")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup52.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem230, spreadsheetCommandGalleryItem231, spreadsheetCommandGalleryItem232})
             spreadsheetCommandGalleryItemGroup53.CommandName = "ConditionalFormattingIconSetsRatingsCommandGroup"
             spreadsheetCommandGalleryItem233.Caption = "3 Stars"
             spreadsheetCommandGalleryItem233.CommandName = "ConditionalFormattingIconSetStars3"
             spreadsheetCommandGalleryItem233.Description = "Display an icon from the above icon set in each cell. Each icon represents a valu" & "e in the cell."
             spreadsheetCommandGalleryItem233.Hint = "Display an icon from the above icon set in each cell. Each icon represents a valu" & "e in the cell."
-            spreadsheetCommandGalleryItem233.ImageOptions.Image = CType((resources.GetObject("resource.Image39")), System.Drawing.Image)
             spreadsheetCommandGalleryItem234.Caption = "4 Ratings"
             spreadsheetCommandGalleryItem234.CommandName = "ConditionalFormattingIconSetRatings4"
             spreadsheetCommandGalleryItem234.Description = "Display an icon from the above icon set in each cell. Each icon represents a valu" & "e in the cell."
             spreadsheetCommandGalleryItem234.Hint = "Display an icon from the above icon set in each cell. Each icon represents a valu" & "e in the cell."
-            spreadsheetCommandGalleryItem234.ImageOptions.Image = CType((resources.GetObject("resource.Image40")), System.Drawing.Image)
             spreadsheetCommandGalleryItem235.Caption = "5 Ratings"
             spreadsheetCommandGalleryItem235.CommandName = "ConditionalFormattingIconSetRatings5"
             spreadsheetCommandGalleryItem235.Description = "Display an icon from the above icon set in each cell. Each icon represents a valu" & "e in the cell."
             spreadsheetCommandGalleryItem235.Hint = "Display an icon from the above icon set in each cell. Each icon represents a valu" & "e in the cell."
-            spreadsheetCommandGalleryItem235.ImageOptions.Image = CType((resources.GetObject("resource.Image41")), System.Drawing.Image)
             spreadsheetCommandGalleryItem236.Caption = "5 Quarters"
             spreadsheetCommandGalleryItem236.CommandName = "ConditionalFormattingIconSetQuarters5"
             spreadsheetCommandGalleryItem236.Description = "Display an icon from the above icon set in each cell. Each icon represents a valu" & "e in the cell."
             spreadsheetCommandGalleryItem236.Hint = "Display an icon from the above icon set in each cell. Each icon represents a valu" & "e in the cell."
-            spreadsheetCommandGalleryItem236.ImageOptions.Image = CType((resources.GetObject("resource.Image42")), System.Drawing.Image)
             spreadsheetCommandGalleryItem237.Caption = "5 Boxes"
             spreadsheetCommandGalleryItem237.CommandName = "ConditionalFormattingIconSetBoxes5"
             spreadsheetCommandGalleryItem237.Description = "Display an icon from the above icon set in each cell. Each icon represents a valu" & "e in the cell."
             spreadsheetCommandGalleryItem237.Hint = "Display an icon from the above icon set in each cell. Each icon represents a valu" & "e in the cell."
-            spreadsheetCommandGalleryItem237.ImageOptions.Image = CType((resources.GetObject("resource.Image43")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup53.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem233, spreadsheetCommandGalleryItem234, spreadsheetCommandGalleryItem235, spreadsheetCommandGalleryItem236, spreadsheetCommandGalleryItem237})
             Me.commandBarGalleryDropDown52.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup50, spreadsheetCommandGalleryItemGroup51, spreadsheetCommandGalleryItemGroup52, spreadsheetCommandGalleryItemGroup53})
             Me.commandBarGalleryDropDown52.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -5909,105 +5865,86 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             spreadsheetCommandGalleryItem238.CommandName = "InsertChartColumnClustered2D"
             spreadsheetCommandGalleryItem238.Description = "Compare values across categories by using vertical rectangles." & Global.Microsoft.VisualBasic.Constants.vbCrLf & Global.Microsoft.VisualBasic.Constants.vbCrLf & "Use it when the" & " order of categories is not important or for displaying item counts such as a hi" & "stogram."
             spreadsheetCommandGalleryItem238.Hint = "Compare values across categories by using vertical rectangles." & Global.Microsoft.VisualBasic.Constants.vbCrLf & Global.Microsoft.VisualBasic.Constants.vbCrLf & "Use it when the" & " order of categories is not important or for displaying item counts such as a hi" & "stogram."
-            spreadsheetCommandGalleryItem238.ImageOptions.Image = CType((resources.GetObject("resource.Image44")), System.Drawing.Image)
             spreadsheetCommandGalleryItem239.Caption = "Stacked Column"
             spreadsheetCommandGalleryItem239.CommandName = "InsertChartColumnStacked2D"
             spreadsheetCommandGalleryItem239.Description = "Compare the contribution of each value to a total across categories by using vert" & "ical rectangles." & Global.Microsoft.VisualBasic.Constants.vbCrLf & Global.Microsoft.VisualBasic.Constants.vbCrLf & "Use it to emphasize the total across series for one category" & "."
             spreadsheetCommandGalleryItem239.Hint = "Compare the contribution of each value to a total across categories by using vert" & "ical rectangles." & Global.Microsoft.VisualBasic.Constants.vbCrLf & Global.Microsoft.VisualBasic.Constants.vbCrLf & "Use it to emphasize the total across series for one category" & "."
-            spreadsheetCommandGalleryItem239.ImageOptions.Image = CType((resources.GetObject("resource.Image45")), System.Drawing.Image)
             spreadsheetCommandGalleryItem240.Caption = "100% Stacked Column"
             spreadsheetCommandGalleryItem240.CommandName = "InsertChartColumnPercentStacked2D"
             spreadsheetCommandGalleryItem240.Description = "Compare the percentage that each value contributes to a total across categories b" & "y using vertical rectangles." & Global.Microsoft.VisualBasic.Constants.vbCrLf & Global.Microsoft.VisualBasic.Constants.vbCrLf & "Use is to emphasize the proportion of each data " & "series."
             spreadsheetCommandGalleryItem240.Hint = "Compare the percentage that each value contributes to a total across categories b" & "y using vertical rectangles." & Global.Microsoft.VisualBasic.Constants.vbCrLf & Global.Microsoft.VisualBasic.Constants.vbCrLf & "Use is to emphasize the proportion of each data " & "series."
-            spreadsheetCommandGalleryItem240.ImageOptions.Image = CType((resources.GetObject("resource.Image46")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup54.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem238, spreadsheetCommandGalleryItem239, spreadsheetCommandGalleryItem240})
             spreadsheetCommandGalleryItemGroup55.CommandName = "InsertChartColumn3DCommandGroup"
             spreadsheetCommandGalleryItem241.Caption = "3-D Clustered Column"
             spreadsheetCommandGalleryItem241.CommandName = "InsertChartColumnClustered3D"
             spreadsheetCommandGalleryItem241.Description = "Compare values across categories and display clustered columns in 3-D format."
             spreadsheetCommandGalleryItem241.Hint = "Compare values across categories and display clustered columns in 3-D format."
-            spreadsheetCommandGalleryItem241.ImageOptions.Image = CType((resources.GetObject("resource.Image47")), System.Drawing.Image)
             spreadsheetCommandGalleryItem242.Caption = "Stacked Column in 3-D"
             spreadsheetCommandGalleryItem242.CommandName = "InsertChartColumnStacked3D"
             spreadsheetCommandGalleryItem242.Description = "Compare the contribution of each value to a total across categories and display s" & "tacked columns in 3-D format."
             spreadsheetCommandGalleryItem242.Hint = "Compare the contribution of each value to a total across categories and display s" & "tacked columns in 3-D format."
-            spreadsheetCommandGalleryItem242.ImageOptions.Image = CType((resources.GetObject("resource.Image48")), System.Drawing.Image)
             spreadsheetCommandGalleryItem243.Caption = "100% Stacked Column in 3-D"
             spreadsheetCommandGalleryItem243.CommandName = "InsertChartColumnPercentStacked3D"
             spreadsheetCommandGalleryItem243.Description = "Compare the percentage that each value contributes to a total across categories a" & "nd display 100% stacked columns in 3-D format."
             spreadsheetCommandGalleryItem243.Hint = "Compare the percentage that each value contributes to a total across categories a" & "nd display 100% stacked columns in 3-D format."
-            spreadsheetCommandGalleryItem243.ImageOptions.Image = CType((resources.GetObject("resource.Image49")), System.Drawing.Image)
             spreadsheetCommandGalleryItem244.Caption = "3-D Column"
             spreadsheetCommandGalleryItem244.CommandName = "InsertChartColumn3D"
             spreadsheetCommandGalleryItem244.Description = "Compare values across categories and across series on three axes." & Global.Microsoft.VisualBasic.Constants.vbCrLf & Global.Microsoft.VisualBasic.Constants.vbCrLf & "Use it when " & "the categories and series are equally important."
             spreadsheetCommandGalleryItem244.Hint = "Compare values across categories and across series on three axes." & Global.Microsoft.VisualBasic.Constants.vbCrLf & Global.Microsoft.VisualBasic.Constants.vbCrLf & "Use it when " & "the categories and series are equally important."
-            spreadsheetCommandGalleryItem244.ImageOptions.Image = CType((resources.GetObject("resource.Image50")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup55.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem241, spreadsheetCommandGalleryItem242, spreadsheetCommandGalleryItem243, spreadsheetCommandGalleryItem244})
             spreadsheetCommandGalleryItemGroup56.CommandName = "InsertChartCylinderCommandGroup"
             spreadsheetCommandGalleryItem245.Caption = "Clustered Cylinder"
             spreadsheetCommandGalleryItem245.CommandName = "InsertChartCylinderClustered"
             spreadsheetCommandGalleryItem245.Description = "Compare values across categories."
             spreadsheetCommandGalleryItem245.Hint = "Compare values across categories."
-            spreadsheetCommandGalleryItem245.ImageOptions.Image = CType((resources.GetObject("resource.Image51")), System.Drawing.Image)
             spreadsheetCommandGalleryItem246.Caption = "Stacked Cylinder"
             spreadsheetCommandGalleryItem246.CommandName = "InsertChartCylinderStacked"
             spreadsheetCommandGalleryItem246.Description = "Compare the contribution of each value to a total across categories."
             spreadsheetCommandGalleryItem246.Hint = "Compare the contribution of each value to a total across categories."
-            spreadsheetCommandGalleryItem246.ImageOptions.Image = CType((resources.GetObject("resource.Image52")), System.Drawing.Image)
             spreadsheetCommandGalleryItem247.Caption = "100% Stacked Cylinder"
             spreadsheetCommandGalleryItem247.CommandName = "InsertChartCylinderPercentStacked"
             spreadsheetCommandGalleryItem247.Description = "Compare the percentage that each value contributes to a total across categories."
             spreadsheetCommandGalleryItem247.Hint = "Compare the percentage that each value contributes to a total across categories."
-            spreadsheetCommandGalleryItem247.ImageOptions.Image = CType((resources.GetObject("resource.Image53")), System.Drawing.Image)
             spreadsheetCommandGalleryItem248.Caption = "3-D Cylinder"
             spreadsheetCommandGalleryItem248.CommandName = "InsertChartCylinder"
             spreadsheetCommandGalleryItem248.Description = "Compare values across categories and across series and display a cylinder chart o" & "n three axes."
             spreadsheetCommandGalleryItem248.Hint = "Compare values across categories and across series and display a cylinder chart o" & "n three axes."
-            spreadsheetCommandGalleryItem248.ImageOptions.Image = CType((resources.GetObject("resource.Image54")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup56.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem245, spreadsheetCommandGalleryItem246, spreadsheetCommandGalleryItem247, spreadsheetCommandGalleryItem248})
             spreadsheetCommandGalleryItemGroup57.CommandName = "InsertChartConeCommandGroup"
             spreadsheetCommandGalleryItem249.Caption = "Clustered Cone"
             spreadsheetCommandGalleryItem249.CommandName = "InsertChartConeClustered"
             spreadsheetCommandGalleryItem249.Description = "Compare values across categories."
             spreadsheetCommandGalleryItem249.Hint = "Compare values across categories."
-            spreadsheetCommandGalleryItem249.ImageOptions.Image = CType((resources.GetObject("resource.Image55")), System.Drawing.Image)
             spreadsheetCommandGalleryItem250.Caption = "Stacked Cone"
             spreadsheetCommandGalleryItem250.CommandName = "InsertChartConeStacked"
             spreadsheetCommandGalleryItem250.Description = "Compare the contribution of each value to a total across categories."
             spreadsheetCommandGalleryItem250.Hint = "Compare the contribution of each value to a total across categories."
-            spreadsheetCommandGalleryItem250.ImageOptions.Image = CType((resources.GetObject("resource.Image56")), System.Drawing.Image)
             spreadsheetCommandGalleryItem251.Caption = "100% Stacked Cone"
             spreadsheetCommandGalleryItem251.CommandName = "InsertChartConePercentStacked"
             spreadsheetCommandGalleryItem251.Description = "Compare the percentage that each value contributes to a total across categories."
             spreadsheetCommandGalleryItem251.Hint = "Compare the percentage that each value contributes to a total across categories."
-            spreadsheetCommandGalleryItem251.ImageOptions.Image = CType((resources.GetObject("resource.Image57")), System.Drawing.Image)
             spreadsheetCommandGalleryItem252.Caption = "3-D Cone"
             spreadsheetCommandGalleryItem252.CommandName = "InsertChartCone"
             spreadsheetCommandGalleryItem252.Description = "Compare values across categories and across series and display a cone chart on th" & "ree axes."
             spreadsheetCommandGalleryItem252.Hint = "Compare values across categories and across series and display a cone chart on th" & "ree axes."
-            spreadsheetCommandGalleryItem252.ImageOptions.Image = CType((resources.GetObject("resource.Image58")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup57.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem249, spreadsheetCommandGalleryItem250, spreadsheetCommandGalleryItem251, spreadsheetCommandGalleryItem252})
             spreadsheetCommandGalleryItemGroup58.CommandName = "InsertChartPyramidCommandGroup"
             spreadsheetCommandGalleryItem253.Caption = "Clustered Pyramid"
             spreadsheetCommandGalleryItem253.CommandName = "InsertChartPyramidClustered"
             spreadsheetCommandGalleryItem253.Description = "Compare values across categories."
             spreadsheetCommandGalleryItem253.Hint = "Compare values across categories."
-            spreadsheetCommandGalleryItem253.ImageOptions.Image = CType((resources.GetObject("resource.Image59")), System.Drawing.Image)
             spreadsheetCommandGalleryItem254.Caption = "Stacked Pyramid"
             spreadsheetCommandGalleryItem254.CommandName = "InsertChartPyramidStacked"
             spreadsheetCommandGalleryItem254.Description = "Compare the contribution of each value to a total across categories."
             spreadsheetCommandGalleryItem254.Hint = "Compare the contribution of each value to a total across categories."
-            spreadsheetCommandGalleryItem254.ImageOptions.Image = CType((resources.GetObject("resource.Image60")), System.Drawing.Image)
             spreadsheetCommandGalleryItem255.Caption = "100% Stacked Pyramid"
             spreadsheetCommandGalleryItem255.CommandName = "InsertChartPyramidPercentStacked"
             spreadsheetCommandGalleryItem255.Description = "Compare the percentage that each value contributes to a total across categories."
             spreadsheetCommandGalleryItem255.Hint = "Compare the percentage that each value contributes to a total across categories."
-            spreadsheetCommandGalleryItem255.ImageOptions.Image = CType((resources.GetObject("resource.Image61")), System.Drawing.Image)
             spreadsheetCommandGalleryItem256.Caption = "3-D Pyramid"
             spreadsheetCommandGalleryItem256.CommandName = "InsertChartPyramid"
             spreadsheetCommandGalleryItem256.Description = "Compare values across categories and across series and display a pyramid chart on" & " three axes."
             spreadsheetCommandGalleryItem256.Hint = "Compare values across categories and across series and display a pyramid chart on" & " three axes."
-            spreadsheetCommandGalleryItem256.ImageOptions.Image = CType((resources.GetObject("resource.Image62")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup58.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem253, spreadsheetCommandGalleryItem254, spreadsheetCommandGalleryItem255, spreadsheetCommandGalleryItem256})
             Me.commandBarGalleryDropDown54.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup54, spreadsheetCommandGalleryItemGroup55, spreadsheetCommandGalleryItemGroup56, spreadsheetCommandGalleryItemGroup57, spreadsheetCommandGalleryItemGroup58})
             Me.commandBarGalleryDropDown54.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -6026,39 +5963,32 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             spreadsheetCommandGalleryItem257.CommandName = "InsertChartLine"
             spreadsheetCommandGalleryItem257.Description = "Display trend over time (dates, years) or ordered categories." & Global.Microsoft.VisualBasic.Constants.vbCrLf & Global.Microsoft.VisualBasic.Constants.vbCrLf & "Useful when ther" & "e are many data points and the order is important."
             spreadsheetCommandGalleryItem257.Hint = "Display trend over time (dates, years) or ordered categories." & Global.Microsoft.VisualBasic.Constants.vbCrLf & Global.Microsoft.VisualBasic.Constants.vbCrLf & "Useful when ther" & "e are many data points and the order is important."
-            spreadsheetCommandGalleryItem257.ImageOptions.Image = CType((resources.GetObject("resource.Image63")), System.Drawing.Image)
             spreadsheetCommandGalleryItem258.Caption = "Stacked Line"
             spreadsheetCommandGalleryItem258.CommandName = "InsertChartStackedLine"
             spreadsheetCommandGalleryItem258.Description = "Display the trend of the contribution of each value over time or ordered categori" & "es." & Global.Microsoft.VisualBasic.Constants.vbCrLf & Global.Microsoft.VisualBasic.Constants.vbCrLf & "Consider using a stacked area chart instead."
             spreadsheetCommandGalleryItem258.Hint = "Display the trend of the contribution of each value over time or ordered categori" & "es." & Global.Microsoft.VisualBasic.Constants.vbCrLf & Global.Microsoft.VisualBasic.Constants.vbCrLf & "Consider using a stacked area chart instead."
-            spreadsheetCommandGalleryItem258.ImageOptions.Image = CType((resources.GetObject("resource.Image64")), System.Drawing.Image)
             spreadsheetCommandGalleryItem259.Caption = "100% Stacked line"
             spreadsheetCommandGalleryItem259.CommandName = "InsertChartPercentStackedLine"
             spreadsheetCommandGalleryItem259.Description = "Display the trend of the percentage each value contributes over time or ordered c" & "ategories." & Global.Microsoft.VisualBasic.Constants.vbCrLf & Global.Microsoft.VisualBasic.Constants.vbCrLf & "Consider using 100% stacked area chart instead."
             spreadsheetCommandGalleryItem259.Hint = "Display the trend of the percentage each value contributes over time or ordered c" & "ategories." & Global.Microsoft.VisualBasic.Constants.vbCrLf & Global.Microsoft.VisualBasic.Constants.vbCrLf & "Consider using 100% stacked area chart instead."
-            spreadsheetCommandGalleryItem259.ImageOptions.Image = CType((resources.GetObject("resource.Image65")), System.Drawing.Image)
             spreadsheetCommandGalleryItem260.Caption = "Line with Markers"
             spreadsheetCommandGalleryItem260.CommandName = "InsertChartLineWithMarkers"
             spreadsheetCommandGalleryItem260.Description = "Display trend over time (dates, years) or ordered categories." & Global.Microsoft.VisualBasic.Constants.vbCrLf & Global.Microsoft.VisualBasic.Constants.vbCrLf & "Useful when ther" & "e are only a few data points."
             spreadsheetCommandGalleryItem260.Hint = "Display trend over time (dates, years) or ordered categories." & Global.Microsoft.VisualBasic.Constants.vbCrLf & Global.Microsoft.VisualBasic.Constants.vbCrLf & "Useful when ther" & "e are only a few data points."
-            spreadsheetCommandGalleryItem260.ImageOptions.Image = CType((resources.GetObject("resource.Image66")), System.Drawing.Image)
             spreadsheetCommandGalleryItem261.Caption = "Stacked Line with Markers"
             spreadsheetCommandGalleryItem261.CommandName = "InsertChartStackedLineWithMarkers"
             spreadsheetCommandGalleryItem261.Description = "Display the trend of the contribution of each value over time or ordered categori" & "es." & Global.Microsoft.VisualBasic.Constants.vbCrLf & Global.Microsoft.VisualBasic.Constants.vbCrLf & "Consider using a stacked area chart instead."
             spreadsheetCommandGalleryItem261.Hint = "Display the trend of the contribution of each value over time or ordered categori" & "es." & Global.Microsoft.VisualBasic.Constants.vbCrLf & Global.Microsoft.VisualBasic.Constants.vbCrLf & "Consider using a stacked area chart instead."
-            spreadsheetCommandGalleryItem261.ImageOptions.Image = CType((resources.GetObject("resource.Image67")), System.Drawing.Image)
             spreadsheetCommandGalleryItem262.Caption = "100% Stacked Line with Markers"
             spreadsheetCommandGalleryItem262.CommandName = "InsertChartPercentStackedLineWithMarkers"
             spreadsheetCommandGalleryItem262.Description = "Display the trend of the percentage each value contributes over time or ordered c" & "ategories." & Global.Microsoft.VisualBasic.Constants.vbCrLf & Global.Microsoft.VisualBasic.Constants.vbCrLf & "Consider using 100% stacked area chart instead."
             spreadsheetCommandGalleryItem262.Hint = "Display the trend of the percentage each value contributes over time or ordered c" & "ategories." & Global.Microsoft.VisualBasic.Constants.vbCrLf & Global.Microsoft.VisualBasic.Constants.vbCrLf & "Consider using 100% stacked area chart instead."
-            spreadsheetCommandGalleryItem262.ImageOptions.Image = CType((resources.GetObject("resource.Image68")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup59.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem257, spreadsheetCommandGalleryItem258, spreadsheetCommandGalleryItem259, spreadsheetCommandGalleryItem260, spreadsheetCommandGalleryItem261, spreadsheetCommandGalleryItem262})
             spreadsheetCommandGalleryItemGroup60.CommandName = "InsertChartLine3DCommandGroup"
             spreadsheetCommandGalleryItem263.Caption = "3-D Line"
             spreadsheetCommandGalleryItem263.CommandName = "InsertChartLine3D"
             spreadsheetCommandGalleryItem263.Description = "Display each row or column of data as a 3-D ribbon on three axes."
             spreadsheetCommandGalleryItem263.Hint = "Display each row or column of data as a 3-D ribbon on three axes."
-            spreadsheetCommandGalleryItem263.ImageOptions.Image = CType((resources.GetObject("resource.Image69")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup60.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem263})
             Me.commandBarGalleryDropDown55.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup59, spreadsheetCommandGalleryItemGroup60})
             Me.commandBarGalleryDropDown55.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -6077,36 +6007,30 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             spreadsheetCommandGalleryItem264.CommandName = "InsertChartPie2D"
             spreadsheetCommandGalleryItem264.Description = "Display the contribution of each value to a total." & Global.Microsoft.VisualBasic.Constants.vbCrLf & Global.Microsoft.VisualBasic.Constants.vbCrLf & "Use it when the values can " & "be added together or when you have only one data series and all values are posit" & "ive."
             spreadsheetCommandGalleryItem264.Hint = "Display the contribution of each value to a total." & Global.Microsoft.VisualBasic.Constants.vbCrLf & Global.Microsoft.VisualBasic.Constants.vbCrLf & "Use it when the values can " & "be added together or when you have only one data series and all values are posit" & "ive."
-            spreadsheetCommandGalleryItem264.ImageOptions.Image = CType((resources.GetObject("resource.Image70")), System.Drawing.Image)
             spreadsheetCommandGalleryItem265.Caption = "Exploded Pie"
             spreadsheetCommandGalleryItem265.CommandName = "InsertChartPieExploded2D"
             spreadsheetCommandGalleryItem265.Description = "Display the contribution of each value to a total while emphasizing individual va" & "lues." & Global.Microsoft.VisualBasic.Constants.vbCrLf & Global.Microsoft.VisualBasic.Constants.vbCrLf & "Consider using a pie chart, and explode individual values instead."
             spreadsheetCommandGalleryItem265.Hint = "Display the contribution of each value to a total while emphasizing individual va" & "lues." & Global.Microsoft.VisualBasic.Constants.vbCrLf & Global.Microsoft.VisualBasic.Constants.vbCrLf & "Consider using a pie chart, and explode individual values instead."
-            spreadsheetCommandGalleryItem265.ImageOptions.Image = CType((resources.GetObject("resource.Image71")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup61.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem264, spreadsheetCommandGalleryItem265})
             spreadsheetCommandGalleryItemGroup62.CommandName = "InsertChartPie3DCommandGroup"
             spreadsheetCommandGalleryItem266.Caption = "Pie in 3-D"
             spreadsheetCommandGalleryItem266.CommandName = "InsertChartPie3D"
             spreadsheetCommandGalleryItem266.Description = "Display the contribution of each value to a total."
             spreadsheetCommandGalleryItem266.Hint = "Display the contribution of each value to a total."
-            spreadsheetCommandGalleryItem266.ImageOptions.Image = CType((resources.GetObject("resource.Image72")), System.Drawing.Image)
             spreadsheetCommandGalleryItem267.Caption = "Exploded pie in 3-D"
             spreadsheetCommandGalleryItem267.CommandName = "InsertChartPieExploded3D"
             spreadsheetCommandGalleryItem267.Description = "Display the contribution of each value to a total while emphasizing individual va" & "lues." & Global.Microsoft.VisualBasic.Constants.vbCrLf & Global.Microsoft.VisualBasic.Constants.vbCrLf & "Consider using a 3-D pie chart, and explode individual values instead."
             spreadsheetCommandGalleryItem267.Hint = "Display the contribution of each value to a total while emphasizing individual va" & "lues." & Global.Microsoft.VisualBasic.Constants.vbCrLf & Global.Microsoft.VisualBasic.Constants.vbCrLf & "Consider using a 3-D pie chart, and explode individual values instead."
-            spreadsheetCommandGalleryItem267.ImageOptions.Image = CType((resources.GetObject("resource.Image73")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup62.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem266, spreadsheetCommandGalleryItem267})
             spreadsheetCommandGalleryItemGroup63.CommandName = "InsertChartDoughnut2DCommandGroup"
             spreadsheetCommandGalleryItem268.Caption = "Doughnut"
             spreadsheetCommandGalleryItem268.CommandName = "InsertChartDoughnut2D"
             spreadsheetCommandGalleryItem268.Description = "Display the contribution of each value to a total like a pie chart, but it can co" & "ntain multiple series."
             spreadsheetCommandGalleryItem268.Hint = "Display the contribution of each value to a total like a pie chart, but it can co" & "ntain multiple series."
-            spreadsheetCommandGalleryItem268.ImageOptions.Image = CType((resources.GetObject("resource.Image74")), System.Drawing.Image)
             spreadsheetCommandGalleryItem269.Caption = "Exploded Doughnut"
             spreadsheetCommandGalleryItem269.CommandName = "InsertChartDoughnutExploded2D"
             spreadsheetCommandGalleryItem269.Description = "Display the contribution of each value to a total while emphasizing individual va" & "lues like an exploded pie chart, but it can contain multiple series."
             spreadsheetCommandGalleryItem269.Hint = "Display the contribution of each value to a total while emphasizing individual va" & "lues like an exploded pie chart, but it can contain multiple series."
-            spreadsheetCommandGalleryItem269.ImageOptions.Image = CType((resources.GetObject("resource.Image75")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup63.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem268, spreadsheetCommandGalleryItem269})
             Me.commandBarGalleryDropDown56.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup61, spreadsheetCommandGalleryItemGroup62, spreadsheetCommandGalleryItemGroup63})
             Me.commandBarGalleryDropDown56.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -6125,85 +6049,70 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             spreadsheetCommandGalleryItem270.CommandName = "InsertChartBarClustered2D"
             spreadsheetCommandGalleryItem270.Description = "Compare values across categories using horizontal rectangles." & Global.Microsoft.VisualBasic.Constants.vbCrLf & Global.Microsoft.VisualBasic.Constants.vbCrLf & "Use it when the " & "values on the chart represent durations or when the category text is very long."
             spreadsheetCommandGalleryItem270.Hint = "Compare values across categories using horizontal rectangles." & Global.Microsoft.VisualBasic.Constants.vbCrLf & Global.Microsoft.VisualBasic.Constants.vbCrLf & "Use it when the " & "values on the chart represent durations or when the category text is very long."
-            spreadsheetCommandGalleryItem270.ImageOptions.Image = CType((resources.GetObject("resource.Image76")), System.Drawing.Image)
             spreadsheetCommandGalleryItem271.Caption = "Stacked Bar"
             spreadsheetCommandGalleryItem271.CommandName = "InsertChartBarStacked2D"
             spreadsheetCommandGalleryItem271.Description = "Compare the contribution of each value to a total across categories by using hori" & "zontal rectangles." & Global.Microsoft.VisualBasic.Constants.vbCrLf & Global.Microsoft.VisualBasic.Constants.vbCrLf & "Use it when the values on the chart represent durations or" & " when the category text is very long."
             spreadsheetCommandGalleryItem271.Hint = "Compare the contribution of each value to a total across categories by using hori" & "zontal rectangles." & Global.Microsoft.VisualBasic.Constants.vbCrLf & Global.Microsoft.VisualBasic.Constants.vbCrLf & "Use it when the values on the chart represent durations or" & " when the category text is very long."
-            spreadsheetCommandGalleryItem271.ImageOptions.Image = CType((resources.GetObject("resource.Image77")), System.Drawing.Image)
             spreadsheetCommandGalleryItem272.Caption = "100% Stacked Bar"
             spreadsheetCommandGalleryItem272.CommandName = "InsertChartBarPercentStacked2D"
             spreadsheetCommandGalleryItem272.Description = resources.GetString("spreadsheetCommandGalleryItem272.Description")
             spreadsheetCommandGalleryItem272.Hint = resources.GetString("spreadsheetCommandGalleryItem272.Hint")
-            spreadsheetCommandGalleryItem272.ImageOptions.Image = CType((resources.GetObject("resource.Image78")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup64.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem270, spreadsheetCommandGalleryItem271, spreadsheetCommandGalleryItem272})
             spreadsheetCommandGalleryItemGroup65.CommandName = "InsertChartBar3DCommandGroup"
             spreadsheetCommandGalleryItem273.Caption = "Clustered Bar in 3-D"
             spreadsheetCommandGalleryItem273.CommandName = "InsertChartBarClustered3D"
             spreadsheetCommandGalleryItem273.Description = "Compare values across categories and display clustered bars in 3-D format."
             spreadsheetCommandGalleryItem273.Hint = "Compare values across categories and display clustered bars in 3-D format."
-            spreadsheetCommandGalleryItem273.ImageOptions.Image = CType((resources.GetObject("resource.Image79")), System.Drawing.Image)
             spreadsheetCommandGalleryItem274.Caption = "Stacked Bar in 3-D"
             spreadsheetCommandGalleryItem274.CommandName = "InsertChartBarStacked3D"
             spreadsheetCommandGalleryItem274.Description = "Compare the contribution of each value to a total across categories and display s" & "tacked bars in 3-D format."
             spreadsheetCommandGalleryItem274.Hint = "Compare the contribution of each value to a total across categories and display s" & "tacked bars in 3-D format."
-            spreadsheetCommandGalleryItem274.ImageOptions.Image = CType((resources.GetObject("resource.Image80")), System.Drawing.Image)
             spreadsheetCommandGalleryItem275.Caption = "100% Stacked Bar in 3-D"
             spreadsheetCommandGalleryItem275.CommandName = "InsertChartBarPercentStacked3D"
             spreadsheetCommandGalleryItem275.Description = "Compare the percentange each value contributes to a total across categories and d" & "isplay 100% stacked bars in 3-D format."
             spreadsheetCommandGalleryItem275.Hint = "Compare the percentange each value contributes to a total across categories and d" & "isplay 100% stacked bars in 3-D format."
-            spreadsheetCommandGalleryItem275.ImageOptions.Image = CType((resources.GetObject("resource.Image81")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup65.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem273, spreadsheetCommandGalleryItem274, spreadsheetCommandGalleryItem275})
             spreadsheetCommandGalleryItemGroup66.CommandName = "InsertChartHorizontalCylinderCommandGroup"
             spreadsheetCommandGalleryItem276.Caption = "Clustered Horizontal Cylinder"
             spreadsheetCommandGalleryItem276.CommandName = "InsertChartHorizontalCylinderClustered"
             spreadsheetCommandGalleryItem276.Description = "Compare values across categories."
             spreadsheetCommandGalleryItem276.Hint = "Compare values across categories."
-            spreadsheetCommandGalleryItem276.ImageOptions.Image = CType((resources.GetObject("resource.Image82")), System.Drawing.Image)
             spreadsheetCommandGalleryItem277.Caption = "Stacked Horizontal Cylinder"
             spreadsheetCommandGalleryItem277.CommandName = "InsertChartHorizontalCylinderStacked"
             spreadsheetCommandGalleryItem277.Description = "Compare the contribution of each value to a total across categories."
             spreadsheetCommandGalleryItem277.Hint = "Compare the contribution of each value to a total across categories."
-            spreadsheetCommandGalleryItem277.ImageOptions.Image = CType((resources.GetObject("resource.Image83")), System.Drawing.Image)
             spreadsheetCommandGalleryItem278.Caption = "100% Stacked Horizontal Cylinder"
             spreadsheetCommandGalleryItem278.CommandName = "InsertChartHorizontalCylinderPercentStacked"
             spreadsheetCommandGalleryItem278.Description = "Compare the percentange each value contributes to a total across categories."
             spreadsheetCommandGalleryItem278.Hint = "Compare the percentange each value contributes to a total across categories."
-            spreadsheetCommandGalleryItem278.ImageOptions.Image = CType((resources.GetObject("resource.Image84")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup66.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem276, spreadsheetCommandGalleryItem277, spreadsheetCommandGalleryItem278})
             spreadsheetCommandGalleryItemGroup67.CommandName = "InsertChartHorizontalConeCommandGroup"
             spreadsheetCommandGalleryItem279.Caption = "Clustered Horizontal Cone"
             spreadsheetCommandGalleryItem279.CommandName = "InsertChartHorizontalConeClustered"
             spreadsheetCommandGalleryItem279.Description = "Compare values across categories."
             spreadsheetCommandGalleryItem279.Hint = "Compare values across categories."
-            spreadsheetCommandGalleryItem279.ImageOptions.Image = CType((resources.GetObject("resource.Image85")), System.Drawing.Image)
             spreadsheetCommandGalleryItem280.Caption = "Stacked Horizontal Cone"
             spreadsheetCommandGalleryItem280.CommandName = "InsertChartHorizontalConeStacked"
             spreadsheetCommandGalleryItem280.Description = "Compare the contribution of each value to a total across categories."
             spreadsheetCommandGalleryItem280.Hint = "Compare the contribution of each value to a total across categories."
-            spreadsheetCommandGalleryItem280.ImageOptions.Image = CType((resources.GetObject("resource.Image86")), System.Drawing.Image)
             spreadsheetCommandGalleryItem281.Caption = "100% Stacked Horizontal Cone"
             spreadsheetCommandGalleryItem281.CommandName = "InsertChartHorizontalConePercentStacked"
             spreadsheetCommandGalleryItem281.Description = "Compare the percentange each value contributes to a total across categories."
             spreadsheetCommandGalleryItem281.Hint = "Compare the percentange each value contributes to a total across categories."
-            spreadsheetCommandGalleryItem281.ImageOptions.Image = CType((resources.GetObject("resource.Image87")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup67.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem279, spreadsheetCommandGalleryItem280, spreadsheetCommandGalleryItem281})
             spreadsheetCommandGalleryItemGroup68.CommandName = "InsertChartHorizontalPyramidCommandGroup"
             spreadsheetCommandGalleryItem282.Caption = "Clustered Horizontal Pyramid"
             spreadsheetCommandGalleryItem282.CommandName = "InsertChartHorizontalPyramidClustered"
             spreadsheetCommandGalleryItem282.Description = "Compare values across categories."
             spreadsheetCommandGalleryItem282.Hint = "Compare values across categories."
-            spreadsheetCommandGalleryItem282.ImageOptions.Image = CType((resources.GetObject("resource.Image88")), System.Drawing.Image)
             spreadsheetCommandGalleryItem283.Caption = "Stacked Horizontal Pyramid"
             spreadsheetCommandGalleryItem283.CommandName = "InsertChartHorizontalPyramidStacked"
             spreadsheetCommandGalleryItem283.Description = "Compare the contribution of each value to a total across categories."
             spreadsheetCommandGalleryItem283.Hint = "Compare the contribution of each value to a total across categories."
-            spreadsheetCommandGalleryItem283.ImageOptions.Image = CType((resources.GetObject("resource.Image89")), System.Drawing.Image)
             spreadsheetCommandGalleryItem284.Caption = "100% Stacked Horizontal Pyramid"
             spreadsheetCommandGalleryItem284.CommandName = "InsertChartHorizontalPyramidPercentStacked"
             spreadsheetCommandGalleryItem284.Description = "Compare the percentange each value contributes to a total across categories."
             spreadsheetCommandGalleryItem284.Hint = "Compare the percentange each value contributes to a total across categories."
-            spreadsheetCommandGalleryItem284.ImageOptions.Image = CType((resources.GetObject("resource.Image90")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup68.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem282, spreadsheetCommandGalleryItem283, spreadsheetCommandGalleryItem284})
             Me.commandBarGalleryDropDown57.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup64, spreadsheetCommandGalleryItemGroup65, spreadsheetCommandGalleryItemGroup66, spreadsheetCommandGalleryItemGroup67, spreadsheetCommandGalleryItemGroup68})
             Me.commandBarGalleryDropDown57.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -6222,34 +6131,28 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             spreadsheetCommandGalleryItem285.CommandName = "InsertChartArea"
             spreadsheetCommandGalleryItem285.Description = "Display the trend of values over time or categories."
             spreadsheetCommandGalleryItem285.Hint = "Display the trend of values over time or categories."
-            spreadsheetCommandGalleryItem285.ImageOptions.Image = CType((resources.GetObject("resource.Image91")), System.Drawing.Image)
             spreadsheetCommandGalleryItem286.Caption = "Stacked Area"
             spreadsheetCommandGalleryItem286.CommandName = "InsertChartStackedArea"
             spreadsheetCommandGalleryItem286.Description = "Display the trend of the contribution of each value over time or categories." & Global.Microsoft.VisualBasic.Constants.vbCrLf & Global.Microsoft.VisualBasic.Constants.vbCrLf & "U" & "se it to emphasize the trend in the total across series for one category."
             spreadsheetCommandGalleryItem286.Hint = "Display the trend of the contribution of each value over time or categories." & Global.Microsoft.VisualBasic.Constants.vbCrLf & Global.Microsoft.VisualBasic.Constants.vbCrLf & "U" & "se it to emphasize the trend in the total across series for one category."
-            spreadsheetCommandGalleryItem286.ImageOptions.Image = CType((resources.GetObject("resource.Image92")), System.Drawing.Image)
             spreadsheetCommandGalleryItem287.Caption = "100% Stacked Area"
             spreadsheetCommandGalleryItem287.CommandName = "InsertChartPercentStackedArea"
             spreadsheetCommandGalleryItem287.Description = "Display the trend of the percentage each value contibutes over time or categories" & "." & Global.Microsoft.VisualBasic.Constants.vbCrLf & Global.Microsoft.VisualBasic.Constants.vbCrLf & "Use it to emphasize the trend in the proportion of each series."
             spreadsheetCommandGalleryItem287.Hint = "Display the trend of the percentage each value contibutes over time or categories" & "." & Global.Microsoft.VisualBasic.Constants.vbCrLf & Global.Microsoft.VisualBasic.Constants.vbCrLf & "Use it to emphasize the trend in the proportion of each series."
-            spreadsheetCommandGalleryItem287.ImageOptions.Image = CType((resources.GetObject("resource.Image93")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup69.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem285, spreadsheetCommandGalleryItem286, spreadsheetCommandGalleryItem287})
             spreadsheetCommandGalleryItemGroup70.CommandName = "InsertChartArea3DCommandGroup"
             spreadsheetCommandGalleryItem288.Caption = "3-D Area"
             spreadsheetCommandGalleryItem288.CommandName = "InsertChartArea3D"
             spreadsheetCommandGalleryItem288.Description = "Display the trend of values over time or categories using areas on three axes."
             spreadsheetCommandGalleryItem288.Hint = "Display the trend of values over time or categories using areas on three axes."
-            spreadsheetCommandGalleryItem288.ImageOptions.Image = CType((resources.GetObject("resource.Image94")), System.Drawing.Image)
             spreadsheetCommandGalleryItem289.Caption = "Stacked Area in 3-D"
             spreadsheetCommandGalleryItem289.CommandName = "InsertChartStackedArea3D"
             spreadsheetCommandGalleryItem289.Description = "Display the trend of the contribution of each value over time or categories by us" & "ing stacked areas in a 3-D format."
             spreadsheetCommandGalleryItem289.Hint = "Display the trend of the contribution of each value over time or categories by us" & "ing stacked areas in a 3-D format."
-            spreadsheetCommandGalleryItem289.ImageOptions.Image = CType((resources.GetObject("resource.Image95")), System.Drawing.Image)
             spreadsheetCommandGalleryItem290.Caption = "100% Stacked Area in 3-D"
             spreadsheetCommandGalleryItem290.CommandName = "InsertChartPercentStackedArea3D"
             spreadsheetCommandGalleryItem290.Description = "Display the trend of the percentage each value contributes over time or categorie" & "s by using 100% stacked areas in 3-D format."
             spreadsheetCommandGalleryItem290.Hint = "Display the trend of the percentage each value contributes over time or categorie" & "s by using 100% stacked areas in 3-D format."
-            spreadsheetCommandGalleryItem290.ImageOptions.Image = CType((resources.GetObject("resource.Image96")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup70.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem288, spreadsheetCommandGalleryItem289, spreadsheetCommandGalleryItem290})
             Me.commandBarGalleryDropDown58.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup69, spreadsheetCommandGalleryItemGroup70})
             Me.commandBarGalleryDropDown58.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -6268,39 +6171,32 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             spreadsheetCommandGalleryItem291.CommandName = "InsertChartScatterMarkers"
             spreadsheetCommandGalleryItem291.Description = "Compare pairs of values." & Global.Microsoft.VisualBasic.Constants.vbCrLf & Global.Microsoft.VisualBasic.Constants.vbCrLf & "Use is when the values are not in X-axis order or whe" & "n they represent separate measurements."
             spreadsheetCommandGalleryItem291.Hint = "Compare pairs of values." & Global.Microsoft.VisualBasic.Constants.vbCrLf & Global.Microsoft.VisualBasic.Constants.vbCrLf & "Use is when the values are not in X-axis order or whe" & "n they represent separate measurements."
-            spreadsheetCommandGalleryItem291.ImageOptions.Image = CType((resources.GetObject("resource.Image97")), System.Drawing.Image)
             spreadsheetCommandGalleryItem292.Caption = "Scatter with Smooth Lines and Markers"
             spreadsheetCommandGalleryItem292.CommandName = "InsertChartScatterSmoothLinesAndMarkers"
             spreadsheetCommandGalleryItem292.Description = "Compare pairs of values." & Global.Microsoft.VisualBasic.Constants.vbCrLf & Global.Microsoft.VisualBasic.Constants.vbCrLf & "Use is when there are a few data points in X-axis ord" & "er and the data represents a function."
             spreadsheetCommandGalleryItem292.Hint = "Compare pairs of values." & Global.Microsoft.VisualBasic.Constants.vbCrLf & Global.Microsoft.VisualBasic.Constants.vbCrLf & "Use is when there are a few data points in X-axis ord" & "er and the data represents a function."
-            spreadsheetCommandGalleryItem292.ImageOptions.Image = CType((resources.GetObject("resource.Image98")), System.Drawing.Image)
             spreadsheetCommandGalleryItem293.Caption = "Scatter with Smooth Lines"
             spreadsheetCommandGalleryItem293.CommandName = "InsertChartScatterSmoothLines"
             spreadsheetCommandGalleryItem293.Description = "Compare pairs of values." & Global.Microsoft.VisualBasic.Constants.vbCrLf & Global.Microsoft.VisualBasic.Constants.vbCrLf & "Use is when there are many data points in X-axis orde" & "r and the data represents a function."
             spreadsheetCommandGalleryItem293.Hint = "Compare pairs of values." & Global.Microsoft.VisualBasic.Constants.vbCrLf & Global.Microsoft.VisualBasic.Constants.vbCrLf & "Use is when there are many data points in X-axis orde" & "r and the data represents a function."
-            spreadsheetCommandGalleryItem293.ImageOptions.Image = CType((resources.GetObject("resource.Image99")), System.Drawing.Image)
             spreadsheetCommandGalleryItem294.Caption = "Scatter with Straight Lines and Markers"
             spreadsheetCommandGalleryItem294.CommandName = "InsertChartScatterLinesAndMarkers"
             spreadsheetCommandGalleryItem294.Description = "Compare pairs of values." & Global.Microsoft.VisualBasic.Constants.vbCrLf & Global.Microsoft.VisualBasic.Constants.vbCrLf & "Use is when there are a few data points in X-axis ord" & "er and the data represents separate samples."
             spreadsheetCommandGalleryItem294.Hint = "Compare pairs of values." & Global.Microsoft.VisualBasic.Constants.vbCrLf & Global.Microsoft.VisualBasic.Constants.vbCrLf & "Use is when there are a few data points in X-axis ord" & "er and the data represents separate samples."
-            spreadsheetCommandGalleryItem294.ImageOptions.Image = CType((resources.GetObject("resource.Image100")), System.Drawing.Image)
             spreadsheetCommandGalleryItem295.Caption = "Scatter with Straight Lines"
             spreadsheetCommandGalleryItem295.CommandName = "InsertChartScatterLines"
             spreadsheetCommandGalleryItem295.Description = "Compare pairs of values." & Global.Microsoft.VisualBasic.Constants.vbCrLf & Global.Microsoft.VisualBasic.Constants.vbCrLf & "Use is when there are many data points in X-axis orde" & "r and the data represents separate samples."
             spreadsheetCommandGalleryItem295.Hint = "Compare pairs of values." & Global.Microsoft.VisualBasic.Constants.vbCrLf & Global.Microsoft.VisualBasic.Constants.vbCrLf & "Use is when there are many data points in X-axis orde" & "r and the data represents separate samples."
-            spreadsheetCommandGalleryItem295.ImageOptions.Image = CType((resources.GetObject("resource.Image101")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup71.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem291, spreadsheetCommandGalleryItem292, spreadsheetCommandGalleryItem293, spreadsheetCommandGalleryItem294, spreadsheetCommandGalleryItem295})
             spreadsheetCommandGalleryItemGroup72.CommandName = "InsertChartBubbleCommandGroup"
             spreadsheetCommandGalleryItem296.Caption = "Bubble"
             spreadsheetCommandGalleryItem296.CommandName = "InsertChartBubble"
             spreadsheetCommandGalleryItem296.Description = "Resembles a scatter chart, but compares sets of three values instead of two. The " & "third value determines the size of the bubble marker."
             spreadsheetCommandGalleryItem296.Hint = "Resembles a scatter chart, but compares sets of three values instead of two. The " & "third value determines the size of the bubble marker."
-            spreadsheetCommandGalleryItem296.ImageOptions.Image = CType((resources.GetObject("resource.Image102")), System.Drawing.Image)
             spreadsheetCommandGalleryItem297.Caption = "Bubble with a 3-D effect"
             spreadsheetCommandGalleryItem297.CommandName = "InsertChartBubble3D"
             spreadsheetCommandGalleryItem297.Description = "Resembles a scatter chart, but compares sets of three values instead of two. The " & "third value determines the size of the bubble marker, which is displayed with a " & "3-D effect."
             spreadsheetCommandGalleryItem297.Hint = "Resembles a scatter chart, but compares sets of three values instead of two. The " & "third value determines the size of the bubble marker, which is displayed with a " & "3-D effect."
-            spreadsheetCommandGalleryItem297.ImageOptions.Image = CType((resources.GetObject("resource.Image103")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup72.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem296, spreadsheetCommandGalleryItem297})
             Me.commandBarGalleryDropDown59.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup71, spreadsheetCommandGalleryItemGroup72})
             Me.commandBarGalleryDropDown59.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -6319,39 +6215,32 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             spreadsheetCommandGalleryItem298.CommandName = "InsertChartStockHighLowClose"
             spreadsheetCommandGalleryItem298.Description = "Requires three series of values in order High, Low and Close."
             spreadsheetCommandGalleryItem298.Hint = "Requires three series of values in order High, Low and Close."
-            spreadsheetCommandGalleryItem298.ImageOptions.Image = CType((resources.GetObject("resource.Image104")), System.Drawing.Image)
             spreadsheetCommandGalleryItem299.Caption = "Open-High-Low-Close"
             spreadsheetCommandGalleryItem299.CommandName = "InsertChartStockOpenHighLowClose"
             spreadsheetCommandGalleryItem299.Description = "Requires four series of values in order Open, High, Low and Close."
             spreadsheetCommandGalleryItem299.Hint = "Requires four series of values in order Open, High, Low and Close."
-            spreadsheetCommandGalleryItem299.ImageOptions.Image = CType((resources.GetObject("resource.Image105")), System.Drawing.Image)
             spreadsheetCommandGalleryItem300.Caption = "Volume-High-Low-Close"
             spreadsheetCommandGalleryItem300.CommandName = "InsertChartStockVolumeHighLowClose"
             spreadsheetCommandGalleryItem300.Description = "Requires four series of values in order Volume, High, Low and Close."
             spreadsheetCommandGalleryItem300.Hint = "Requires four series of values in order Volume, High, Low and Close."
-            spreadsheetCommandGalleryItem300.ImageOptions.Image = CType((resources.GetObject("resource.Image106")), System.Drawing.Image)
             spreadsheetCommandGalleryItem301.Caption = "Volume-Open-High-Low-Close"
             spreadsheetCommandGalleryItem301.CommandName = "InsertChartStockVolumeOpenHighLowClose"
             spreadsheetCommandGalleryItem301.Description = "Requires five series of values in order Volume, Open, High, Low and Close."
             spreadsheetCommandGalleryItem301.Hint = "Requires five series of values in order Volume, Open, High, Low and Close."
-            spreadsheetCommandGalleryItem301.ImageOptions.Image = CType((resources.GetObject("resource.Image107")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup73.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem298, spreadsheetCommandGalleryItem299, spreadsheetCommandGalleryItem300, spreadsheetCommandGalleryItem301})
             spreadsheetCommandGalleryItemGroup74.CommandName = "InsertChartRadarCommandGroup"
             spreadsheetCommandGalleryItem302.Caption = "Radar"
             spreadsheetCommandGalleryItem302.CommandName = "InsertChartRadar"
             spreadsheetCommandGalleryItem302.Description = "Display values relative to a center point." & Global.Microsoft.VisualBasic.Constants.vbCrLf & Global.Microsoft.VisualBasic.Constants.vbCrLf & "Use it when the categories are not " & "directly comparable."
             spreadsheetCommandGalleryItem302.Hint = "Display values relative to a center point." & Global.Microsoft.VisualBasic.Constants.vbCrLf & Global.Microsoft.VisualBasic.Constants.vbCrLf & "Use it when the categories are not " & "directly comparable."
-            spreadsheetCommandGalleryItem302.ImageOptions.Image = CType((resources.GetObject("resource.Image108")), System.Drawing.Image)
             spreadsheetCommandGalleryItem303.Caption = "Radar with Markers"
             spreadsheetCommandGalleryItem303.CommandName = "InsertChartRadarWithMarkers"
             spreadsheetCommandGalleryItem303.Description = "Display values relative to a center point." & Global.Microsoft.VisualBasic.Constants.vbCrLf & Global.Microsoft.VisualBasic.Constants.vbCrLf & "Use it when the categories are not " & "directly comparable."
             spreadsheetCommandGalleryItem303.Hint = "Display values relative to a center point." & Global.Microsoft.VisualBasic.Constants.vbCrLf & Global.Microsoft.VisualBasic.Constants.vbCrLf & "Use it when the categories are not " & "directly comparable."
-            spreadsheetCommandGalleryItem303.ImageOptions.Image = CType((resources.GetObject("resource.Image109")), System.Drawing.Image)
             spreadsheetCommandGalleryItem304.Caption = "Filled Radar"
             spreadsheetCommandGalleryItem304.CommandName = "InsertChartRadarFilled"
             spreadsheetCommandGalleryItem304.Description = "Display values relative to a center point." & Global.Microsoft.VisualBasic.Constants.vbCrLf & Global.Microsoft.VisualBasic.Constants.vbCrLf & "Use it when the categories are not " & "directly comparable and there is only one series."
             spreadsheetCommandGalleryItem304.Hint = "Display values relative to a center point." & Global.Microsoft.VisualBasic.Constants.vbCrLf & Global.Microsoft.VisualBasic.Constants.vbCrLf & "Use it when the categories are not " & "directly comparable and there is only one series."
-            spreadsheetCommandGalleryItem304.ImageOptions.Image = CType((resources.GetObject("resource.Image110")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup74.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem302, spreadsheetCommandGalleryItem303, spreadsheetCommandGalleryItem304})
             Me.commandBarGalleryDropDown60.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup73, spreadsheetCommandGalleryItemGroup74})
             Me.commandBarGalleryDropDown60.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -6371,47 +6260,38 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             spreadsheetCommandGalleryItem305.CommandName = "ChartHidePrimaryHorizontalAxis"
             spreadsheetCommandGalleryItem305.Description = "Do not display axis."
             spreadsheetCommandGalleryItem305.Hint = "Do not display axis."
-            spreadsheetCommandGalleryItem305.ImageOptions.Image = CType((resources.GetObject("resource.Image111")), System.Drawing.Image)
             spreadsheetCommandGalleryItem306.Caption = "Show Left to Right Axis"
             spreadsheetCommandGalleryItem306.CommandName = "ChartPrimaryHorizontalAxisLeftToRight"
             spreadsheetCommandGalleryItem306.Description = "Display Axis Left to Right with Labels"
             spreadsheetCommandGalleryItem306.Hint = "Display Axis Left to Right with Labels"
-            spreadsheetCommandGalleryItem306.ImageOptions.Image = CType((resources.GetObject("resource.Image112")), System.Drawing.Image)
             spreadsheetCommandGalleryItem307.Caption = "Show Axis without Labeling"
             spreadsheetCommandGalleryItem307.CommandName = "ChartPrimaryHorizontalAxisHideLabels"
             spreadsheetCommandGalleryItem307.Description = "Display Axis without labels or tick marks"
             spreadsheetCommandGalleryItem307.Hint = "Display Axis without labels or tick marks"
-            spreadsheetCommandGalleryItem307.ImageOptions.Image = CType((resources.GetObject("resource.Image113")), System.Drawing.Image)
             spreadsheetCommandGalleryItem308.Caption = "Show Right to Left Axis"
             spreadsheetCommandGalleryItem308.CommandName = "ChartPrimaryHorizontalAxisRightToLeft"
             spreadsheetCommandGalleryItem308.Description = "Display Axis Right to Left with Labels"
             spreadsheetCommandGalleryItem308.Hint = "Display Axis Right to Left with Labels"
-            spreadsheetCommandGalleryItem308.ImageOptions.Image = CType((resources.GetObject("resource.Image114")), System.Drawing.Image)
             spreadsheetCommandGalleryItem309.Caption = "Show Default Axis"
             spreadsheetCommandGalleryItem309.CommandName = "ChartPrimaryHorizontalAxisDefault"
             spreadsheetCommandGalleryItem309.Description = "Display Axis with default order and labels"
             spreadsheetCommandGalleryItem309.Hint = "Display Axis with default order and labels"
-            spreadsheetCommandGalleryItem309.ImageOptions.Image = CType((resources.GetObject("resource.Image115")), System.Drawing.Image)
             spreadsheetCommandGalleryItem310.Caption = "Show Axis in Thousands"
             spreadsheetCommandGalleryItem310.CommandName = "ChartPrimaryHorizontalAxisScaleThousands"
             spreadsheetCommandGalleryItem310.Description = "Display Axis with numbers represented in Thousands"
             spreadsheetCommandGalleryItem310.Hint = "Display Axis with numbers represented in Thousands"
-            spreadsheetCommandGalleryItem310.ImageOptions.Image = CType((resources.GetObject("resource.Image116")), System.Drawing.Image)
             spreadsheetCommandGalleryItem311.Caption = "Show Axis in Millions"
             spreadsheetCommandGalleryItem311.CommandName = "ChartPrimaryHorizontalAxisScaleMillions"
             spreadsheetCommandGalleryItem311.Description = "Display Axis with numbers represented in Millions"
             spreadsheetCommandGalleryItem311.Hint = "Display Axis with numbers represented in Millions"
-            spreadsheetCommandGalleryItem311.ImageOptions.Image = CType((resources.GetObject("resource.Image117")), System.Drawing.Image)
             spreadsheetCommandGalleryItem312.Caption = "Show Axis in Billions"
             spreadsheetCommandGalleryItem312.CommandName = "ChartPrimaryHorizontalAxisScaleBillions"
             spreadsheetCommandGalleryItem312.Description = "Display Axis with numbers represented in Billions"
             spreadsheetCommandGalleryItem312.Hint = "Display Axis with numbers represented in Billions"
-            spreadsheetCommandGalleryItem312.ImageOptions.Image = CType((resources.GetObject("resource.Image118")), System.Drawing.Image)
             spreadsheetCommandGalleryItem313.Caption = "Show Axis in Log Scale"
             spreadsheetCommandGalleryItem313.CommandName = "ChartPrimaryHorizontalAxisScaleLogarithm"
             spreadsheetCommandGalleryItem313.Description = "Display Axis using a log 10 base scale"
             spreadsheetCommandGalleryItem313.Hint = "Display Axis using a log 10 base scale"
-            spreadsheetCommandGalleryItem313.ImageOptions.Image = CType((resources.GetObject("resource.Image119")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup75.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem305, spreadsheetCommandGalleryItem306, spreadsheetCommandGalleryItem307, spreadsheetCommandGalleryItem308, spreadsheetCommandGalleryItem309, spreadsheetCommandGalleryItem310, spreadsheetCommandGalleryItem311, spreadsheetCommandGalleryItem312, spreadsheetCommandGalleryItem313})
             Me.commandBarGalleryDropDown61.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup75})
             Me.commandBarGalleryDropDown61.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -6433,47 +6313,38 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             spreadsheetCommandGalleryItem314.CommandName = "ChartHidePrimaryVerticalAxis"
             spreadsheetCommandGalleryItem314.Description = "Do not display axis."
             spreadsheetCommandGalleryItem314.Hint = "Do not display axis."
-            spreadsheetCommandGalleryItem314.ImageOptions.Image = CType((resources.GetObject("resource.Image120")), System.Drawing.Image)
             spreadsheetCommandGalleryItem315.Caption = "Show Left to Right Axis"
             spreadsheetCommandGalleryItem315.CommandName = "ChartPrimaryVerticalAxisLeftToRight"
             spreadsheetCommandGalleryItem315.Description = "Display Axis Left to Right with Labels"
             spreadsheetCommandGalleryItem315.Hint = "Display Axis Left to Right with Labels"
-            spreadsheetCommandGalleryItem315.ImageOptions.Image = CType((resources.GetObject("resource.Image121")), System.Drawing.Image)
             spreadsheetCommandGalleryItem316.Caption = "Show Axis without Labeling"
             spreadsheetCommandGalleryItem316.CommandName = "ChartPrimaryVerticalAxisHideLabels"
             spreadsheetCommandGalleryItem316.Description = "Display Axis without labels or tick marks"
             spreadsheetCommandGalleryItem316.Hint = "Display Axis without labels or tick marks"
-            spreadsheetCommandGalleryItem316.ImageOptions.Image = CType((resources.GetObject("resource.Image122")), System.Drawing.Image)
             spreadsheetCommandGalleryItem317.Caption = "Show Right to Left Axis"
             spreadsheetCommandGalleryItem317.CommandName = "ChartPrimaryVerticalAxisRightToLeft"
             spreadsheetCommandGalleryItem317.Description = "Display Axis Right to Left with Labels"
             spreadsheetCommandGalleryItem317.Hint = "Display Axis Right to Left with Labels"
-            spreadsheetCommandGalleryItem317.ImageOptions.Image = CType((resources.GetObject("resource.Image123")), System.Drawing.Image)
             spreadsheetCommandGalleryItem318.Caption = "Show Default Axis"
             spreadsheetCommandGalleryItem318.CommandName = "ChartPrimaryVerticalAxisDefault"
             spreadsheetCommandGalleryItem318.Description = "Display Axis with default order and labels"
             spreadsheetCommandGalleryItem318.Hint = "Display Axis with default order and labels"
-            spreadsheetCommandGalleryItem318.ImageOptions.Image = CType((resources.GetObject("resource.Image124")), System.Drawing.Image)
             spreadsheetCommandGalleryItem319.Caption = "Show Axis in Thousands"
             spreadsheetCommandGalleryItem319.CommandName = "ChartPrimaryVerticalAxisScaleThousands"
             spreadsheetCommandGalleryItem319.Description = "Display Axis with numbers represented in Thousands"
             spreadsheetCommandGalleryItem319.Hint = "Display Axis with numbers represented in Thousands"
-            spreadsheetCommandGalleryItem319.ImageOptions.Image = CType((resources.GetObject("resource.Image125")), System.Drawing.Image)
             spreadsheetCommandGalleryItem320.Caption = "Show Axis in Millions"
             spreadsheetCommandGalleryItem320.CommandName = "ChartPrimaryVerticalAxisScaleMillions"
             spreadsheetCommandGalleryItem320.Description = "Display Axis with numbers represented in Millions"
             spreadsheetCommandGalleryItem320.Hint = "Display Axis with numbers represented in Millions"
-            spreadsheetCommandGalleryItem320.ImageOptions.Image = CType((resources.GetObject("resource.Image126")), System.Drawing.Image)
             spreadsheetCommandGalleryItem321.Caption = "Show Axis in Billions"
             spreadsheetCommandGalleryItem321.CommandName = "ChartPrimaryVerticalAxisScaleBillions"
             spreadsheetCommandGalleryItem321.Description = "Display Axis with numbers represented in Billions"
             spreadsheetCommandGalleryItem321.Hint = "Display Axis with numbers represented in Billions"
-            spreadsheetCommandGalleryItem321.ImageOptions.Image = CType((resources.GetObject("resource.Image127")), System.Drawing.Image)
             spreadsheetCommandGalleryItem322.Caption = "Show Axis in Log Scale"
             spreadsheetCommandGalleryItem322.CommandName = "ChartPrimaryVerticalAxisScaleLogarithm"
             spreadsheetCommandGalleryItem322.Description = "Display Axis using a log 10 base scale"
             spreadsheetCommandGalleryItem322.Hint = "Display Axis using a log 10 base scale"
-            spreadsheetCommandGalleryItem322.ImageOptions.Image = CType((resources.GetObject("resource.Image128")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup76.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem314, spreadsheetCommandGalleryItem315, spreadsheetCommandGalleryItem316, spreadsheetCommandGalleryItem317, spreadsheetCommandGalleryItem318, spreadsheetCommandGalleryItem319, spreadsheetCommandGalleryItem320, spreadsheetCommandGalleryItem321, spreadsheetCommandGalleryItem322})
             Me.commandBarGalleryDropDown62.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup76})
             Me.commandBarGalleryDropDown62.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -6495,22 +6366,18 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             spreadsheetCommandGalleryItem323.CommandName = "ChartPrimaryHorizontalGridlinesNone"
             spreadsheetCommandGalleryItem323.Description = "Do not display Horizontal Gridlines"
             spreadsheetCommandGalleryItem323.Hint = "Do not display Horizontal Gridlines"
-            spreadsheetCommandGalleryItem323.ImageOptions.Image = CType((resources.GetObject("resource.Image129")), System.Drawing.Image)
             spreadsheetCommandGalleryItem324.Caption = "Major Gridlines"
             spreadsheetCommandGalleryItem324.CommandName = "ChartPrimaryHorizontalGridlinesMajor"
             spreadsheetCommandGalleryItem324.Description = "Display Horizontal Gridlines for Major units"
             spreadsheetCommandGalleryItem324.Hint = "Display Horizontal Gridlines for Major units"
-            spreadsheetCommandGalleryItem324.ImageOptions.Image = CType((resources.GetObject("resource.Image130")), System.Drawing.Image)
             spreadsheetCommandGalleryItem325.Caption = "Minor Gridlines"
             spreadsheetCommandGalleryItem325.CommandName = "ChartPrimaryHorizontalGridlinesMinor"
             spreadsheetCommandGalleryItem325.Description = "Display Horizontal Gridlines for Minor units"
             spreadsheetCommandGalleryItem325.Hint = "Display Horizontal Gridlines for Minor units"
-            spreadsheetCommandGalleryItem325.ImageOptions.Image = CType((resources.GetObject("resource.Image131")), System.Drawing.Image)
             spreadsheetCommandGalleryItem326.Caption = "Major & Minor Gridlines"
             spreadsheetCommandGalleryItem326.CommandName = "ChartPrimaryHorizontalGridlinesMajorAndMinor"
             spreadsheetCommandGalleryItem326.Description = "Display Horizontal Gridlines for Major and Minor units"
             spreadsheetCommandGalleryItem326.Hint = "Display Horizontal Gridlines for Major and Minor units"
-            spreadsheetCommandGalleryItem326.ImageOptions.Image = CType((resources.GetObject("resource.Image132")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup77.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem323, spreadsheetCommandGalleryItem324, spreadsheetCommandGalleryItem325, spreadsheetCommandGalleryItem326})
             Me.commandBarGalleryDropDown63.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup77})
             Me.commandBarGalleryDropDown63.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -6532,22 +6399,18 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             spreadsheetCommandGalleryItem327.CommandName = "ChartPrimaryVerticalGridlinesNone"
             spreadsheetCommandGalleryItem327.Description = "Do not display Vertical Gridlines"
             spreadsheetCommandGalleryItem327.Hint = "Do not display Vertical Gridlines"
-            spreadsheetCommandGalleryItem327.ImageOptions.Image = CType((resources.GetObject("resource.Image133")), System.Drawing.Image)
             spreadsheetCommandGalleryItem328.Caption = "Major Gridlines"
             spreadsheetCommandGalleryItem328.CommandName = "ChartPrimaryVerticalGridlinesMajor"
             spreadsheetCommandGalleryItem328.Description = "Display Vertical Gridlines for Major units"
             spreadsheetCommandGalleryItem328.Hint = "Display Vertical Gridlines for Major units"
-            spreadsheetCommandGalleryItem328.ImageOptions.Image = CType((resources.GetObject("resource.Image134")), System.Drawing.Image)
             spreadsheetCommandGalleryItem329.Caption = "Minor Gridlines"
             spreadsheetCommandGalleryItem329.CommandName = "ChartPrimaryVerticalGridlinesMinor"
             spreadsheetCommandGalleryItem329.Description = "Display Vertical Gridlines for Minor units"
             spreadsheetCommandGalleryItem329.Hint = "Display Vertical Gridlines for Minor units"
-            spreadsheetCommandGalleryItem329.ImageOptions.Image = CType((resources.GetObject("resource.Image135")), System.Drawing.Image)
             spreadsheetCommandGalleryItem330.Caption = "Major & Minor Gridlines"
             spreadsheetCommandGalleryItem330.CommandName = "ChartPrimaryVerticalGridlinesMajorAndMinor"
             spreadsheetCommandGalleryItem330.Description = "Display Vertical Gridlines for Major and Minor units"
             spreadsheetCommandGalleryItem330.Hint = "Display Vertical Gridlines for Major and Minor units"
-            spreadsheetCommandGalleryItem330.ImageOptions.Image = CType((resources.GetObject("resource.Image136")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup78.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem327, spreadsheetCommandGalleryItem328, spreadsheetCommandGalleryItem329, spreadsheetCommandGalleryItem330})
             Me.commandBarGalleryDropDown64.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup78})
             Me.commandBarGalleryDropDown64.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -6569,17 +6432,14 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             spreadsheetCommandGalleryItem331.CommandName = "ChartTitleNone"
             spreadsheetCommandGalleryItem331.Description = "Do not display a chart Title"
             spreadsheetCommandGalleryItem331.Hint = "Do not display a chart Title"
-            spreadsheetCommandGalleryItem331.ImageOptions.Image = CType((resources.GetObject("resource.Image137")), System.Drawing.Image)
             spreadsheetCommandGalleryItem332.Caption = "Centered Overlay Title"
             spreadsheetCommandGalleryItem332.CommandName = "ChartTitleCenteredOverlay"
             spreadsheetCommandGalleryItem332.Description = "Overlay centered Title on chart without resizing chart"
             spreadsheetCommandGalleryItem332.Hint = "Overlay centered Title on chart without resizing chart"
-            spreadsheetCommandGalleryItem332.ImageOptions.Image = CType((resources.GetObject("resource.Image138")), System.Drawing.Image)
             spreadsheetCommandGalleryItem333.Caption = "Above Chart"
             spreadsheetCommandGalleryItem333.CommandName = "ChartTitleAbove"
             spreadsheetCommandGalleryItem333.Description = "Display Title at top of chart area and resize chart"
             spreadsheetCommandGalleryItem333.Hint = "Display Title at top of chart area and resize chart"
-            spreadsheetCommandGalleryItem333.ImageOptions.Image = CType((resources.GetObject("resource.Image139")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup79.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem331, spreadsheetCommandGalleryItem332, spreadsheetCommandGalleryItem333})
             Me.commandBarGalleryDropDown65.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup79})
             Me.commandBarGalleryDropDown65.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -6601,12 +6461,10 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             spreadsheetCommandGalleryItem334.CommandName = "ChartPrimaryHorizontalAxisTitleNone"
             spreadsheetCommandGalleryItem334.Description = "Do not display an Axis Title"
             spreadsheetCommandGalleryItem334.Hint = "Do not display an Axis Title"
-            spreadsheetCommandGalleryItem334.ImageOptions.Image = CType((resources.GetObject("resource.Image140")), System.Drawing.Image)
             spreadsheetCommandGalleryItem335.Caption = "Title Below Axis"
             spreadsheetCommandGalleryItem335.CommandName = "ChartPrimaryHorizontalAxisTitleBelow"
             spreadsheetCommandGalleryItem335.Description = "Display Title below Horizontal Axis and resize chart"
             spreadsheetCommandGalleryItem335.Hint = "Display Title below Horizontal Axis and resize chart"
-            spreadsheetCommandGalleryItem335.ImageOptions.Image = CType((resources.GetObject("resource.Image141")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup80.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem334, spreadsheetCommandGalleryItem335})
             Me.commandBarGalleryDropDown66.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup80})
             Me.commandBarGalleryDropDown66.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -6628,12 +6486,10 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             spreadsheetCommandGalleryItem336.CommandName = "ChartPrimaryVerticalAxisTitleNone"
             spreadsheetCommandGalleryItem336.Description = "Do not display an Axis Title"
             spreadsheetCommandGalleryItem336.Hint = "Do not display an Axis Title"
-            spreadsheetCommandGalleryItem336.ImageOptions.Image = CType((resources.GetObject("resource.Image142")), System.Drawing.Image)
             spreadsheetCommandGalleryItem337.Caption = "Rotated Title"
             spreadsheetCommandGalleryItem337.CommandName = "ChartPrimaryVerticalAxisTitleRotated"
             spreadsheetCommandGalleryItem337.Description = "Display Rotated Axis Title and resize chart"
             spreadsheetCommandGalleryItem337.Hint = "Display Rotated Axis Title and resize chart"
-            spreadsheetCommandGalleryItem337.ImageOptions.Image = CType((resources.GetObject("resource.Image143")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup81.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem336, spreadsheetCommandGalleryItem337})
             Me.commandBarGalleryDropDown67.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup81})
             Me.commandBarGalleryDropDown67.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -6655,37 +6511,30 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             spreadsheetCommandGalleryItem340.CommandName = "ChartLegendNone"
             spreadsheetCommandGalleryItem340.Description = "Turn off Legend"
             spreadsheetCommandGalleryItem340.Hint = "Turn off Legend"
-            spreadsheetCommandGalleryItem340.ImageOptions.Image = CType((resources.GetObject("resource.Image146")), System.Drawing.Image)
             spreadsheetCommandGalleryItem341.Caption = "Show Legend at Right"
             spreadsheetCommandGalleryItem341.CommandName = "ChartLegendAtRight"
             spreadsheetCommandGalleryItem341.Description = "Show Legend and align right"
             spreadsheetCommandGalleryItem341.Hint = "Show Legend and align right"
-            spreadsheetCommandGalleryItem341.ImageOptions.Image = CType((resources.GetObject("resource.Image147")), System.Drawing.Image)
             spreadsheetCommandGalleryItem342.Caption = "Show Legend at Top"
             spreadsheetCommandGalleryItem342.CommandName = "ChartLegendAtTop"
             spreadsheetCommandGalleryItem342.Description = "Show Legend and align top"
             spreadsheetCommandGalleryItem342.Hint = "Show Legend and align top"
-            spreadsheetCommandGalleryItem342.ImageOptions.Image = CType((resources.GetObject("resource.Image148")), System.Drawing.Image)
             spreadsheetCommandGalleryItem343.Caption = "Show Legend at Left"
             spreadsheetCommandGalleryItem343.CommandName = "ChartLegendAtLeft"
             spreadsheetCommandGalleryItem343.Description = "Show Legend and align left"
             spreadsheetCommandGalleryItem343.Hint = "Show Legend and align left"
-            spreadsheetCommandGalleryItem343.ImageOptions.Image = CType((resources.GetObject("resource.Image149")), System.Drawing.Image)
             spreadsheetCommandGalleryItem344.Caption = "Show Legend at Bottom"
             spreadsheetCommandGalleryItem344.CommandName = "ChartLegendAtBottom"
             spreadsheetCommandGalleryItem344.Description = "Show Legend and align bottom"
             spreadsheetCommandGalleryItem344.Hint = "Show Legend and align bottom"
-            spreadsheetCommandGalleryItem344.ImageOptions.Image = CType((resources.GetObject("resource.Image150")), System.Drawing.Image)
             spreadsheetCommandGalleryItem345.Caption = "Overlay Legend at Right"
             spreadsheetCommandGalleryItem345.CommandName = "ChartLegendOverlayAtRight"
             spreadsheetCommandGalleryItem345.Description = "Show Legend at right of the chart without resizing"
             spreadsheetCommandGalleryItem345.Hint = "Show Legend at right of the chart without resizing"
-            spreadsheetCommandGalleryItem345.ImageOptions.Image = CType((resources.GetObject("resource.Image151")), System.Drawing.Image)
             spreadsheetCommandGalleryItem346.Caption = "Overlay Legend at Left"
             spreadsheetCommandGalleryItem346.CommandName = "ChartLegendOverlayAtLeft"
             spreadsheetCommandGalleryItem346.Description = "Show Legend at left of the chart without resizing"
             spreadsheetCommandGalleryItem346.Hint = "Show Legend at left of the chart without resizing"
-            spreadsheetCommandGalleryItem346.ImageOptions.Image = CType((resources.GetObject("resource.Image152")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup82.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem340, spreadsheetCommandGalleryItem341, spreadsheetCommandGalleryItem342, spreadsheetCommandGalleryItem343, spreadsheetCommandGalleryItem344, spreadsheetCommandGalleryItem345, spreadsheetCommandGalleryItem346})
             Me.commandBarGalleryDropDown68.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup82})
             Me.commandBarGalleryDropDown68.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -6707,57 +6556,46 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             spreadsheetCommandGalleryItem347.CommandName = "ChartDataLabelsNone"
             spreadsheetCommandGalleryItem347.Description = "Turn off Data Labels for selection"
             spreadsheetCommandGalleryItem347.Hint = "Turn off Data Labels for selection"
-            spreadsheetCommandGalleryItem347.ImageOptions.Image = CType((resources.GetObject("resource.Image153")), System.Drawing.Image)
             spreadsheetCommandGalleryItem348.Caption = "Show"
             spreadsheetCommandGalleryItem348.CommandName = "ChartDataLabelsDefault"
             spreadsheetCommandGalleryItem348.Description = "Turn on Data Labels for selection"
             spreadsheetCommandGalleryItem348.Hint = "Turn on Data Labels for selection"
-            spreadsheetCommandGalleryItem348.ImageOptions.Image = CType((resources.GetObject("resource.Image154")), System.Drawing.Image)
             spreadsheetCommandGalleryItem349.Caption = "Center"
             spreadsheetCommandGalleryItem349.CommandName = "ChartDataLabelsCenter"
             spreadsheetCommandGalleryItem349.Description = "Display Data Labels and position centered on the data point(s)"
             spreadsheetCommandGalleryItem349.Hint = "Display Data Labels and position centered on the data point(s)"
-            spreadsheetCommandGalleryItem349.ImageOptions.Image = CType((resources.GetObject("resource.Image155")), System.Drawing.Image)
             spreadsheetCommandGalleryItem350.Caption = "Inside End"
             spreadsheetCommandGalleryItem350.CommandName = "ChartDataLabelsInsideEnd"
             spreadsheetCommandGalleryItem350.Description = "Display Data Labels and position inside the end of data point(s)"
             spreadsheetCommandGalleryItem350.Hint = "Display Data Labels and position inside the end of data point(s)"
-            spreadsheetCommandGalleryItem350.ImageOptions.Image = CType((resources.GetObject("resource.Image156")), System.Drawing.Image)
             spreadsheetCommandGalleryItem351.Caption = "Inside Base"
             spreadsheetCommandGalleryItem351.CommandName = "ChartDataLabelsInsideBase"
             spreadsheetCommandGalleryItem351.Description = "Display Data Labels and position inside the base of data point(s)"
             spreadsheetCommandGalleryItem351.Hint = "Display Data Labels and position inside the base of data point(s)"
-            spreadsheetCommandGalleryItem351.ImageOptions.Image = CType((resources.GetObject("resource.Image157")), System.Drawing.Image)
             spreadsheetCommandGalleryItem352.Caption = "Outside End"
             spreadsheetCommandGalleryItem352.CommandName = "ChartDataLabelsOutsideEnd"
             spreadsheetCommandGalleryItem352.Description = "Display Data Labels and position outside the end of data point(s)"
             spreadsheetCommandGalleryItem352.Hint = "Display Data Labels and position outside the end of data point(s)"
-            spreadsheetCommandGalleryItem352.ImageOptions.Image = CType((resources.GetObject("resource.Image158")), System.Drawing.Image)
             spreadsheetCommandGalleryItem353.Caption = "Best Fit"
             spreadsheetCommandGalleryItem353.CommandName = "ChartDataLabelsBestFit"
             spreadsheetCommandGalleryItem353.Description = "Display Data Labels and position with Best Fit"
             spreadsheetCommandGalleryItem353.Hint = "Display Data Labels and position with Best Fit"
-            spreadsheetCommandGalleryItem353.ImageOptions.Image = CType((resources.GetObject("resource.Image159")), System.Drawing.Image)
             spreadsheetCommandGalleryItem354.Caption = "Left"
             spreadsheetCommandGalleryItem354.CommandName = "ChartDataLabelsLeft"
             spreadsheetCommandGalleryItem354.Description = "Display Data Labels and position left of the data point(s)"
             spreadsheetCommandGalleryItem354.Hint = "Display Data Labels and position left of the data point(s)"
-            spreadsheetCommandGalleryItem354.ImageOptions.Image = CType((resources.GetObject("resource.Image160")), System.Drawing.Image)
             spreadsheetCommandGalleryItem355.Caption = "Right"
             spreadsheetCommandGalleryItem355.CommandName = "ChartDataLabelsRight"
             spreadsheetCommandGalleryItem355.Description = "Display Data Labels and position right of the data point(s)"
             spreadsheetCommandGalleryItem355.Hint = "Display Data Labels and position right of the data point(s)"
-            spreadsheetCommandGalleryItem355.ImageOptions.Image = CType((resources.GetObject("resource.Image161")), System.Drawing.Image)
             spreadsheetCommandGalleryItem356.Caption = "Above"
             spreadsheetCommandGalleryItem356.CommandName = "ChartDataLabelsAbove"
             spreadsheetCommandGalleryItem356.Description = "Display Data Labels and position above data point(s)"
             spreadsheetCommandGalleryItem356.Hint = "Display Data Labels and position above data point(s)"
-            spreadsheetCommandGalleryItem356.ImageOptions.Image = CType((resources.GetObject("resource.Image162")), System.Drawing.Image)
             spreadsheetCommandGalleryItem357.Caption = "Below"
             spreadsheetCommandGalleryItem357.CommandName = "ChartDataLabelsBelow"
             spreadsheetCommandGalleryItem357.Description = "Display Data Labels and position below data point(s)"
             spreadsheetCommandGalleryItem357.Hint = "Display Data Labels and position below data point(s)"
-            spreadsheetCommandGalleryItem357.ImageOptions.Image = CType((resources.GetObject("resource.Image163")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup83.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem347, spreadsheetCommandGalleryItem348, spreadsheetCommandGalleryItem349, spreadsheetCommandGalleryItem350, spreadsheetCommandGalleryItem351, spreadsheetCommandGalleryItem352, spreadsheetCommandGalleryItem353, spreadsheetCommandGalleryItem354, spreadsheetCommandGalleryItem355, spreadsheetCommandGalleryItem356, spreadsheetCommandGalleryItem357})
             Me.commandBarGalleryDropDown69.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup83})
             Me.commandBarGalleryDropDown69.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -6779,27 +6617,22 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             spreadsheetCommandGalleryItem358.CommandName = "ChartLinesNone"
             spreadsheetCommandGalleryItem358.Description = "Do not show Drop Lines, High-Low Lines or Series Lines"
             spreadsheetCommandGalleryItem358.Hint = "Do not show Drop Lines, High-Low Lines or Series Lines"
-            spreadsheetCommandGalleryItem358.ImageOptions.Image = CType((resources.GetObject("resource.Image164")), System.Drawing.Image)
             spreadsheetCommandGalleryItem359.Caption = "Drop Lines"
             spreadsheetCommandGalleryItem359.CommandName = "ChartShowDropLines"
             spreadsheetCommandGalleryItem359.Description = "Show Drop Lines on an Area or Line Chart"
             spreadsheetCommandGalleryItem359.Hint = "Show Drop Lines on an Area or Line Chart"
-            spreadsheetCommandGalleryItem359.ImageOptions.Image = CType((resources.GetObject("resource.Image165")), System.Drawing.Image)
             spreadsheetCommandGalleryItem360.Caption = "High-Low Lines"
             spreadsheetCommandGalleryItem360.CommandName = "ChartShowHighLowLines"
             spreadsheetCommandGalleryItem360.Description = "Show High-Low Lines on a 2D Line Chart"
             spreadsheetCommandGalleryItem360.Hint = "Show High-Low Lines on a 2D Line Chart"
-            spreadsheetCommandGalleryItem360.ImageOptions.Image = CType((resources.GetObject("resource.Image166")), System.Drawing.Image)
             spreadsheetCommandGalleryItem361.Caption = "Drop and High-Low Lines"
             spreadsheetCommandGalleryItem361.CommandName = "ChartShowDropLinesAndHighLowLines"
             spreadsheetCommandGalleryItem361.Description = "Show Drop Lines and High-Low Lines on a 2D Line Chart"
             spreadsheetCommandGalleryItem361.Hint = "Show Drop Lines and High-Low Lines on a 2D Line Chart"
-            spreadsheetCommandGalleryItem361.ImageOptions.Image = CType((resources.GetObject("resource.Image167")), System.Drawing.Image)
             spreadsheetCommandGalleryItem362.Caption = "Series Lines"
             spreadsheetCommandGalleryItem362.CommandName = "ChartShowSeriesLines"
             spreadsheetCommandGalleryItem362.Description = "Show Series Lines on a 2D stacked Bar/Column Pie or Pie or Bar of Pie Chart"
             spreadsheetCommandGalleryItem362.Hint = "Show Series Lines on a 2D stacked Bar/Column Pie or Pie or Bar of Pie Chart"
-            spreadsheetCommandGalleryItem362.ImageOptions.Image = CType((resources.GetObject("resource.Image168")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup84.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem358, spreadsheetCommandGalleryItem359, spreadsheetCommandGalleryItem360, spreadsheetCommandGalleryItem361, spreadsheetCommandGalleryItem362})
             Me.commandBarGalleryDropDown70.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup84})
             Me.commandBarGalleryDropDown70.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -6821,12 +6654,10 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             spreadsheetCommandGalleryItem363.CommandName = "ChartHideUpDownBars"
             spreadsheetCommandGalleryItem363.Description = "Do not show Up/Down Bars"
             spreadsheetCommandGalleryItem363.Hint = "Do not show Up/Down Bars"
-            spreadsheetCommandGalleryItem363.ImageOptions.Image = CType((resources.GetObject("resource.Image169")), System.Drawing.Image)
             spreadsheetCommandGalleryItem364.Caption = "Up/Down Bars"
             spreadsheetCommandGalleryItem364.CommandName = "ChartShowUpDownBars"
             spreadsheetCommandGalleryItem364.Description = "Show Up/Down Bars on a Line Chart"
             spreadsheetCommandGalleryItem364.Hint = "Show Up/Down Bars on a Line Chart"
-            spreadsheetCommandGalleryItem364.ImageOptions.Image = CType((resources.GetObject("resource.Image170")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup85.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem363, spreadsheetCommandGalleryItem364})
             Me.commandBarGalleryDropDown71.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup85})
             Me.commandBarGalleryDropDown71.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -6848,22 +6679,18 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             spreadsheetCommandGalleryItem365.CommandName = "ChartErrorBarsNone"
             spreadsheetCommandGalleryItem365.Description = "Removes the Error Bars for the selected series or all Error Bars if none are sele" & "cted"
             spreadsheetCommandGalleryItem365.Hint = "Removes the Error Bars for the selected series or all Error Bars if none are sele" & "cted"
-            spreadsheetCommandGalleryItem365.ImageOptions.Image = CType((resources.GetObject("resource.Image171")), System.Drawing.Image)
             spreadsheetCommandGalleryItem366.Caption = "Error Bars with Standard Error"
             spreadsheetCommandGalleryItem366.CommandName = "ChartErrorBarsStandardError"
             spreadsheetCommandGalleryItem366.Description = "Displays Error Bars for the selected chart series using Standard Error"
             spreadsheetCommandGalleryItem366.Hint = "Displays Error Bars for the selected chart series using Standard Error"
-            spreadsheetCommandGalleryItem366.ImageOptions.Image = CType((resources.GetObject("resource.Image172")), System.Drawing.Image)
             spreadsheetCommandGalleryItem367.Caption = "Error Bars with Percentage"
             spreadsheetCommandGalleryItem367.CommandName = "ChartErrorBarsPercentage"
             spreadsheetCommandGalleryItem367.Description = "Displays Error Bars for the selected chart series with 5% value"
             spreadsheetCommandGalleryItem367.Hint = "Displays Error Bars for the selected chart series with 5% value"
-            spreadsheetCommandGalleryItem367.ImageOptions.Image = CType((resources.GetObject("resource.Image173")), System.Drawing.Image)
             spreadsheetCommandGalleryItem368.Caption = "Error Bars with Standard Deviation"
             spreadsheetCommandGalleryItem368.CommandName = "ChartErrorBarsStandardDeviation"
             spreadsheetCommandGalleryItem368.Description = "Displays Error Bars for the selected chart series with 1 standard deviation"
             spreadsheetCommandGalleryItem368.Hint = "Displays Error Bars for the selected chart series with 1 standard deviation"
-            spreadsheetCommandGalleryItem368.ImageOptions.Image = CType((resources.GetObject("resource.Image174")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup86.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem365, spreadsheetCommandGalleryItem366, spreadsheetCommandGalleryItem367, spreadsheetCommandGalleryItem368})
             Me.commandBarGalleryDropDown72.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup86})
             Me.commandBarGalleryDropDown72.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -6881,31 +6708,19 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             Me.commandBarGalleryDropDown26.Gallery.AllowFilter = False
             spreadsheetCommandGalleryItemGroup87.CommandName = "ConditionalFormattingDataBarsGradientFillCommandGroup"
             spreadsheetCommandGalleryItem369.CommandName = "ConditionalFormattingDataBarGradientBlue"
-            spreadsheetCommandGalleryItem369.ImageOptions.Image = CType((resources.GetObject("resource.Image175")), System.Drawing.Image)
             spreadsheetCommandGalleryItem370.CommandName = "ConditionalFormattingDataBarGradientGreen"
-            spreadsheetCommandGalleryItem370.ImageOptions.Image = CType((resources.GetObject("resource.Image176")), System.Drawing.Image)
             spreadsheetCommandGalleryItem371.CommandName = "ConditionalFormattingDataBarGradientRed"
-            spreadsheetCommandGalleryItem371.ImageOptions.Image = CType((resources.GetObject("resource.Image177")), System.Drawing.Image)
             spreadsheetCommandGalleryItem372.CommandName = "ConditionalFormattingDataBarGradientOrange"
-            spreadsheetCommandGalleryItem372.ImageOptions.Image = CType((resources.GetObject("resource.Image178")), System.Drawing.Image)
             spreadsheetCommandGalleryItem373.CommandName = "ConditionalFormattingDataBarGradientLightBlue"
-            spreadsheetCommandGalleryItem373.ImageOptions.Image = CType((resources.GetObject("resource.Image179")), System.Drawing.Image)
             spreadsheetCommandGalleryItem374.CommandName = "ConditionalFormattingDataBarGradientPurple"
-            spreadsheetCommandGalleryItem374.ImageOptions.Image = CType((resources.GetObject("resource.Image180")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup87.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem369, spreadsheetCommandGalleryItem370, spreadsheetCommandGalleryItem371, spreadsheetCommandGalleryItem372, spreadsheetCommandGalleryItem373, spreadsheetCommandGalleryItem374})
             spreadsheetCommandGalleryItemGroup88.CommandName = "ConditionalFormattingDataBarsSolidFillCommandGroup"
             spreadsheetCommandGalleryItem375.CommandName = "ConditionalFormattingDataBarSolidBlue"
-            spreadsheetCommandGalleryItem375.ImageOptions.Image = CType((resources.GetObject("resource.Image181")), System.Drawing.Image)
             spreadsheetCommandGalleryItem376.CommandName = "ConditionalFormattingDataBarSolidGreen"
-            spreadsheetCommandGalleryItem376.ImageOptions.Image = CType((resources.GetObject("resource.Image182")), System.Drawing.Image)
             spreadsheetCommandGalleryItem377.CommandName = "ConditionalFormattingDataBarSolidRed"
-            spreadsheetCommandGalleryItem377.ImageOptions.Image = CType((resources.GetObject("resource.Image183")), System.Drawing.Image)
             spreadsheetCommandGalleryItem378.CommandName = "ConditionalFormattingDataBarSolidOrange"
-            spreadsheetCommandGalleryItem378.ImageOptions.Image = CType((resources.GetObject("resource.Image184")), System.Drawing.Image)
             spreadsheetCommandGalleryItem379.CommandName = "ConditionalFormattingDataBarSolidLightBlue"
-            spreadsheetCommandGalleryItem379.ImageOptions.Image = CType((resources.GetObject("resource.Image185")), System.Drawing.Image)
             spreadsheetCommandGalleryItem380.CommandName = "ConditionalFormattingDataBarSolidPurple"
-            spreadsheetCommandGalleryItem380.ImageOptions.Image = CType((resources.GetObject("resource.Image186")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup88.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem375, spreadsheetCommandGalleryItem376, spreadsheetCommandGalleryItem377, spreadsheetCommandGalleryItem378, spreadsheetCommandGalleryItem379, spreadsheetCommandGalleryItem380})
             Me.commandBarGalleryDropDown26.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup87, spreadsheetCommandGalleryItemGroup88})
             Me.commandBarGalleryDropDown26.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -6955,29 +6770,17 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             Me.commandBarGalleryDropDown27.Gallery.AllowFilter = False
             spreadsheetCommandGalleryItemGroup89.CommandName = "ConditionalFormattingColorScalesCommandGroup"
             spreadsheetCommandGalleryItem381.CommandName = "ConditionalFormattingColorScaleGreenYellowRed"
-            spreadsheetCommandGalleryItem381.ImageOptions.Image = CType((resources.GetObject("resource.Image187")), System.Drawing.Image)
             spreadsheetCommandGalleryItem382.CommandName = "ConditionalFormattingColorScaleRedYellowGreen"
-            spreadsheetCommandGalleryItem382.ImageOptions.Image = CType((resources.GetObject("resource.Image188")), System.Drawing.Image)
             spreadsheetCommandGalleryItem383.CommandName = "ConditionalFormattingColorScaleGreenWhiteRed"
-            spreadsheetCommandGalleryItem383.ImageOptions.Image = CType((resources.GetObject("resource.Image189")), System.Drawing.Image)
             spreadsheetCommandGalleryItem384.CommandName = "ConditionalFormattingColorScaleRedWhiteGreen"
-            spreadsheetCommandGalleryItem384.ImageOptions.Image = CType((resources.GetObject("resource.Image190")), System.Drawing.Image)
             spreadsheetCommandGalleryItem385.CommandName = "ConditionalFormattingColorScaleBlueWhiteRed"
-            spreadsheetCommandGalleryItem385.ImageOptions.Image = CType((resources.GetObject("resource.Image191")), System.Drawing.Image)
             spreadsheetCommandGalleryItem386.CommandName = "ConditionalFormattingColorScaleRedWhiteBlue"
-            spreadsheetCommandGalleryItem386.ImageOptions.Image = CType((resources.GetObject("resource.Image192")), System.Drawing.Image)
             spreadsheetCommandGalleryItem387.CommandName = "ConditionalFormattingColorScaleWhiteRed"
-            spreadsheetCommandGalleryItem387.ImageOptions.Image = CType((resources.GetObject("resource.Image193")), System.Drawing.Image)
             spreadsheetCommandGalleryItem388.CommandName = "ConditionalFormattingColorScaleRedWhite"
-            spreadsheetCommandGalleryItem388.ImageOptions.Image = CType((resources.GetObject("resource.Image194")), System.Drawing.Image)
             spreadsheetCommandGalleryItem389.CommandName = "ConditionalFormattingColorScaleGreenWhite"
-            spreadsheetCommandGalleryItem389.ImageOptions.Image = CType((resources.GetObject("resource.Image195")), System.Drawing.Image)
             spreadsheetCommandGalleryItem390.CommandName = "ConditionalFormattingColorScaleWhiteGreen"
-            spreadsheetCommandGalleryItem390.ImageOptions.Image = CType((resources.GetObject("resource.Image196")), System.Drawing.Image)
             spreadsheetCommandGalleryItem391.CommandName = "ConditionalFormattingColorScaleGreenYellow"
-            spreadsheetCommandGalleryItem391.ImageOptions.Image = CType((resources.GetObject("resource.Image197")), System.Drawing.Image)
             spreadsheetCommandGalleryItem392.CommandName = "ConditionalFormattingColorScaleYellowGreen"
-            spreadsheetCommandGalleryItem392.ImageOptions.Image = CType((resources.GetObject("resource.Image198")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup89.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem381, spreadsheetCommandGalleryItem382, spreadsheetCommandGalleryItem383, spreadsheetCommandGalleryItem384, spreadsheetCommandGalleryItem385, spreadsheetCommandGalleryItem386, spreadsheetCommandGalleryItem387, spreadsheetCommandGalleryItem388, spreadsheetCommandGalleryItem389, spreadsheetCommandGalleryItem390, spreadsheetCommandGalleryItem391, spreadsheetCommandGalleryItem392})
             Me.commandBarGalleryDropDown27.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup89})
             Me.commandBarGalleryDropDown27.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -6993,51 +6796,31 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             Me.commandBarGalleryDropDown28.Gallery.AllowFilter = False
             spreadsheetCommandGalleryItemGroup90.CommandName = "ConditionalFormattingIconSetsDirectionalCommandGroup"
             spreadsheetCommandGalleryItem393.CommandName = "ConditionalFormattingIconSetArrows3Colored"
-            spreadsheetCommandGalleryItem393.ImageOptions.Image = CType((resources.GetObject("resource.Image199")), System.Drawing.Image)
             spreadsheetCommandGalleryItem394.CommandName = "ConditionalFormattingIconSetArrows3Grayed"
-            spreadsheetCommandGalleryItem394.ImageOptions.Image = CType((resources.GetObject("resource.Image200")), System.Drawing.Image)
             spreadsheetCommandGalleryItem395.CommandName = "ConditionalFormattingIconSetArrows4Colored"
-            spreadsheetCommandGalleryItem395.ImageOptions.Image = CType((resources.GetObject("resource.Image201")), System.Drawing.Image)
             spreadsheetCommandGalleryItem396.CommandName = "ConditionalFormattingIconSetArrows4Grayed"
-            spreadsheetCommandGalleryItem396.ImageOptions.Image = CType((resources.GetObject("resource.Image202")), System.Drawing.Image)
             spreadsheetCommandGalleryItem397.CommandName = "ConditionalFormattingIconSetArrows5Colored"
-            spreadsheetCommandGalleryItem397.ImageOptions.Image = CType((resources.GetObject("resource.Image203")), System.Drawing.Image)
             spreadsheetCommandGalleryItem398.CommandName = "ConditionalFormattingIconSetArrows5Grayed"
-            spreadsheetCommandGalleryItem398.ImageOptions.Image = CType((resources.GetObject("resource.Image204")), System.Drawing.Image)
             spreadsheetCommandGalleryItem399.CommandName = "ConditionalFormattingIconSetTriangles3"
-            spreadsheetCommandGalleryItem399.ImageOptions.Image = CType((resources.GetObject("resource.Image205")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup90.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem393, spreadsheetCommandGalleryItem394, spreadsheetCommandGalleryItem395, spreadsheetCommandGalleryItem396, spreadsheetCommandGalleryItem397, spreadsheetCommandGalleryItem398, spreadsheetCommandGalleryItem399})
             spreadsheetCommandGalleryItemGroup91.CommandName = "ConditionalFormattingIconSetsShapesCommandGroup"
             spreadsheetCommandGalleryItem400.CommandName = "ConditionalFormattingIconSetTrafficLights3"
-            spreadsheetCommandGalleryItem400.ImageOptions.Image = CType((resources.GetObject("resource.Image206")), System.Drawing.Image)
             spreadsheetCommandGalleryItem401.CommandName = "ConditionalFormattingIconSetTrafficLights3Rimmed"
-            spreadsheetCommandGalleryItem401.ImageOptions.Image = CType((resources.GetObject("resource.Image207")), System.Drawing.Image)
             spreadsheetCommandGalleryItem402.CommandName = "ConditionalFormattingIconSetTrafficLights4"
-            spreadsheetCommandGalleryItem402.ImageOptions.Image = CType((resources.GetObject("resource.Image208")), System.Drawing.Image)
             spreadsheetCommandGalleryItem403.CommandName = "ConditionalFormattingIconSetSigns3"
-            spreadsheetCommandGalleryItem403.ImageOptions.Image = CType((resources.GetObject("resource.Image209")), System.Drawing.Image)
             spreadsheetCommandGalleryItem404.CommandName = "ConditionalFormattingIconSetRedToBlack"
-            spreadsheetCommandGalleryItem404.ImageOptions.Image = CType((resources.GetObject("resource.Image210")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup91.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem400, spreadsheetCommandGalleryItem401, spreadsheetCommandGalleryItem402, spreadsheetCommandGalleryItem403, spreadsheetCommandGalleryItem404})
             spreadsheetCommandGalleryItemGroup92.CommandName = "ConditionalFormattingIconSetsIndicatorsCommandGroup"
             spreadsheetCommandGalleryItem405.CommandName = "ConditionalFormattingIconSetSymbols3Circled"
-            spreadsheetCommandGalleryItem405.ImageOptions.Image = CType((resources.GetObject("resource.Image211")), System.Drawing.Image)
             spreadsheetCommandGalleryItem406.CommandName = "ConditionalFormattingIconSetSymbols3"
-            spreadsheetCommandGalleryItem406.ImageOptions.Image = CType((resources.GetObject("resource.Image212")), System.Drawing.Image)
             spreadsheetCommandGalleryItem407.CommandName = "ConditionalFormattingIconSetFlags3"
-            spreadsheetCommandGalleryItem407.ImageOptions.Image = CType((resources.GetObject("resource.Image213")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup92.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem405, spreadsheetCommandGalleryItem406, spreadsheetCommandGalleryItem407})
             spreadsheetCommandGalleryItemGroup93.CommandName = "ConditionalFormattingIconSetsRatingsCommandGroup"
             spreadsheetCommandGalleryItem408.CommandName = "ConditionalFormattingIconSetStars3"
-            spreadsheetCommandGalleryItem408.ImageOptions.Image = CType((resources.GetObject("resource.Image214")), System.Drawing.Image)
             spreadsheetCommandGalleryItem409.CommandName = "ConditionalFormattingIconSetRatings4"
-            spreadsheetCommandGalleryItem409.ImageOptions.Image = CType((resources.GetObject("resource.Image215")), System.Drawing.Image)
             spreadsheetCommandGalleryItem410.CommandName = "ConditionalFormattingIconSetRatings5"
-            spreadsheetCommandGalleryItem410.ImageOptions.Image = CType((resources.GetObject("resource.Image216")), System.Drawing.Image)
             spreadsheetCommandGalleryItem411.CommandName = "ConditionalFormattingIconSetQuarters5"
-            spreadsheetCommandGalleryItem411.ImageOptions.Image = CType((resources.GetObject("resource.Image217")), System.Drawing.Image)
             spreadsheetCommandGalleryItem412.CommandName = "ConditionalFormattingIconSetBoxes5"
-            spreadsheetCommandGalleryItem412.ImageOptions.Image = CType((resources.GetObject("resource.Image218")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup93.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem408, spreadsheetCommandGalleryItem409, spreadsheetCommandGalleryItem410, spreadsheetCommandGalleryItem411, spreadsheetCommandGalleryItem412})
             Me.commandBarGalleryDropDown28.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup90, spreadsheetCommandGalleryItemGroup91, spreadsheetCommandGalleryItemGroup92, spreadsheetCommandGalleryItemGroup93})
             Me.commandBarGalleryDropDown28.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -7067,51 +6850,32 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             Me.commandBarGalleryDropDown30.Gallery.AllowFilter = False
             spreadsheetCommandGalleryItemGroup94.CommandName = "InsertChartColumn2DCommandGroup"
             spreadsheetCommandGalleryItem413.CommandName = "InsertChartColumnClustered2D"
-            spreadsheetCommandGalleryItem413.ImageOptions.Image = CType((resources.GetObject("resource.Image219")), System.Drawing.Image)
             spreadsheetCommandGalleryItem414.CommandName = "InsertChartColumnStacked2D"
-            spreadsheetCommandGalleryItem414.ImageOptions.Image = CType((resources.GetObject("resource.Image220")), System.Drawing.Image)
             spreadsheetCommandGalleryItem415.CommandName = "InsertChartColumnPercentStacked2D"
-            spreadsheetCommandGalleryItem415.ImageOptions.Image = CType((resources.GetObject("resource.Image221")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup94.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem413, spreadsheetCommandGalleryItem414, spreadsheetCommandGalleryItem415})
             spreadsheetCommandGalleryItemGroup95.CommandName = "InsertChartColumn3DCommandGroup"
             spreadsheetCommandGalleryItem416.CommandName = "InsertChartColumnClustered3D"
-            spreadsheetCommandGalleryItem416.ImageOptions.Image = CType((resources.GetObject("resource.Image222")), System.Drawing.Image)
             spreadsheetCommandGalleryItem417.CommandName = "InsertChartColumnStacked3D"
-            spreadsheetCommandGalleryItem417.ImageOptions.Image = CType((resources.GetObject("resource.Image223")), System.Drawing.Image)
             spreadsheetCommandGalleryItem418.CommandName = "InsertChartColumnPercentStacked3D"
-            spreadsheetCommandGalleryItem418.ImageOptions.Image = CType((resources.GetObject("resource.Image224")), System.Drawing.Image)
             spreadsheetCommandGalleryItem419.CommandName = "InsertChartColumn3D"
-            spreadsheetCommandGalleryItem419.ImageOptions.Image = CType((resources.GetObject("resource.Image225")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup95.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem416, spreadsheetCommandGalleryItem417, spreadsheetCommandGalleryItem418, spreadsheetCommandGalleryItem419})
             spreadsheetCommandGalleryItemGroup96.CommandName = "InsertChartCylinderCommandGroup"
             spreadsheetCommandGalleryItem420.CommandName = "InsertChartCylinderClustered"
-            spreadsheetCommandGalleryItem420.ImageOptions.Image = CType((resources.GetObject("resource.Image226")), System.Drawing.Image)
             spreadsheetCommandGalleryItem421.CommandName = "InsertChartCylinderStacked"
-            spreadsheetCommandGalleryItem421.ImageOptions.Image = CType((resources.GetObject("resource.Image227")), System.Drawing.Image)
             spreadsheetCommandGalleryItem422.CommandName = "InsertChartCylinderPercentStacked"
-            spreadsheetCommandGalleryItem422.ImageOptions.Image = CType((resources.GetObject("resource.Image228")), System.Drawing.Image)
             spreadsheetCommandGalleryItem423.CommandName = "InsertChartCylinder"
-            spreadsheetCommandGalleryItem423.ImageOptions.Image = CType((resources.GetObject("resource.Image229")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup96.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem420, spreadsheetCommandGalleryItem421, spreadsheetCommandGalleryItem422, spreadsheetCommandGalleryItem423})
             spreadsheetCommandGalleryItemGroup97.CommandName = "InsertChartConeCommandGroup"
             spreadsheetCommandGalleryItem424.CommandName = "InsertChartConeClustered"
-            spreadsheetCommandGalleryItem424.ImageOptions.Image = CType((resources.GetObject("resource.Image230")), System.Drawing.Image)
             spreadsheetCommandGalleryItem425.CommandName = "InsertChartConeStacked"
-            spreadsheetCommandGalleryItem425.ImageOptions.Image = CType((resources.GetObject("resource.Image231")), System.Drawing.Image)
             spreadsheetCommandGalleryItem426.CommandName = "InsertChartConePercentStacked"
-            spreadsheetCommandGalleryItem426.ImageOptions.Image = CType((resources.GetObject("resource.Image232")), System.Drawing.Image)
             spreadsheetCommandGalleryItem427.CommandName = "InsertChartCone"
-            spreadsheetCommandGalleryItem427.ImageOptions.Image = CType((resources.GetObject("resource.Image233")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup97.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem424, spreadsheetCommandGalleryItem425, spreadsheetCommandGalleryItem426, spreadsheetCommandGalleryItem427})
             spreadsheetCommandGalleryItemGroup98.CommandName = "InsertChartPyramidCommandGroup"
             spreadsheetCommandGalleryItem428.CommandName = "InsertChartPyramidClustered"
-            spreadsheetCommandGalleryItem428.ImageOptions.Image = CType((resources.GetObject("resource.Image234")), System.Drawing.Image)
             spreadsheetCommandGalleryItem429.CommandName = "InsertChartPyramidStacked"
-            spreadsheetCommandGalleryItem429.ImageOptions.Image = CType((resources.GetObject("resource.Image235")), System.Drawing.Image)
             spreadsheetCommandGalleryItem430.CommandName = "InsertChartPyramidPercentStacked"
-            spreadsheetCommandGalleryItem430.ImageOptions.Image = CType((resources.GetObject("resource.Image236")), System.Drawing.Image)
             spreadsheetCommandGalleryItem431.CommandName = "InsertChartPyramid"
-            spreadsheetCommandGalleryItem431.ImageOptions.Image = CType((resources.GetObject("resource.Image237")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup98.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem428, spreadsheetCommandGalleryItem429, spreadsheetCommandGalleryItem430, spreadsheetCommandGalleryItem431})
             Me.commandBarGalleryDropDown30.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup94, spreadsheetCommandGalleryItemGroup95, spreadsheetCommandGalleryItemGroup96, spreadsheetCommandGalleryItemGroup97, spreadsheetCommandGalleryItemGroup98})
             Me.commandBarGalleryDropDown30.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -7127,21 +6891,14 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             Me.commandBarGalleryDropDown31.Gallery.AllowFilter = False
             spreadsheetCommandGalleryItemGroup99.CommandName = "InsertChartLine2DCommandGroup"
             spreadsheetCommandGalleryItem432.CommandName = "InsertChartLine"
-            spreadsheetCommandGalleryItem432.ImageOptions.Image = CType((resources.GetObject("resource.Image238")), System.Drawing.Image)
             spreadsheetCommandGalleryItem433.CommandName = "InsertChartStackedLine"
-            spreadsheetCommandGalleryItem433.ImageOptions.Image = CType((resources.GetObject("resource.Image239")), System.Drawing.Image)
             spreadsheetCommandGalleryItem434.CommandName = "InsertChartPercentStackedLine"
-            spreadsheetCommandGalleryItem434.ImageOptions.Image = CType((resources.GetObject("resource.Image240")), System.Drawing.Image)
             spreadsheetCommandGalleryItem435.CommandName = "InsertChartLineWithMarkers"
-            spreadsheetCommandGalleryItem435.ImageOptions.Image = CType((resources.GetObject("resource.Image241")), System.Drawing.Image)
             spreadsheetCommandGalleryItem436.CommandName = "InsertChartStackedLineWithMarkers"
-            spreadsheetCommandGalleryItem436.ImageOptions.Image = CType((resources.GetObject("resource.Image242")), System.Drawing.Image)
             spreadsheetCommandGalleryItem437.CommandName = "InsertChartPercentStackedLineWithMarkers"
-            spreadsheetCommandGalleryItem437.ImageOptions.Image = CType((resources.GetObject("resource.Image243")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup99.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem432, spreadsheetCommandGalleryItem433, spreadsheetCommandGalleryItem434, spreadsheetCommandGalleryItem435, spreadsheetCommandGalleryItem436, spreadsheetCommandGalleryItem437})
             spreadsheetCommandGalleryItemGroup100.CommandName = "InsertChartLine3DCommandGroup"
             spreadsheetCommandGalleryItem438.CommandName = "InsertChartLine3D"
-            spreadsheetCommandGalleryItem438.ImageOptions.Image = CType((resources.GetObject("resource.Image244")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup100.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem438})
             Me.commandBarGalleryDropDown31.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup99, spreadsheetCommandGalleryItemGroup100})
             Me.commandBarGalleryDropDown31.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -7157,21 +6914,15 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             Me.commandBarGalleryDropDown32.Gallery.AllowFilter = False
             spreadsheetCommandGalleryItemGroup101.CommandName = "InsertChartPie2DCommandGroup"
             spreadsheetCommandGalleryItem439.CommandName = "InsertChartPie2D"
-            spreadsheetCommandGalleryItem439.ImageOptions.Image = CType((resources.GetObject("resource.Image245")), System.Drawing.Image)
             spreadsheetCommandGalleryItem440.CommandName = "InsertChartPieExploded2D"
-            spreadsheetCommandGalleryItem440.ImageOptions.Image = CType((resources.GetObject("resource.Image246")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup101.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem439, spreadsheetCommandGalleryItem440})
             spreadsheetCommandGalleryItemGroup102.CommandName = "InsertChartPie3DCommandGroup"
             spreadsheetCommandGalleryItem441.CommandName = "InsertChartPie3D"
-            spreadsheetCommandGalleryItem441.ImageOptions.Image = CType((resources.GetObject("resource.Image247")), System.Drawing.Image)
             spreadsheetCommandGalleryItem442.CommandName = "InsertChartPieExploded3D"
-            spreadsheetCommandGalleryItem442.ImageOptions.Image = CType((resources.GetObject("resource.Image248")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup102.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem441, spreadsheetCommandGalleryItem442})
             spreadsheetCommandGalleryItemGroup103.CommandName = "InsertChartDoughnut2DCommandGroup"
             spreadsheetCommandGalleryItem443.CommandName = "InsertChartDoughnut2D"
-            spreadsheetCommandGalleryItem443.ImageOptions.Image = CType((resources.GetObject("resource.Image249")), System.Drawing.Image)
             spreadsheetCommandGalleryItem444.CommandName = "InsertChartDoughnutExploded2D"
-            spreadsheetCommandGalleryItem444.ImageOptions.Image = CType((resources.GetObject("resource.Image250")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup103.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem443, spreadsheetCommandGalleryItem444})
             Me.commandBarGalleryDropDown32.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup101, spreadsheetCommandGalleryItemGroup102, spreadsheetCommandGalleryItemGroup103})
             Me.commandBarGalleryDropDown32.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -7187,43 +6938,28 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             Me.commandBarGalleryDropDown33.Gallery.AllowFilter = False
             spreadsheetCommandGalleryItemGroup104.CommandName = "InsertChartBar2DCommandGroup"
             spreadsheetCommandGalleryItem445.CommandName = "InsertChartBarClustered2D"
-            spreadsheetCommandGalleryItem445.ImageOptions.Image = CType((resources.GetObject("resource.Image251")), System.Drawing.Image)
             spreadsheetCommandGalleryItem446.CommandName = "InsertChartBarStacked2D"
-            spreadsheetCommandGalleryItem446.ImageOptions.Image = CType((resources.GetObject("resource.Image252")), System.Drawing.Image)
             spreadsheetCommandGalleryItem447.CommandName = "InsertChartBarPercentStacked2D"
-            spreadsheetCommandGalleryItem447.ImageOptions.Image = CType((resources.GetObject("resource.Image253")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup104.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem445, spreadsheetCommandGalleryItem446, spreadsheetCommandGalleryItem447})
             spreadsheetCommandGalleryItemGroup105.CommandName = "InsertChartBar3DCommandGroup"
             spreadsheetCommandGalleryItem448.CommandName = "InsertChartBarClustered3D"
-            spreadsheetCommandGalleryItem448.ImageOptions.Image = CType((resources.GetObject("resource.Image254")), System.Drawing.Image)
             spreadsheetCommandGalleryItem449.CommandName = "InsertChartBarStacked3D"
-            spreadsheetCommandGalleryItem449.ImageOptions.Image = CType((resources.GetObject("resource.Image255")), System.Drawing.Image)
             spreadsheetCommandGalleryItem450.CommandName = "InsertChartBarPercentStacked3D"
-            spreadsheetCommandGalleryItem450.ImageOptions.Image = CType((resources.GetObject("resource.Image256")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup105.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem448, spreadsheetCommandGalleryItem449, spreadsheetCommandGalleryItem450})
             spreadsheetCommandGalleryItemGroup106.CommandName = "InsertChartHorizontalCylinderCommandGroup"
             spreadsheetCommandGalleryItem451.CommandName = "InsertChartHorizontalCylinderClustered"
-            spreadsheetCommandGalleryItem451.ImageOptions.Image = CType((resources.GetObject("resource.Image257")), System.Drawing.Image)
             spreadsheetCommandGalleryItem452.CommandName = "InsertChartHorizontalCylinderStacked"
-            spreadsheetCommandGalleryItem452.ImageOptions.Image = CType((resources.GetObject("resource.Image258")), System.Drawing.Image)
             spreadsheetCommandGalleryItem453.CommandName = "InsertChartHorizontalCylinderPercentStacked"
-            spreadsheetCommandGalleryItem453.ImageOptions.Image = CType((resources.GetObject("resource.Image259")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup106.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem451, spreadsheetCommandGalleryItem452, spreadsheetCommandGalleryItem453})
             spreadsheetCommandGalleryItemGroup107.CommandName = "InsertChartHorizontalConeCommandGroup"
             spreadsheetCommandGalleryItem454.CommandName = "InsertChartHorizontalConeClustered"
-            spreadsheetCommandGalleryItem454.ImageOptions.Image = CType((resources.GetObject("resource.Image260")), System.Drawing.Image)
             spreadsheetCommandGalleryItem455.CommandName = "InsertChartHorizontalConeStacked"
-            spreadsheetCommandGalleryItem455.ImageOptions.Image = CType((resources.GetObject("resource.Image261")), System.Drawing.Image)
             spreadsheetCommandGalleryItem456.CommandName = "InsertChartHorizontalConePercentStacked"
-            spreadsheetCommandGalleryItem456.ImageOptions.Image = CType((resources.GetObject("resource.Image262")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup107.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem454, spreadsheetCommandGalleryItem455, spreadsheetCommandGalleryItem456})
             spreadsheetCommandGalleryItemGroup108.CommandName = "InsertChartHorizontalPyramidCommandGroup"
             spreadsheetCommandGalleryItem457.CommandName = "InsertChartHorizontalPyramidClustered"
-            spreadsheetCommandGalleryItem457.ImageOptions.Image = CType((resources.GetObject("resource.Image263")), System.Drawing.Image)
             spreadsheetCommandGalleryItem458.CommandName = "InsertChartHorizontalPyramidStacked"
-            spreadsheetCommandGalleryItem458.ImageOptions.Image = CType((resources.GetObject("resource.Image264")), System.Drawing.Image)
             spreadsheetCommandGalleryItem459.CommandName = "InsertChartHorizontalPyramidPercentStacked"
-            spreadsheetCommandGalleryItem459.ImageOptions.Image = CType((resources.GetObject("resource.Image265")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup108.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem457, spreadsheetCommandGalleryItem458, spreadsheetCommandGalleryItem459})
             Me.commandBarGalleryDropDown33.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup104, spreadsheetCommandGalleryItemGroup105, spreadsheetCommandGalleryItemGroup106, spreadsheetCommandGalleryItemGroup107, spreadsheetCommandGalleryItemGroup108})
             Me.commandBarGalleryDropDown33.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -7239,19 +6975,13 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             Me.commandBarGalleryDropDown34.Gallery.AllowFilter = False
             spreadsheetCommandGalleryItemGroup109.CommandName = "InsertChartArea2DCommandGroup"
             spreadsheetCommandGalleryItem460.CommandName = "InsertChartArea"
-            spreadsheetCommandGalleryItem460.ImageOptions.Image = CType((resources.GetObject("resource.Image266")), System.Drawing.Image)
             spreadsheetCommandGalleryItem461.CommandName = "InsertChartStackedArea"
-            spreadsheetCommandGalleryItem461.ImageOptions.Image = CType((resources.GetObject("resource.Image267")), System.Drawing.Image)
             spreadsheetCommandGalleryItem462.CommandName = "InsertChartPercentStackedArea"
-            spreadsheetCommandGalleryItem462.ImageOptions.Image = CType((resources.GetObject("resource.Image268")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup109.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem460, spreadsheetCommandGalleryItem461, spreadsheetCommandGalleryItem462})
             spreadsheetCommandGalleryItemGroup110.CommandName = "InsertChartArea3DCommandGroup"
             spreadsheetCommandGalleryItem463.CommandName = "InsertChartArea3D"
-            spreadsheetCommandGalleryItem463.ImageOptions.Image = CType((resources.GetObject("resource.Image269")), System.Drawing.Image)
             spreadsheetCommandGalleryItem464.CommandName = "InsertChartStackedArea3D"
-            spreadsheetCommandGalleryItem464.ImageOptions.Image = CType((resources.GetObject("resource.Image270")), System.Drawing.Image)
             spreadsheetCommandGalleryItem465.CommandName = "InsertChartPercentStackedArea3D"
-            spreadsheetCommandGalleryItem465.ImageOptions.Image = CType((resources.GetObject("resource.Image271")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup110.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem463, spreadsheetCommandGalleryItem464, spreadsheetCommandGalleryItem465})
             Me.commandBarGalleryDropDown34.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup109, spreadsheetCommandGalleryItemGroup110})
             Me.commandBarGalleryDropDown34.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -7267,21 +6997,14 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             Me.commandBarGalleryDropDown35.Gallery.AllowFilter = False
             spreadsheetCommandGalleryItemGroup111.CommandName = "InsertChartScatterCommandGroup"
             spreadsheetCommandGalleryItem466.CommandName = "InsertChartScatterMarkers"
-            spreadsheetCommandGalleryItem466.ImageOptions.Image = CType((resources.GetObject("resource.Image272")), System.Drawing.Image)
             spreadsheetCommandGalleryItem467.CommandName = "InsertChartScatterSmoothLinesAndMarkers"
-            spreadsheetCommandGalleryItem467.ImageOptions.Image = CType((resources.GetObject("resource.Image273")), System.Drawing.Image)
             spreadsheetCommandGalleryItem468.CommandName = "InsertChartScatterSmoothLines"
-            spreadsheetCommandGalleryItem468.ImageOptions.Image = CType((resources.GetObject("resource.Image274")), System.Drawing.Image)
             spreadsheetCommandGalleryItem469.CommandName = "InsertChartScatterLinesAndMarkers"
-            spreadsheetCommandGalleryItem469.ImageOptions.Image = CType((resources.GetObject("resource.Image275")), System.Drawing.Image)
             spreadsheetCommandGalleryItem470.CommandName = "InsertChartScatterLines"
-            spreadsheetCommandGalleryItem470.ImageOptions.Image = CType((resources.GetObject("resource.Image276")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup111.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem466, spreadsheetCommandGalleryItem467, spreadsheetCommandGalleryItem468, spreadsheetCommandGalleryItem469, spreadsheetCommandGalleryItem470})
             spreadsheetCommandGalleryItemGroup112.CommandName = "InsertChartBubbleCommandGroup"
             spreadsheetCommandGalleryItem471.CommandName = "InsertChartBubble"
-            spreadsheetCommandGalleryItem471.ImageOptions.Image = CType((resources.GetObject("resource.Image277")), System.Drawing.Image)
             spreadsheetCommandGalleryItem472.CommandName = "InsertChartBubble3D"
-            spreadsheetCommandGalleryItem472.ImageOptions.Image = CType((resources.GetObject("resource.Image278")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup112.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem471, spreadsheetCommandGalleryItem472})
             Me.commandBarGalleryDropDown35.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup111, spreadsheetCommandGalleryItemGroup112})
             Me.commandBarGalleryDropDown35.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -7297,21 +7020,14 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             Me.commandBarGalleryDropDown36.Gallery.AllowFilter = False
             spreadsheetCommandGalleryItemGroup113.CommandName = "InsertChartStockCommandGroup"
             spreadsheetCommandGalleryItem473.CommandName = "InsertChartStockHighLowClose"
-            spreadsheetCommandGalleryItem473.ImageOptions.Image = CType((resources.GetObject("resource.Image279")), System.Drawing.Image)
             spreadsheetCommandGalleryItem474.CommandName = "InsertChartStockOpenHighLowClose"
-            spreadsheetCommandGalleryItem474.ImageOptions.Image = CType((resources.GetObject("resource.Image280")), System.Drawing.Image)
             spreadsheetCommandGalleryItem475.CommandName = "InsertChartStockVolumeHighLowClose"
-            spreadsheetCommandGalleryItem475.ImageOptions.Image = CType((resources.GetObject("resource.Image281")), System.Drawing.Image)
             spreadsheetCommandGalleryItem476.CommandName = "InsertChartStockVolumeOpenHighLowClose"
-            spreadsheetCommandGalleryItem476.ImageOptions.Image = CType((resources.GetObject("resource.Image282")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup113.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem473, spreadsheetCommandGalleryItem474, spreadsheetCommandGalleryItem475, spreadsheetCommandGalleryItem476})
             spreadsheetCommandGalleryItemGroup114.CommandName = "InsertChartRadarCommandGroup"
             spreadsheetCommandGalleryItem477.CommandName = "InsertChartRadar"
-            spreadsheetCommandGalleryItem477.ImageOptions.Image = CType((resources.GetObject("resource.Image283")), System.Drawing.Image)
             spreadsheetCommandGalleryItem478.CommandName = "InsertChartRadarWithMarkers"
-            spreadsheetCommandGalleryItem478.ImageOptions.Image = CType((resources.GetObject("resource.Image284")), System.Drawing.Image)
             spreadsheetCommandGalleryItem479.CommandName = "InsertChartRadarFilled"
-            spreadsheetCommandGalleryItem479.ImageOptions.Image = CType((resources.GetObject("resource.Image285")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup114.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem477, spreadsheetCommandGalleryItem478, spreadsheetCommandGalleryItem479})
             Me.commandBarGalleryDropDown36.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup113, spreadsheetCommandGalleryItemGroup114})
             Me.commandBarGalleryDropDown36.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -7329,31 +7045,22 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             spreadsheetCommandGalleryItemGroup115.CommandName = "ChartPrimaryHorizontalAxisCommandGroup"
             spreadsheetCommandGalleryItem480.CommandName = "ChartHidePrimaryHorizontalAxis"
             spreadsheetCommandGalleryItem480.Enabled = False
-            spreadsheetCommandGalleryItem480.ImageOptions.Image = CType((resources.GetObject("resource.Image286")), System.Drawing.Image)
             spreadsheetCommandGalleryItem481.CommandName = "ChartPrimaryHorizontalAxisLeftToRight"
             spreadsheetCommandGalleryItem481.Enabled = False
-            spreadsheetCommandGalleryItem481.ImageOptions.Image = CType((resources.GetObject("resource.Image287")), System.Drawing.Image)
             spreadsheetCommandGalleryItem482.CommandName = "ChartPrimaryHorizontalAxisHideLabels"
             spreadsheetCommandGalleryItem482.Enabled = False
-            spreadsheetCommandGalleryItem482.ImageOptions.Image = CType((resources.GetObject("resource.Image288")), System.Drawing.Image)
             spreadsheetCommandGalleryItem483.CommandName = "ChartPrimaryHorizontalAxisRightToLeft"
             spreadsheetCommandGalleryItem483.Enabled = False
-            spreadsheetCommandGalleryItem483.ImageOptions.Image = CType((resources.GetObject("resource.Image289")), System.Drawing.Image)
             spreadsheetCommandGalleryItem484.CommandName = "ChartPrimaryHorizontalAxisDefault"
             spreadsheetCommandGalleryItem484.Enabled = False
-            spreadsheetCommandGalleryItem484.ImageOptions.Image = CType((resources.GetObject("resource.Image290")), System.Drawing.Image)
             spreadsheetCommandGalleryItem485.CommandName = "ChartPrimaryHorizontalAxisScaleThousands"
             spreadsheetCommandGalleryItem485.Enabled = False
-            spreadsheetCommandGalleryItem485.ImageOptions.Image = CType((resources.GetObject("resource.Image291")), System.Drawing.Image)
             spreadsheetCommandGalleryItem486.CommandName = "ChartPrimaryHorizontalAxisScaleMillions"
             spreadsheetCommandGalleryItem486.Enabled = False
-            spreadsheetCommandGalleryItem486.ImageOptions.Image = CType((resources.GetObject("resource.Image292")), System.Drawing.Image)
             spreadsheetCommandGalleryItem487.CommandName = "ChartPrimaryHorizontalAxisScaleBillions"
             spreadsheetCommandGalleryItem487.Enabled = False
-            spreadsheetCommandGalleryItem487.ImageOptions.Image = CType((resources.GetObject("resource.Image293")), System.Drawing.Image)
             spreadsheetCommandGalleryItem488.CommandName = "ChartPrimaryHorizontalAxisScaleLogarithm"
             spreadsheetCommandGalleryItem488.Enabled = False
-            spreadsheetCommandGalleryItem488.ImageOptions.Image = CType((resources.GetObject("resource.Image294")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup115.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem480, spreadsheetCommandGalleryItem481, spreadsheetCommandGalleryItem482, spreadsheetCommandGalleryItem483, spreadsheetCommandGalleryItem484, spreadsheetCommandGalleryItem485, spreadsheetCommandGalleryItem486, spreadsheetCommandGalleryItem487, spreadsheetCommandGalleryItem488})
             Me.commandBarGalleryDropDown37.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup115})
             Me.commandBarGalleryDropDown37.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -7373,31 +7080,22 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             spreadsheetCommandGalleryItemGroup116.CommandName = "ChartPrimaryVerticalAxisCommandGroup"
             spreadsheetCommandGalleryItem489.CommandName = "ChartHidePrimaryVerticalAxis"
             spreadsheetCommandGalleryItem489.Enabled = False
-            spreadsheetCommandGalleryItem489.ImageOptions.Image = CType((resources.GetObject("resource.Image295")), System.Drawing.Image)
             spreadsheetCommandGalleryItem490.CommandName = "ChartPrimaryVerticalAxisLeftToRight"
             spreadsheetCommandGalleryItem490.Enabled = False
-            spreadsheetCommandGalleryItem490.ImageOptions.Image = CType((resources.GetObject("resource.Image296")), System.Drawing.Image)
             spreadsheetCommandGalleryItem491.CommandName = "ChartPrimaryVerticalAxisHideLabels"
             spreadsheetCommandGalleryItem491.Enabled = False
-            spreadsheetCommandGalleryItem491.ImageOptions.Image = CType((resources.GetObject("resource.Image297")), System.Drawing.Image)
             spreadsheetCommandGalleryItem492.CommandName = "ChartPrimaryVerticalAxisRightToLeft"
             spreadsheetCommandGalleryItem492.Enabled = False
-            spreadsheetCommandGalleryItem492.ImageOptions.Image = CType((resources.GetObject("resource.Image298")), System.Drawing.Image)
             spreadsheetCommandGalleryItem493.CommandName = "ChartPrimaryVerticalAxisDefault"
             spreadsheetCommandGalleryItem493.Enabled = False
-            spreadsheetCommandGalleryItem493.ImageOptions.Image = CType((resources.GetObject("resource.Image299")), System.Drawing.Image)
             spreadsheetCommandGalleryItem494.CommandName = "ChartPrimaryVerticalAxisScaleThousands"
             spreadsheetCommandGalleryItem494.Enabled = False
-            spreadsheetCommandGalleryItem494.ImageOptions.Image = CType((resources.GetObject("resource.Image300")), System.Drawing.Image)
             spreadsheetCommandGalleryItem495.CommandName = "ChartPrimaryVerticalAxisScaleMillions"
             spreadsheetCommandGalleryItem495.Enabled = False
-            spreadsheetCommandGalleryItem495.ImageOptions.Image = CType((resources.GetObject("resource.Image301")), System.Drawing.Image)
             spreadsheetCommandGalleryItem496.CommandName = "ChartPrimaryVerticalAxisScaleBillions"
             spreadsheetCommandGalleryItem496.Enabled = False
-            spreadsheetCommandGalleryItem496.ImageOptions.Image = CType((resources.GetObject("resource.Image302")), System.Drawing.Image)
             spreadsheetCommandGalleryItem497.CommandName = "ChartPrimaryVerticalAxisScaleLogarithm"
             spreadsheetCommandGalleryItem497.Enabled = False
-            spreadsheetCommandGalleryItem497.ImageOptions.Image = CType((resources.GetObject("resource.Image303")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup116.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem489, spreadsheetCommandGalleryItem490, spreadsheetCommandGalleryItem491, spreadsheetCommandGalleryItem492, spreadsheetCommandGalleryItem493, spreadsheetCommandGalleryItem494, spreadsheetCommandGalleryItem495, spreadsheetCommandGalleryItem496, spreadsheetCommandGalleryItem497})
             Me.commandBarGalleryDropDown38.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup116})
             Me.commandBarGalleryDropDown38.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -7417,16 +7115,12 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             spreadsheetCommandGalleryItemGroup117.CommandName = "ChartPrimaryHorizontalGridlinesCommandGroup"
             spreadsheetCommandGalleryItem498.CommandName = "ChartPrimaryHorizontalGridlinesNone"
             spreadsheetCommandGalleryItem498.Enabled = False
-            spreadsheetCommandGalleryItem498.ImageOptions.Image = CType((resources.GetObject("resource.Image304")), System.Drawing.Image)
             spreadsheetCommandGalleryItem499.CommandName = "ChartPrimaryHorizontalGridlinesMajor"
             spreadsheetCommandGalleryItem499.Enabled = False
-            spreadsheetCommandGalleryItem499.ImageOptions.Image = CType((resources.GetObject("resource.Image305")), System.Drawing.Image)
             spreadsheetCommandGalleryItem500.CommandName = "ChartPrimaryHorizontalGridlinesMinor"
             spreadsheetCommandGalleryItem500.Enabled = False
-            spreadsheetCommandGalleryItem500.ImageOptions.Image = CType((resources.GetObject("resource.Image306")), System.Drawing.Image)
             spreadsheetCommandGalleryItem501.CommandName = "ChartPrimaryHorizontalGridlinesMajorAndMinor"
             spreadsheetCommandGalleryItem501.Enabled = False
-            spreadsheetCommandGalleryItem501.ImageOptions.Image = CType((resources.GetObject("resource.Image307")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup117.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem498, spreadsheetCommandGalleryItem499, spreadsheetCommandGalleryItem500, spreadsheetCommandGalleryItem501})
             Me.commandBarGalleryDropDown39.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup117})
             Me.commandBarGalleryDropDown39.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -7446,16 +7140,12 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             spreadsheetCommandGalleryItemGroup118.CommandName = "ChartPrimaryVerticalGridlinesCommandGroup"
             spreadsheetCommandGalleryItem502.CommandName = "ChartPrimaryVerticalGridlinesNone"
             spreadsheetCommandGalleryItem502.Enabled = False
-            spreadsheetCommandGalleryItem502.ImageOptions.Image = CType((resources.GetObject("resource.Image308")), System.Drawing.Image)
             spreadsheetCommandGalleryItem503.CommandName = "ChartPrimaryVerticalGridlinesMajor"
             spreadsheetCommandGalleryItem503.Enabled = False
-            spreadsheetCommandGalleryItem503.ImageOptions.Image = CType((resources.GetObject("resource.Image309")), System.Drawing.Image)
             spreadsheetCommandGalleryItem504.CommandName = "ChartPrimaryVerticalGridlinesMinor"
             spreadsheetCommandGalleryItem504.Enabled = False
-            spreadsheetCommandGalleryItem504.ImageOptions.Image = CType((resources.GetObject("resource.Image310")), System.Drawing.Image)
             spreadsheetCommandGalleryItem505.CommandName = "ChartPrimaryVerticalGridlinesMajorAndMinor"
             spreadsheetCommandGalleryItem505.Enabled = False
-            spreadsheetCommandGalleryItem505.ImageOptions.Image = CType((resources.GetObject("resource.Image311")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup118.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem502, spreadsheetCommandGalleryItem503, spreadsheetCommandGalleryItem504, spreadsheetCommandGalleryItem505})
             Me.commandBarGalleryDropDown40.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup118})
             Me.commandBarGalleryDropDown40.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -7475,13 +7165,10 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             spreadsheetCommandGalleryItemGroup119.CommandName = "ChartTitleCommandGroup"
             spreadsheetCommandGalleryItem506.CommandName = "ChartTitleNone"
             spreadsheetCommandGalleryItem506.Enabled = False
-            spreadsheetCommandGalleryItem506.ImageOptions.Image = CType((resources.GetObject("resource.Image312")), System.Drawing.Image)
             spreadsheetCommandGalleryItem507.CommandName = "ChartTitleCenteredOverlay"
             spreadsheetCommandGalleryItem507.Enabled = False
-            spreadsheetCommandGalleryItem507.ImageOptions.Image = CType((resources.GetObject("resource.Image313")), System.Drawing.Image)
             spreadsheetCommandGalleryItem508.CommandName = "ChartTitleAbove"
             spreadsheetCommandGalleryItem508.Enabled = False
-            spreadsheetCommandGalleryItem508.ImageOptions.Image = CType((resources.GetObject("resource.Image314")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup119.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem506, spreadsheetCommandGalleryItem507, spreadsheetCommandGalleryItem508})
             Me.commandBarGalleryDropDown41.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup119})
             Me.commandBarGalleryDropDown41.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -7501,10 +7188,8 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             spreadsheetCommandGalleryItemGroup120.CommandName = "ChartPrimaryHorizontalAxisTitleCommandGroup"
             spreadsheetCommandGalleryItem509.CommandName = "ChartPrimaryHorizontalAxisTitleNone"
             spreadsheetCommandGalleryItem509.Enabled = False
-            spreadsheetCommandGalleryItem509.ImageOptions.Image = CType((resources.GetObject("resource.Image315")), System.Drawing.Image)
             spreadsheetCommandGalleryItem510.CommandName = "ChartPrimaryHorizontalAxisTitleBelow"
             spreadsheetCommandGalleryItem510.Enabled = False
-            spreadsheetCommandGalleryItem510.ImageOptions.Image = CType((resources.GetObject("resource.Image316")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup120.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem509, spreadsheetCommandGalleryItem510})
             Me.commandBarGalleryDropDown42.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup120})
             Me.commandBarGalleryDropDown42.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -7524,10 +7209,8 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             spreadsheetCommandGalleryItemGroup121.CommandName = "ChartPrimaryVerticalAxisTitleCommandGroup"
             spreadsheetCommandGalleryItem511.CommandName = "ChartPrimaryVerticalAxisTitleNone"
             spreadsheetCommandGalleryItem511.Enabled = False
-            spreadsheetCommandGalleryItem511.ImageOptions.Image = CType((resources.GetObject("resource.Image317")), System.Drawing.Image)
             spreadsheetCommandGalleryItem512.CommandName = "ChartPrimaryVerticalAxisTitleRotated"
             spreadsheetCommandGalleryItem512.Enabled = False
-            spreadsheetCommandGalleryItem512.ImageOptions.Image = CType((resources.GetObject("resource.Image318")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup121.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem511, spreadsheetCommandGalleryItem512})
             Me.commandBarGalleryDropDown43.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup121})
             Me.commandBarGalleryDropDown43.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -7547,25 +7230,18 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             spreadsheetCommandGalleryItemGroup122.CommandName = "ChartLegendCommandGroup"
             spreadsheetCommandGalleryItem515.CommandName = "ChartLegendNone"
             spreadsheetCommandGalleryItem515.Enabled = False
-            spreadsheetCommandGalleryItem515.ImageOptions.Image = CType((resources.GetObject("resource.Image321")), System.Drawing.Image)
             spreadsheetCommandGalleryItem516.CommandName = "ChartLegendAtRight"
             spreadsheetCommandGalleryItem516.Enabled = False
-            spreadsheetCommandGalleryItem516.ImageOptions.Image = CType((resources.GetObject("resource.Image322")), System.Drawing.Image)
             spreadsheetCommandGalleryItem517.CommandName = "ChartLegendAtTop"
             spreadsheetCommandGalleryItem517.Enabled = False
-            spreadsheetCommandGalleryItem517.ImageOptions.Image = CType((resources.GetObject("resource.Image323")), System.Drawing.Image)
             spreadsheetCommandGalleryItem518.CommandName = "ChartLegendAtLeft"
             spreadsheetCommandGalleryItem518.Enabled = False
-            spreadsheetCommandGalleryItem518.ImageOptions.Image = CType((resources.GetObject("resource.Image324")), System.Drawing.Image)
             spreadsheetCommandGalleryItem519.CommandName = "ChartLegendAtBottom"
             spreadsheetCommandGalleryItem519.Enabled = False
-            spreadsheetCommandGalleryItem519.ImageOptions.Image = CType((resources.GetObject("resource.Image325")), System.Drawing.Image)
             spreadsheetCommandGalleryItem520.CommandName = "ChartLegendOverlayAtRight"
             spreadsheetCommandGalleryItem520.Enabled = False
-            spreadsheetCommandGalleryItem520.ImageOptions.Image = CType((resources.GetObject("resource.Image326")), System.Drawing.Image)
             spreadsheetCommandGalleryItem521.CommandName = "ChartLegendOverlayAtLeft"
             spreadsheetCommandGalleryItem521.Enabled = False
-            spreadsheetCommandGalleryItem521.ImageOptions.Image = CType((resources.GetObject("resource.Image327")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup122.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem515, spreadsheetCommandGalleryItem516, spreadsheetCommandGalleryItem517, spreadsheetCommandGalleryItem518, spreadsheetCommandGalleryItem519, spreadsheetCommandGalleryItem520, spreadsheetCommandGalleryItem521})
             Me.commandBarGalleryDropDown44.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup122})
             Me.commandBarGalleryDropDown44.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -7585,37 +7261,26 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             spreadsheetCommandGalleryItemGroup123.CommandName = "ChartDataLabelsCommandGroup"
             spreadsheetCommandGalleryItem522.CommandName = "ChartDataLabelsNone"
             spreadsheetCommandGalleryItem522.Enabled = False
-            spreadsheetCommandGalleryItem522.ImageOptions.Image = CType((resources.GetObject("resource.Image328")), System.Drawing.Image)
             spreadsheetCommandGalleryItem523.CommandName = "ChartDataLabelsDefault"
             spreadsheetCommandGalleryItem523.Enabled = False
-            spreadsheetCommandGalleryItem523.ImageOptions.Image = CType((resources.GetObject("resource.Image329")), System.Drawing.Image)
             spreadsheetCommandGalleryItem524.CommandName = "ChartDataLabelsCenter"
             spreadsheetCommandGalleryItem524.Enabled = False
-            spreadsheetCommandGalleryItem524.ImageOptions.Image = CType((resources.GetObject("resource.Image330")), System.Drawing.Image)
             spreadsheetCommandGalleryItem525.CommandName = "ChartDataLabelsInsideEnd"
             spreadsheetCommandGalleryItem525.Enabled = False
-            spreadsheetCommandGalleryItem525.ImageOptions.Image = CType((resources.GetObject("resource.Image331")), System.Drawing.Image)
             spreadsheetCommandGalleryItem526.CommandName = "ChartDataLabelsInsideBase"
             spreadsheetCommandGalleryItem526.Enabled = False
-            spreadsheetCommandGalleryItem526.ImageOptions.Image = CType((resources.GetObject("resource.Image332")), System.Drawing.Image)
             spreadsheetCommandGalleryItem527.CommandName = "ChartDataLabelsOutsideEnd"
             spreadsheetCommandGalleryItem527.Enabled = False
-            spreadsheetCommandGalleryItem527.ImageOptions.Image = CType((resources.GetObject("resource.Image333")), System.Drawing.Image)
             spreadsheetCommandGalleryItem528.CommandName = "ChartDataLabelsBestFit"
             spreadsheetCommandGalleryItem528.Enabled = False
-            spreadsheetCommandGalleryItem528.ImageOptions.Image = CType((resources.GetObject("resource.Image334")), System.Drawing.Image)
             spreadsheetCommandGalleryItem529.CommandName = "ChartDataLabelsLeft"
             spreadsheetCommandGalleryItem529.Enabled = False
-            spreadsheetCommandGalleryItem529.ImageOptions.Image = CType((resources.GetObject("resource.Image335")), System.Drawing.Image)
             spreadsheetCommandGalleryItem530.CommandName = "ChartDataLabelsRight"
             spreadsheetCommandGalleryItem530.Enabled = False
-            spreadsheetCommandGalleryItem530.ImageOptions.Image = CType((resources.GetObject("resource.Image336")), System.Drawing.Image)
             spreadsheetCommandGalleryItem531.CommandName = "ChartDataLabelsAbove"
             spreadsheetCommandGalleryItem531.Enabled = False
-            spreadsheetCommandGalleryItem531.ImageOptions.Image = CType((resources.GetObject("resource.Image337")), System.Drawing.Image)
             spreadsheetCommandGalleryItem532.CommandName = "ChartDataLabelsBelow"
             spreadsheetCommandGalleryItem532.Enabled = False
-            spreadsheetCommandGalleryItem532.ImageOptions.Image = CType((resources.GetObject("resource.Image338")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup123.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem522, spreadsheetCommandGalleryItem523, spreadsheetCommandGalleryItem524, spreadsheetCommandGalleryItem525, spreadsheetCommandGalleryItem526, spreadsheetCommandGalleryItem527, spreadsheetCommandGalleryItem528, spreadsheetCommandGalleryItem529, spreadsheetCommandGalleryItem530, spreadsheetCommandGalleryItem531, spreadsheetCommandGalleryItem532})
             Me.commandBarGalleryDropDown45.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup123})
             Me.commandBarGalleryDropDown45.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -7635,19 +7300,14 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             spreadsheetCommandGalleryItemGroup124.CommandName = "ChartLinesCommandGroup"
             spreadsheetCommandGalleryItem533.CommandName = "ChartLinesNone"
             spreadsheetCommandGalleryItem533.Enabled = False
-            spreadsheetCommandGalleryItem533.ImageOptions.Image = CType((resources.GetObject("resource.Image339")), System.Drawing.Image)
             spreadsheetCommandGalleryItem534.CommandName = "ChartShowDropLines"
             spreadsheetCommandGalleryItem534.Enabled = False
-            spreadsheetCommandGalleryItem534.ImageOptions.Image = CType((resources.GetObject("resource.Image340")), System.Drawing.Image)
             spreadsheetCommandGalleryItem535.CommandName = "ChartShowHighLowLines"
             spreadsheetCommandGalleryItem535.Enabled = False
-            spreadsheetCommandGalleryItem535.ImageOptions.Image = CType((resources.GetObject("resource.Image341")), System.Drawing.Image)
             spreadsheetCommandGalleryItem536.CommandName = "ChartShowDropLinesAndHighLowLines"
             spreadsheetCommandGalleryItem536.Enabled = False
-            spreadsheetCommandGalleryItem536.ImageOptions.Image = CType((resources.GetObject("resource.Image342")), System.Drawing.Image)
             spreadsheetCommandGalleryItem537.CommandName = "ChartShowSeriesLines"
             spreadsheetCommandGalleryItem537.Enabled = False
-            spreadsheetCommandGalleryItem537.ImageOptions.Image = CType((resources.GetObject("resource.Image343")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup124.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem533, spreadsheetCommandGalleryItem534, spreadsheetCommandGalleryItem535, spreadsheetCommandGalleryItem536, spreadsheetCommandGalleryItem537})
             Me.commandBarGalleryDropDown46.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup124})
             Me.commandBarGalleryDropDown46.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -7667,10 +7327,8 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             spreadsheetCommandGalleryItemGroup125.CommandName = "ChartUpDownBarsCommandGroup"
             spreadsheetCommandGalleryItem538.CommandName = "ChartHideUpDownBars"
             spreadsheetCommandGalleryItem538.Enabled = False
-            spreadsheetCommandGalleryItem538.ImageOptions.Image = CType((resources.GetObject("resource.Image344")), System.Drawing.Image)
             spreadsheetCommandGalleryItem539.CommandName = "ChartShowUpDownBars"
             spreadsheetCommandGalleryItem539.Enabled = False
-            spreadsheetCommandGalleryItem539.ImageOptions.Image = CType((resources.GetObject("resource.Image345")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup125.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem538, spreadsheetCommandGalleryItem539})
             Me.commandBarGalleryDropDown47.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup125})
             Me.commandBarGalleryDropDown47.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -7690,16 +7348,12 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             spreadsheetCommandGalleryItemGroup126.CommandName = "ChartErrorBarsCommandGroup"
             spreadsheetCommandGalleryItem540.CommandName = "ChartErrorBarsNone"
             spreadsheetCommandGalleryItem540.Enabled = False
-            spreadsheetCommandGalleryItem540.ImageOptions.Image = CType((resources.GetObject("resource.Image346")), System.Drawing.Image)
             spreadsheetCommandGalleryItem541.CommandName = "ChartErrorBarsStandardError"
             spreadsheetCommandGalleryItem541.Enabled = False
-            spreadsheetCommandGalleryItem541.ImageOptions.Image = CType((resources.GetObject("resource.Image347")), System.Drawing.Image)
             spreadsheetCommandGalleryItem542.CommandName = "ChartErrorBarsPercentage"
             spreadsheetCommandGalleryItem542.Enabled = False
-            spreadsheetCommandGalleryItem542.ImageOptions.Image = CType((resources.GetObject("resource.Image348")), System.Drawing.Image)
             spreadsheetCommandGalleryItem543.CommandName = "ChartErrorBarsStandardDeviation"
             spreadsheetCommandGalleryItem543.Enabled = False
-            spreadsheetCommandGalleryItem543.ImageOptions.Image = CType((resources.GetObject("resource.Image349")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup126.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem540, spreadsheetCommandGalleryItem541, spreadsheetCommandGalleryItem542, spreadsheetCommandGalleryItem543})
             Me.commandBarGalleryDropDown48.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup126})
             Me.commandBarGalleryDropDown48.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -7717,31 +7371,19 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             Me.commandBarGalleryDropDown2.Gallery.AllowFilter = False
             spreadsheetCommandGalleryItemGroup127.CommandName = "ConditionalFormattingDataBarsGradientFillCommandGroup"
             spreadsheetCommandGalleryItem544.CommandName = "ConditionalFormattingDataBarGradientBlue"
-            spreadsheetCommandGalleryItem544.ImageOptions.Image = CType((resources.GetObject("resource.Image350")), System.Drawing.Image)
             spreadsheetCommandGalleryItem545.CommandName = "ConditionalFormattingDataBarGradientGreen"
-            spreadsheetCommandGalleryItem545.ImageOptions.Image = CType((resources.GetObject("resource.Image351")), System.Drawing.Image)
             spreadsheetCommandGalleryItem546.CommandName = "ConditionalFormattingDataBarGradientRed"
-            spreadsheetCommandGalleryItem546.ImageOptions.Image = CType((resources.GetObject("resource.Image352")), System.Drawing.Image)
             spreadsheetCommandGalleryItem547.CommandName = "ConditionalFormattingDataBarGradientOrange"
-            spreadsheetCommandGalleryItem547.ImageOptions.Image = CType((resources.GetObject("resource.Image353")), System.Drawing.Image)
             spreadsheetCommandGalleryItem548.CommandName = "ConditionalFormattingDataBarGradientLightBlue"
-            spreadsheetCommandGalleryItem548.ImageOptions.Image = CType((resources.GetObject("resource.Image354")), System.Drawing.Image)
             spreadsheetCommandGalleryItem549.CommandName = "ConditionalFormattingDataBarGradientPurple"
-            spreadsheetCommandGalleryItem549.ImageOptions.Image = CType((resources.GetObject("resource.Image355")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup127.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem544, spreadsheetCommandGalleryItem545, spreadsheetCommandGalleryItem546, spreadsheetCommandGalleryItem547, spreadsheetCommandGalleryItem548, spreadsheetCommandGalleryItem549})
             spreadsheetCommandGalleryItemGroup128.CommandName = "ConditionalFormattingDataBarsSolidFillCommandGroup"
             spreadsheetCommandGalleryItem550.CommandName = "ConditionalFormattingDataBarSolidBlue"
-            spreadsheetCommandGalleryItem550.ImageOptions.Image = CType((resources.GetObject("resource.Image356")), System.Drawing.Image)
             spreadsheetCommandGalleryItem551.CommandName = "ConditionalFormattingDataBarSolidGreen"
-            spreadsheetCommandGalleryItem551.ImageOptions.Image = CType((resources.GetObject("resource.Image357")), System.Drawing.Image)
             spreadsheetCommandGalleryItem552.CommandName = "ConditionalFormattingDataBarSolidRed"
-            spreadsheetCommandGalleryItem552.ImageOptions.Image = CType((resources.GetObject("resource.Image358")), System.Drawing.Image)
             spreadsheetCommandGalleryItem553.CommandName = "ConditionalFormattingDataBarSolidOrange"
-            spreadsheetCommandGalleryItem553.ImageOptions.Image = CType((resources.GetObject("resource.Image359")), System.Drawing.Image)
             spreadsheetCommandGalleryItem554.CommandName = "ConditionalFormattingDataBarSolidLightBlue"
-            spreadsheetCommandGalleryItem554.ImageOptions.Image = CType((resources.GetObject("resource.Image360")), System.Drawing.Image)
             spreadsheetCommandGalleryItem555.CommandName = "ConditionalFormattingDataBarSolidPurple"
-            spreadsheetCommandGalleryItem555.ImageOptions.Image = CType((resources.GetObject("resource.Image361")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup128.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem550, spreadsheetCommandGalleryItem551, spreadsheetCommandGalleryItem552, spreadsheetCommandGalleryItem553, spreadsheetCommandGalleryItem554, spreadsheetCommandGalleryItem555})
             Me.commandBarGalleryDropDown2.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup127, spreadsheetCommandGalleryItemGroup128})
             Me.commandBarGalleryDropDown2.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -7791,29 +7433,17 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             Me.commandBarGalleryDropDown3.Gallery.AllowFilter = False
             spreadsheetCommandGalleryItemGroup129.CommandName = "ConditionalFormattingColorScalesCommandGroup"
             spreadsheetCommandGalleryItem556.CommandName = "ConditionalFormattingColorScaleGreenYellowRed"
-            spreadsheetCommandGalleryItem556.ImageOptions.Image = CType((resources.GetObject("resource.Image362")), System.Drawing.Image)
             spreadsheetCommandGalleryItem557.CommandName = "ConditionalFormattingColorScaleRedYellowGreen"
-            spreadsheetCommandGalleryItem557.ImageOptions.Image = CType((resources.GetObject("resource.Image363")), System.Drawing.Image)
             spreadsheetCommandGalleryItem558.CommandName = "ConditionalFormattingColorScaleGreenWhiteRed"
-            spreadsheetCommandGalleryItem558.ImageOptions.Image = CType((resources.GetObject("resource.Image364")), System.Drawing.Image)
             spreadsheetCommandGalleryItem559.CommandName = "ConditionalFormattingColorScaleRedWhiteGreen"
-            spreadsheetCommandGalleryItem559.ImageOptions.Image = CType((resources.GetObject("resource.Image365")), System.Drawing.Image)
             spreadsheetCommandGalleryItem560.CommandName = "ConditionalFormattingColorScaleBlueWhiteRed"
-            spreadsheetCommandGalleryItem560.ImageOptions.Image = CType((resources.GetObject("resource.Image366")), System.Drawing.Image)
             spreadsheetCommandGalleryItem561.CommandName = "ConditionalFormattingColorScaleRedWhiteBlue"
-            spreadsheetCommandGalleryItem561.ImageOptions.Image = CType((resources.GetObject("resource.Image367")), System.Drawing.Image)
             spreadsheetCommandGalleryItem562.CommandName = "ConditionalFormattingColorScaleWhiteRed"
-            spreadsheetCommandGalleryItem562.ImageOptions.Image = CType((resources.GetObject("resource.Image368")), System.Drawing.Image)
             spreadsheetCommandGalleryItem563.CommandName = "ConditionalFormattingColorScaleRedWhite"
-            spreadsheetCommandGalleryItem563.ImageOptions.Image = CType((resources.GetObject("resource.Image369")), System.Drawing.Image)
             spreadsheetCommandGalleryItem564.CommandName = "ConditionalFormattingColorScaleGreenWhite"
-            spreadsheetCommandGalleryItem564.ImageOptions.Image = CType((resources.GetObject("resource.Image370")), System.Drawing.Image)
             spreadsheetCommandGalleryItem565.CommandName = "ConditionalFormattingColorScaleWhiteGreen"
-            spreadsheetCommandGalleryItem565.ImageOptions.Image = CType((resources.GetObject("resource.Image371")), System.Drawing.Image)
             spreadsheetCommandGalleryItem566.CommandName = "ConditionalFormattingColorScaleGreenYellow"
-            spreadsheetCommandGalleryItem566.ImageOptions.Image = CType((resources.GetObject("resource.Image372")), System.Drawing.Image)
             spreadsheetCommandGalleryItem567.CommandName = "ConditionalFormattingColorScaleYellowGreen"
-            spreadsheetCommandGalleryItem567.ImageOptions.Image = CType((resources.GetObject("resource.Image373")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup129.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem556, spreadsheetCommandGalleryItem557, spreadsheetCommandGalleryItem558, spreadsheetCommandGalleryItem559, spreadsheetCommandGalleryItem560, spreadsheetCommandGalleryItem561, spreadsheetCommandGalleryItem562, spreadsheetCommandGalleryItem563, spreadsheetCommandGalleryItem564, spreadsheetCommandGalleryItem565, spreadsheetCommandGalleryItem566, spreadsheetCommandGalleryItem567})
             Me.commandBarGalleryDropDown3.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup129})
             Me.commandBarGalleryDropDown3.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -7829,51 +7459,31 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             Me.commandBarGalleryDropDown4.Gallery.AllowFilter = False
             spreadsheetCommandGalleryItemGroup130.CommandName = "ConditionalFormattingIconSetsDirectionalCommandGroup"
             spreadsheetCommandGalleryItem568.CommandName = "ConditionalFormattingIconSetArrows3Colored"
-            spreadsheetCommandGalleryItem568.ImageOptions.Image = CType((resources.GetObject("resource.Image374")), System.Drawing.Image)
             spreadsheetCommandGalleryItem569.CommandName = "ConditionalFormattingIconSetArrows3Grayed"
-            spreadsheetCommandGalleryItem569.ImageOptions.Image = CType((resources.GetObject("resource.Image375")), System.Drawing.Image)
             spreadsheetCommandGalleryItem570.CommandName = "ConditionalFormattingIconSetArrows4Colored"
-            spreadsheetCommandGalleryItem570.ImageOptions.Image = CType((resources.GetObject("resource.Image376")), System.Drawing.Image)
             spreadsheetCommandGalleryItem571.CommandName = "ConditionalFormattingIconSetArrows4Grayed"
-            spreadsheetCommandGalleryItem571.ImageOptions.Image = CType((resources.GetObject("resource.Image377")), System.Drawing.Image)
             spreadsheetCommandGalleryItem572.CommandName = "ConditionalFormattingIconSetArrows5Colored"
-            spreadsheetCommandGalleryItem572.ImageOptions.Image = CType((resources.GetObject("resource.Image378")), System.Drawing.Image)
             spreadsheetCommandGalleryItem573.CommandName = "ConditionalFormattingIconSetArrows5Grayed"
-            spreadsheetCommandGalleryItem573.ImageOptions.Image = CType((resources.GetObject("resource.Image379")), System.Drawing.Image)
             spreadsheetCommandGalleryItem574.CommandName = "ConditionalFormattingIconSetTriangles3"
-            spreadsheetCommandGalleryItem574.ImageOptions.Image = CType((resources.GetObject("resource.Image380")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup130.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem568, spreadsheetCommandGalleryItem569, spreadsheetCommandGalleryItem570, spreadsheetCommandGalleryItem571, spreadsheetCommandGalleryItem572, spreadsheetCommandGalleryItem573, spreadsheetCommandGalleryItem574})
             spreadsheetCommandGalleryItemGroup131.CommandName = "ConditionalFormattingIconSetsShapesCommandGroup"
             spreadsheetCommandGalleryItem575.CommandName = "ConditionalFormattingIconSetTrafficLights3"
-            spreadsheetCommandGalleryItem575.ImageOptions.Image = CType((resources.GetObject("resource.Image381")), System.Drawing.Image)
             spreadsheetCommandGalleryItem576.CommandName = "ConditionalFormattingIconSetTrafficLights3Rimmed"
-            spreadsheetCommandGalleryItem576.ImageOptions.Image = CType((resources.GetObject("resource.Image382")), System.Drawing.Image)
             spreadsheetCommandGalleryItem577.CommandName = "ConditionalFormattingIconSetTrafficLights4"
-            spreadsheetCommandGalleryItem577.ImageOptions.Image = CType((resources.GetObject("resource.Image383")), System.Drawing.Image)
             spreadsheetCommandGalleryItem578.CommandName = "ConditionalFormattingIconSetSigns3"
-            spreadsheetCommandGalleryItem578.ImageOptions.Image = CType((resources.GetObject("resource.Image384")), System.Drawing.Image)
             spreadsheetCommandGalleryItem579.CommandName = "ConditionalFormattingIconSetRedToBlack"
-            spreadsheetCommandGalleryItem579.ImageOptions.Image = CType((resources.GetObject("resource.Image385")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup131.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem575, spreadsheetCommandGalleryItem576, spreadsheetCommandGalleryItem577, spreadsheetCommandGalleryItem578, spreadsheetCommandGalleryItem579})
             spreadsheetCommandGalleryItemGroup132.CommandName = "ConditionalFormattingIconSetsIndicatorsCommandGroup"
             spreadsheetCommandGalleryItem580.CommandName = "ConditionalFormattingIconSetSymbols3Circled"
-            spreadsheetCommandGalleryItem580.ImageOptions.Image = CType((resources.GetObject("resource.Image386")), System.Drawing.Image)
             spreadsheetCommandGalleryItem581.CommandName = "ConditionalFormattingIconSetSymbols3"
-            spreadsheetCommandGalleryItem581.ImageOptions.Image = CType((resources.GetObject("resource.Image387")), System.Drawing.Image)
             spreadsheetCommandGalleryItem582.CommandName = "ConditionalFormattingIconSetFlags3"
-            spreadsheetCommandGalleryItem582.ImageOptions.Image = CType((resources.GetObject("resource.Image388")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup132.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem580, spreadsheetCommandGalleryItem581, spreadsheetCommandGalleryItem582})
             spreadsheetCommandGalleryItemGroup133.CommandName = "ConditionalFormattingIconSetsRatingsCommandGroup"
             spreadsheetCommandGalleryItem583.CommandName = "ConditionalFormattingIconSetStars3"
-            spreadsheetCommandGalleryItem583.ImageOptions.Image = CType((resources.GetObject("resource.Image389")), System.Drawing.Image)
             spreadsheetCommandGalleryItem584.CommandName = "ConditionalFormattingIconSetRatings4"
-            spreadsheetCommandGalleryItem584.ImageOptions.Image = CType((resources.GetObject("resource.Image390")), System.Drawing.Image)
             spreadsheetCommandGalleryItem585.CommandName = "ConditionalFormattingIconSetRatings5"
-            spreadsheetCommandGalleryItem585.ImageOptions.Image = CType((resources.GetObject("resource.Image391")), System.Drawing.Image)
             spreadsheetCommandGalleryItem586.CommandName = "ConditionalFormattingIconSetQuarters5"
-            spreadsheetCommandGalleryItem586.ImageOptions.Image = CType((resources.GetObject("resource.Image392")), System.Drawing.Image)
             spreadsheetCommandGalleryItem587.CommandName = "ConditionalFormattingIconSetBoxes5"
-            spreadsheetCommandGalleryItem587.ImageOptions.Image = CType((resources.GetObject("resource.Image393")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup133.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem583, spreadsheetCommandGalleryItem584, spreadsheetCommandGalleryItem585, spreadsheetCommandGalleryItem586, spreadsheetCommandGalleryItem587})
             Me.commandBarGalleryDropDown4.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup130, spreadsheetCommandGalleryItemGroup131, spreadsheetCommandGalleryItemGroup132, spreadsheetCommandGalleryItemGroup133})
             Me.commandBarGalleryDropDown4.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -7903,51 +7513,32 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             Me.commandBarGalleryDropDown6.Gallery.AllowFilter = False
             spreadsheetCommandGalleryItemGroup134.CommandName = "InsertChartColumn2DCommandGroup"
             spreadsheetCommandGalleryItem588.CommandName = "InsertChartColumnClustered2D"
-            spreadsheetCommandGalleryItem588.ImageOptions.Image = CType((resources.GetObject("resource.Image394")), System.Drawing.Image)
             spreadsheetCommandGalleryItem589.CommandName = "InsertChartColumnStacked2D"
-            spreadsheetCommandGalleryItem589.ImageOptions.Image = CType((resources.GetObject("resource.Image395")), System.Drawing.Image)
             spreadsheetCommandGalleryItem590.CommandName = "InsertChartColumnPercentStacked2D"
-            spreadsheetCommandGalleryItem590.ImageOptions.Image = CType((resources.GetObject("resource.Image396")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup134.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem588, spreadsheetCommandGalleryItem589, spreadsheetCommandGalleryItem590})
             spreadsheetCommandGalleryItemGroup135.CommandName = "InsertChartColumn3DCommandGroup"
             spreadsheetCommandGalleryItem591.CommandName = "InsertChartColumnClustered3D"
-            spreadsheetCommandGalleryItem591.ImageOptions.Image = CType((resources.GetObject("resource.Image397")), System.Drawing.Image)
             spreadsheetCommandGalleryItem592.CommandName = "InsertChartColumnStacked3D"
-            spreadsheetCommandGalleryItem592.ImageOptions.Image = CType((resources.GetObject("resource.Image398")), System.Drawing.Image)
             spreadsheetCommandGalleryItem593.CommandName = "InsertChartColumnPercentStacked3D"
-            spreadsheetCommandGalleryItem593.ImageOptions.Image = CType((resources.GetObject("resource.Image399")), System.Drawing.Image)
             spreadsheetCommandGalleryItem594.CommandName = "InsertChartColumn3D"
-            spreadsheetCommandGalleryItem594.ImageOptions.Image = CType((resources.GetObject("resource.Image400")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup135.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem591, spreadsheetCommandGalleryItem592, spreadsheetCommandGalleryItem593, spreadsheetCommandGalleryItem594})
             spreadsheetCommandGalleryItemGroup136.CommandName = "InsertChartCylinderCommandGroup"
             spreadsheetCommandGalleryItem595.CommandName = "InsertChartCylinderClustered"
-            spreadsheetCommandGalleryItem595.ImageOptions.Image = CType((resources.GetObject("resource.Image401")), System.Drawing.Image)
             spreadsheetCommandGalleryItem596.CommandName = "InsertChartCylinderStacked"
-            spreadsheetCommandGalleryItem596.ImageOptions.Image = CType((resources.GetObject("resource.Image402")), System.Drawing.Image)
             spreadsheetCommandGalleryItem597.CommandName = "InsertChartCylinderPercentStacked"
-            spreadsheetCommandGalleryItem597.ImageOptions.Image = CType((resources.GetObject("resource.Image403")), System.Drawing.Image)
             spreadsheetCommandGalleryItem598.CommandName = "InsertChartCylinder"
-            spreadsheetCommandGalleryItem598.ImageOptions.Image = CType((resources.GetObject("resource.Image404")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup136.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem595, spreadsheetCommandGalleryItem596, spreadsheetCommandGalleryItem597, spreadsheetCommandGalleryItem598})
             spreadsheetCommandGalleryItemGroup137.CommandName = "InsertChartConeCommandGroup"
             spreadsheetCommandGalleryItem599.CommandName = "InsertChartConeClustered"
-            spreadsheetCommandGalleryItem599.ImageOptions.Image = CType((resources.GetObject("resource.Image405")), System.Drawing.Image)
             spreadsheetCommandGalleryItem600.CommandName = "InsertChartConeStacked"
-            spreadsheetCommandGalleryItem600.ImageOptions.Image = CType((resources.GetObject("resource.Image406")), System.Drawing.Image)
             spreadsheetCommandGalleryItem601.CommandName = "InsertChartConePercentStacked"
-            spreadsheetCommandGalleryItem601.ImageOptions.Image = CType((resources.GetObject("resource.Image407")), System.Drawing.Image)
             spreadsheetCommandGalleryItem602.CommandName = "InsertChartCone"
-            spreadsheetCommandGalleryItem602.ImageOptions.Image = CType((resources.GetObject("resource.Image408")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup137.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem599, spreadsheetCommandGalleryItem600, spreadsheetCommandGalleryItem601, spreadsheetCommandGalleryItem602})
             spreadsheetCommandGalleryItemGroup138.CommandName = "InsertChartPyramidCommandGroup"
             spreadsheetCommandGalleryItem603.CommandName = "InsertChartPyramidClustered"
-            spreadsheetCommandGalleryItem603.ImageOptions.Image = CType((resources.GetObject("resource.Image409")), System.Drawing.Image)
             spreadsheetCommandGalleryItem604.CommandName = "InsertChartPyramidStacked"
-            spreadsheetCommandGalleryItem604.ImageOptions.Image = CType((resources.GetObject("resource.Image410")), System.Drawing.Image)
             spreadsheetCommandGalleryItem605.CommandName = "InsertChartPyramidPercentStacked"
-            spreadsheetCommandGalleryItem605.ImageOptions.Image = CType((resources.GetObject("resource.Image411")), System.Drawing.Image)
             spreadsheetCommandGalleryItem606.CommandName = "InsertChartPyramid"
-            spreadsheetCommandGalleryItem606.ImageOptions.Image = CType((resources.GetObject("resource.Image412")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup138.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem603, spreadsheetCommandGalleryItem604, spreadsheetCommandGalleryItem605, spreadsheetCommandGalleryItem606})
             Me.commandBarGalleryDropDown6.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup134, spreadsheetCommandGalleryItemGroup135, spreadsheetCommandGalleryItemGroup136, spreadsheetCommandGalleryItemGroup137, spreadsheetCommandGalleryItemGroup138})
             Me.commandBarGalleryDropDown6.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -7963,21 +7554,14 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             Me.commandBarGalleryDropDown7.Gallery.AllowFilter = False
             spreadsheetCommandGalleryItemGroup139.CommandName = "InsertChartLine2DCommandGroup"
             spreadsheetCommandGalleryItem607.CommandName = "InsertChartLine"
-            spreadsheetCommandGalleryItem607.ImageOptions.Image = CType((resources.GetObject("resource.Image413")), System.Drawing.Image)
             spreadsheetCommandGalleryItem608.CommandName = "InsertChartStackedLine"
-            spreadsheetCommandGalleryItem608.ImageOptions.Image = CType((resources.GetObject("resource.Image414")), System.Drawing.Image)
             spreadsheetCommandGalleryItem609.CommandName = "InsertChartPercentStackedLine"
-            spreadsheetCommandGalleryItem609.ImageOptions.Image = CType((resources.GetObject("resource.Image415")), System.Drawing.Image)
             spreadsheetCommandGalleryItem610.CommandName = "InsertChartLineWithMarkers"
-            spreadsheetCommandGalleryItem610.ImageOptions.Image = CType((resources.GetObject("resource.Image416")), System.Drawing.Image)
             spreadsheetCommandGalleryItem611.CommandName = "InsertChartStackedLineWithMarkers"
-            spreadsheetCommandGalleryItem611.ImageOptions.Image = CType((resources.GetObject("resource.Image417")), System.Drawing.Image)
             spreadsheetCommandGalleryItem612.CommandName = "InsertChartPercentStackedLineWithMarkers"
-            spreadsheetCommandGalleryItem612.ImageOptions.Image = CType((resources.GetObject("resource.Image418")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup139.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem607, spreadsheetCommandGalleryItem608, spreadsheetCommandGalleryItem609, spreadsheetCommandGalleryItem610, spreadsheetCommandGalleryItem611, spreadsheetCommandGalleryItem612})
             spreadsheetCommandGalleryItemGroup140.CommandName = "InsertChartLine3DCommandGroup"
             spreadsheetCommandGalleryItem613.CommandName = "InsertChartLine3D"
-            spreadsheetCommandGalleryItem613.ImageOptions.Image = CType((resources.GetObject("resource.Image419")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup140.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem613})
             Me.commandBarGalleryDropDown7.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup139, spreadsheetCommandGalleryItemGroup140})
             Me.commandBarGalleryDropDown7.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -7993,21 +7577,15 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             Me.commandBarGalleryDropDown8.Gallery.AllowFilter = False
             spreadsheetCommandGalleryItemGroup141.CommandName = "InsertChartPie2DCommandGroup"
             spreadsheetCommandGalleryItem614.CommandName = "InsertChartPie2D"
-            spreadsheetCommandGalleryItem614.ImageOptions.Image = CType((resources.GetObject("resource.Image420")), System.Drawing.Image)
             spreadsheetCommandGalleryItem615.CommandName = "InsertChartPieExploded2D"
-            spreadsheetCommandGalleryItem615.ImageOptions.Image = CType((resources.GetObject("resource.Image421")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup141.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem614, spreadsheetCommandGalleryItem615})
             spreadsheetCommandGalleryItemGroup142.CommandName = "InsertChartPie3DCommandGroup"
             spreadsheetCommandGalleryItem616.CommandName = "InsertChartPie3D"
-            spreadsheetCommandGalleryItem616.ImageOptions.Image = CType((resources.GetObject("resource.Image422")), System.Drawing.Image)
             spreadsheetCommandGalleryItem617.CommandName = "InsertChartPieExploded3D"
-            spreadsheetCommandGalleryItem617.ImageOptions.Image = CType((resources.GetObject("resource.Image423")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup142.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem616, spreadsheetCommandGalleryItem617})
             spreadsheetCommandGalleryItemGroup143.CommandName = "InsertChartDoughnut2DCommandGroup"
             spreadsheetCommandGalleryItem618.CommandName = "InsertChartDoughnut2D"
-            spreadsheetCommandGalleryItem618.ImageOptions.Image = CType((resources.GetObject("resource.Image424")), System.Drawing.Image)
             spreadsheetCommandGalleryItem619.CommandName = "InsertChartDoughnutExploded2D"
-            spreadsheetCommandGalleryItem619.ImageOptions.Image = CType((resources.GetObject("resource.Image425")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup143.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem618, spreadsheetCommandGalleryItem619})
             Me.commandBarGalleryDropDown8.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup141, spreadsheetCommandGalleryItemGroup142, spreadsheetCommandGalleryItemGroup143})
             Me.commandBarGalleryDropDown8.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -8023,43 +7601,28 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             Me.commandBarGalleryDropDown9.Gallery.AllowFilter = False
             spreadsheetCommandGalleryItemGroup144.CommandName = "InsertChartBar2DCommandGroup"
             spreadsheetCommandGalleryItem620.CommandName = "InsertChartBarClustered2D"
-            spreadsheetCommandGalleryItem620.ImageOptions.Image = CType((resources.GetObject("resource.Image426")), System.Drawing.Image)
             spreadsheetCommandGalleryItem621.CommandName = "InsertChartBarStacked2D"
-            spreadsheetCommandGalleryItem621.ImageOptions.Image = CType((resources.GetObject("resource.Image427")), System.Drawing.Image)
             spreadsheetCommandGalleryItem622.CommandName = "InsertChartBarPercentStacked2D"
-            spreadsheetCommandGalleryItem622.ImageOptions.Image = CType((resources.GetObject("resource.Image428")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup144.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem620, spreadsheetCommandGalleryItem621, spreadsheetCommandGalleryItem622})
             spreadsheetCommandGalleryItemGroup145.CommandName = "InsertChartBar3DCommandGroup"
             spreadsheetCommandGalleryItem623.CommandName = "InsertChartBarClustered3D"
-            spreadsheetCommandGalleryItem623.ImageOptions.Image = CType((resources.GetObject("resource.Image429")), System.Drawing.Image)
             spreadsheetCommandGalleryItem624.CommandName = "InsertChartBarStacked3D"
-            spreadsheetCommandGalleryItem624.ImageOptions.Image = CType((resources.GetObject("resource.Image430")), System.Drawing.Image)
             spreadsheetCommandGalleryItem625.CommandName = "InsertChartBarPercentStacked3D"
-            spreadsheetCommandGalleryItem625.ImageOptions.Image = CType((resources.GetObject("resource.Image431")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup145.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem623, spreadsheetCommandGalleryItem624, spreadsheetCommandGalleryItem625})
             spreadsheetCommandGalleryItemGroup146.CommandName = "InsertChartHorizontalCylinderCommandGroup"
             spreadsheetCommandGalleryItem626.CommandName = "InsertChartHorizontalCylinderClustered"
-            spreadsheetCommandGalleryItem626.ImageOptions.Image = CType((resources.GetObject("resource.Image432")), System.Drawing.Image)
             spreadsheetCommandGalleryItem627.CommandName = "InsertChartHorizontalCylinderStacked"
-            spreadsheetCommandGalleryItem627.ImageOptions.Image = CType((resources.GetObject("resource.Image433")), System.Drawing.Image)
             spreadsheetCommandGalleryItem628.CommandName = "InsertChartHorizontalCylinderPercentStacked"
-            spreadsheetCommandGalleryItem628.ImageOptions.Image = CType((resources.GetObject("resource.Image434")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup146.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem626, spreadsheetCommandGalleryItem627, spreadsheetCommandGalleryItem628})
             spreadsheetCommandGalleryItemGroup147.CommandName = "InsertChartHorizontalConeCommandGroup"
             spreadsheetCommandGalleryItem629.CommandName = "InsertChartHorizontalConeClustered"
-            spreadsheetCommandGalleryItem629.ImageOptions.Image = CType((resources.GetObject("resource.Image435")), System.Drawing.Image)
             spreadsheetCommandGalleryItem630.CommandName = "InsertChartHorizontalConeStacked"
-            spreadsheetCommandGalleryItem630.ImageOptions.Image = CType((resources.GetObject("resource.Image436")), System.Drawing.Image)
             spreadsheetCommandGalleryItem631.CommandName = "InsertChartHorizontalConePercentStacked"
-            spreadsheetCommandGalleryItem631.ImageOptions.Image = CType((resources.GetObject("resource.Image437")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup147.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem629, spreadsheetCommandGalleryItem630, spreadsheetCommandGalleryItem631})
             spreadsheetCommandGalleryItemGroup148.CommandName = "InsertChartHorizontalPyramidCommandGroup"
             spreadsheetCommandGalleryItem632.CommandName = "InsertChartHorizontalPyramidClustered"
-            spreadsheetCommandGalleryItem632.ImageOptions.Image = CType((resources.GetObject("resource.Image438")), System.Drawing.Image)
             spreadsheetCommandGalleryItem633.CommandName = "InsertChartHorizontalPyramidStacked"
-            spreadsheetCommandGalleryItem633.ImageOptions.Image = CType((resources.GetObject("resource.Image439")), System.Drawing.Image)
             spreadsheetCommandGalleryItem634.CommandName = "InsertChartHorizontalPyramidPercentStacked"
-            spreadsheetCommandGalleryItem634.ImageOptions.Image = CType((resources.GetObject("resource.Image440")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup148.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem632, spreadsheetCommandGalleryItem633, spreadsheetCommandGalleryItem634})
             Me.commandBarGalleryDropDown9.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup144, spreadsheetCommandGalleryItemGroup145, spreadsheetCommandGalleryItemGroup146, spreadsheetCommandGalleryItemGroup147, spreadsheetCommandGalleryItemGroup148})
             Me.commandBarGalleryDropDown9.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -8075,19 +7638,13 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             Me.commandBarGalleryDropDown10.Gallery.AllowFilter = False
             spreadsheetCommandGalleryItemGroup149.CommandName = "InsertChartArea2DCommandGroup"
             spreadsheetCommandGalleryItem635.CommandName = "InsertChartArea"
-            spreadsheetCommandGalleryItem635.ImageOptions.Image = CType((resources.GetObject("resource.Image441")), System.Drawing.Image)
             spreadsheetCommandGalleryItem636.CommandName = "InsertChartStackedArea"
-            spreadsheetCommandGalleryItem636.ImageOptions.Image = CType((resources.GetObject("resource.Image442")), System.Drawing.Image)
             spreadsheetCommandGalleryItem637.CommandName = "InsertChartPercentStackedArea"
-            spreadsheetCommandGalleryItem637.ImageOptions.Image = CType((resources.GetObject("resource.Image443")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup149.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem635, spreadsheetCommandGalleryItem636, spreadsheetCommandGalleryItem637})
             spreadsheetCommandGalleryItemGroup150.CommandName = "InsertChartArea3DCommandGroup"
             spreadsheetCommandGalleryItem638.CommandName = "InsertChartArea3D"
-            spreadsheetCommandGalleryItem638.ImageOptions.Image = CType((resources.GetObject("resource.Image444")), System.Drawing.Image)
             spreadsheetCommandGalleryItem639.CommandName = "InsertChartStackedArea3D"
-            spreadsheetCommandGalleryItem639.ImageOptions.Image = CType((resources.GetObject("resource.Image445")), System.Drawing.Image)
             spreadsheetCommandGalleryItem640.CommandName = "InsertChartPercentStackedArea3D"
-            spreadsheetCommandGalleryItem640.ImageOptions.Image = CType((resources.GetObject("resource.Image446")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup150.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem638, spreadsheetCommandGalleryItem639, spreadsheetCommandGalleryItem640})
             Me.commandBarGalleryDropDown10.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup149, spreadsheetCommandGalleryItemGroup150})
             Me.commandBarGalleryDropDown10.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -8103,21 +7660,14 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             Me.commandBarGalleryDropDown11.Gallery.AllowFilter = False
             spreadsheetCommandGalleryItemGroup151.CommandName = "InsertChartScatterCommandGroup"
             spreadsheetCommandGalleryItem641.CommandName = "InsertChartScatterMarkers"
-            spreadsheetCommandGalleryItem641.ImageOptions.Image = CType((resources.GetObject("resource.Image447")), System.Drawing.Image)
             spreadsheetCommandGalleryItem642.CommandName = "InsertChartScatterSmoothLinesAndMarkers"
-            spreadsheetCommandGalleryItem642.ImageOptions.Image = CType((resources.GetObject("resource.Image448")), System.Drawing.Image)
             spreadsheetCommandGalleryItem643.CommandName = "InsertChartScatterSmoothLines"
-            spreadsheetCommandGalleryItem643.ImageOptions.Image = CType((resources.GetObject("resource.Image449")), System.Drawing.Image)
             spreadsheetCommandGalleryItem644.CommandName = "InsertChartScatterLinesAndMarkers"
-            spreadsheetCommandGalleryItem644.ImageOptions.Image = CType((resources.GetObject("resource.Image450")), System.Drawing.Image)
             spreadsheetCommandGalleryItem645.CommandName = "InsertChartScatterLines"
-            spreadsheetCommandGalleryItem645.ImageOptions.Image = CType((resources.GetObject("resource.Image451")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup151.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem641, spreadsheetCommandGalleryItem642, spreadsheetCommandGalleryItem643, spreadsheetCommandGalleryItem644, spreadsheetCommandGalleryItem645})
             spreadsheetCommandGalleryItemGroup152.CommandName = "InsertChartBubbleCommandGroup"
             spreadsheetCommandGalleryItem646.CommandName = "InsertChartBubble"
-            spreadsheetCommandGalleryItem646.ImageOptions.Image = CType((resources.GetObject("resource.Image452")), System.Drawing.Image)
             spreadsheetCommandGalleryItem647.CommandName = "InsertChartBubble3D"
-            spreadsheetCommandGalleryItem647.ImageOptions.Image = CType((resources.GetObject("resource.Image453")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup152.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem646, spreadsheetCommandGalleryItem647})
             Me.commandBarGalleryDropDown11.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup151, spreadsheetCommandGalleryItemGroup152})
             Me.commandBarGalleryDropDown11.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -8133,17 +7683,12 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             Me.commandBarGalleryDropDown12.Gallery.AllowFilter = False
             spreadsheetCommandGalleryItemGroup153.CommandName = "InsertChartStockCommandGroup"
             spreadsheetCommandGalleryItem648.CommandName = "InsertChartStockHighLowClose"
-            spreadsheetCommandGalleryItem648.ImageOptions.Image = CType((resources.GetObject("resource.Image454")), System.Drawing.Image)
             spreadsheetCommandGalleryItem649.CommandName = "InsertChartStockOpenHighLowClose"
-            spreadsheetCommandGalleryItem649.ImageOptions.Image = CType((resources.GetObject("resource.Image455")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup153.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem648, spreadsheetCommandGalleryItem649})
             spreadsheetCommandGalleryItemGroup154.CommandName = "InsertChartRadarCommandGroup"
             spreadsheetCommandGalleryItem650.CommandName = "InsertChartRadar"
-            spreadsheetCommandGalleryItem650.ImageOptions.Image = CType((resources.GetObject("resource.Image456")), System.Drawing.Image)
             spreadsheetCommandGalleryItem651.CommandName = "InsertChartRadarWithMarkers"
-            spreadsheetCommandGalleryItem651.ImageOptions.Image = CType((resources.GetObject("resource.Image457")), System.Drawing.Image)
             spreadsheetCommandGalleryItem652.CommandName = "InsertChartRadarFilled"
-            spreadsheetCommandGalleryItem652.ImageOptions.Image = CType((resources.GetObject("resource.Image458")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup154.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem650, spreadsheetCommandGalleryItem651, spreadsheetCommandGalleryItem652})
             Me.commandBarGalleryDropDown12.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup153, spreadsheetCommandGalleryItemGroup154})
             Me.commandBarGalleryDropDown12.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -8161,13 +7706,10 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             spreadsheetCommandGalleryItemGroup155.CommandName = "ChartTitleCommandGroup"
             spreadsheetCommandGalleryItem653.CommandName = "ChartTitleNone"
             spreadsheetCommandGalleryItem653.Enabled = False
-            spreadsheetCommandGalleryItem653.ImageOptions.Image = CType((resources.GetObject("resource.Image459")), System.Drawing.Image)
             spreadsheetCommandGalleryItem654.CommandName = "ChartTitleCenteredOverlay"
             spreadsheetCommandGalleryItem654.Enabled = False
-            spreadsheetCommandGalleryItem654.ImageOptions.Image = CType((resources.GetObject("resource.Image460")), System.Drawing.Image)
             spreadsheetCommandGalleryItem655.CommandName = "ChartTitleAbove"
             spreadsheetCommandGalleryItem655.Enabled = False
-            spreadsheetCommandGalleryItem655.ImageOptions.Image = CType((resources.GetObject("resource.Image461")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup155.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem653, spreadsheetCommandGalleryItem654, spreadsheetCommandGalleryItem655})
             Me.commandBarGalleryDropDown13.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup155})
             Me.commandBarGalleryDropDown13.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -8187,10 +7729,8 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             spreadsheetCommandGalleryItemGroup156.CommandName = "ChartPrimaryHorizontalAxisTitleCommandGroup"
             spreadsheetCommandGalleryItem656.CommandName = "ChartPrimaryHorizontalAxisTitleNone"
             spreadsheetCommandGalleryItem656.Enabled = False
-            spreadsheetCommandGalleryItem656.ImageOptions.Image = CType((resources.GetObject("resource.Image462")), System.Drawing.Image)
             spreadsheetCommandGalleryItem657.CommandName = "ChartPrimaryHorizontalAxisTitleBelow"
             spreadsheetCommandGalleryItem657.Enabled = False
-            spreadsheetCommandGalleryItem657.ImageOptions.Image = CType((resources.GetObject("resource.Image463")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup156.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem656, spreadsheetCommandGalleryItem657})
             Me.commandBarGalleryDropDown14.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup156})
             Me.commandBarGalleryDropDown14.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -8210,10 +7750,8 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             spreadsheetCommandGalleryItemGroup157.CommandName = "ChartPrimaryVerticalAxisTitleCommandGroup"
             spreadsheetCommandGalleryItem658.CommandName = "ChartPrimaryVerticalAxisTitleNone"
             spreadsheetCommandGalleryItem658.Enabled = False
-            spreadsheetCommandGalleryItem658.ImageOptions.Image = CType((resources.GetObject("resource.Image464")), System.Drawing.Image)
             spreadsheetCommandGalleryItem659.CommandName = "ChartPrimaryVerticalAxisTitleRotated"
             spreadsheetCommandGalleryItem659.Enabled = False
-            spreadsheetCommandGalleryItem659.ImageOptions.Image = CType((resources.GetObject("resource.Image465")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup157.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem658, spreadsheetCommandGalleryItem659})
             Me.commandBarGalleryDropDown15.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup157})
             Me.commandBarGalleryDropDown15.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -8233,25 +7771,18 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             spreadsheetCommandGalleryItemGroup158.CommandName = "ChartLegendCommandGroup"
             spreadsheetCommandGalleryItem662.CommandName = "ChartLegendNone"
             spreadsheetCommandGalleryItem662.Enabled = False
-            spreadsheetCommandGalleryItem662.ImageOptions.Image = CType((resources.GetObject("resource.Image468")), System.Drawing.Image)
             spreadsheetCommandGalleryItem663.CommandName = "ChartLegendAtRight"
             spreadsheetCommandGalleryItem663.Enabled = False
-            spreadsheetCommandGalleryItem663.ImageOptions.Image = CType((resources.GetObject("resource.Image469")), System.Drawing.Image)
             spreadsheetCommandGalleryItem664.CommandName = "ChartLegendAtTop"
             spreadsheetCommandGalleryItem664.Enabled = False
-            spreadsheetCommandGalleryItem664.ImageOptions.Image = CType((resources.GetObject("resource.Image470")), System.Drawing.Image)
             spreadsheetCommandGalleryItem665.CommandName = "ChartLegendAtLeft"
             spreadsheetCommandGalleryItem665.Enabled = False
-            spreadsheetCommandGalleryItem665.ImageOptions.Image = CType((resources.GetObject("resource.Image471")), System.Drawing.Image)
             spreadsheetCommandGalleryItem666.CommandName = "ChartLegendAtBottom"
             spreadsheetCommandGalleryItem666.Enabled = False
-            spreadsheetCommandGalleryItem666.ImageOptions.Image = CType((resources.GetObject("resource.Image472")), System.Drawing.Image)
             spreadsheetCommandGalleryItem667.CommandName = "ChartLegendOverlayAtRight"
             spreadsheetCommandGalleryItem667.Enabled = False
-            spreadsheetCommandGalleryItem667.ImageOptions.Image = CType((resources.GetObject("resource.Image473")), System.Drawing.Image)
             spreadsheetCommandGalleryItem668.CommandName = "ChartLegendOverlayAtLeft"
             spreadsheetCommandGalleryItem668.Enabled = False
-            spreadsheetCommandGalleryItem668.ImageOptions.Image = CType((resources.GetObject("resource.Image474")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup158.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem662, spreadsheetCommandGalleryItem663, spreadsheetCommandGalleryItem664, spreadsheetCommandGalleryItem665, spreadsheetCommandGalleryItem666, spreadsheetCommandGalleryItem667, spreadsheetCommandGalleryItem668})
             Me.commandBarGalleryDropDown16.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup158})
             Me.commandBarGalleryDropDown16.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -8271,37 +7802,26 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             spreadsheetCommandGalleryItemGroup159.CommandName = "ChartDataLabelsCommandGroup"
             spreadsheetCommandGalleryItem669.CommandName = "ChartDataLabelsNone"
             spreadsheetCommandGalleryItem669.Enabled = False
-            spreadsheetCommandGalleryItem669.ImageOptions.Image = CType((resources.GetObject("resource.Image475")), System.Drawing.Image)
             spreadsheetCommandGalleryItem670.CommandName = "ChartDataLabelsDefault"
             spreadsheetCommandGalleryItem670.Enabled = False
-            spreadsheetCommandGalleryItem670.ImageOptions.Image = CType((resources.GetObject("resource.Image476")), System.Drawing.Image)
             spreadsheetCommandGalleryItem671.CommandName = "ChartDataLabelsCenter"
             spreadsheetCommandGalleryItem671.Enabled = False
-            spreadsheetCommandGalleryItem671.ImageOptions.Image = CType((resources.GetObject("resource.Image477")), System.Drawing.Image)
             spreadsheetCommandGalleryItem672.CommandName = "ChartDataLabelsInsideEnd"
             spreadsheetCommandGalleryItem672.Enabled = False
-            spreadsheetCommandGalleryItem672.ImageOptions.Image = CType((resources.GetObject("resource.Image478")), System.Drawing.Image)
             spreadsheetCommandGalleryItem673.CommandName = "ChartDataLabelsInsideBase"
             spreadsheetCommandGalleryItem673.Enabled = False
-            spreadsheetCommandGalleryItem673.ImageOptions.Image = CType((resources.GetObject("resource.Image479")), System.Drawing.Image)
             spreadsheetCommandGalleryItem674.CommandName = "ChartDataLabelsOutsideEnd"
             spreadsheetCommandGalleryItem674.Enabled = False
-            spreadsheetCommandGalleryItem674.ImageOptions.Image = CType((resources.GetObject("resource.Image480")), System.Drawing.Image)
             spreadsheetCommandGalleryItem675.CommandName = "ChartDataLabelsBestFit"
             spreadsheetCommandGalleryItem675.Enabled = False
-            spreadsheetCommandGalleryItem675.ImageOptions.Image = CType((resources.GetObject("resource.Image481")), System.Drawing.Image)
             spreadsheetCommandGalleryItem676.CommandName = "ChartDataLabelsLeft"
             spreadsheetCommandGalleryItem676.Enabled = False
-            spreadsheetCommandGalleryItem676.ImageOptions.Image = CType((resources.GetObject("resource.Image482")), System.Drawing.Image)
             spreadsheetCommandGalleryItem677.CommandName = "ChartDataLabelsRight"
             spreadsheetCommandGalleryItem677.Enabled = False
-            spreadsheetCommandGalleryItem677.ImageOptions.Image = CType((resources.GetObject("resource.Image483")), System.Drawing.Image)
             spreadsheetCommandGalleryItem678.CommandName = "ChartDataLabelsAbove"
             spreadsheetCommandGalleryItem678.Enabled = False
-            spreadsheetCommandGalleryItem678.ImageOptions.Image = CType((resources.GetObject("resource.Image484")), System.Drawing.Image)
             spreadsheetCommandGalleryItem679.CommandName = "ChartDataLabelsBelow"
             spreadsheetCommandGalleryItem679.Enabled = False
-            spreadsheetCommandGalleryItem679.ImageOptions.Image = CType((resources.GetObject("resource.Image485")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup159.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem669, spreadsheetCommandGalleryItem670, spreadsheetCommandGalleryItem671, spreadsheetCommandGalleryItem672, spreadsheetCommandGalleryItem673, spreadsheetCommandGalleryItem674, spreadsheetCommandGalleryItem675, spreadsheetCommandGalleryItem676, spreadsheetCommandGalleryItem677, spreadsheetCommandGalleryItem678, spreadsheetCommandGalleryItem679})
             Me.commandBarGalleryDropDown17.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup159})
             Me.commandBarGalleryDropDown17.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -8321,31 +7841,22 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             spreadsheetCommandGalleryItemGroup160.CommandName = "ChartPrimaryHorizontalAxisCommandGroup"
             spreadsheetCommandGalleryItem680.CommandName = "ChartHidePrimaryHorizontalAxis"
             spreadsheetCommandGalleryItem680.Enabled = False
-            spreadsheetCommandGalleryItem680.ImageOptions.Image = CType((resources.GetObject("resource.Image486")), System.Drawing.Image)
             spreadsheetCommandGalleryItem681.CommandName = "ChartPrimaryHorizontalAxisLeftToRight"
             spreadsheetCommandGalleryItem681.Enabled = False
-            spreadsheetCommandGalleryItem681.ImageOptions.Image = CType((resources.GetObject("resource.Image487")), System.Drawing.Image)
             spreadsheetCommandGalleryItem682.CommandName = "ChartPrimaryHorizontalAxisHideLabels"
             spreadsheetCommandGalleryItem682.Enabled = False
-            spreadsheetCommandGalleryItem682.ImageOptions.Image = CType((resources.GetObject("resource.Image488")), System.Drawing.Image)
             spreadsheetCommandGalleryItem683.CommandName = "ChartPrimaryHorizontalAxisRightToLeft"
             spreadsheetCommandGalleryItem683.Enabled = False
-            spreadsheetCommandGalleryItem683.ImageOptions.Image = CType((resources.GetObject("resource.Image489")), System.Drawing.Image)
             spreadsheetCommandGalleryItem684.CommandName = "ChartPrimaryHorizontalAxisDefault"
             spreadsheetCommandGalleryItem684.Enabled = False
-            spreadsheetCommandGalleryItem684.ImageOptions.Image = CType((resources.GetObject("resource.Image490")), System.Drawing.Image)
             spreadsheetCommandGalleryItem685.CommandName = "ChartPrimaryHorizontalAxisScaleThousands"
             spreadsheetCommandGalleryItem685.Enabled = False
-            spreadsheetCommandGalleryItem685.ImageOptions.Image = CType((resources.GetObject("resource.Image491")), System.Drawing.Image)
             spreadsheetCommandGalleryItem686.CommandName = "ChartPrimaryHorizontalAxisScaleMillions"
             spreadsheetCommandGalleryItem686.Enabled = False
-            spreadsheetCommandGalleryItem686.ImageOptions.Image = CType((resources.GetObject("resource.Image492")), System.Drawing.Image)
             spreadsheetCommandGalleryItem687.CommandName = "ChartPrimaryHorizontalAxisScaleBillions"
             spreadsheetCommandGalleryItem687.Enabled = False
-            spreadsheetCommandGalleryItem687.ImageOptions.Image = CType((resources.GetObject("resource.Image493")), System.Drawing.Image)
             spreadsheetCommandGalleryItem688.CommandName = "ChartPrimaryHorizontalAxisScaleLogarithm"
             spreadsheetCommandGalleryItem688.Enabled = False
-            spreadsheetCommandGalleryItem688.ImageOptions.Image = CType((resources.GetObject("resource.Image494")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup160.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem680, spreadsheetCommandGalleryItem681, spreadsheetCommandGalleryItem682, spreadsheetCommandGalleryItem683, spreadsheetCommandGalleryItem684, spreadsheetCommandGalleryItem685, spreadsheetCommandGalleryItem686, spreadsheetCommandGalleryItem687, spreadsheetCommandGalleryItem688})
             Me.commandBarGalleryDropDown18.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup160})
             Me.commandBarGalleryDropDown18.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -8365,31 +7876,22 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             spreadsheetCommandGalleryItemGroup161.CommandName = "ChartPrimaryVerticalAxisCommandGroup"
             spreadsheetCommandGalleryItem689.CommandName = "ChartHidePrimaryVerticalAxis"
             spreadsheetCommandGalleryItem689.Enabled = False
-            spreadsheetCommandGalleryItem689.ImageOptions.Image = CType((resources.GetObject("resource.Image495")), System.Drawing.Image)
             spreadsheetCommandGalleryItem690.CommandName = "ChartPrimaryVerticalAxisLeftToRight"
             spreadsheetCommandGalleryItem690.Enabled = False
-            spreadsheetCommandGalleryItem690.ImageOptions.Image = CType((resources.GetObject("resource.Image496")), System.Drawing.Image)
             spreadsheetCommandGalleryItem691.CommandName = "ChartPrimaryVerticalAxisHideLabels"
             spreadsheetCommandGalleryItem691.Enabled = False
-            spreadsheetCommandGalleryItem691.ImageOptions.Image = CType((resources.GetObject("resource.Image497")), System.Drawing.Image)
             spreadsheetCommandGalleryItem692.CommandName = "ChartPrimaryVerticalAxisRightToLeft"
             spreadsheetCommandGalleryItem692.Enabled = False
-            spreadsheetCommandGalleryItem692.ImageOptions.Image = CType((resources.GetObject("resource.Image498")), System.Drawing.Image)
             spreadsheetCommandGalleryItem693.CommandName = "ChartPrimaryVerticalAxisDefault"
             spreadsheetCommandGalleryItem693.Enabled = False
-            spreadsheetCommandGalleryItem693.ImageOptions.Image = CType((resources.GetObject("resource.Image499")), System.Drawing.Image)
             spreadsheetCommandGalleryItem694.CommandName = "ChartPrimaryVerticalAxisScaleThousands"
             spreadsheetCommandGalleryItem694.Enabled = False
-            spreadsheetCommandGalleryItem694.ImageOptions.Image = CType((resources.GetObject("resource.Image500")), System.Drawing.Image)
             spreadsheetCommandGalleryItem695.CommandName = "ChartPrimaryVerticalAxisScaleMillions"
             spreadsheetCommandGalleryItem695.Enabled = False
-            spreadsheetCommandGalleryItem695.ImageOptions.Image = CType((resources.GetObject("resource.Image501")), System.Drawing.Image)
             spreadsheetCommandGalleryItem696.CommandName = "ChartPrimaryVerticalAxisScaleBillions"
             spreadsheetCommandGalleryItem696.Enabled = False
-            spreadsheetCommandGalleryItem696.ImageOptions.Image = CType((resources.GetObject("resource.Image502")), System.Drawing.Image)
             spreadsheetCommandGalleryItem697.CommandName = "ChartPrimaryVerticalAxisScaleLogarithm"
             spreadsheetCommandGalleryItem697.Enabled = False
-            spreadsheetCommandGalleryItem697.ImageOptions.Image = CType((resources.GetObject("resource.Image503")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup161.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem689, spreadsheetCommandGalleryItem690, spreadsheetCommandGalleryItem691, spreadsheetCommandGalleryItem692, spreadsheetCommandGalleryItem693, spreadsheetCommandGalleryItem694, spreadsheetCommandGalleryItem695, spreadsheetCommandGalleryItem696, spreadsheetCommandGalleryItem697})
             Me.commandBarGalleryDropDown19.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup161})
             Me.commandBarGalleryDropDown19.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -8409,16 +7911,12 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             spreadsheetCommandGalleryItemGroup162.CommandName = "ChartPrimaryHorizontalGridlinesCommandGroup"
             spreadsheetCommandGalleryItem698.CommandName = "ChartPrimaryHorizontalGridlinesNone"
             spreadsheetCommandGalleryItem698.Enabled = False
-            spreadsheetCommandGalleryItem698.ImageOptions.Image = CType((resources.GetObject("resource.Image504")), System.Drawing.Image)
             spreadsheetCommandGalleryItem699.CommandName = "ChartPrimaryHorizontalGridlinesMajor"
             spreadsheetCommandGalleryItem699.Enabled = False
-            spreadsheetCommandGalleryItem699.ImageOptions.Image = CType((resources.GetObject("resource.Image505")), System.Drawing.Image)
             spreadsheetCommandGalleryItem700.CommandName = "ChartPrimaryHorizontalGridlinesMinor"
             spreadsheetCommandGalleryItem700.Enabled = False
-            spreadsheetCommandGalleryItem700.ImageOptions.Image = CType((resources.GetObject("resource.Image506")), System.Drawing.Image)
             spreadsheetCommandGalleryItem701.CommandName = "ChartPrimaryHorizontalGridlinesMajorAndMinor"
             spreadsheetCommandGalleryItem701.Enabled = False
-            spreadsheetCommandGalleryItem701.ImageOptions.Image = CType((resources.GetObject("resource.Image507")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup162.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem698, spreadsheetCommandGalleryItem699, spreadsheetCommandGalleryItem700, spreadsheetCommandGalleryItem701})
             Me.commandBarGalleryDropDown20.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup162})
             Me.commandBarGalleryDropDown20.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -8438,16 +7936,12 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             spreadsheetCommandGalleryItemGroup163.CommandName = "ChartPrimaryVerticalGridlinesCommandGroup"
             spreadsheetCommandGalleryItem702.CommandName = "ChartPrimaryVerticalGridlinesNone"
             spreadsheetCommandGalleryItem702.Enabled = False
-            spreadsheetCommandGalleryItem702.ImageOptions.Image = CType((resources.GetObject("resource.Image508")), System.Drawing.Image)
             spreadsheetCommandGalleryItem703.CommandName = "ChartPrimaryVerticalGridlinesMajor"
             spreadsheetCommandGalleryItem703.Enabled = False
-            spreadsheetCommandGalleryItem703.ImageOptions.Image = CType((resources.GetObject("resource.Image509")), System.Drawing.Image)
             spreadsheetCommandGalleryItem704.CommandName = "ChartPrimaryVerticalGridlinesMinor"
             spreadsheetCommandGalleryItem704.Enabled = False
-            spreadsheetCommandGalleryItem704.ImageOptions.Image = CType((resources.GetObject("resource.Image510")), System.Drawing.Image)
             spreadsheetCommandGalleryItem705.CommandName = "ChartPrimaryVerticalGridlinesMajorAndMinor"
             spreadsheetCommandGalleryItem705.Enabled = False
-            spreadsheetCommandGalleryItem705.ImageOptions.Image = CType((resources.GetObject("resource.Image511")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup163.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem702, spreadsheetCommandGalleryItem703, spreadsheetCommandGalleryItem704, spreadsheetCommandGalleryItem705})
             Me.commandBarGalleryDropDown21.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup163})
             Me.commandBarGalleryDropDown21.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -8467,19 +7961,14 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             spreadsheetCommandGalleryItemGroup164.CommandName = "ChartLinesCommandGroup"
             spreadsheetCommandGalleryItem706.CommandName = "ChartLinesNone"
             spreadsheetCommandGalleryItem706.Enabled = False
-            spreadsheetCommandGalleryItem706.ImageOptions.Image = CType((resources.GetObject("resource.Image512")), System.Drawing.Image)
             spreadsheetCommandGalleryItem707.CommandName = "ChartShowDropLines"
             spreadsheetCommandGalleryItem707.Enabled = False
-            spreadsheetCommandGalleryItem707.ImageOptions.Image = CType((resources.GetObject("resource.Image513")), System.Drawing.Image)
             spreadsheetCommandGalleryItem708.CommandName = "ChartShowHighLowLines"
             spreadsheetCommandGalleryItem708.Enabled = False
-            spreadsheetCommandGalleryItem708.ImageOptions.Image = CType((resources.GetObject("resource.Image514")), System.Drawing.Image)
             spreadsheetCommandGalleryItem709.CommandName = "ChartShowDropLinesAndHighLowLines"
             spreadsheetCommandGalleryItem709.Enabled = False
-            spreadsheetCommandGalleryItem709.ImageOptions.Image = CType((resources.GetObject("resource.Image515")), System.Drawing.Image)
             spreadsheetCommandGalleryItem710.CommandName = "ChartShowSeriesLines"
             spreadsheetCommandGalleryItem710.Enabled = False
-            spreadsheetCommandGalleryItem710.ImageOptions.Image = CType((resources.GetObject("resource.Image516")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup164.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem706, spreadsheetCommandGalleryItem707, spreadsheetCommandGalleryItem708, spreadsheetCommandGalleryItem709, spreadsheetCommandGalleryItem710})
             Me.commandBarGalleryDropDown22.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup164})
             Me.commandBarGalleryDropDown22.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -8499,10 +7988,8 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             spreadsheetCommandGalleryItemGroup165.CommandName = "ChartUpDownBarsCommandGroup"
             spreadsheetCommandGalleryItem711.CommandName = "ChartHideUpDownBars"
             spreadsheetCommandGalleryItem711.Enabled = False
-            spreadsheetCommandGalleryItem711.ImageOptions.Image = CType((resources.GetObject("resource.Image517")), System.Drawing.Image)
             spreadsheetCommandGalleryItem712.CommandName = "ChartShowUpDownBars"
             spreadsheetCommandGalleryItem712.Enabled = False
-            spreadsheetCommandGalleryItem712.ImageOptions.Image = CType((resources.GetObject("resource.Image518")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup165.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem711, spreadsheetCommandGalleryItem712})
             Me.commandBarGalleryDropDown23.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup165})
             Me.commandBarGalleryDropDown23.Gallery.ImageSize = New System.Drawing.Size(32, 32)
@@ -8522,16 +8009,12 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             spreadsheetCommandGalleryItemGroup166.CommandName = "ChartErrorBarsCommandGroup"
             spreadsheetCommandGalleryItem713.CommandName = "ChartErrorBarsNone"
             spreadsheetCommandGalleryItem713.Enabled = False
-            spreadsheetCommandGalleryItem713.ImageOptions.Image = CType((resources.GetObject("resource.Image519")), System.Drawing.Image)
             spreadsheetCommandGalleryItem714.CommandName = "ChartErrorBarsStandardError"
             spreadsheetCommandGalleryItem714.Enabled = False
-            spreadsheetCommandGalleryItem714.ImageOptions.Image = CType((resources.GetObject("resource.Image520")), System.Drawing.Image)
             spreadsheetCommandGalleryItem715.CommandName = "ChartErrorBarsPercentage"
             spreadsheetCommandGalleryItem715.Enabled = False
-            spreadsheetCommandGalleryItem715.ImageOptions.Image = CType((resources.GetObject("resource.Image521")), System.Drawing.Image)
             spreadsheetCommandGalleryItem716.CommandName = "ChartErrorBarsStandardDeviation"
             spreadsheetCommandGalleryItem716.Enabled = False
-            spreadsheetCommandGalleryItem716.ImageOptions.Image = CType((resources.GetObject("resource.Image522")), System.Drawing.Image)
             spreadsheetCommandGalleryItemGroup166.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {spreadsheetCommandGalleryItem713, spreadsheetCommandGalleryItem714, spreadsheetCommandGalleryItem715, spreadsheetCommandGalleryItem716})
             Me.commandBarGalleryDropDown24.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {spreadsheetCommandGalleryItemGroup166})
             Me.commandBarGalleryDropDown24.Gallery.ImageSize = New System.Drawing.Size(32, 32)

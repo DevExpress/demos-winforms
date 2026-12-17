@@ -26,7 +26,6 @@ Namespace DevExpress.XtraMap.Demos
         ''' </summary>
         Private Overloads Sub InitializeComponent()
             Dim geoMapCoordinateSystem1 As DevExpress.XtraMap.GeoMapCoordinateSystem = New DevExpress.XtraMap.GeoMapCoordinateSystem()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.XtraMap.Demos.ItemsMoving))
             Me.mapControl1 = New DevExpress.XtraMap.MapControl()
             Me.imageLayer1 = New DevExpress.XtraMap.ImageLayer()
             Me.AzureMapDataProvider = New DevExpress.XtraMap.AzureMapDataProvider()
@@ -107,7 +106,7 @@ Namespace DevExpress.XtraMap.Demos
             ' 
             Me.barButtonItem1.Caption = "Restart Game"
             Me.barButtonItem1.Id = 7
-            Me.barButtonItem1.ImageOptions.SvgImage = CType((resources.GetObject("barButtonItem1.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.barButtonItem1.ImageOptions.ImageUri.Uri = "windemoicons/windemo_buttonimageoptions4"
             Me.barButtonItem1.Name = "barButtonItem1"
             AddHandler Me.barButtonItem1.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.barButtonItem1_ItemClick)
             ' 

@@ -8,7 +8,7 @@
   <PropertyGroup>
     <ProjectGuid>{7B74CC7C-8BD8-0A24-0329-DB10C34589EE}</ProjectGuid>
     <EnableDefaultItems>False</EnableDefaultItems>
-    <TargetFramework>net8.0-windows</TargetFramework>
+    <TargetFramework>net10.0-windows</TargetFramework>
     <UseWPF>True</UseWPF>
     <UseWindowsForms>True</UseWindowsForms>
     <EnableWindowsTargeting>True</EnableWindowsTargeting>
@@ -47,8 +47,8 @@
     <DefineConstants>TRACE;</DefineConstants>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="DevExpress.Win.BonusSkins" VersionOverride="26.1.7" />
-    <PackageReference Include="DevExpress.Win.Demos" VersionOverride="26.1.7" />
+    <PackageReference Include="DevExpress.Win.BonusSkins" VersionOverride="26.2.3" />
+    <PackageReference Include="DevExpress.Win.Demos" VersionOverride="26.2.3" />
     
     
     
@@ -162,7 +162,6 @@
     <EmbeddedResource Include="Resources\3.jpg" />
     <EmbeddedResource Include="Resources\2.jpg" />
     <EmbeddedResource Include="Resources\1.jpg" />
-    <EmbeddedResource Include="Resources\print.svg" />
     <Compile Include="CodeExamples\SimpleClass.cs" />
     <Compile Include="CodeExamples\TableLayout.cs" />
     <Compile Include="dsOrder.Designer.cs">

@@ -19,7 +19,6 @@ Namespace DevExpress.XtraCharts.Demos
         ''' </summary>
         Private Overloads Sub InitializeComponent()
             Me.components = New System.ComponentModel.Container()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.XtraCharts.Demos.LineViewsDemo))
             Dim xyDiagram1 As DevExpress.XtraCharts.XYDiagram = New DevExpress.XtraCharts.XYDiagram()
             Dim series1 As DevExpress.XtraCharts.Series = New DevExpress.XtraCharts.Series()
             Dim pointSeriesLabel1 As DevExpress.XtraCharts.PointSeriesLabel = New DevExpress.XtraCharts.PointSeriesLabel()
@@ -273,8 +272,7 @@ Namespace DevExpress.XtraCharts.Demos
             Me.documentLine.ControlName = "dockPanelLine"
             Me.documentLine.FloatLocation = New System.Drawing.Point(0, 0)
             Me.documentLine.FloatSize = New System.Drawing.Size(200, 200)
-            Me.documentLine.ImageOptions.SvgImage = CType((resources.GetObject("documentLine.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
-            Me.documentLine.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
+            Me.documentLine.ImageOptions.ImageUri.Uri = "chart/charttype_line"
             Me.documentLine.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.[False]
             Me.documentLine.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.[True]
             Me.documentLine.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.[False]
@@ -285,8 +283,7 @@ Namespace DevExpress.XtraCharts.Demos
             Me.documentStackedLine.ControlName = "dockPanelStackedLine"
             Me.documentStackedLine.FloatLocation = New System.Drawing.Point(0, 0)
             Me.documentStackedLine.FloatSize = New System.Drawing.Size(200, 200)
-            Me.documentStackedLine.ImageOptions.SvgImage = CType((resources.GetObject("documentStackedLine.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
-            Me.documentStackedLine.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
+            Me.documentStackedLine.ImageOptions.ImageUri.Uri = "chart/charttype_linestacked"
             Me.documentStackedLine.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.[False]
             Me.documentStackedLine.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.[True]
             Me.documentStackedLine.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.[False]
@@ -297,8 +294,7 @@ Namespace DevExpress.XtraCharts.Demos
             Me.documentFullStackedLine.ControlName = "dockPanelFullStackedLine"
             Me.documentFullStackedLine.FloatLocation = New System.Drawing.Point(0, 0)
             Me.documentFullStackedLine.FloatSize = New System.Drawing.Size(200, 200)
-            Me.documentFullStackedLine.ImageOptions.SvgImage = CType((resources.GetObject("documentFullStackedLine.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
-            Me.documentFullStackedLine.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
+            Me.documentFullStackedLine.ImageOptions.ImageUri.Uri = "chart/charttype_linestacked100"
             Me.documentFullStackedLine.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.[False]
             Me.documentFullStackedLine.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.[True]
             Me.documentFullStackedLine.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.[False]
@@ -309,8 +305,7 @@ Namespace DevExpress.XtraCharts.Demos
             Me.documentStepLine.ControlName = "dockPanelStepLine"
             Me.documentStepLine.FloatLocation = New System.Drawing.Point(0, 0)
             Me.documentStepLine.FloatSize = New System.Drawing.Size(200, 200)
-            Me.documentStepLine.ImageOptions.SvgImage = CType((resources.GetObject("documentStepLine.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
-            Me.documentStepLine.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
+            Me.documentStepLine.ImageOptions.ImageUri.Uri = "chart/charttype_stepline"
             Me.documentStepLine.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.[False]
             Me.documentStepLine.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.[True]
             Me.documentStepLine.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.[False]
@@ -321,8 +316,7 @@ Namespace DevExpress.XtraCharts.Demos
             Me.documentSpline.ControlName = "dockPanelSpline"
             Me.documentSpline.FloatLocation = New System.Drawing.Point(0, 0)
             Me.documentSpline.FloatSize = New System.Drawing.Size(200, 200)
-            Me.documentSpline.ImageOptions.SvgImage = CType((resources.GetObject("documentSpline.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
-            Me.documentSpline.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
+            Me.documentSpline.ImageOptions.ImageUri.Uri = "chart/charttype_spline"
             Me.documentSpline.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.[False]
             Me.documentSpline.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.[True]
             Me.documentSpline.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.[False]
@@ -333,8 +327,7 @@ Namespace DevExpress.XtraCharts.Demos
             Me.documentScatterLine.ControlName = "dockPanelScatterLine"
             Me.documentScatterLine.FloatLocation = New System.Drawing.Point(0, 0)
             Me.documentScatterLine.FloatSize = New System.Drawing.Size(200, 200)
-            Me.documentScatterLine.ImageOptions.SvgImage = CType((resources.GetObject("documentScatterLine.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
-            Me.documentScatterLine.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
+            Me.documentScatterLine.ImageOptions.ImageUri.Uri = "chart/charttype_scatterline"
             Me.documentScatterLine.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.[False]
             Me.documentScatterLine.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.[True]
             Me.documentScatterLine.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.[False]

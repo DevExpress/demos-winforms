@@ -182,13 +182,13 @@ namespace DevExpress.XtraGrid.Demos {
             // 
             // svgImageCollection1
             // 
-            this.svgImageCollection1.Add("new", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.new"))));
-            this.svgImageCollection1.Add("fixed", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.fixed"))));
-            this.svgImageCollection1.Add("rejected", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.rejected"))));
-            this.svgImageCollection1.Add("postponed", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.postponed"))));
-            this.svgImageCollection1.Add("low", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.low"))));
-            this.svgImageCollection1.Add("medium", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.medium"))));
-            this.svgImageCollection1.Add("high", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.high"))));
+            this.svgImageCollection1.Add("new", "windemoicons/windemo_new");
+            this.svgImageCollection1.Add("fixed", "windemoicons/gridmaindemo/gridmaindemo_fixed");
+            this.svgImageCollection1.Add("rejected", "windemoicons/gridmaindemo/gridmaindemo_rejected");
+            this.svgImageCollection1.Add("postponed", "windemoicons/gridmaindemo/gridmaindemo_postponed");
+            this.svgImageCollection1.Add("low", "windemoicons/gridmaindemo/gridmaindemo_low");
+            this.svgImageCollection1.Add("medium", "windemoicons/gridmaindemo/gridmaindemo_medium");
+            this.svgImageCollection1.Add("high", "windemoicons/gridmaindemo/gridmaindemo_high");
             // 
             // colStatus
             // 

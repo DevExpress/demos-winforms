@@ -21,7 +21,6 @@ Namespace DevExpress.XtraNavBar.Demos
         ''' the contents of this method with the code editor.
         ''' </summary>
         Private Sub InitializeComponent()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.XtraNavBar.Demos.GroupStyles))
             Me.navBarItem1 = New DevExpress.XtraNavBar.NavBarItem()
             Me.navBarItem2 = New DevExpress.XtraNavBar.NavBarItem()
             Me.navBarGroup1 = New DevExpress.XtraNavBar.NavBarGroup()
@@ -70,17 +69,17 @@ Namespace DevExpress.XtraNavBar.Demos
             ' navBarItem1
             ' 
             Me.navBarItem1.Caption = "Inbox"
+            Me.navBarItem1.ImageOptions.ImageUri.Uri = "windemoicons/navbarmaindemo/navbarmaindemo_navbaritem1"
             Me.navBarItem1.ImageOptions.LargeImageSize = New System.Drawing.Size(32, 32)
             Me.navBarItem1.ImageOptions.SmallImageSize = New System.Drawing.Size(16, 16)
-            Me.navBarItem1.ImageOptions.SvgImage = CType((resources.GetObject("navBarItem1.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
             Me.navBarItem1.Name = "navBarItem1"
             ' 
             ' navBarItem2
             ' 
             Me.navBarItem2.Caption = "Outbox"
+            Me.navBarItem2.ImageOptions.ImageUri.Uri = "windemoicons/navbarmaindemo/navbarmaindemo_navbaritem2"
             Me.navBarItem2.ImageOptions.LargeImageSize = New System.Drawing.Size(32, 32)
             Me.navBarItem2.ImageOptions.SmallImageSize = New System.Drawing.Size(16, 16)
-            Me.navBarItem2.ImageOptions.SvgImage = CType((resources.GetObject("navBarItem2.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
             Me.navBarItem2.Name = "navBarItem2"
             ' 
             ' navBarGroup1
@@ -89,9 +88,9 @@ Namespace DevExpress.XtraNavBar.Demos
             Me.navBarGroup1.Expanded = True
             Me.navBarGroup1.GroupCaptionUseImage = DevExpress.XtraNavBar.NavBarImage.Large
             Me.navBarGroup1.GroupStyle = DevExpress.XtraNavBar.NavBarGroupStyle.SmallIconsText
+            Me.navBarGroup1.ImageOptions.ImageUri.Uri = "windemoicons/windemo_contactus"
             Me.navBarGroup1.ImageOptions.LargeImageSize = New System.Drawing.Size(32, 32)
             Me.navBarGroup1.ImageOptions.SmallImageSize = New System.Drawing.Size(16, 16)
-            Me.navBarGroup1.ImageOptions.SvgImage = CType((resources.GetObject("navBarGroup1.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
             Me.navBarGroup1.ItemLinks.AddRange(New DevExpress.XtraNavBar.NavBarItemLink() {New DevExpress.XtraNavBar.NavBarItemLink(Me.navBarItem1), New DevExpress.XtraNavBar.NavBarItemLink(Me.navBarItem2), New DevExpress.XtraNavBar.NavBarItemLink(Me.navBarItem3), New DevExpress.XtraNavBar.NavBarItemLink(Me.navBarItem4), New DevExpress.XtraNavBar.NavBarItemLink(Me.navBarItem5)})
             Me.navBarGroup1.Name = "navBarGroup1"
             ' 
@@ -99,34 +98,34 @@ Namespace DevExpress.XtraNavBar.Demos
             ' 
             Me.navBarItem3.Caption = "Sent Items"
             Me.navBarItem3.Enabled = False
+            Me.navBarItem3.ImageOptions.ImageUri.Uri = "icon%20builder/actions_send"
             Me.navBarItem3.ImageOptions.LargeImageSize = New System.Drawing.Size(32, 32)
             Me.navBarItem3.ImageOptions.SmallImageSize = New System.Drawing.Size(16, 16)
-            Me.navBarItem3.ImageOptions.SvgImage = CType((resources.GetObject("navBarItem3.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
             Me.navBarItem3.Name = "navBarItem3"
             ' 
             ' navBarItem4
             ' 
             Me.navBarItem4.Caption = "Deleted Items"
             Me.navBarItem4.Enabled = False
+            Me.navBarItem4.ImageOptions.ImageUri.Uri = "icon%20builder/actions_trash"
             Me.navBarItem4.ImageOptions.LargeImageSize = New System.Drawing.Size(32, 32)
             Me.navBarItem4.ImageOptions.SmallImageSize = New System.Drawing.Size(16, 16)
-            Me.navBarItem4.ImageOptions.SvgImage = CType((resources.GetObject("navBarItem4.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
             Me.navBarItem4.Name = "navBarItem4"
             ' 
             ' navBarItem5
             ' 
             Me.navBarItem5.Caption = "Report"
+            Me.navBarItem5.ImageOptions.ImageUri.Uri = "icon%20builder/business_report"
             Me.navBarItem5.ImageOptions.LargeImageSize = New System.Drawing.Size(32, 32)
             Me.navBarItem5.ImageOptions.SmallImageSize = New System.Drawing.Size(16, 16)
-            Me.navBarItem5.ImageOptions.SvgImage = CType((resources.GetObject("navBarItem5.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
             Me.navBarItem5.Name = "navBarItem5"
             ' 
             ' navBarItem6
             ' 
             Me.navBarItem6.Caption = "Calendar"
+            Me.navBarItem6.ImageOptions.ImageUri.Uri = "icon%20builder/actions_calendar"
             Me.navBarItem6.ImageOptions.LargeImageSize = New System.Drawing.Size(32, 32)
             Me.navBarItem6.ImageOptions.SmallImageSize = New System.Drawing.Size(16, 16)
-            Me.navBarItem6.ImageOptions.SvgImage = CType((resources.GetObject("navBarItem6.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
             Me.navBarItem6.Name = "navBarItem6"
             ' 
             ' navBarControl1
@@ -149,18 +148,18 @@ Namespace DevExpress.XtraNavBar.Demos
             Me.navBarGroup2.Expanded = True
             Me.navBarGroup2.GroupCaptionUseImage = DevExpress.XtraNavBar.NavBarImage.Large
             Me.navBarGroup2.GroupStyle = DevExpress.XtraNavBar.NavBarGroupStyle.SmallIconsText
+            Me.navBarGroup2.ImageOptions.ImageUri.Uri = "icon%20builder/security_personalid"
             Me.navBarGroup2.ImageOptions.LargeImageSize = New System.Drawing.Size(32, 32)
             Me.navBarGroup2.ImageOptions.SmallImageSize = New System.Drawing.Size(16, 16)
-            Me.navBarGroup2.ImageOptions.SvgImage = CType((resources.GetObject("navBarGroup2.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
             Me.navBarGroup2.ItemLinks.AddRange(New DevExpress.XtraNavBar.NavBarItemLink() {New DevExpress.XtraNavBar.NavBarItemLink(Me.navBarItem6), New DevExpress.XtraNavBar.NavBarItemLink(Me.navBarItem7), New DevExpress.XtraNavBar.NavBarItemLink(Me.navBarItem5)})
             Me.navBarGroup2.Name = "navBarGroup2"
             ' 
             ' navBarItem7
             ' 
             Me.navBarItem7.Caption = "Task"
+            Me.navBarItem7.ImageOptions.ImageUri.Uri = "windemoicons/windemo_task"
             Me.navBarItem7.ImageOptions.LargeImageSize = New System.Drawing.Size(32, 32)
             Me.navBarItem7.ImageOptions.SmallImageSize = New System.Drawing.Size(16, 16)
-            Me.navBarItem7.ImageOptions.SvgImage = CType((resources.GetObject("navBarItem7.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
             Me.navBarItem7.Name = "navBarItem7"
             ' 
             ' groupControl1

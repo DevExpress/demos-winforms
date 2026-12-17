@@ -69,7 +69,7 @@
             this.btnExportViaReporting.Appearance.TextOptions.WordWrap = DevExpress.Utils.WordWrap.Wrap;
             this.btnExportViaReporting.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Export.svg";
             this.btnExportViaReporting.ImageOptions.Location = DevExpress.XtraEditors.ImageLocation.TopCenter;
-            this.btnExportViaReporting.ImageOptions.SvgImage = global::DevExpress.XtraScheduler.Demos.Properties.Resources.Export;
+            this.btnExportViaReporting.ImageOptions.ImageUri.Uri = "windemoicons/scheduleroutlookdemo/scheduleroutlookdemo_export";
             this.btnExportViaReporting.Location = new System.Drawing.Point(40, 184);
             this.btnExportViaReporting.MaximumSize = new System.Drawing.Size(75, 75);
             this.btnExportViaReporting.MinimumSize = new System.Drawing.Size(75, 75);

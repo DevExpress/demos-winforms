@@ -76,7 +76,6 @@ Namespace DevExpress.XtraMap.Demos
         Private isFilteringEnabled As Boolean = False
 
         '
-        <System.Security.SecurityCritical>
         Public Function ShouldDoWndProc(ByVal message As Message) As Boolean
             Return Not isWin7 OrElse Not isFilteringEnabled OrElse message.Msg <> &H3 AndAlso message.Msg <> &H47
         End Function

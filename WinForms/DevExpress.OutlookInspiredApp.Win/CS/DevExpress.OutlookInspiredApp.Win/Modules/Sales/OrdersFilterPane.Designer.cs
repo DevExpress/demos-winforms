@@ -34,8 +34,7 @@ namespace DevExpress.DevAV.Modules {
             
             
             this.btnNewOrder.Dock = System.Windows.Forms.DockStyle.Top;
-            this.btnNewOrder.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.btnNewOrder.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.NewOrder.svg?Size=16x16";
+            this.btnNewOrder.ImageOptions.ImageUri.Uri = "icon/cart_add";
             this.btnNewOrder.Location = new System.Drawing.Point(0, 0);
             this.btnNewOrder.Name = "btnNewOrder";
             this.btnNewOrder.Size = new System.Drawing.Size(150, 28);

@@ -19,7 +19,6 @@ Namespace DevExpress.XtraCharts.Demos
         ''' </summary>
         Private Overloads Sub InitializeComponent()
             Me.components = New System.ComponentModel.Container()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.XtraCharts.Demos.Area3DViewsDemo))
             Dim xyDiagram3D1 As DevExpress.XtraCharts.XYDiagram3D = New DevExpress.XtraCharts.XYDiagram3D()
             Dim area3DSeriesLabel1 As DevExpress.XtraCharts.Area3DSeriesLabel = New DevExpress.XtraCharts.Area3DSeriesLabel()
             Dim area3DSeriesView1 As DevExpress.XtraCharts.Area3DSeriesView = New DevExpress.XtraCharts.Area3DSeriesView()
@@ -215,8 +214,7 @@ Namespace DevExpress.XtraCharts.Demos
             Me.documentArea3D.ControlName = "dockPanelArea3D"
             Me.documentArea3D.FloatLocation = New System.Drawing.Point(0, 0)
             Me.documentArea3D.FloatSize = New System.Drawing.Size(200, 200)
-            Me.documentArea3D.ImageOptions.SvgImage = CType((resources.GetObject("documentArea3D.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
-            Me.documentArea3D.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
+            Me.documentArea3D.ImageOptions.ImageUri.Uri = "chart/charttype_area3d"
             Me.documentArea3D.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.[False]
             Me.documentArea3D.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.[True]
             Me.documentArea3D.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.[False]
@@ -227,8 +225,7 @@ Namespace DevExpress.XtraCharts.Demos
             Me.documentRangeArea3D.ControlName = "dockPanelRangeArea3D"
             Me.documentRangeArea3D.FloatLocation = New System.Drawing.Point(0, 0)
             Me.documentRangeArea3D.FloatSize = New System.Drawing.Size(200, 200)
-            Me.documentRangeArea3D.ImageOptions.SvgImage = CType((resources.GetObject("documentRangeArea3D.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
-            Me.documentRangeArea3D.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
+            Me.documentRangeArea3D.ImageOptions.ImageUri.Uri = "chart/charttype_rangearea3d"
             Me.documentRangeArea3D.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.[False]
             Me.documentRangeArea3D.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.[True]
             Me.documentRangeArea3D.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.[False]
@@ -239,8 +236,7 @@ Namespace DevExpress.XtraCharts.Demos
             Me.documentStepArea3D.ControlName = "dockPanelStepArea3D"
             Me.documentStepArea3D.FloatLocation = New System.Drawing.Point(0, 0)
             Me.documentStepArea3D.FloatSize = New System.Drawing.Size(200, 200)
-            Me.documentStepArea3D.ImageOptions.SvgImage = CType((resources.GetObject("documentStepArea3D.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
-            Me.documentStepArea3D.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
+            Me.documentStepArea3D.ImageOptions.ImageUri.Uri = "chart/charttype_steparea3d"
             Me.documentStepArea3D.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.[False]
             Me.documentStepArea3D.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.[True]
             Me.documentStepArea3D.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.[False]
@@ -251,8 +247,7 @@ Namespace DevExpress.XtraCharts.Demos
             Me.documentSplineArea3D.ControlName = "dockPanelSplineArea3D"
             Me.documentSplineArea3D.FloatLocation = New System.Drawing.Point(265, 127)
             Me.documentSplineArea3D.FloatSize = New System.Drawing.Size(200, 200)
-            Me.documentSplineArea3D.ImageOptions.SvgImage = CType((resources.GetObject("documentSplineArea3D.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
-            Me.documentSplineArea3D.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
+            Me.documentSplineArea3D.ImageOptions.ImageUri.Uri = "chart/charttype_splinearea3d"
             Me.documentSplineArea3D.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.[False]
             Me.documentSplineArea3D.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.[True]
             Me.documentSplineArea3D.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.[False]
@@ -263,8 +258,7 @@ Namespace DevExpress.XtraCharts.Demos
             Me.documentStackedArea3D.ControlName = "dockPanelStackedArea3D"
             Me.documentStackedArea3D.FloatLocation = New System.Drawing.Point(0, 0)
             Me.documentStackedArea3D.FloatSize = New System.Drawing.Size(200, 200)
-            Me.documentStackedArea3D.ImageOptions.SvgImage = CType((resources.GetObject("documentStackedArea3D.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
-            Me.documentStackedArea3D.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
+            Me.documentStackedArea3D.ImageOptions.ImageUri.Uri = "chart/charttype_area3dstacked"
             Me.documentStackedArea3D.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.[False]
             Me.documentStackedArea3D.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.[True]
             Me.documentStackedArea3D.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.[False]
@@ -275,8 +269,7 @@ Namespace DevExpress.XtraCharts.Demos
             Me.documentStackedSplineArea3D.ControlName = "dockPanelStackedSplineArea3D"
             Me.documentStackedSplineArea3D.FloatLocation = New System.Drawing.Point(0, 0)
             Me.documentStackedSplineArea3D.FloatSize = New System.Drawing.Size(200, 200)
-            Me.documentStackedSplineArea3D.ImageOptions.SvgImage = CType((resources.GetObject("documentStackedSplineArea3D.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
-            Me.documentStackedSplineArea3D.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
+            Me.documentStackedSplineArea3D.ImageOptions.ImageUri.Uri = "chart/charttype_splinearea3dstacked"
             Me.documentStackedSplineArea3D.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.[False]
             Me.documentStackedSplineArea3D.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.[True]
             Me.documentStackedSplineArea3D.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.[False]
@@ -287,8 +280,7 @@ Namespace DevExpress.XtraCharts.Demos
             Me.documentFullStackedArea3D.ControlName = "dockPanelFullStackedArea3D"
             Me.documentFullStackedArea3D.FloatLocation = New System.Drawing.Point(0, 0)
             Me.documentFullStackedArea3D.FloatSize = New System.Drawing.Size(200, 200)
-            Me.documentFullStackedArea3D.ImageOptions.SvgImage = CType((resources.GetObject("documentFullStackedArea3D.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
-            Me.documentFullStackedArea3D.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
+            Me.documentFullStackedArea3D.ImageOptions.ImageUri.Uri = "chart/charttype_area3dstacked100"
             Me.documentFullStackedArea3D.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.[False]
             Me.documentFullStackedArea3D.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.[True]
             Me.documentFullStackedArea3D.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.[False]
@@ -299,8 +291,7 @@ Namespace DevExpress.XtraCharts.Demos
             Me.documentFullStackedSplineArea3D.ControlName = "dockPanelFullStackedSplineArea3D"
             Me.documentFullStackedSplineArea3D.FloatLocation = New System.Drawing.Point(0, 0)
             Me.documentFullStackedSplineArea3D.FloatSize = New System.Drawing.Size(200, 200)
-            Me.documentFullStackedSplineArea3D.ImageOptions.SvgImage = CType((resources.GetObject("documentFullStackedSplineArea3D.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
-            Me.documentFullStackedSplineArea3D.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
+            Me.documentFullStackedSplineArea3D.ImageOptions.ImageUri.Uri = "chart/charttype_splinearea3dstacked100"
             Me.documentFullStackedSplineArea3D.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.[False]
             Me.documentFullStackedSplineArea3D.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.[True]
             Me.documentFullStackedSplineArea3D.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.[False]
@@ -590,11 +581,11 @@ Namespace DevExpress.XtraCharts.Demos
             xyDiagram3D2.AxisX.Label.TextPattern = "{A:MMMM}"
             xyDiagram3D2.AxisY.Label.TextPattern = "${V}"
             xyDiagram3D2.AxisY.VisualRange.Auto = False
-            xyDiagram3D2.AxisY.VisualRange.MaxValueSerializable = "9.8"
-            xyDiagram3D2.AxisY.VisualRange.MinValueSerializable = "1.1"
+            xyDiagram3D2.AxisY.VisualRange.MaxValueSerializable = "70"
+            xyDiagram3D2.AxisY.VisualRange.MinValueSerializable = "30"
             xyDiagram3D2.AxisY.WholeRange.Auto = False
-            xyDiagram3D2.AxisY.WholeRange.MaxValueSerializable = "9.8"
-            xyDiagram3D2.AxisY.WholeRange.MinValueSerializable = "1.1"
+            xyDiagram3D2.AxisY.WholeRange.MaxValueSerializable = "70"
+            xyDiagram3D2.AxisY.WholeRange.MinValueSerializable = "30"
             xyDiagram3D2.HorizontalScrollPercent = -2R
             xyDiagram3D2.RotationMatrixSerializable = "0.766044437885284;-0.219846323132515;0.604022800922394;0;0;0.939692616462708;0.34" & "2020153999329;0;-0.642787635326386;-0.262002646923065;0.719846308231354;0;0;0;0;" & "1"
             xyDiagram3D2.RuntimeRotation = True

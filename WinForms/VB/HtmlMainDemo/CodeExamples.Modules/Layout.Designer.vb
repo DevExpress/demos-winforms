@@ -25,15 +25,8 @@ Namespace DevExpress.HTML.Demos
         ''' the contents of this method with the code editor.
         ''' </summary>
         Private Sub InitializeComponent()
-            Me.SuspendLayout()
-            ' 
-            ' Layout
-            ' 
-            Me.AutoScaleDimensions = New System.Drawing.SizeF(9F, 20F)
+            Me.components = New System.ComponentModel.Container()
             Me.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font
-            Me.Name = "Layout"
-            Me.Size = New System.Drawing.Size(343, 272)
-            Me.ResumeLayout(False)
         End Sub
 #End Region
     End Class

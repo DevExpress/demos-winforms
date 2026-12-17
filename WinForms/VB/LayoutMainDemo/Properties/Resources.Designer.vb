@@ -152,16 +152,6 @@ Namespace DevExpress.XtraLayout.Demos.Properties
         End Property
 
         ''' <summary>
-        '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        ''' </summary>
-        Friend Shared ReadOnly Property print As DevExpress.Utils.Svg.SvgImage
-            Get
-                Dim obj As Object = DevExpress.XtraLayout.Demos.Properties.Resources.ResourceManager.GetObject("print", DevExpress.XtraLayout.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), DevExpress.Utils.Svg.SvgImage)
-            End Get
-        End Property
-
-        ''' <summary>
         '''   Looks up a localized resource of type System.Drawing.Bitmap.
         ''' </summary>
         Friend Shared ReadOnly Property Striper0_1_ As System.Drawing.Bitmap

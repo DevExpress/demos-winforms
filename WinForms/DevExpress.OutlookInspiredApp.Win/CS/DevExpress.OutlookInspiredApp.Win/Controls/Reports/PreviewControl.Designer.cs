@@ -119,7 +119,7 @@ namespace DevExpress.DevAV {
             this.printPreviewBarItem18.Caption = "Previous Page";
             this.printPreviewBarItem18.Command = DevExpress.XtraPrinting.PrintingSystemCommand.ShowPrevPage;
             this.printPreviewBarItem18.Enabled = false;
-            this.printPreviewBarItem18.Glyph = global::DevExpress.DevAV.Properties.Resources.icon_page_prev_16;
+            this.printPreviewBarItem18.ImageOptions.ImageUri.Uri = "icon/arrow_left;Neutral";
             this.printPreviewBarItem18.Hint = "Previous Page";
             this.printPreviewBarItem18.Id = 24;
             this.printPreviewBarItem18.Name = "printPreviewBarItem18";
@@ -140,7 +140,7 @@ namespace DevExpress.DevAV {
             this.printPreviewBarItem19.Caption = "Next Page";
             this.printPreviewBarItem19.Command = DevExpress.XtraPrinting.PrintingSystemCommand.ShowNextPage;
             this.printPreviewBarItem19.Enabled = false;
-            this.printPreviewBarItem19.Glyph = global::DevExpress.DevAV.Properties.Resources.icon_page_next_16;
+            this.printPreviewBarItem19.ImageOptions.ImageUri.Uri = "icon/arrow_right;Neutral";
             this.printPreviewBarItem19.Hint = "Next Page";
             this.printPreviewBarItem19.Id = 25;
             this.printPreviewBarItem19.Name = "printPreviewBarItem19";
@@ -207,7 +207,7 @@ namespace DevExpress.DevAV {
             this.printPreviewBarItemWholePage.Caption = "Fit To Page";
             this.printPreviewBarItemWholePage.Command = DevExpress.XtraPrinting.PrintingSystemCommand.ZoomToWholePage;
             this.printPreviewBarItemWholePage.Enabled = false;
-            this.printPreviewBarItemWholePage.Glyph = global::DevExpress.DevAV.Properties.Resources.icon_fittopage_16;
+            this.printPreviewBarItemWholePage.ImageOptions.ImageUri.Uri = "icon/scale_fit";
             this.printPreviewBarItemWholePage.Hint = "Fit to Page";
             this.printPreviewBarItemWholePage.Id = 27;
             this.printPreviewBarItemWholePage.Name = "printPreviewBarItemWholePage";
@@ -219,7 +219,7 @@ namespace DevExpress.DevAV {
             this.printPreviewBarItemMultiplePages.Caption = "Multiple Pages";
             this.printPreviewBarItemMultiplePages.Command = DevExpress.XtraPrinting.PrintingSystemCommand.MultiplePages;
             this.printPreviewBarItemMultiplePages.Enabled = false;
-            this.printPreviewBarItemMultiplePages.Glyph = global::DevExpress.DevAV.Properties.Resources.icon_pages_16;
+            this.printPreviewBarItemMultiplePages.ImageOptions.ImageUri.Uri = "icon/document_copy";
             this.printPreviewBarItemMultiplePages.Hint = "Multiple Pages";
             this.printPreviewBarItemMultiplePages.Id = 27;
             this.printPreviewBarItemMultiplePages.Name = "printPreviewBarItemMultiplePages";

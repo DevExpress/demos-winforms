@@ -120,8 +120,8 @@
   <data name="colOrderID.Caption" xml:space="preserve">
     <value>Order ID</value>
   </data>
-  <assembly alias="DevExpress.Data.v26.1" name="DevExpress.Data.v26.1, Culture=neutral"></assembly>
-  <data name="colOrderID.Summary" type="DevExpress.Data.SummaryItemType, DevExpress.Data.v26.1">
+  <assembly alias="DevExpress.Data.v26.2" name="DevExpress.Data.v26.2, Culture=neutral"></assembly>
+  <data name="colOrderID.Summary" type="DevExpress.Data.SummaryItemType, DevExpress.Data.v26.2">
     <value>Count</value>
   </data>
   <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"></assembly>
@@ -155,7 +155,7 @@
   <data name="colQuantity.Caption" xml:space="preserve">
     <value>Quantity</value>
   </data>
-  <data name="colQuantity.Summary" type="DevExpress.Data.SummaryItemType, DevExpress.Data.v26.1">
+  <data name="colQuantity.Summary" type="DevExpress.Data.SummaryItemType, DevExpress.Data.v26.2">
     <value>Sum</value>
   </data>
   <data name="colQuantity.Summary1" xml:space="preserve">
@@ -176,7 +176,7 @@
   <data name="colDiscount.Caption" xml:space="preserve">
     <value>Discount</value>
   </data>
-  <data name="colDiscount.Summary" type="DevExpress.Data.SummaryItemType, DevExpress.Data.v26.1">
+  <data name="colDiscount.Summary" type="DevExpress.Data.SummaryItemType, DevExpress.Data.v26.2">
     <value>Average</value>
   </data>
   <data name="colDiscount.Summary1" xml:space="preserve">
@@ -201,7 +201,7 @@
   <data name="colSubTotal.Caption" xml:space="preserve">
     <value>Sub Total</value>
   </data>
-  <data name="colSubTotal.Summary" type="DevExpress.Data.SummaryItemType, DevExpress.Data.v26.1">
+  <data name="colSubTotal.Summary" type="DevExpress.Data.SummaryItemType, DevExpress.Data.v26.2">
     <value>Sum</value>
   </data>
   <data name="colSubTotal.Summary1" xml:space="preserve">
@@ -225,8 +225,8 @@
   <data name="repositoryItemLookUpEdit2.AutoHeight" type="System.Boolean, mscorlib">
     <value>False</value>
   </data>
-  <assembly alias="DevExpress.Utils.v26.1" name="DevExpress.Utils.v26.1, Culture=neutral"></assembly>
-  <data name="repositoryItemLookUpEdit2.Buttons" type="DevExpress.XtraEditors.Controls.ButtonPredefines, DevExpress.Utils.v26.1">
+  <assembly alias="DevExpress.Utils.v26.2" name="DevExpress.Utils.v26.2, Culture=neutral"></assembly>
+  <data name="repositoryItemLookUpEdit2.Buttons" type="DevExpress.XtraEditors.Controls.ButtonPredefines, DevExpress.Utils.v26.2">
     <value>Combo</value>
   </data>
   <data name="repositoryItemLookUpEdit2.Columns" xml:space="preserve">
@@ -254,7 +254,7 @@
   <data name="colProductName.Caption" xml:space="preserve">
     <value>Product Name</value>
   </data>
-  <data name="colProductName.Summary" type="DevExpress.Data.SummaryItemType, DevExpress.Data.v26.1">
+  <data name="colProductName.Summary" type="DevExpress.Data.SummaryItemType, DevExpress.Data.v26.2">
     <value>Count</value>
   </data>
   <data name="colProductName.Visible" type="System.Boolean, mscorlib">
@@ -269,7 +269,7 @@
   <data name="repositoryItemImageComboBox1.AutoHeight" type="System.Boolean, mscorlib">
     <value>False</value>
   </data>
-  <data name="repositoryItemImageComboBox1.Buttons" type="DevExpress.XtraEditors.Controls.ButtonPredefines, DevExpress.Utils.v26.1">
+  <data name="repositoryItemImageComboBox1.Buttons" type="DevExpress.XtraEditors.Controls.ButtonPredefines, DevExpress.Utils.v26.2">
     <value>Combo</value>
   </data>
   <data name="repositoryItemImageComboBox1.Items" xml:space="preserve">
@@ -362,7 +362,7 @@
   <data name="repositoryItemLookUpEdit1.AutoHeight" type="System.Boolean, mscorlib">
     <value>False</value>
   </data>
-  <data name="repositoryItemLookUpEdit1.Buttons" type="DevExpress.XtraEditors.Controls.ButtonPredefines, DevExpress.Utils.v26.1">
+  <data name="repositoryItemLookUpEdit1.Buttons" type="DevExpress.XtraEditors.Controls.ButtonPredefines, DevExpress.Utils.v26.2">
     <value>Combo</value>
   </data>
   <data name="repositoryItemLookUpEdit1.Columns" xml:space="preserve">
@@ -374,7 +374,7 @@
   <data name="repositoryItemLookUpEdit1.Columns2" type="System.Int32, mscorlib">
     <value>76</value>
   </data>
-  <data name="repositoryItemLookUpEdit1.Columns3" type="DevExpress.Utils.FormatType, DevExpress.Data.v26.1">
+  <data name="repositoryItemLookUpEdit1.Columns3" type="DevExpress.Utils.FormatType, DevExpress.Data.v26.2">
     <value>None</value>
   </data>
   <data name="repositoryItemLookUpEdit1.Columns4" xml:space="preserve">
@@ -383,13 +383,13 @@
   <data name="repositoryItemLookUpEdit1.Columns5" type="System.Boolean, mscorlib">
     <value>True</value>
   </data>
-  <data name="repositoryItemLookUpEdit1.Columns6" type="DevExpress.Utils.HorzAlignment, DevExpress.Data.v26.1">
+  <data name="repositoryItemLookUpEdit1.Columns6" type="DevExpress.Utils.HorzAlignment, DevExpress.Data.v26.2">
     <value>Near</value>
   </data>
-  <data name="repositoryItemLookUpEdit1.Columns7" type="DevExpress.Data.ColumnSortOrder, DevExpress.Data.v26.1">
+  <data name="repositoryItemLookUpEdit1.Columns7" type="DevExpress.Data.ColumnSortOrder, DevExpress.Data.v26.2">
     <value>None</value>
   </data>
-  <data name="repositoryItemLookUpEdit1.Columns8" type="DevExpress.Utils.DefaultBoolean, DevExpress.Data.v26.1">
+  <data name="repositoryItemLookUpEdit1.Columns8" type="DevExpress.Utils.DefaultBoolean, DevExpress.Data.v26.2">
     <value>Default</value>
   </data>
   <data name="repositoryItemLookUpEdit1.Columns9" xml:space="preserve">
@@ -401,7 +401,7 @@
   <data name="repositoryItemLookUpEdit1.Columns11" type="System.Int32, mscorlib">
     <value>48</value>
   </data>
-  <data name="repositoryItemLookUpEdit1.Columns12" type="DevExpress.Utils.FormatType, DevExpress.Data.v26.1">
+  <data name="repositoryItemLookUpEdit1.Columns12" type="DevExpress.Utils.FormatType, DevExpress.Data.v26.2">
     <value>None</value>
   </data>
   <data name="repositoryItemLookUpEdit1.Columns13" xml:space="preserve">
@@ -410,13 +410,13 @@
   <data name="repositoryItemLookUpEdit1.Columns14" type="System.Boolean, mscorlib">
     <value>True</value>
   </data>
-  <data name="repositoryItemLookUpEdit1.Columns15" type="DevExpress.Utils.HorzAlignment, DevExpress.Data.v26.1">
+  <data name="repositoryItemLookUpEdit1.Columns15" type="DevExpress.Utils.HorzAlignment, DevExpress.Data.v26.2">
     <value>Near</value>
   </data>
-  <data name="repositoryItemLookUpEdit1.Columns16" type="DevExpress.Data.ColumnSortOrder, DevExpress.Data.v26.1">
+  <data name="repositoryItemLookUpEdit1.Columns16" type="DevExpress.Data.ColumnSortOrder, DevExpress.Data.v26.2">
     <value>None</value>
   </data>
-  <data name="repositoryItemLookUpEdit1.Columns17" type="DevExpress.Utils.DefaultBoolean, DevExpress.Data.v26.1">
+  <data name="repositoryItemLookUpEdit1.Columns17" type="DevExpress.Utils.DefaultBoolean, DevExpress.Data.v26.2">
     <value>Default</value>
   </data>
   <data name="repositoryItemLookUpEdit1.Columns18" xml:space="preserve">
@@ -428,7 +428,7 @@
   <data name="repositoryItemLookUpEdit1.Columns20" type="System.Int32, mscorlib">
     <value>41</value>
   </data>
-  <data name="repositoryItemLookUpEdit1.Columns21" type="DevExpress.Utils.FormatType, DevExpress.Data.v26.1">
+  <data name="repositoryItemLookUpEdit1.Columns21" type="DevExpress.Utils.FormatType, DevExpress.Data.v26.2">
     <value>None</value>
   </data>
   <data name="repositoryItemLookUpEdit1.Columns22" xml:space="preserve">
@@ -437,13 +437,13 @@
   <data name="repositoryItemLookUpEdit1.Columns23" type="System.Boolean, mscorlib">
     <value>True</value>
   </data>
-  <data name="repositoryItemLookUpEdit1.Columns24" type="DevExpress.Utils.HorzAlignment, DevExpress.Data.v26.1">
+  <data name="repositoryItemLookUpEdit1.Columns24" type="DevExpress.Utils.HorzAlignment, DevExpress.Data.v26.2">
     <value>Near</value>
   </data>
-  <data name="repositoryItemLookUpEdit1.Columns25" type="DevExpress.Data.ColumnSortOrder, DevExpress.Data.v26.1">
+  <data name="repositoryItemLookUpEdit1.Columns25" type="DevExpress.Data.ColumnSortOrder, DevExpress.Data.v26.2">
     <value>None</value>
   </data>
-  <data name="repositoryItemLookUpEdit1.Columns26" type="DevExpress.Utils.DefaultBoolean, DevExpress.Data.v26.1">
+  <data name="repositoryItemLookUpEdit1.Columns26" type="DevExpress.Utils.DefaultBoolean, DevExpress.Data.v26.2">
     <value>Default</value>
   </data>
   <data name="colSupplierID.Visible" type="System.Boolean, mscorlib">
@@ -476,10 +476,10 @@
   <data name="repositoryItemCalcEdit1.AutoHeight" type="System.Boolean, mscorlib">
     <value>False</value>
   </data>
-  <data name="repositoryItemCalcEdit1.Buttons" type="DevExpress.XtraEditors.Controls.ButtonPredefines, DevExpress.Utils.v26.1">
+  <data name="repositoryItemCalcEdit1.Buttons" type="DevExpress.XtraEditors.Controls.ButtonPredefines, DevExpress.Utils.v26.2">
     <value>Combo</value>
   </data>
-  <data name="colUnitPrice.Summary" type="DevExpress.Data.SummaryItemType, DevExpress.Data.v26.1">
+  <data name="colUnitPrice.Summary" type="DevExpress.Data.SummaryItemType, DevExpress.Data.v26.2">
     <value>Sum</value>
   </data>
   <data name="colUnitPrice.Summary1" xml:space="preserve">
@@ -506,7 +506,7 @@
   <data name="colReorderLevel.Caption" xml:space="preserve">
     <value>Reorder Level</value>
   </data>
-  <data name="colReorderLevel.Summary" type="DevExpress.Data.SummaryItemType, DevExpress.Data.v26.1">
+  <data name="colReorderLevel.Summary" type="DevExpress.Data.SummaryItemType, DevExpress.Data.v26.2">
     <value>Max</value>
   </data>
   <data name="colReorderLevel.Summary1" xml:space="preserve">
@@ -533,7 +533,7 @@
   <data name="colUnitsInStock.Caption" xml:space="preserve">
     <value>Units In Stock</value>
   </data>
-  <data name="colUnitsInStock.Summary" type="DevExpress.Data.SummaryItemType, DevExpress.Data.v26.1">
+  <data name="colUnitsInStock.Summary" type="DevExpress.Data.SummaryItemType, DevExpress.Data.v26.2">
     <value>Average</value>
   </data>
   <data name="colUnitsInStock.Summary1" xml:space="preserve">
@@ -567,7 +567,7 @@
     <value>gridControl1</value>
   </data>
   <data name="&gt;&gt;gridControl1.Type" xml:space="preserve">
-    <value>DevExpress.XtraGrid.GridControl, DevExpress.XtraGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraGrid.GridControl, DevExpress.XtraGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;gridControl1.Parent" xml:space="preserve">
     <value>panelControl1</value>
@@ -597,7 +597,7 @@
     <value>ceMasterDetail</value>
   </data>
   <data name="&gt;&gt;ceMasterDetail.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.CheckEdit, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.CheckEdit, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;ceMasterDetail.Parent" xml:space="preserve">
     <value>layoutControl1</value>
@@ -621,7 +621,7 @@
     <value>chShowFooter</value>
   </data>
   <data name="&gt;&gt;chShowFooter.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.CheckEdit, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.CheckEdit, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;chShowFooter.Parent" xml:space="preserve">
     <value>layoutControl1</value>
@@ -645,7 +645,7 @@
     <value>chAlignSummary</value>
   </data>
   <data name="&gt;&gt;chAlignSummary.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.CheckEdit, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.CheckEdit, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;chAlignSummary.Parent" xml:space="preserve">
     <value>layoutControl1</value>
@@ -669,7 +669,7 @@
     <value>chDisplaySummary</value>
   </data>
   <data name="&gt;&gt;chDisplaySummary.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.CheckEdit, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.CheckEdit, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;chDisplaySummary.Parent" xml:space="preserve">
     <value>layoutControl1</value>
@@ -693,7 +693,7 @@
     <value>chMultiSummary</value>
   </data>
   <data name="&gt;&gt;chMultiSummary.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.CheckEdit, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.CheckEdit, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;chMultiSummary.Parent" xml:space="preserve">
     <value>layoutControl1</value>
@@ -717,7 +717,7 @@
     <value>chSummary</value>
   </data>
   <data name="&gt;&gt;chSummary.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.CheckEdit, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.CheckEdit, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;chSummary.Parent" xml:space="preserve">
     <value>layoutControl1</value>
@@ -753,7 +753,7 @@
     <value>layoutControl1</value>
   </data>
   <data name="&gt;&gt;layoutControl1.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControl, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControl, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControl1.Parent" xml:space="preserve">
     <value>navigationPage1</value>
@@ -768,7 +768,7 @@
     <value>navigationPage1</value>
   </data>
   <data name="&gt;&gt;navigationPage1.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.Navigation.TabNavigationPage, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.Navigation.TabNavigationPage, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;navigationPage1.Parent" xml:space="preserve">
     <value>navigationPane1</value>
@@ -795,7 +795,7 @@
     <value>navigationPane1</value>
   </data>
   <data name="&gt;&gt;navigationPane1.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.Navigation.TabPane, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.Navigation.TabPane, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;navigationPane1.Parent" xml:space="preserve">
     <value>sidePanel1</value>
@@ -819,7 +819,7 @@
     <value>panelControl1</value>
   </data>
   <data name="&gt;&gt;panelControl1.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.PanelControl, DevExpress.Utils.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.PanelControl, DevExpress.Utils.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;panelControl1.Parent" xml:space="preserve">
     <value>$this</value>
@@ -846,7 +846,7 @@
     <value>sidePanel1</value>
   </data>
   <data name="&gt;&gt;sidePanel1.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.SidePanel, DevExpress.Utils.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.SidePanel, DevExpress.Utils.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;sidePanel1.Parent" xml:space="preserve">
     <value>$this</value>
@@ -870,55 +870,55 @@
     <value>gridView1</value>
   </data>
   <data name="&gt;&gt;gridView1.Type" xml:space="preserve">
-    <value>DevExpress.XtraGrid.Views.Grid.GridView, DevExpress.XtraGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraGrid.Views.Grid.GridView, DevExpress.XtraGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;colOrderID.Name" xml:space="preserve">
     <value>colOrderID</value>
   </data>
   <data name="&gt;&gt;colOrderID.Type" xml:space="preserve">
-    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;colPrice.Name" xml:space="preserve">
     <value>colPrice</value>
   </data>
   <data name="&gt;&gt;colPrice.Type" xml:space="preserve">
-    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;repositoryItemSpinEdit1.Name" xml:space="preserve">
     <value>repositoryItemSpinEdit1</value>
   </data>
   <data name="&gt;&gt;repositoryItemSpinEdit1.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.Repository.RepositoryItemSpinEdit, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.Repository.RepositoryItemSpinEdit, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;colQuantity.Name" xml:space="preserve">
     <value>colQuantity</value>
   </data>
   <data name="&gt;&gt;colQuantity.Type" xml:space="preserve">
-    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;colDiscount.Name" xml:space="preserve">
     <value>colDiscount</value>
   </data>
   <data name="&gt;&gt;colDiscount.Type" xml:space="preserve">
-    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;colSubTotal.Name" xml:space="preserve">
     <value>colSubTotal</value>
   </data>
   <data name="&gt;&gt;colSubTotal.Type" xml:space="preserve">
-    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;colProduct.Name" xml:space="preserve">
     <value>colProduct</value>
   </data>
   <data name="&gt;&gt;colProduct.Type" xml:space="preserve">
-    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraGrid.Columns.GridColumn, DevExpress.XtraGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;repositoryItemLookUpEdit2.Name" xml:space="preserve">
     <value>repositoryItemLookUpEdit2</value>
   </data>
   <data name="&gt;&gt;repositoryItemLookUpEdit2.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.Repository.RepositoryItemLookUpEdit, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.Repository.RepositoryItemLookUpEdit, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;dsNWindProducts1.Name" xml:space="preserve">
     <value>dsNWindProducts1</value>
@@ -930,175 +930,175 @@
     <value>advBandedGridView1</value>
   </data>
   <data name="&gt;&gt;advBandedGridView1.Type" xml:space="preserve">
-    <value>DevExpress.XtraGrid.Views.BandedGrid.AdvBandedGridView, DevExpress.XtraGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraGrid.Views.BandedGrid.AdvBandedGridView, DevExpress.XtraGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;gridBand1.Name" xml:space="preserve">
     <value>gridBand1</value>
   </data>
   <data name="&gt;&gt;gridBand1.Type" xml:space="preserve">
-    <value>DevExpress.XtraGrid.Views.BandedGrid.GridBand, DevExpress.XtraGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraGrid.Views.BandedGrid.GridBand, DevExpress.XtraGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;colProductName.Name" xml:space="preserve">
     <value>colProductName</value>
   </data>
   <data name="&gt;&gt;colProductName.Type" xml:space="preserve">
-    <value>DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn, DevExpress.XtraGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn, DevExpress.XtraGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;colCategoryID.Name" xml:space="preserve">
     <value>colCategoryID</value>
   </data>
   <data name="&gt;&gt;colCategoryID.Type" xml:space="preserve">
-    <value>DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn, DevExpress.XtraGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn, DevExpress.XtraGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;repositoryItemImageComboBox1.Name" xml:space="preserve">
     <value>repositoryItemImageComboBox1</value>
   </data>
   <data name="&gt;&gt;repositoryItemImageComboBox1.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.Repository.RepositoryItemImageComboBox, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.Repository.RepositoryItemImageComboBox, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;colProductID.Name" xml:space="preserve">
     <value>colProductID</value>
   </data>
   <data name="&gt;&gt;colProductID.Type" xml:space="preserve">
-    <value>DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn, DevExpress.XtraGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn, DevExpress.XtraGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;colSupplierID.Name" xml:space="preserve">
     <value>colSupplierID</value>
   </data>
   <data name="&gt;&gt;colSupplierID.Type" xml:space="preserve">
-    <value>DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn, DevExpress.XtraGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn, DevExpress.XtraGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;repositoryItemLookUpEdit1.Name" xml:space="preserve">
     <value>repositoryItemLookUpEdit1</value>
   </data>
   <data name="&gt;&gt;repositoryItemLookUpEdit1.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.Repository.RepositoryItemLookUpEdit, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.Repository.RepositoryItemLookUpEdit, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;gridBand2.Name" xml:space="preserve">
     <value>gridBand2</value>
   </data>
   <data name="&gt;&gt;gridBand2.Type" xml:space="preserve">
-    <value>DevExpress.XtraGrid.Views.BandedGrid.GridBand, DevExpress.XtraGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraGrid.Views.BandedGrid.GridBand, DevExpress.XtraGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;colQuantityPerUnit.Name" xml:space="preserve">
     <value>colQuantityPerUnit</value>
   </data>
   <data name="&gt;&gt;colQuantityPerUnit.Type" xml:space="preserve">
-    <value>DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn, DevExpress.XtraGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn, DevExpress.XtraGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;colUnitPrice.Name" xml:space="preserve">
     <value>colUnitPrice</value>
   </data>
   <data name="&gt;&gt;colUnitPrice.Type" xml:space="preserve">
-    <value>DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn, DevExpress.XtraGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn, DevExpress.XtraGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;repositoryItemCalcEdit1.Name" xml:space="preserve">
     <value>repositoryItemCalcEdit1</value>
   </data>
   <data name="&gt;&gt;repositoryItemCalcEdit1.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.Repository.RepositoryItemCalcEdit, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.Repository.RepositoryItemCalcEdit, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;colDiscontinued.Name" xml:space="preserve">
     <value>colDiscontinued</value>
   </data>
   <data name="&gt;&gt;colDiscontinued.Type" xml:space="preserve">
-    <value>DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn, DevExpress.XtraGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn, DevExpress.XtraGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;colReorderLevel.Name" xml:space="preserve">
     <value>colReorderLevel</value>
   </data>
   <data name="&gt;&gt;colReorderLevel.Type" xml:space="preserve">
-    <value>DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn, DevExpress.XtraGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn, DevExpress.XtraGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;colUnitsOnOrder.Name" xml:space="preserve">
     <value>colUnitsOnOrder</value>
   </data>
   <data name="&gt;&gt;colUnitsOnOrder.Type" xml:space="preserve">
-    <value>DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn, DevExpress.XtraGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn, DevExpress.XtraGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;colUnitsInStock.Name" xml:space="preserve">
     <value>colUnitsInStock</value>
   </data>
   <data name="&gt;&gt;colUnitsInStock.Type" xml:space="preserve">
-    <value>DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn, DevExpress.XtraGrid.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn, DevExpress.XtraGrid.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControlGroup1.Name" xml:space="preserve">
     <value>layoutControlGroup1</value>
   </data>
   <data name="&gt;&gt;layoutControlGroup1.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlGroup, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlGroup, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;emptySpaceItem3.Name" xml:space="preserve">
     <value>emptySpaceItem3</value>
   </data>
   <data name="&gt;&gt;emptySpaceItem3.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.EmptySpaceItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.EmptySpaceItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControlGroup2.Name" xml:space="preserve">
     <value>layoutControlGroup2</value>
   </data>
   <data name="&gt;&gt;layoutControlGroup2.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlGroup, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlGroup, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControlItem1.Name" xml:space="preserve">
     <value>layoutControlItem1</value>
   </data>
   <data name="&gt;&gt;layoutControlItem1.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControlItem2.Name" xml:space="preserve">
     <value>layoutControlItem2</value>
   </data>
   <data name="&gt;&gt;layoutControlItem2.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControlItem3.Name" xml:space="preserve">
     <value>layoutControlItem3</value>
   </data>
   <data name="&gt;&gt;layoutControlItem3.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;emptySpaceItem2.Name" xml:space="preserve">
     <value>emptySpaceItem2</value>
   </data>
   <data name="&gt;&gt;emptySpaceItem2.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.EmptySpaceItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.EmptySpaceItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControlItem4.Name" xml:space="preserve">
     <value>layoutControlItem4</value>
   </data>
   <data name="&gt;&gt;layoutControlItem4.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;emptySpaceItem1.Name" xml:space="preserve">
     <value>emptySpaceItem1</value>
   </data>
   <data name="&gt;&gt;emptySpaceItem1.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.EmptySpaceItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.EmptySpaceItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControlGroup3.Name" xml:space="preserve">
     <value>layoutControlGroup3</value>
   </data>
   <data name="&gt;&gt;layoutControlGroup3.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlGroup, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlGroup, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControlItem6.Name" xml:space="preserve">
     <value>layoutControlItem6</value>
   </data>
   <data name="&gt;&gt;layoutControlItem6.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControlGroup4.Name" xml:space="preserve">
     <value>layoutControlGroup4</value>
   </data>
   <data name="&gt;&gt;layoutControlGroup4.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlGroup, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlGroup, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControlItem5.Name" xml:space="preserve">
     <value>layoutControlItem5</value>
   </data>
   <data name="&gt;&gt;layoutControlItem5.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;$this.Name" xml:space="preserve">
     <value>DataSummaries</value>

@@ -85,7 +85,7 @@ Namespace DevExpress.DevAV
             Me.printPreviewBarItem18.Caption = "Previous Page"
             Me.printPreviewBarItem18.Command = DevExpress.XtraPrinting.PrintingSystemCommand.ShowPrevPage
             Me.printPreviewBarItem18.Enabled = False
-            Me.printPreviewBarItem18.Glyph = Global.DevExpress.DevAV.Properties.Resources.icon_page_prev_16
+            Me.printPreviewBarItem18.ImageOptions.ImageUri.Uri = "icon/arrow_left;Neutral"
             Me.printPreviewBarItem18.Hint = "Previous Page"
             Me.printPreviewBarItem18.Id = 24
             Me.printPreviewBarItem18.Name = "printPreviewBarItem18"
@@ -100,7 +100,7 @@ Namespace DevExpress.DevAV
             Me.printPreviewBarItem19.Caption = "Next Page"
             Me.printPreviewBarItem19.Command = DevExpress.XtraPrinting.PrintingSystemCommand.ShowNextPage
             Me.printPreviewBarItem19.Enabled = False
-            Me.printPreviewBarItem19.Glyph = Global.DevExpress.DevAV.Properties.Resources.icon_page_next_16
+            Me.printPreviewBarItem19.ImageOptions.ImageUri.Uri = "icon/arrow_right;Neutral"
             Me.printPreviewBarItem19.Hint = "Next Page"
             Me.printPreviewBarItem19.Id = 25
             Me.printPreviewBarItem19.Name = "printPreviewBarItem19"
@@ -144,7 +144,7 @@ Namespace DevExpress.DevAV
             Me.printPreviewBarItemWholePage.Caption = "Fit To Page"
             Me.printPreviewBarItemWholePage.Command = DevExpress.XtraPrinting.PrintingSystemCommand.ZoomToWholePage
             Me.printPreviewBarItemWholePage.Enabled = False
-            Me.printPreviewBarItemWholePage.Glyph = Global.DevExpress.DevAV.Properties.Resources.icon_fittopage_16
+            Me.printPreviewBarItemWholePage.ImageOptions.ImageUri.Uri = "icon/scale_fit"
             Me.printPreviewBarItemWholePage.Hint = "Fit to Page"
             Me.printPreviewBarItemWholePage.Id = 27
             Me.printPreviewBarItemWholePage.Name = "printPreviewBarItemWholePage"
@@ -153,7 +153,7 @@ Namespace DevExpress.DevAV
             Me.printPreviewBarItemMultiplePages.Caption = "Multiple Pages"
             Me.printPreviewBarItemMultiplePages.Command = DevExpress.XtraPrinting.PrintingSystemCommand.MultiplePages
             Me.printPreviewBarItemMultiplePages.Enabled = False
-            Me.printPreviewBarItemMultiplePages.Glyph = Global.DevExpress.DevAV.Properties.Resources.icon_pages_16
+            Me.printPreviewBarItemMultiplePages.ImageOptions.ImageUri.Uri = "icon/document_copy"
             Me.printPreviewBarItemMultiplePages.Hint = "Multiple Pages"
             Me.printPreviewBarItemMultiplePages.Id = 27
             Me.printPreviewBarItemMultiplePages.Name = "printPreviewBarItemMultiplePages"

@@ -1,7 +1,7 @@
 Imports System
 Imports System.Threading
 Imports System.Windows.Forms
-Imports Azure.AI.OpenAI
+Imports OpenAI
 Imports DevExpress.AI.Demos.Helpers
 Imports DevExpress.AIIntegration
 Imports DevExpress.AIIntegration.Extensions
@@ -47,10 +47,12 @@ Namespace DevExpress.AI.Demos
         <DevExpress.DXperience.Demos.CodeDemo.CodeExampleHighlightTokens("ChangeStyleExtension", "ChangeStyleRequest", "WritingStyle", "ProofreadRequest")>
         <DevExpress.DXperience.Demos.CodeDemo.CodeExampleUnderlineTokens("AddDevExpressAIConsole", "RegisterChatClient", "Register", "RegisterAIExceptionHandler", "BuildServiceProvider", "GetService")>
         Public Sub InvokeWithSettings(ByVal layoutControl As DevExpress.XtraLayout.LayoutControl, ByVal button As DevExpress.XtraEditors.SimpleButton)
-            Dim AzureOpenAIEndpoint As String = "https://api.devexpress.com/demo-openai"
-            Dim AzureOpenAIKey As String = "DEMO"
-            Dim DeploymentName As String = "demo-mini"
-            Dim azureOpenAIClient As Microsoft.Extensions.AI.IChatClient = New Azure.AI.OpenAI.AzureOpenAIClient(CType((New System.Uri(CStr((AzureOpenAIEndpoint)))), System.Uri), CType((New System.ClientModel.ApiKeyCredential(CStr((AzureOpenAIKey)))), System.ClientModel.ApiKeyCredential)).GetChatClient(CStr((DeploymentName))).AsIChatClient()
+            Dim azureOpenAIEndpoint As String = DevExpress.Data.Utils.SafeEnvironment.GetEnvironmentVariable("AZURE_OPENAI_ENDPOINT")
+            Dim azureOpenAIKey As String = DevExpress.Data.Utils.SafeEnvironment.GetEnvironmentVariable("AZURE_OPENAI_API_KEY")
+            Dim deploymentName As String = "demo-mini"
+            Dim azureOpenAIV1Endpoint = New System.Uri($"{azureOpenAIEndpoint.TrimEnd("/"c)}/openai/v1")
+            Dim openAIClient = New OpenAI.OpenAIClient(New System.ClientModel.ApiKeyCredential(azureOpenAIKey), New OpenAI.OpenAIClientOptions With {.Endpoint = azureOpenAIV1Endpoint})
+            Dim azureOpenAIClient As Microsoft.Extensions.AI.IChatClient = openAIClient.GetChatClient(CStr((deploymentName))).AsIChatClient()
             ' Configure the service provider (this should usually be done at application startup)
             Dim serviceProvider = DevExpress.AIIntegration.AIExtensionsContainerConsole.AddDevExpressAIConsole(New Microsoft.Extensions.DependencyInjection.ServiceCollection(), CType((Sub(settings)
                 ' 1) You can register IChatClient here
@@ -75,10 +77,12 @@ Namespace DevExpress.AI.Demos
         <DevExpress.DXperience.Demos.CodeDemo.CodeExampleHighlightTokens("ChangeStyleExtension", "ChangeStyleRequest", "WritingStyle", "ProofreadRequest", "IAIExtension <ProofreadRequest, TextResponse>")>
         <DevExpress.DXperience.Demos.CodeDemo.CodeExampleUnderlineTokens("AddDevExpressAIConsole", "AddSingleton", "AddTransient", "BuildServiceProvider", "GetService")>
         Public Sub InvokeWithServices(ByVal layoutControl As DevExpress.XtraLayout.LayoutControl, ByVal button As DevExpress.XtraEditors.SimpleButton)
-            Dim AzureOpenAIEndpoint As String = "https://api.devexpress.com/demo-openai"
-            Dim AzureOpenAIKey As String = "DEMO"
-            Dim DeploymentName As String = "demo-mini"
-            Dim azureOpenAIClient As Microsoft.Extensions.AI.IChatClient = New Azure.AI.OpenAI.AzureOpenAIClient(CType((New System.Uri(CStr((AzureOpenAIEndpoint)))), System.Uri), CType((New System.ClientModel.ApiKeyCredential(CStr((AzureOpenAIKey)))), System.ClientModel.ApiKeyCredential)).GetChatClient(CStr((DeploymentName))).AsIChatClient()
+            Dim azureOpenAIEndpoint As String = DevExpress.Data.Utils.SafeEnvironment.GetEnvironmentVariable("AZURE_OPENAI_ENDPOINT")
+            Dim azureOpenAIKey As String = DevExpress.Data.Utils.SafeEnvironment.GetEnvironmentVariable("AZURE_OPENAI_API_KEY")
+            Dim deploymentName As String = "demo-mini"
+            Dim azureOpenAIV1Endpoint = New System.Uri($"{azureOpenAIEndpoint.TrimEnd("/"c)}/openai/v1")
+            Dim openAIClient = New OpenAI.OpenAIClient(New System.ClientModel.ApiKeyCredential(azureOpenAIKey), New OpenAI.OpenAIClientOptions With {.Endpoint = azureOpenAIV1Endpoint})
+            Dim azureOpenAIClient As Microsoft.Extensions.AI.IChatClient = openAIClient.GetChatClient(CStr((deploymentName))).AsIChatClient()
             ' Configure the service provider (this should usually be done at application startup)
             ' 3) You can register your own handlers and customization interceptors here
             ' 2) You can register your own extensions here

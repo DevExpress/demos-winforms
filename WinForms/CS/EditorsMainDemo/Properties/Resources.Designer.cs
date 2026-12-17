@@ -172,16 +172,6 @@ namespace DevExpress.XtraEditors.Demos.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        /// </summary>
-        internal static DevExpress.Utils.Svg.SvgImage customeremployees {
-            get {
-                object obj = ResourceManager.GetObject("customeremployees", resourceCulture);
-                return ((DevExpress.Utils.Svg.SvgImage)(obj));
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Date Edit.
         /// </summary>
         internal static string DateEdit {
@@ -196,16 +186,6 @@ namespace DevExpress.XtraEditors.Demos.Properties {
         internal static string Discontinued {
             get {
                 return ResourceManager.GetString("Discontinued", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        /// </summary>
-        internal static DevExpress.Utils.Svg.SvgImage Doctor {
-            get {
-                object obj = ResourceManager.GetObject("Doctor", resourceCulture);
-                return ((DevExpress.Utils.Svg.SvgImage)(obj));
             }
         }
         
@@ -371,36 +351,6 @@ namespace DevExpress.XtraEditors.Demos.Properties {
         internal static string MHTFilter {
             get {
                 return ResourceManager.GetString("MHTFilter", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        /// </summary>
-        internal static DevExpress.Utils.Svg.SvgImage Miss {
-            get {
-                object obj = ResourceManager.GetObject("Miss", resourceCulture);
-                return ((DevExpress.Utils.Svg.SvgImage)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        /// </summary>
-        internal static DevExpress.Utils.Svg.SvgImage Mr {
-            get {
-                object obj = ResourceManager.GetObject("Mr", resourceCulture);
-                return ((DevExpress.Utils.Svg.SvgImage)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        /// </summary>
-        internal static DevExpress.Utils.Svg.SvgImage Mrs {
-            get {
-                object obj = ResourceManager.GetObject("Mrs", resourceCulture);
-                return ((DevExpress.Utils.Svg.SvgImage)(obj));
             }
         }
         

@@ -19,15 +19,10 @@ namespace DevExpress.AI.Demos {
             behavior = SmartSearchBehavior.Create(typeof(SmartSearchRibbonBehaviorSource));
             behavior.Properties.Events.OperationFailed += OnOperationFailed;
             behaviorManager1.SetBehaviors(ribbonControl, new DevExpress.Utils.Behaviors.Behavior[] { behavior });
-
-            UpdatePaddings();
         }
         protected override void OnLookAndFeelChanged() {
             base.OnLookAndFeelChanged();
             pictureEdit1.BackColor = tablePanel1.BackColor;
-        }
-        protected override void UpdatePaddings() {
-            UpdateBottomSpacings(layoutControlItem2, ucDisclaimerPanel1.RoundedPanelOffset);
         }
 
         private void RibbonControl_UnMerge(object sender, RibbonMergeEventArgs e) {

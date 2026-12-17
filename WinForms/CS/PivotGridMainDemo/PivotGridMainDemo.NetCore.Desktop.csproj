@@ -8,7 +8,7 @@
   <PropertyGroup>
     <ProjectGuid>{3013E2D8-3563-0391-0A4C-E4466A7C6C42}</ProjectGuid>
     <EnableDefaultItems>False</EnableDefaultItems>
-    <TargetFramework>net8.0-windows</TargetFramework>
+    <TargetFramework>net10.0-windows</TargetFramework>
     <UseWPF>True</UseWPF>
     <UseWindowsForms>True</UseWindowsForms>
     <EnableWindowsTargeting>True</EnableWindowsTargeting>
@@ -47,9 +47,9 @@
     <DefineConstants>TRACE;</DefineConstants>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="DevExpress.Win.BonusSkins" VersionOverride="26.1.7" />
-    <PackageReference Include="DevExpress.Win.Demos" VersionOverride="26.1.7" />
-    <PackageReference Include="DevExpress.Win.Design" VersionOverride="26.1.7" />
+    <PackageReference Include="DevExpress.Win.BonusSkins" VersionOverride="26.2.3" />
+    <PackageReference Include="DevExpress.Win.Demos" VersionOverride="26.2.3" />
+    <PackageReference Include="DevExpress.Win.Design" VersionOverride="26.2.3" />
     
     
     
@@ -119,19 +119,6 @@
     </EmbeddedResource>
     <EmbeddedResource Include="Resources\isBlackFridayDiscount.svg" />
     <EmbeddedResource Include="Resources\Actions_Calendar.svg" />
-    <EmbeddedResource Include="Resources\user.svg" />
-    <EmbeddedResource Include="Resources\productSales.svg" />
-    <EmbeddedResource Include="Resources\personalID.svg" />
-    <EmbeddedResource Include="Resources\order_id.svg" />
-    <EmbeddedResource Include="Resources\sum.svg" />
-    <EmbeddedResource Include="Resources\seafood.svg" />
-    <EmbeddedResource Include="Resources\produce.svg" />
-    <EmbeddedResource Include="Resources\meatPoultry.svg" />
-    <EmbeddedResource Include="Resources\grainsCereals.svg" />
-    <EmbeddedResource Include="Resources\dairyProduct.svg" />
-    <EmbeddedResource Include="Resources\confections.svg" />
-    <EmbeddedResource Include="Resources\condiments.svg" />
-    <EmbeddedResource Include="Resources\beverages.svg" />
     <Compile Include="DemoControls.cs" />
     <Compile Include="CodeExamples\Aggr.cs" />
     <Compile Include="CodeExamples\Appearances.cs" />

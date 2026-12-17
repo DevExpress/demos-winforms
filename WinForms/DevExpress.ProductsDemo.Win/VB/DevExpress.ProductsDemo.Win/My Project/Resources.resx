@@ -122,7 +122,7 @@
   </data>
   <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"></assembly>
   <data name="NavigationBar" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\NavigationBar.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\NavigationBar.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="OpentFileQuestion" xml:space="preserve">
     <value>Do you want to open this file?</value>
@@ -161,7 +161,7 @@
     <value>Uncollated</value>
   </data>
   <data name="Close" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Close.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\Close.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="PaperKindTabloid" xml:space="preserve">
     <value>Tabloid</value>
@@ -174,7 +174,7 @@
 Left:	12 mm	Right:	12 mm</value>
   </data>
   <data name="WeatherMap1" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\WeatherMap.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\WeatherMap.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="PageOrientationLandscape" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\PageOrientationLandscape.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
@@ -192,7 +192,7 @@ Left:	12 mm	Right:	12 mm</value>
     <value>Is earlier this week</value>
   </data>
   <data name="low" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\low.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\low.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="CalendarName" xml:space="preserve">
     <value>Calendar</value>
@@ -204,13 +204,13 @@ Left:	12 mm	Right:	12 mm</value>
     <value>..\Resources\Custom_Flag.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="Delete" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Delete.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\Delete.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="NoDate_Flag" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\NoDate_Flag.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="Today1" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Today.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\Today.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="Starting" xml:space="preserve">
     <value>Starting</value>
@@ -234,7 +234,7 @@ Left:	12 mm	Right:	12 mm</value>
     <value>Reminders: {0}</value>
   </data>
   <data name="SortAsc" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\SortAsc.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\SortAsc.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="OneSide" xml:space="preserve">
     <value>Print One Sided</value>
@@ -267,7 +267,7 @@ Left:	12 mm	Right:	12 mm</value>
     <value>..\Resources\Code_Central.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="BO_Cart" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\BO_Cart.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\BO_Cart.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="ExportToCSV_32x32" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\ExportToCSV_32x32.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
@@ -294,7 +294,7 @@ Left:	12 mm	Right:	12 mm</value>
     <value>Dr.</value>
   </data>
   <data name="Action_Export_ToMHT" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Action_Export_ToMHT.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\Action_Export_ToMHT.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="ExportToHTML_32x32" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\ExportToHTML_32x32.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
@@ -333,7 +333,7 @@ Left:	12 mm	Right:	12 mm</value>
     <value>..\Resources\ArrowRight.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="Owner1" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Owner.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\Owner.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="Mail" xml:space="preserve">
     <value>Mail</value>
@@ -342,7 +342,7 @@ Left:	12 mm	Right:	12 mm</value>
     <value>..\Resources\LayoutFlip_16x16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="Mrs1" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Mrs.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\Mrs.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="EditTaskDescription" xml:space="preserve">
     <value>Edit this task.</value>
@@ -351,16 +351,16 @@ Left:	12 mm	Right:	12 mm</value>
     <value>List non-completed tasks and group them by date.</value>
   </data>
   <data name="Overdue" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Overdue.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\Overdue.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="TaskPrioritizedDescription" xml:space="preserve">
     <value>Group tasks by priority.</value>
   </data>
   <data name="NewContact" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\NewContact.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\NewContact.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="reminder1" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\reminder.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\reminder.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="ForwardDescription" xml:space="preserve">
     <value>Forward this item to someone else.</value>
@@ -381,10 +381,10 @@ Left:	12 mm	Right:	12 mm</value>
     <value>MyGroup</value>
   </data>
   <data name="PageOrientationPortrait1" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\PageOrientationPortrait.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\PageOrientationPortrait.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="Fahrenheit" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Fahrenheit.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\Fahrenheit.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="IsEarlierThisYear" xml:space="preserve">
     <value>Is earlier this year</value>
@@ -396,7 +396,7 @@ Left:	12 mm	Right:	12 mm</value>
     <value>Error: could not export appointments</value>
   </data>
   <data name="Professor1" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Professor.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\Professor.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="PaperKind_Executive" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\PaperKind_Executive.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
@@ -426,16 +426,16 @@ Left:	12 mm	Right:	12 mm</value>
     <value>..\Resources\normal.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="Miss1" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Miss.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\Miss.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="LayoutFlip" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\LayoutFlip.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\LayoutFlip.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="reminder" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\reminder.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="PageMarginsModerate1" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\PageMarginsModerate.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\PageMarginsModerate.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="PriorityHigh" xml:space="preserve">
     <value>High</value>
@@ -447,7 +447,7 @@ Left:	12 mm	Right:	12 mm</value>
     <value>..\Resources\WYSIWYGReports.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="Tomorrow_Flag1" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Tomorrow_Flag.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\Tomorrow_Flag.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="Prioritized_32x32" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\Prioritized_32x32.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
@@ -456,7 +456,7 @@ Left:	12 mm	Right:	12 mm</value>
     <value>Rotate the layout of controls.</value>
   </data>
   <data name="WYSIWYGReports1" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\WYSIWYGReports.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\WYSIWYGReports.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="Low16x16" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\Low16x16.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
@@ -465,13 +465,13 @@ Left:	12 mm	Right:	12 mm</value>
     <value>..\Resources\NewContact_16x16.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="Doctor1" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Doctor.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\Doctor.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="Contact_Us" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\Contact_Us.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="GridContacts1" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\GridContacts.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\GridContacts.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="Refresh_16x16" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\Refresh_16x16.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
@@ -489,7 +489,7 @@ Left:	12 mm	Right:	12 mm</value>
     <value>Prof.</value>
   </data>
   <data name="BO_Organization" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\BO_Organization.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\BO_Organization.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="FeedWebinars" xml:space="preserve">
     <value>Webinars</value>
@@ -501,7 +501,7 @@ Left:	12 mm	Right:	12 mm</value>
     <value>279 mm x 431 mm</value>
   </data>
   <data name="EditContact" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\EditContact.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\EditContact.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="UnreadReadDescription" xml:space="preserve">
     <value>If this item is marked as unread mark it as read.
@@ -514,13 +514,13 @@ If this item is marked as read mark it as though you haven't read it yet.</value
     <value>A4</value>
   </data>
   <data name="NewTask" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\NewTask.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\NewTask.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="Personal" xml:space="preserve">
     <value>Personal</value>
   </data>
   <data name="TableStyle1" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\TableStyle.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\TableStyle.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="SearchClearDescription" xml:space="preserve">
     <value>Clear the applied filter.</value>
@@ -538,7 +538,7 @@ If this item is marked as read mark it as though you haven't read it yet.</value
     <value>HTML files (*.html)|*.html</value>
   </data>
   <data name="Ms1" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Ms.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\Ms.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="WinForms" xml:space="preserve">
     <value>WinForms</value>
@@ -547,7 +547,7 @@ If this item is marked as read mark it as though you haven't read it yet.</value
     <value>..\Resources\PaperKind_A6.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="ThisWeek_Flag1" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\ThisWeek_Flag.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\ThisWeek_Flag.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="CSVFilter" xml:space="preserve">
     <value>CSV files (*.vbv)|*.vbv</value>
@@ -588,7 +588,7 @@ If this item is marked as read mark it as though you haven't read it yet.</value
     <value>A5</value>
   </data>
   <data name="Contact_Us1" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Contact_Us.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\Contact_Us.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="NavigationBar_16x16" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\NavigationBar_16x16.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
@@ -597,7 +597,7 @@ If this item is marked as read mark it as though you haven't read it yet.</value
     <value>..\Resources\ExportToText_32x32.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="GridTasks1" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\GridTasks.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\GridTasks.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="FeedGroupMisc" xml:space="preserve">
     <value>Misc</value>
@@ -609,19 +609,19 @@ If this item is marked as read mark it as though you haven't read it yet.</value
     <value>OK</value>
   </data>
   <data name="Custom_Flag1" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Custom_Flag.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\Custom_Flag.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="Action_Export_ToXLSX" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Action_Export_ToXLSX.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\Action_Export_ToXLSX.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="Action_Export_ToCSV" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Action_Export_ToCSV.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\Action_Export_ToCSV.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="Print" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Print.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\Print.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="Plane" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Plane.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\Plane.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="PrintDirectLarge" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\PrintDirectLarge.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
@@ -630,25 +630,25 @@ If this item is marked as read mark it as though you haven't read it yet.</value
     <value>Select columns against which a search is performed.</value>
   </data>
   <data name="Analytics1" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Analytics.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\Analytics.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="Action_Export_ToPDF" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Action_Export_ToPDF.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\Action_Export_ToPDF.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="PaperKind_A51" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\PaperKind_A5.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\PaperKind_A5.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="TaskCategoryOffice" xml:space="preserve">
     <value>Work</value>
   </data>
   <data name="ToDoList" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\ToDoList.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\ToDoList.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="Pivot" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\Pivot.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="NextWeek_Flag1" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\NextWeek_Flag.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\NextWeek_Flag.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="PageMarginsNarrow" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\PageMarginsNarrow.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
@@ -666,7 +666,7 @@ If this item is marked as read mark it as though you haven't read it yet.</value
     <value>Low</value>
   </data>
   <data name="ArrowLeft1" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\ArrowLeft.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\ArrowLeft.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="SaveQuestion" xml:space="preserve">
     <value>Do you want to save changes?</value>
@@ -681,7 +681,7 @@ If this item is marked as read mark it as though you haven't read it yet.</value
     <value>..\Resources\Deferred_32x32.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="PaperKind_A41" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\PaperKind_A4.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\PaperKind_A4.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="ByState_32x32" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\ByState_32x32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
@@ -697,7 +697,7 @@ If this item is marked as read mark it as though you haven't read it yet.</value
 Left:	25 mm	Right:	25 mm</value>
   </data>
   <data name="PageMarginsNarrow1" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\PageMarginsNarrow.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\PageMarginsNarrow.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="PaperKindLegalDescription" xml:space="preserve">
     <value>215 mm x 355 mm</value>
@@ -753,16 +753,16 @@ Left:	25 mm	Right:	25 mm</value>
     <value>Landscape Orientation</value>
   </data>
   <data name="PaperKind_A31" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\PaperKind_A3.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\PaperKind_A3.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="NoDate" xml:space="preserve">
     <value>No Date</value>
   </data>
   <data name="Print1" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Print.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\Print.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="Card" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Card.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\Card.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="NewTaskDescription" xml:space="preserve">
     <value>Create a new task.</value>
@@ -790,7 +790,7 @@ Left:	50 mm	Right:	50 mm</value>
     <value>List overdue tasks.</value>
   </data>
   <data name="Action_Export_ToXls" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Action_Export_ToXls.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\Action_Export_ToXls.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="MarginsModerateDescription" xml:space="preserve">
     <value>Top:	25 mm	Bottom:	25 mm
@@ -809,10 +809,10 @@ Left:	19 mm	Right:	19 mm</value>
     <value>Reply to the sender and all other recipients of this message.</value>
   </data>
   <data name="Deferred" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Deferred.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\Deferred.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="PaperKind_Letter1" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\PaperKind_Letter.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\PaperKind_Letter.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="ExportErrorText" xml:space="preserve">
     <value>An error occurred while exporting</value>
@@ -821,13 +821,13 @@ Left:	19 mm	Right:	19 mm</value>
     <value>Drafts</value>
   </data>
   <data name="PaperKind_Tabloid1" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\PaperKind_Tabloid.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\PaperKind_Tabloid.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="TwoSide" xml:space="preserve">
     <value>Manually Print on Both Sides</value>
   </data>
   <data name="Action_Export_ToHTML" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Action_Export_ToHTML.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\Action_Export_ToHTML.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="PaperKindA3Description" xml:space="preserve">
     <value>296 mm x 420 mm</value>
@@ -845,7 +845,7 @@ Left:	19 mm	Right:	19 mm</value>
     <value>..\Resources\SortAsc_32x32.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="NoDate_Flag1" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\NoDate_Flag.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\NoDate_Flag.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="Scheduler" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\Scheduler.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
@@ -866,7 +866,7 @@ Left:	19 mm	Right:	19 mm</value>
     <value>..\Resources\TableStyle.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="ByState" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\ByState.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\ByState.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="EmailHtml" xml:space="preserve">
     <value>&lt;br&gt;Email: &lt;b&gt;{0}&lt;/b&gt;</value>
@@ -890,7 +890,7 @@ Left:	19 mm	Right:	19 mm</value>
     <value>List all tasks and group them by date.</value>
   </data>
   <data name="PaperKind_Legal1" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\PaperKind_Legal.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\PaperKind_Legal.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="SearchCloseDescription" xml:space="preserve">
     <value>Close the Search tab.</value>
@@ -899,7 +899,7 @@ Left:	19 mm	Right:	19 mm</value>
     <value>..\Resources\Contact_16x16.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="reading1" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\reading.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\reading.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="FeedEngadget" xml:space="preserve">
     <value>Engadget</value>
@@ -917,10 +917,10 @@ Left:	19 mm	Right:	19 mm</value>
     <value>List deferred tasks.</value>
   </data>
   <data name="Spreadsheet1" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Spreadsheet.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\Spreadsheet.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="normal1" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\normal.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\normal.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="TaskStatusInProgress" xml:space="preserve">
     <value>In Progress</value>
@@ -932,19 +932,19 @@ Left:	19 mm	Right:	19 mm</value>
     <value>Error</value>
   </data>
   <data name="PageMarginsWide1" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\PageMarginsWide.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\PageMarginsWide.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="TextFilter" xml:space="preserve">
     <value>Text files (*.txt)|*.txt</value>
   </data>
   <data name="Mr1" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Mr.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\Mr.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="Date" xml:space="preserve">
     <value>Date</value>
   </data>
   <data name="PaperKind_A61" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\PaperKind_A6.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\PaperKind_A6.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="TasksName" xml:space="preserve">
     <value>Tasks</value>
@@ -968,7 +968,7 @@ Left:	19 mm	Right:	19 mm</value>
     <value>..\Resources\Online_Help.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="Online_Help1" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Online_Help.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\Online_Help.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="ContactsName" xml:space="preserve">
     <value>Contacts</value>
@@ -998,7 +998,7 @@ Left:	19 mm	Right:	19 mm</value>
     <value>..\Resources\Overdue_32x32.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="List" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\List.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\List.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="ThisWeek_Flag" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\ThisWeek_Flag.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
@@ -1010,7 +1010,7 @@ Left:	19 mm	Right:	19 mm</value>
     <value>..\Resources\PageMarginsNormal.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="BringRoad" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\BringRoad.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\BringRoad.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="GridTasks" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\GridTasks.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
@@ -1028,10 +1028,10 @@ Left:	19 mm	Right:	19 mm</value>
     <value>Female</value>
   </data>
   <data name="ArrowRight1" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\ArrowRight.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\ArrowRight.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="BringArea" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\BringArea.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\BringArea.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="BirthDateHtml" xml:space="preserve">
     <value>&lt;br&gt;Birth Date: &lt;b&gt;{0:d}&lt;/b&gt;</value>
@@ -1046,7 +1046,7 @@ Left:	19 mm	Right:	19 mm</value>
     <value>Is yesterday</value>
   </data>
   <data name="Action_Export_ToRTF" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Action_Export_ToRTF.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\Action_Export_ToRTF.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="Today_16x16" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\Today_16x16.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
@@ -1061,7 +1061,7 @@ Left:	19 mm	Right:	19 mm</value>
     <value>..\Resources\WordProcessing.png;System.Drawing.Bitmap, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="PageMarginsNormal1" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\PageMarginsNormal.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\PageMarginsNormal.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="NewFirstName" xml:space="preserve">
     <value>First</value>
@@ -1070,7 +1070,7 @@ Left:	19 mm	Right:	19 mm</value>
     <value>Inbox</value>
   </data>
   <data name="Today_Flag1" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Today_Flag.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\Today_Flag.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="EditTask_16x16" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\EditTask_16x16.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
@@ -1094,13 +1094,13 @@ Left:	19 mm	Right:	19 mm</value>
     <value>List contacts in the order of creation.</value>
   </data>
   <data name="PaperKind_Executive1" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\PaperKind_Executive.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\PaperKind_Executive.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="Contact_32x32" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\Contact_32x32.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="PageOrientationLandscape1" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\PageOrientationLandscape.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\PageOrientationLandscape.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="TaskTodayDescription" xml:space="preserve">
     <value>List Today's tasks.</value>
@@ -1112,7 +1112,7 @@ Left:	19 mm	Right:	19 mm</value>
     <value>..\Resources\Mrs.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="BO_Task_Large" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\BO_Task_Large.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\BO_Task_Large.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="EditFeedDescription" xml:space="preserve">
     <value>Edit this feed's settings.</value>
@@ -1133,13 +1133,13 @@ Left:	19 mm	Right:	19 mm</value>
     <value>Completed</value>
   </data>
   <data name="Completed (2)" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Completed (2).svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\Completed (2).svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="Today_32x32" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\Today_32x32.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="Scheduler1" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Scheduler.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\Scheduler.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="SaveAll_32x32" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\SaveAll_32x32.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
@@ -1151,7 +1151,7 @@ Left:	19 mm	Right:	19 mm</value>
     <value>Group contacts by the states.</value>
   </data>
   <data name="important" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\important.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\important.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="ContactTitleMiss" xml:space="preserve">
     <value>Miss</value>
@@ -1166,31 +1166,31 @@ Left:	19 mm	Right:	19 mm</value>
     <value>Edit this contact.</value>
   </data>
   <data name="Action_Export_ToText" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Action_Export_ToText.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\Action_Export_ToText.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="Code_Central1" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Code_Central.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\Code_Central.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="ListByDate" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\ListByDate.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\ListByDate.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="Contact" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Contact.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\Contact.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="Mr" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\Mr.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="Pivot1" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Pivot.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\Pivot.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="BandedReports" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\BandedReports.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\BandedReports.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="FeedNews" xml:space="preserve">
     <value>News</value>
   </data>
   <data name="EditTask" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\EditTask.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\EditTask.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="MarginsModerate" xml:space="preserve">
     <value>Moderate</value>
@@ -1202,7 +1202,7 @@ Left:	19 mm	Right:	19 mm</value>
     <value>Frameworks</value>
   </data>
   <data name="BringRoadDark" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\BringRoadDark.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\BringRoadDark.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="FeedsName" xml:space="preserve">
     <value>Feeds</value>
@@ -1229,16 +1229,16 @@ Left:	19 mm	Right:	19 mm</value>
     <value>List all tasks.</value>
   </data>
   <data name="MemoStyle1" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\MemoStyle.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\MemoStyle.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="Search1" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Search.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\Search.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="HighPriority" xml:space="preserve">
     <value>High priority</value>
   </data>
   <data name="Action_Export_ToImage" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Action_Export_ToImage.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\Action_Export_ToImage.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="DateOutbox" xml:space="preserve">
     <value>Sent</value>
@@ -1268,7 +1268,7 @@ Left:	19 mm	Right:	19 mm</value>
     <value>..\Resources\Important_16x16.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="WordProcessing1" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\WordProcessing.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\WordProcessing.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="AllFilesFilter" xml:space="preserve">
     <value>All files (*.*)|*.*</value>
@@ -1283,13 +1283,13 @@ Left:	19 mm	Right:	19 mm</value>
     <value>&lt;br&gt;Phone: &lt;b&gt;{0}&lt;/b&gt;</value>
   </data>
   <data name="PDFViewer_Preview" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\PDFViewer_Preview.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\PDFViewer_Preview.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="PaperKind_A5" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\PaperKind_A5.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="MultiplePagesLarge1" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\MultiplePagesLarge.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\MultiplePagesLarge.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="reading" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Resources\reading.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
@@ -1301,7 +1301,7 @@ Left:	19 mm	Right:	19 mm</value>
     <value>..\Resources\ExportToPDF_32x32.png;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
   </data>
   <data name="Home" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Home.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\Home.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="MarginsWide" xml:space="preserve">
     <value>Wide</value>
@@ -1316,6 +1316,6 @@ Left:	19 mm	Right:	19 mm</value>
     <value>Delete this contact.</value>
   </data>
   <data name="Celsius" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Celsius.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\Celsius.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
 </root>

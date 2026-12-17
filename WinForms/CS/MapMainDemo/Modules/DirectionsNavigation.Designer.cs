@@ -149,7 +149,7 @@
             this.driveButton.CategoryGuid = new System.Guid("6ffddb2b-9015-4d97-a4c1-91613e0ef537");
             this.driveButton.Enabled = false;
             this.driveButton.Id = 1;
-            this.driveButton.ImageOptions.SvgImage = global::DevExpress.XtraMap.Demos.Properties.Resources.Action_Debug_Start;
+            this.driveButton.ImageOptions.ImageUri.Uri = "xaf/action_debug_start";
             this.driveButton.Name = "driveButton";
             this.driveButton.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.OnDriveButtonClick);
             // 
@@ -158,7 +158,7 @@
             this.clearButton.Caption = "Clear";
             this.clearButton.CategoryGuid = new System.Guid("6ffddb2b-9015-4d97-a4c1-91613e0ef537");
             this.clearButton.Id = 2;
-            this.clearButton.ImageOptions.SvgImage = global::DevExpress.XtraMap.Demos.Properties.Resources.Clear;
+            this.clearButton.ImageOptions.ImageUri.Uri = "xaf/action_close";
             this.clearButton.Name = "clearButton";
             this.clearButton.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.OnClearButtonClick);
             // 
@@ -168,7 +168,7 @@
             this.stopButton.CategoryGuid = new System.Guid("6ffddb2b-9015-4d97-a4c1-91613e0ef537");
             this.stopButton.Enabled = false;
             this.stopButton.Id = 3;
-            this.stopButton.ImageOptions.SvgImage = global::DevExpress.XtraMap.Demos.Properties.Resources.Stop;
+            this.stopButton.ImageOptions.ImageUri.Uri = "windemoicons/mapmaindemo/mapmaindemo_stop";
             this.stopButton.Name = "stopButton";
             this.stopButton.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.OnStopButtonClick);
             // 

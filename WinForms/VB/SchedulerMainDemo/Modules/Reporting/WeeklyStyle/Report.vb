@@ -1,3 +1,4 @@
+Imports System.ComponentModel
 Imports DevExpress.XtraScheduler.Reporting
 
 Namespace DevExpress.XtraScheduler.Demos.Reporting.WeeklyStyle
@@ -12,6 +13,7 @@ Namespace DevExpress.XtraScheduler.Demos.Reporting.WeeklyStyle
             InitializeComponent()
         End Sub
 
+        <DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)>
         Public Property ResourceCount As Integer
             Get
                 Return reportWeekView1.VisibleResourceCount
@@ -22,6 +24,7 @@ Namespace DevExpress.XtraScheduler.Demos.Reporting.WeeklyStyle
             End Set
         End Property
 
+        <DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)>
         Public Property ColumnCount As Integer
             Get
                 Return reportWeekView1.VisibleWeekDayColumnCount

@@ -23,9 +23,7 @@
         /// the contents of this method with the code editor.
         /// </summary>
         private void InitializeComponent() {
-            this.components = new System.ComponentModel.Container();
             DevExpress.XtraEditors.ButtonsPanelControl.ButtonImageOptions buttonImageOptions1 = new DevExpress.XtraEditors.ButtonsPanelControl.ButtonImageOptions();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ModuleBeakForm));
             DevExpress.Utils.SuperToolTip superToolTip1 = new DevExpress.Utils.SuperToolTip();
             DevExpress.Utils.ToolTipItem toolTipItem1 = new DevExpress.Utils.ToolTipItem();
             this.cbeBeakLocation = new DevExpress.XtraEditors.ImageComboBoxEdit();
@@ -57,7 +55,6 @@
             this.layoutControlItem10 = new DevExpress.XtraLayout.LayoutControlItem();
             this.flyoutPanel = new DevExpress.Utils.FlyoutPanel();
             this.flyoutPanelHintLabel = new DevExpress.XtraEditors.LabelControl();
-            this.svgImageCollection1 = new DevExpress.Utils.SvgImageCollection(this.components);
             ((System.ComponentModel.ISupportInitialize)(this.cbeBeakLocation.Properties)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.layoutControl1)).BeginInit();
             this.layoutControl1.SuspendLayout();
@@ -86,7 +83,6 @@
             ((System.ComponentModel.ISupportInitialize)(this.layoutControlItem10)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.flyoutPanel)).BeginInit();
             this.flyoutPanel.SuspendLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.svgImageCollection1)).BeginInit();
             this.SuspendLayout();
             // 
             // cbeBeakLocation
@@ -402,7 +398,7 @@
             this.flyoutPanel.Name = "flyoutPanel";
             this.flyoutPanel.OptionsButtonPanel.AllowGlyphSkinning = true;
             this.flyoutPanel.OptionsButtonPanel.ButtonPanelHeight = 36;
-            buttonImageOptions1.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("buttonImageOptions1.SvgImage")));
+            buttonImageOptions1.ImageUri.Uri = "dashboards/delete";
             buttonImageOptions1.SvgImageSize = new System.Drawing.Size(16, 16);
             toolTipItem1.Text = "Exit";
             superToolTip1.Items.Add(toolTipItem1);
@@ -423,10 +419,6 @@
             this.flyoutPanelHintLabel.Size = new System.Drawing.Size(152, 13);
             this.flyoutPanelHintLabel.TabIndex = 0;
             this.flyoutPanelHintLabel.Text = "You can place any content here";
-            // 
-            // svgImageCollection1
-            // 
-            this.svgImageCollection1.Add("properties", "image://svgimages/setup/properties.svg");
             // 
             // ModuleBeakForm
             // 
@@ -464,7 +456,6 @@
             ((System.ComponentModel.ISupportInitialize)(this.flyoutPanel)).EndInit();
             this.flyoutPanel.ResumeLayout(false);
             this.flyoutPanel.PerformLayout();
-            ((System.ComponentModel.ISupportInitialize)(this.svgImageCollection1)).EndInit();
             this.ResumeLayout(false);
 
         }
@@ -500,6 +491,5 @@
         private XtraLayout.LayoutControlGroup layoutControlGroup4;
         private XtraLayout.LayoutControlItem layoutControlItem10;
         private XtraLayout.EmptySpaceItem emptySpaceItem1;
-        private Utils.SvgImageCollection svgImageCollection1;
     }
 }

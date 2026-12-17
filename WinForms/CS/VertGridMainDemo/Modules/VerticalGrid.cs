@@ -171,8 +171,8 @@ namespace DevExpress.XtraVerticalGrid.Demos {
                 return maxPriceCore.Value;
             }
         }
-        double? maxDiscountCore;
-        protected double MaxDiscount {
+        decimal? maxDiscountCore;
+        protected decimal MaxDiscount {
             get {
                 if(!maxDiscountCore.HasValue) {
                     var orderItems = ((List<VehiclesData.OrderItem>)vGridControl.DataSource);

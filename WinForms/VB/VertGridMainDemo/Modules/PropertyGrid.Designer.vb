@@ -225,7 +225,7 @@ Namespace DevExpress.XtraVerticalGrid.Demos
             Me.tabAppearance.FieldNames.Add("Size.Height")
             Me.tabAppearance.FieldNames.Add("Size.Width")
             Me.tabAppearance.FieldNames.Add("Angle")
-            Me.tabAppearance.ImageOptions.SvgImage = CType((resources.GetObject("tabAppearance.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.tabAppearance.ImageOptions.ImageUri.Uri = "windemoicons/vertgridmaindemo/vertgridmaindemo_tabappearance"
             Me.tabAppearance.ImageOptions.SvgImageSize = New System.Drawing.Size(24, 24)
             Me.tabAppearance.Name = "tabAppearance"
             Me.tabAppearance.UseCaption = False
@@ -235,7 +235,7 @@ Namespace DevExpress.XtraVerticalGrid.Demos
             Me.tabOptions.FieldNames.Add("categoryBehavior")
             Me.tabOptions.FieldNames.Add("categoryExpand___Collapse")
             Me.tabOptions.FieldNames.Add("categoryLayout")
-            Me.tabOptions.ImageOptions.SvgImage = CType((resources.GetObject("tabOptions.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.tabOptions.ImageOptions.ImageUri.Uri = "windemoicons/vertgridmaindemo/vertgridmaindemo_taboptions"
             Me.tabOptions.ImageOptions.SvgImageSize = New System.Drawing.Size(22, 22)
             Me.tabOptions.Name = "tabOptions"
             Me.tabOptions.UseCaption = False

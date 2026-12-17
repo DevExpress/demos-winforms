@@ -19,7 +19,6 @@ Namespace DevExpress.XtraCharts.Demos
         ''' </summary>
         Private Overloads Sub InitializeComponent()
             Me.components = New System.ComponentModel.Container()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.XtraCharts.Demos.BarViewsDemo))
             Dim xyDiagram1 As DevExpress.XtraCharts.XYDiagram = New DevExpress.XtraCharts.XYDiagram()
             Dim sideBySideBarSeriesLabel1 As DevExpress.XtraCharts.SideBySideBarSeriesLabel = New DevExpress.XtraCharts.SideBySideBarSeriesLabel()
             Dim chartTitle1 As DevExpress.XtraCharts.ChartTitle = New DevExpress.XtraCharts.ChartTitle()
@@ -238,8 +237,7 @@ Namespace DevExpress.XtraCharts.Demos
             Me.documentBar.ControlName = "dockPanelBar"
             Me.documentBar.FloatLocation = New System.Drawing.Point(0, 0)
             Me.documentBar.FloatSize = New System.Drawing.Size(200, 200)
-            Me.documentBar.ImageOptions.SvgImage = CType((resources.GetObject("documentBar.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
-            Me.documentBar.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
+            Me.documentBar.ImageOptions.ImageUri.Uri = "chart/charttype_bar"
             Me.documentBar.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.[False]
             Me.documentBar.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.[True]
             Me.documentBar.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.[False]
@@ -250,8 +248,7 @@ Namespace DevExpress.XtraCharts.Demos
             Me.documentStackedBar.ControlName = "dockPanelStackedBar"
             Me.documentStackedBar.FloatLocation = New System.Drawing.Point(0, 0)
             Me.documentStackedBar.FloatSize = New System.Drawing.Size(200, 200)
-            Me.documentStackedBar.ImageOptions.SvgImage = CType((resources.GetObject("documentStackedBar.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
-            Me.documentStackedBar.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
+            Me.documentStackedBar.ImageOptions.ImageUri.Uri = "chart/charttype_barstacked"
             Me.documentStackedBar.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.[False]
             Me.documentStackedBar.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.[True]
             Me.documentStackedBar.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.[False]
@@ -262,8 +259,7 @@ Namespace DevExpress.XtraCharts.Demos
             Me.documentFullStackedBar.ControlName = "dockPanelFullStackedBar"
             Me.documentFullStackedBar.FloatLocation = New System.Drawing.Point(156, 126)
             Me.documentFullStackedBar.FloatSize = New System.Drawing.Size(200, 200)
-            Me.documentFullStackedBar.ImageOptions.SvgImage = CType((resources.GetObject("documentFullStackedBar.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
-            Me.documentFullStackedBar.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
+            Me.documentFullStackedBar.ImageOptions.ImageUri.Uri = "chart/charttype_barstacked100"
             Me.documentFullStackedBar.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.[False]
             Me.documentFullStackedBar.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.[True]
             Me.documentFullStackedBar.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.[False]
@@ -274,8 +270,7 @@ Namespace DevExpress.XtraCharts.Demos
             Me.documentStackedBarSideBySide.ControlName = "dockPanelStackedBarSideBySide"
             Me.documentStackedBarSideBySide.FloatLocation = New System.Drawing.Point(0, 0)
             Me.documentStackedBarSideBySide.FloatSize = New System.Drawing.Size(200, 200)
-            Me.documentStackedBarSideBySide.ImageOptions.SvgImage = CType((resources.GetObject("documentStackedBarSideBySide.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
-            Me.documentStackedBarSideBySide.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
+            Me.documentStackedBarSideBySide.ImageOptions.ImageUri.Uri = "chart/charttype_sidebysidebarstacked"
             Me.documentStackedBarSideBySide.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.[False]
             Me.documentStackedBarSideBySide.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.[True]
             Me.documentStackedBarSideBySide.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.[False]
@@ -286,8 +281,7 @@ Namespace DevExpress.XtraCharts.Demos
             Me.documentFullStackedBarSideBySide.ControlName = "dockPanelFullStackedBarSideBySide"
             Me.documentFullStackedBarSideBySide.FloatLocation = New System.Drawing.Point(0, 0)
             Me.documentFullStackedBarSideBySide.FloatSize = New System.Drawing.Size(200, 200)
-            Me.documentFullStackedBarSideBySide.ImageOptions.SvgImage = CType((resources.GetObject("documentFullStackedBarSideBySide.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
-            Me.documentFullStackedBarSideBySide.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
+            Me.documentFullStackedBarSideBySide.ImageOptions.ImageUri.Uri = "chart/charttype_sidebysidebarstacked100"
             Me.documentFullStackedBarSideBySide.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.[False]
             Me.documentFullStackedBarSideBySide.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.[True]
             Me.documentFullStackedBarSideBySide.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.[False]
@@ -298,8 +292,7 @@ Namespace DevExpress.XtraCharts.Demos
             Me.documentRangeBar.ControlName = "dockPanelRangeBar"
             Me.documentRangeBar.FloatLocation = New System.Drawing.Point(0, 0)
             Me.documentRangeBar.FloatSize = New System.Drawing.Size(200, 200)
-            Me.documentRangeBar.ImageOptions.SvgImage = CType((resources.GetObject("documentRangeBar.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
-            Me.documentRangeBar.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
+            Me.documentRangeBar.ImageOptions.ImageUri.Uri = "chart/charttype_rangebar"
             Me.documentRangeBar.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.[False]
             Me.documentRangeBar.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.[True]
             Me.documentRangeBar.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.[False]
@@ -310,8 +303,7 @@ Namespace DevExpress.XtraCharts.Demos
             Me.documentRangeBarSideBySide.ControlName = "dockPanelRangeBarSideBySide"
             Me.documentRangeBarSideBySide.FloatLocation = New System.Drawing.Point(0, 0)
             Me.documentRangeBarSideBySide.FloatSize = New System.Drawing.Size(200, 200)
-            Me.documentRangeBarSideBySide.ImageOptions.SvgImage = CType((resources.GetObject("documentRangeBarSideBySide.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
-            Me.documentRangeBarSideBySide.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
+            Me.documentRangeBarSideBySide.ImageOptions.ImageUri.Uri = "chart/charttype_sidebysiderangebar"
             Me.documentRangeBarSideBySide.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.[False]
             Me.documentRangeBarSideBySide.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.[True]
             Me.documentRangeBarSideBySide.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.[False]

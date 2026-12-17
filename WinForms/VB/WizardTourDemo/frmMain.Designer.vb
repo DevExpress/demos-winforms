@@ -99,7 +99,6 @@ Namespace DevExpress.XtraWizard.Demos
             Me.wizardControl1.ImageOptions.ImageWidth = 200
             Me.wizardControl1.Name = "wizardControl1"
             Me.wizardControl1.Pages.AddRange(New DevExpress.XtraWizard.BaseWizardPage() {Me.welcomeWizardPage1, Me.wpPlayTune, Me.wpLongText, Me.wpQuestion, Me.wpNoAnswer, Me.wpProgress, Me.wpRobotTest, Me.completionWizardPage1})
-            Me.wizardControl1.Size = New System.Drawing.Size(677, 432)
             AddHandler Me.wizardControl1.SelectedPageChanged, New DevExpress.XtraWizard.WizardPageChangedEventHandler(AddressOf Me.wizardControl1_SelectedPageChanged)
             AddHandler Me.wizardControl1.SelectedPageChanging, New DevExpress.XtraWizard.WizardPageChangingEventHandler(AddressOf Me.wizardControl1_SelectedPageChanging)
             AddHandler Me.wizardControl1.CancelClick, New System.ComponentModel.CancelEventHandler(AddressOf Me.wizardControl1_CancelClick)

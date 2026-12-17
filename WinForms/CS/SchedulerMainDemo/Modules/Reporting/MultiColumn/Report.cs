@@ -1,4 +1,5 @@
-using System;
+﻿using System;
+using System.ComponentModel;
 using DevExpress.XtraScheduler.Reporting;
 
 namespace DevExpress.XtraScheduler.Demos.Reporting.MultiColumn
@@ -12,6 +13,7 @@ namespace DevExpress.XtraScheduler.Demos.Reporting.MultiColumn
 
 			InitializeComponent();
 		}
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public int VisibleWeekDayColumnCount {
 			get { return reportWeekView1.VisibleWeekDayColumnCount; }
             set {
@@ -21,6 +23,7 @@ namespace DevExpress.XtraScheduler.Demos.Reporting.MultiColumn
                 OnVisibleWeekDayColumnCountChanged();
             }
 		}
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public ColumnArrangementMode ColumnArrangement { 
             get { return reportWeekView1.ColumnArrangement; }
             set { reportWeekView1.ColumnArrangement = value; }

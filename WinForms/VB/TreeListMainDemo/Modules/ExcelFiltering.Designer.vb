@@ -25,7 +25,6 @@ Namespace DevExpress.XtraTreeList.Demos
         ''' the contents of this method with the code editor.
         ''' </summary>
         Private Sub InitializeComponent()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.XtraTreeList.Demos.ExcelFiltering))
             Dim treeListFormatRule1 As DevExpress.XtraTreeList.StyleFormatConditions.TreeListFormatRule = New DevExpress.XtraTreeList.StyleFormatConditions.TreeListFormatRule()
             Dim formatConditionRuleIconSet1 As DevExpress.XtraEditors.FormatConditionRuleIconSet = New DevExpress.XtraEditors.FormatConditionRuleIconSet()
             Dim formatConditionIconSet1 As DevExpress.XtraEditors.FormatConditionIconSet = New DevExpress.XtraEditors.FormatConditionIconSet()
@@ -83,7 +82,7 @@ Namespace DevExpress.XtraTreeList.Demos
             ' 
             Me.bcDiscount.ColumnEdit = Me.textEditForDiscount
             Me.bcDiscount.FieldName = "Discount"
-            Me.bcDiscount.ImageOptions.SvgImage = CType((resources.GetObject("bcDiscount.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.bcDiscount.ImageOptions.ImageUri.Uri = "icon%20builder/actions_rating"
             Me.bcDiscount.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.bcDiscount.Name = "bcDiscount"
             Me.bcDiscount.Visible = True

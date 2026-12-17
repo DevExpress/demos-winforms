@@ -35,7 +35,7 @@ namespace DevExpress.AI.Demos {
         }
 
         protected AIChatModuleOptionsBase Options { get; }
-        protected AIChatControl ChatControl => aiChatControl;
+        protected override AIChatControl ChatControl => aiChatControl;
 
         protected virtual string ToolsChatClientServiceKey { get; } = null;
         protected virtual string SystemMessage { get; } = null;
@@ -47,9 +47,6 @@ namespace DevExpress.AI.Demos {
             }
         }
 
-        protected override void UpdatePaddings() {
-            UpdateBottomSpacings(lciUcDisclaimerPanel1, ucDisclaimerPanel1.RoundedPanelOffset);
-        }
         protected override void OnLookAndFeelChanged() {
             base.OnLookAndFeelChanged();
             UpdatePanelControlBackColor();

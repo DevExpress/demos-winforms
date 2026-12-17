@@ -3,7 +3,7 @@
   <PropertyGroup>
     <ProjectGuid>{0ADC9C68-9288-06CD-06D0-01F7D1FFD8B6}</ProjectGuid>
     <EnableDefaultItems>False</EnableDefaultItems>
-    <TargetFramework>net8.0-windows</TargetFramework>
+    <TargetFramework>net10.0-windows</TargetFramework>
     <UseWPF>True</UseWPF>
     <UseWindowsForms>True</UseWindowsForms>
     <EnableWindowsTargeting>True</EnableWindowsTargeting>
@@ -45,10 +45,10 @@
     <DefineConstants>TRACE;</DefineConstants>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="DevExpress.Win.BonusSkins" VersionOverride="26.1.7" />
-    <PackageReference Include="DevExpress.Document.Processor" VersionOverride="26.1.7" />
-    <PackageReference Include="DevExpress.Win.Demos" VersionOverride="26.1.7" />
-    <PackageReference Include="DevExpress.Win.Design" VersionOverride="26.1.7" />
+    <PackageReference Include="DevExpress.Win.BonusSkins" VersionOverride="26.2.3" />
+    <PackageReference Include="DevExpress.Document.Processor" VersionOverride="26.2.3" />
+    <PackageReference Include="DevExpress.Win.Demos" VersionOverride="26.2.3" />
+    <PackageReference Include="DevExpress.Win.Design" VersionOverride="26.2.3" />
     
     
     
@@ -413,11 +413,6 @@
   <ItemGroup>
     <EmbeddedResource Include="Resources\Flag.png" />
     <EmbeddedResource Include="Resources\Mine.png" />
-    <EmbeddedResource Include="Resources\Save.svg" />
-    <EmbeddedResource Include="Resources\ManyPages.svg" />
-    <EmbeddedResource Include="Resources\WholePage.svg" />
-    <EmbeddedResource Include="Resources\SaveXLSX.svg" />
-    <EmbeddedResource Include="Resources\SaveXLS.svg" />
     <None Include="app.config" />
     <None Include="connectionStrings.config">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>

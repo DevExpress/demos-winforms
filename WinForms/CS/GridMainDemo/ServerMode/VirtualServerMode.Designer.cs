@@ -487,7 +487,7 @@
             this.bcSalesID.Caption = "<b>Sales ID</b>";
             this.bcSalesID.ColumnEdit = this.repositoryItemHypertextLabel1;
             this.bcSalesID.FieldName = "SalesID";
-            this.bcSalesID.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("bcSalesID.ImageOptions.SvgImage")));
+            this.bcSalesID.ImageOptions.ImageUri.Uri = "business%20objects/bo_price";
             this.bcSalesID.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.bcSalesID.Name = "bcSalesID";
             this.bcSalesID.OptionsColumn.AllowEdit = false;

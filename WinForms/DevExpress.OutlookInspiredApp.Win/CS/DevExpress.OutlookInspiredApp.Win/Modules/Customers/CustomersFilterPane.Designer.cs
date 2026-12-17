@@ -36,8 +36,7 @@ namespace DevExpress.DevAV.Modules {
             
             
             this.btnNewCustomer.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.btnNewCustomer.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.btnNewCustomer.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.NewCustomer.svg?Size=16x16";
+            this.btnNewCustomer.ImageOptions.ImageUri.Uri = "icon/user_add_green;Size16";
             this.btnNewCustomer.Location = new System.Drawing.Point(0, 0);
             this.btnNewCustomer.Name = "btnNewCustomer";
             this.btnNewCustomer.Size = new System.Drawing.Size(315, 28);

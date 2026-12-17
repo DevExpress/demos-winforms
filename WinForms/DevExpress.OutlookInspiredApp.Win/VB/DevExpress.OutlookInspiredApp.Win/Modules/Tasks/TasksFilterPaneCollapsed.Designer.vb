@@ -60,10 +60,8 @@ Namespace DevExpress.DevAV.Modules
             Me.navigationBar.ShowPeekFormOnItemHover = False
             Me.navigationBar.Size = New System.Drawing.Size(46, 550)
             Me.navigationBar.TabIndex = 2
-            Me.btnNew.Image = Global.DevExpress.DevAV.Properties.Resources.icon_new_employee_16
             Me.btnNew.ImageLocation = DevExpress.XtraEditors.ImageLocation.MiddleCenter
-            Me.btnNew.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.btnNew.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.NewEmploye.svg?Size=16x16"
+            Me.btnNew.ImageUri.Uri = "icon/user_add;Size16"
             Me.btnNew.Location = New System.Drawing.Point(12, 12)
             Me.btnNew.Name = "btnNew"
             Me.btnNew.Size = New System.Drawing.Size(46, 22)

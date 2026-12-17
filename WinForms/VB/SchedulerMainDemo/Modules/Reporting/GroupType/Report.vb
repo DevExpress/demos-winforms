@@ -1,3 +1,4 @@
+Imports System.ComponentModel
 Imports DevExpress.XtraScheduler.Reporting
 
 Namespace DevExpress.XtraScheduler.Demos.Reporting.GroupType
@@ -12,6 +13,7 @@ Namespace DevExpress.XtraScheduler.Demos.Reporting.GroupType
             InitializeComponent()
         End Sub
 
+        <DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)>
         Public Property GroupType As SchedulerGroupType
             Get
                 Return reportWeekView1.GroupType

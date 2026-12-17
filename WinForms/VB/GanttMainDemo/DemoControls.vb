@@ -1,12 +1,10 @@
 Imports DevExpress.DXperience.Demos
-Imports DevExpress.Utils
 Imports DevExpress.Utils.Svg
 Imports DevExpress.XtraBars
 Imports DevExpress.XtraBars.Ribbon
 Imports DevExpress.XtraEditors
 Imports System
 Imports System.IO
-Imports System.Reflection
 Imports System.Windows.Forms
 Imports DevExpress.Internal
 Imports DevExpress.XtraGantt.Printing
@@ -18,15 +16,15 @@ Namespace DevExpress.XtraGantt.Demos
     Public Class GanttRibbonMenuManager
         Inherits RibbonMenuManager
 
-        Const AllowResizeImageName As String = "AllowResize"
+        Const AllowResizeImageUri As String = "richedit/reviewingpane"
 
-        Const FixedPanelImageName As String = "FixedPanel"
+        Const FixedPanelImageUri As String = "outlook%20inspired/icon_scale"
 
-        Const PanelVisibilityImageName As String = "PanelVisibility"
+        Const PanelVisibilityImageUri As String = "windemoicons/ganttmaindemo/ganttmaindemo_panelvisibility"
 
-        Const ShowCriticalPathImageName As String = "ShowCriticalPath"
+        Const ShowCriticalPathImageUri As String = "windemoicons/ganttmaindemo/ganttmaindemo_criticalpath"
 
-        Const TimelinePositionImageName As String = "TimelinePosition"
+        Const TimelinePositionImageUri As String = "windemoicons/ganttmaindemo/ganttmaindemo_timelineposition"
 
         Private bsiFixedPanel As BarSubItem
 
@@ -62,8 +60,6 @@ Namespace DevExpress.XtraGantt.Demos
 
         Private ganttControl As GanttControl
 
-        Private svgImagesCore As SvgImageCollection
-
         Public Sub New(ByVal form As RibbonMainForm)
             MyBase.New(form)
             CreateViewMenu(form.ReservGroup1, form.Ribbon)
@@ -80,7 +76,7 @@ Namespace DevExpress.XtraGantt.Demos
             ribbonControl.Items.Add(bbiAllowResize)
             pageGroup.ItemLinks.Add(bbiAllowResize)
             bbiAllowResize.Down = True
-            bbiAllowResize.ImageOptions.SvgImage = SvgImages(AllowResizeImageName)
+            bbiAllowResize.ImageOptions.ImageUri.Uri = AllowResizeImageUri
         End Sub
 
         Private Function CreateBarCheckItem(ByVal parentItem As BarSubItem, ByVal name As Object, ByVal groupIndex As Integer, ByVal handler As ItemClickEventHandler, ByVal Optional checked As Boolean = False, ByVal Optional image As SvgImage = Nothing) As BarCheckItem
@@ -102,7 +98,7 @@ Namespace DevExpress.XtraGantt.Demos
 
         Private Sub CreateFixedPanelCheckItem(ByVal group As RibbonPageGroup, ByVal ribbonControl As RibbonControl)
             bsiFixedPanel = New BarSubItem(Manager, "Fixed Panel")
-            bsiFixedPanel.ImageOptions.SvgImage = SvgImages(FixedPanelImageName)
+            bsiFixedPanel.ImageOptions.ImageUri.Uri = FixedPanelImageUri
             ribbonControl.Items.Add(bsiFixedPanel)
             group.ItemLinks.Add(bsiFixedPanel)
             bciFixedPanelDefault = CreateBarCheckItem(bsiFixedPanel, GanttFixedPanel.Default, 2, New ItemClickEventHandler(AddressOf OnFixedPanelItemClick))
@@ -117,7 +113,7 @@ Namespace DevExpress.XtraGantt.Demos
 
         Private Sub CreatePanelVisibilityItem(ByVal pageGroup As RibbonPageGroup, ByVal ribbonControl As RibbonControl)
             bsiPanelVisibility = New BarSubItem(Manager, "Panel Visibility")
-            bsiPanelVisibility.ImageOptions.SvgImage = SvgImages(PanelVisibilityImageName)
+            bsiPanelVisibility.ImageOptions.ImageUri.Uri = PanelVisibilityImageUri
             ribbonControl.Items.Add(bsiPanelVisibility)
             pageGroup.ItemLinks.Add(bsiPanelVisibility)
             bciPanelVisibilityDefault = CreateBarCheckItem(bsiPanelVisibility, GanttPanelVisibility.Default, 1, New ItemClickEventHandler(AddressOf OnPanelVisibilityItemClick))
@@ -132,7 +128,7 @@ Namespace DevExpress.XtraGantt.Demos
 
         Private Sub CreateTimelinePositionItem(ByVal pageGroup As RibbonPageGroup, ByVal ribbonControl As RibbonControl)
             bsiTimelinePosition = New BarSubItem(Manager, "Timeline Position")
-            bsiTimelinePosition.ImageOptions.SvgImage = SvgImages(TimelinePositionImageName)
+            bsiTimelinePosition.ImageOptions.ImageUri.Uri = TimelinePositionImageUri
             ribbonControl.Items.Add(bsiTimelinePosition)
             pageGroup.ItemLinks.Add(bsiTimelinePosition)
             bciTimelinePositionTop = CreateBarCheckItem(bsiTimelinePosition, TimelinePosition.Top, 1, New ItemClickEventHandler(AddressOf OnTimelinePositionClick))
@@ -158,7 +154,7 @@ Namespace DevExpress.XtraGantt.Demos
             ribbonControl.Items.Add(bbiShowCriticalPath)
             pageGroup.ItemLinks.Add(bbiShowCriticalPath)
             bbiShowCriticalPath.Down = True
-            bbiShowCriticalPath.ImageOptions.SvgImage = SvgImages(ShowCriticalPathImageName)
+            bbiShowCriticalPath.ImageOptions.ImageUri.Uri = ShowCriticalPathImageUri
         End Sub
 
         Private Sub RefreshViewMenuItems()
@@ -204,22 +200,6 @@ Namespace DevExpress.XtraGantt.Demos
             Get
                 If ganttControl IsNot Nothing Then Return ganttControl.OptionsView
                 Return Nothing
-            End Get
-        End Property
-
-        Private ReadOnly Property SvgImages As SvgImageCollection
-            Get
-                If svgImagesCore Is Nothing Then
-                    svgImagesCore = New SvgImageCollection()
-                    Dim assembly As Assembly = GetType(GanttRibbonMenuManager).Assembly
-                    svgImagesCore.Add(PanelVisibilityImageName, SvgImage.FromStream(ResourceImageHelperCore.FindStream("DevExpress.XtraGantt.Demos.Resources.PanelVisibility.svg", assembly)))
-                    svgImagesCore.Add(FixedPanelImageName, SvgImage.FromStream(ResourceImageHelperCore.FindStream("DevExpress.XtraGantt.Demos.Resources.FixedPanel.svg", assembly)))
-                    svgImagesCore.Add(AllowResizeImageName, SvgImage.FromStream(ResourceImageHelperCore.FindStream("DevExpress.XtraGantt.Demos.Resources.AllowResize.svg", assembly)))
-                    svgImagesCore.Add(ShowCriticalPathImageName, SvgImage.FromStream(ResourceImageHelperCore.FindStream("DevExpress.XtraGantt.Demos.Resources.CriticalPath.svg", assembly)))
-                    svgImagesCore.Add(TimelinePositionImageName, SvgImage.FromStream(ResourceImageHelperCore.FindStream("DevExpress.XtraGantt.Demos.Resources.TimelinePosition.svg", assembly)))
-                End If
-
-                Return svgImagesCore
             End Get
         End Property
 

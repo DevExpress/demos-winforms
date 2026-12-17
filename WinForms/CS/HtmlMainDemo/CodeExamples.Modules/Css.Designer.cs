@@ -24,16 +24,8 @@ namespace DevExpress.HTML.Demos {
         /// the contents of this method with the code editor.
         /// </summary>
         private void InitializeComponent() {
-            this.SuspendLayout();
-            // 
-            // Css
-            // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
+            components = new System.ComponentModel.Container();
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.Name = "Css";
-            this.Size = new System.Drawing.Size(379, 312);
-            this.ResumeLayout(false);
-
         }
 
         #endregion

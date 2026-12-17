@@ -460,7 +460,7 @@
   <data name="icbStatus.Size" type="System.Drawing.Size, System.Drawing">
     <value>181, 20</value>
   </data>
-  <assembly alias="DevExpress.Utils.v26.1" name="DevExpress.Utils.v26.1, Culture=neutral"></assembly>
+  <assembly alias="DevExpress.Utils.v26.2" name="DevExpress.Utils.v26.2, Culture=neutral"></assembly>
   <data name="sePercentComplete.Location" type="System.Drawing.Point, System.Drawing">
     <value>12, 60</value>
   </data>

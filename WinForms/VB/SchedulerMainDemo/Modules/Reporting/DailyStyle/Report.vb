@@ -1,4 +1,5 @@
 Imports System
+Imports System.ComponentModel
 Imports DevExpress.XtraScheduler.Reporting
 
 Namespace DevExpress.XtraScheduler.Demos.Reporting.DailyStyle
@@ -13,6 +14,7 @@ Namespace DevExpress.XtraScheduler.Demos.Reporting.DailyStyle
             InitializeComponent()
         End Sub
 
+        <DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)>
         Public Property GroupType As SchedulerGroupType
             Get
                 Return reportDayView1.GroupType
@@ -23,6 +25,7 @@ Namespace DevExpress.XtraScheduler.Demos.Reporting.DailyStyle
             End Set
         End Property
 
+        <DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)>
         Public Property VisibleResourceCount As Integer
             Get
                 Return reportDayView1.VisibleResourceCount
@@ -33,6 +36,7 @@ Namespace DevExpress.XtraScheduler.Demos.Reporting.DailyStyle
             End Set
         End Property
 
+        <DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)>
         Public Property TimeScale As TimeSpan
             Get
                 Return dayViewTimeCells1.TimeScale
@@ -43,6 +47,7 @@ Namespace DevExpress.XtraScheduler.Demos.Reporting.DailyStyle
             End Set
         End Property
 
+        <DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)>
         Public Property VisibleTime As TimeOfDayInterval
             Get
                 Return dayViewTimeCells1.VisibleTime
@@ -53,6 +58,7 @@ Namespace DevExpress.XtraScheduler.Demos.Reporting.DailyStyle
             End Set
         End Property
 
+        <DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)>
         Public Property PrintAllAppointments As Boolean
             Get
                 Return dayViewTimeCells1.ExtraCells.Visible
@@ -63,6 +69,7 @@ Namespace DevExpress.XtraScheduler.Demos.Reporting.DailyStyle
             End Set
         End Property
 
+        <DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)>
         Public Property VisibleDayCount As Integer
             Get
                 Return reportDayView1.VisibleDayCount

@@ -9,7 +9,6 @@ Namespace DevExpress.AI.Demos
         Public Sub New()
             InitializeComponent()
             InitUserRoles()
-            UpdatePaddings()
         End Sub
 
         Private Sub InitUserRoles()
@@ -23,10 +22,6 @@ Namespace DevExpress.AI.Demos
             Dim behavior = behaviorManager1.GetBehavior(Of SmartAutoCompleteBehavior)(memoEdit1)
             behavior.Properties.UserRole = role.Description
             labelControl1.Text = role.Description
-        End Sub
-
-        Protected Overrides Sub UpdatePaddings()
-            UpdateBottomSpacings(lciUcDisclaimerPanel1, ucDisclaimerPanel1.RoundedPanelOffset)
         End Sub
     End Class
 

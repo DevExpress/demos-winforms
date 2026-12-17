@@ -11,10 +11,6 @@ namespace DevExpress.AI.Demos {
         public PromptToExpressionAIModule() {
             InitializeComponent();
             InitGridControl();
-            UpdatePaddings();
-        }
-        protected override void UpdatePaddings() {
-            UpdateBottomSpacings(lciUcDisclaimerPanel1, ucDisclaimerPanel1.RoundedPanelOffset);
         }
         void InitGridControl() {
             gridControl1.DataSource = PromptToExpressionDataHelper.GetData(30);

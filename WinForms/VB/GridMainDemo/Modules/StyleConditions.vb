@@ -35,7 +35,10 @@ Namespace DevExpress.XtraGrid.Demos
 
         Protected Overrides Function InitNWindXMLData(ByVal dataFileName As String) As DataSet
             Dim ds As DataSet = New DataSet()
-            ds.ReadXml(dataFileName)
+            ' The file declares Discount as float. Load it as decimal to keep money calculations exact.
+            ds.ReadXmlSchema(dataFileName)
+            ds.Tables("Order Details").Columns("Discount").DataType = GetType(Decimal)
+            ds.ReadXml(dataFileName, XmlReadMode.IgnoreSchema)
             gcProducts.DataSource = ds.Tables("Order Details")
             repositoryItemLookUpEdit1.DataSource = ds.Tables("Products")
             Return ds

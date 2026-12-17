@@ -27,7 +27,6 @@ Namespace DevExpress.XtraGrid.Demos
         ''' the contents of this method with the code editor.
         ''' </summary>
         Private Sub InitializeComponent()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.XtraGrid.Demos.MasterDetailSimple))
             Dim gridLevelNode1 As DevExpress.XtraGrid.GridLevelNode = New DevExpress.XtraGrid.GridLevelNode()
             Me.gridView2 = New DevExpress.XtraGrid.Views.Grid.GridView()
             Me.colProductName = New DevExpress.XtraGrid.Columns.GridColumn()
@@ -139,7 +138,7 @@ Namespace DevExpress.XtraGrid.Demos
             Me.colUnitPrice.DisplayFormat.FormatString = "c"
             Me.colUnitPrice.DisplayFormat.FormatType = DevExpress.Utils.FormatType.Numeric
             Me.colUnitPrice.FieldName = "UnitPrice"
-            Me.colUnitPrice.ImageOptions.SvgImage = CType((resources.GetObject("colUnitPrice.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.colUnitPrice.ImageOptions.ImageUri.Uri = "dashboards/currency"
             Me.colUnitPrice.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.colUnitPrice.Name = "colUnitPrice"
             Me.colUnitPrice.Visible = True
@@ -244,7 +243,7 @@ Namespace DevExpress.XtraGrid.Demos
             ' colCategoryName
             ' 
             Me.colCategoryName.FieldName = "CategoryName"
-            Me.colCategoryName.ImageOptions.SvgImage = CType((resources.GetObject("colCategoryName.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.colCategoryName.ImageOptions.ImageUri.Uri = "icon%20builder/actions_rating"
             Me.colCategoryName.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.colCategoryName.Name = "colCategoryName"
             Me.colCategoryName.Visible = True

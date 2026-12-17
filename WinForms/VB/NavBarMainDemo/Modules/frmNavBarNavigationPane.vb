@@ -120,10 +120,22 @@ Namespace DevExpress.XtraNavBar.Demos
             End If
         End Sub
 
+        Private groupImageIndex As Integer = -1
+
         Private Sub ActiveGroupChanged(ByVal caption As String, ByVal index As Integer)
             label1.Text = caption
-            pictureEdit1.SvgImage = svgImageCollection2(index)
+            groupImageIndex = index
+            UpdateGroupImage()
             ShowPanel(caption)
+        End Sub
+
+        Private Sub UpdateGroupImage()
+            If groupImageIndex >= 0 Then pictureEdit1.SvgImage = svgImageCollection2(groupImageIndex)
+        End Sub
+
+        Protected Overrides Sub OnLookAndFeelChanged()
+            MyBase.OnLookAndFeelChanged()
+            UpdateGroupImage()
         End Sub
 
         Private Sub navBarItem_LinkClicked(ByVal sender As Object, ByVal e As NavBarLinkEventArgs)

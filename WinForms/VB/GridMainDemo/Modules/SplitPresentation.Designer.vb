@@ -27,8 +27,6 @@ Namespace DevExpress.XtraGrid.Demos
         Private Sub InitializeComponent()
             Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.XtraGrid.Demos.SplitPresentation))
             Me.layoutControl1 = New DevExpress.XtraLayout.LayoutControl()
-            Me.sbRemoveSplit = New DevExpress.XtraEditors.SimpleButton()
-            Me.sbSplit = New DevExpress.XtraEditors.SimpleButton()
             Me.gridSplitContainer2 = New DevExpress.XtraGrid.GridSplitContainer()
             Me.gridControl2 = New DevExpress.XtraGrid.GridControl()
             Me.gridView2 = New DevExpress.XtraGrid.Views.Grid.GridView()
@@ -47,6 +45,8 @@ Namespace DevExpress.XtraGrid.Demos
             Me.colStatus = New DevExpress.XtraGrid.Columns.GridColumn()
             Me.colPhoto = New DevExpress.XtraGrid.Columns.GridColumn()
             Me.repositoryItemPictureEdit1 = New DevExpress.XtraEditors.Repository.RepositoryItemPictureEdit()
+            Me.sbRemoveSplit = New DevExpress.XtraEditors.SimpleButton()
+            Me.sbSplit = New DevExpress.XtraEditors.SimpleButton()
             Me.lcInfo = New DevExpress.XtraEditors.LabelControl()
             Me.editInterestRate = New DevExpress.XtraEditors.ImageComboBoxEdit()
             Me.editTermOfLoan = New DevExpress.XtraEditors.ImageComboBoxEdit()
@@ -119,9 +119,9 @@ Namespace DevExpress.XtraGrid.Demos
             ' layoutControl1
             ' 
             Me.layoutControl1.AllowCustomization = False
+            Me.layoutControl1.Controls.Add(Me.gridSplitContainer2)
             Me.layoutControl1.Controls.Add(Me.sbRemoveSplit)
             Me.layoutControl1.Controls.Add(Me.sbSplit)
-            Me.layoutControl1.Controls.Add(Me.gridSplitContainer2)
             Me.layoutControl1.Controls.Add(Me.lcInfo)
             Me.layoutControl1.Controls.Add(Me.editInterestRate)
             Me.layoutControl1.Controls.Add(Me.editTermOfLoan)
@@ -134,20 +134,6 @@ Namespace DevExpress.XtraGrid.Demos
             Me.layoutControl1.OptionsCustomizationForm.DesignTimeCustomizationFormPositionAndSize = New System.Drawing.Rectangle(695, 284, 450, 350)
             Me.layoutControl1.OptionsView.UseParentAutoScaleFactor = True
             Me.layoutControl1.Root = Me.layoutControlGroup1
-            ' 
-            ' sbRemoveSplit
-            ' 
-            resources.ApplyResources(Me.sbRemoveSplit, "sbRemoveSplit")
-            Me.sbRemoveSplit.Name = "sbRemoveSplit"
-            Me.sbRemoveSplit.StyleController = Me.layoutControl1
-            AddHandler Me.sbRemoveSplit.Click, New System.EventHandler(AddressOf Me.sbRemoveSplit_Click)
-            ' 
-            ' sbSplit
-            ' 
-            resources.ApplyResources(Me.sbSplit, "sbSplit")
-            Me.sbSplit.Name = "sbSplit"
-            Me.sbSplit.StyleController = Me.layoutControl1
-            AddHandler Me.sbSplit.Click, New System.EventHandler(AddressOf Me.sbSplit_Click)
             ' 
             ' gridSplitContainer2
             ' 
@@ -291,6 +277,20 @@ Namespace DevExpress.XtraGrid.Demos
             ' 
             Me.repositoryItemPictureEdit1.Name = "repositoryItemPictureEdit1"
             Me.repositoryItemPictureEdit1.SizeMode = DevExpress.XtraEditors.Controls.PictureSizeMode.Squeeze
+            ' 
+            ' sbRemoveSplit
+            ' 
+            resources.ApplyResources(Me.sbRemoveSplit, "sbRemoveSplit")
+            Me.sbRemoveSplit.Name = "sbRemoveSplit"
+            Me.sbRemoveSplit.StyleController = Me.layoutControl1
+            AddHandler Me.sbRemoveSplit.Click, New System.EventHandler(AddressOf Me.sbRemoveSplit_Click)
+            ' 
+            ' sbSplit
+            ' 
+            resources.ApplyResources(Me.sbSplit, "sbSplit")
+            Me.sbSplit.Name = "sbSplit"
+            Me.sbSplit.StyleController = Me.layoutControl1
+            AddHandler Me.sbSplit.Click, New System.EventHandler(AddressOf Me.sbSplit_Click)
             ' 
             ' lcInfo
             ' 

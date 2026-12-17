@@ -26,7 +26,6 @@ Namespace DevExpress.XtraTreeList.Demos
         ''' </summary>
         Private Sub InitializeComponent()
             Me.components = New System.ComponentModel.Container()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.XtraTreeList.Demos.HierarchyColumn))
             Dim treeListFormatRule1 As DevExpress.XtraTreeList.StyleFormatConditions.TreeListFormatRule = New DevExpress.XtraTreeList.StyleFormatConditions.TreeListFormatRule()
             Dim formatConditionRuleDataBar1 As DevExpress.XtraEditors.FormatConditionRuleDataBar = New DevExpress.XtraEditors.FormatConditionRuleDataBar()
             Me.statusColumn = New DevExpress.XtraTreeList.Columns.TreeListColumn()
@@ -79,7 +78,7 @@ Namespace DevExpress.XtraTreeList.Demos
             Me.completedColumn.FieldName = "IsCompleted"
             Me.completedColumn.Fixed = DevExpress.XtraTreeList.Columns.FixedStyle.Left
             Me.completedColumn.ImageOptions.Alignment = System.Drawing.StringAlignment.Center
-            Me.completedColumn.ImageOptions.SvgImage = CType((resources.GetObject("completedColumn.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.completedColumn.ImageOptions.ImageUri.Uri = "windemoicons/windemo_completedcolumn"
             Me.completedColumn.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.completedColumn.MaxWidth = 33
             Me.completedColumn.MinWidth = 33
@@ -105,14 +104,14 @@ Namespace DevExpress.XtraTreeList.Demos
             ' 
             ' svgImageCollection
             ' 
-            Me.svgImageCollection.Add("YellowFlag", CType((resources.GetObject("svgImageCollection.YellowFlag")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection.Add("RedFlag", CType((resources.GetObject("svgImageCollection.RedFlag")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection.Add("apply", "image://devav/actions/apply.svg")
-            Me.svgImageCollection.Add("show", "image://devav/actions/show.svg")
-            Me.svgImageCollection.Add("bookmark", CType((resources.GetObject("svgImageCollection.bookmark")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection.Add("GreenFlag", CType((resources.GetObject("svgImageCollection.GreenFlag")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection.Add("IndentDecrease", CType((resources.GetObject("svgImageCollection.IndentDecrease")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection.Add("IndentIncrease", CType((resources.GetObject("svgImageCollection.IndentIncrease")), DevExpress.Utils.Svg.SvgImage))
+            Me.svgImageCollection.Add("YellowFlag", "windemoicons/windemo_yellowflag")
+            Me.svgImageCollection.Add("RedFlag", "windemoicons/windemo_redflag")
+            Me.svgImageCollection.Add("apply", "windemoicons/windemo_completedcolumn")
+            Me.svgImageCollection.Add("show", "windemoicons/windemo_descriptioncolumn")
+            Me.svgImageCollection.Add("bookmark", "windemoicons/windemo_bookmark")
+            Me.svgImageCollection.Add("GreenFlag", "windemoicons/treelistmaindemo/treelistmaindemo_greenflag")
+            Me.svgImageCollection.Add("IndentDecrease", "format/indentdecrease")
+            Me.svgImageCollection.Add("IndentIncrease", "format/indentincrease")
             ' 
             ' priorityColumn
             ' 
@@ -120,7 +119,7 @@ Namespace DevExpress.XtraTreeList.Demos
             Me.priorityColumn.FieldName = "Priority"
             Me.priorityColumn.Fixed = DevExpress.XtraTreeList.Columns.FixedStyle.Left
             Me.priorityColumn.ImageOptions.Alignment = System.Drawing.StringAlignment.Center
-            Me.priorityColumn.ImageOptions.SvgImage = CType((resources.GetObject("priorityColumn.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.priorityColumn.ImageOptions.ImageUri.Uri = "windemoicons/windemo_prioritycolumn"
             Me.priorityColumn.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.priorityColumn.MaxWidth = 33
             Me.priorityColumn.MinWidth = 33
@@ -235,7 +234,7 @@ Namespace DevExpress.XtraTreeList.Demos
             Me.descriptionColumn.FieldName = "HasDescription"
             Me.descriptionColumn.Fixed = DevExpress.XtraTreeList.Columns.FixedStyle.Left
             Me.descriptionColumn.ImageOptions.Alignment = System.Drawing.StringAlignment.Center
-            Me.descriptionColumn.ImageOptions.SvgImage = CType((resources.GetObject("descriptionColumn.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.descriptionColumn.ImageOptions.ImageUri.Uri = "windemoicons/windemo_descriptioncolumn"
             Me.descriptionColumn.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.descriptionColumn.MaxWidth = 33
             Me.descriptionColumn.MinWidth = 33

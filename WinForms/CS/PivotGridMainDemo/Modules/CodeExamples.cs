@@ -8,7 +8,7 @@ namespace DevExpress.XtraPivotGrid.Demos.Modules {
     public partial class CodeExamples : CodeTutorialControlBase {
         public CodeExamples() {
             InitializeComponent();
-            string[] assemblyNames = new string[] { typeof(PrintingSystemBase).Assembly.FullName, typeof(XtraCharts.ChartControl).Assembly.FullName };
+            string[] assemblyNames = new string[] { typeof(PrintingSystemBase).Assembly.FullName, typeof(XtraCharts.ChartControl).Assembly.FullName, typeof(XtraGrid.GridControl).Assembly.FullName };
             foreach(var aName in assemblyNames) {
                 SafeTypeResolver.GetOrLoadAssembly(aName, throwOnError: true);
             }
@@ -55,6 +55,7 @@ namespace DevExpress.XtraPivotGrid.Demos.Modules {
                 "DevExpress.BonusSkins" + AssemblyInfo.VSuffix,
                 "DevExpress.XtraBars" + AssemblyInfo.VSuffix,
                 "DevExpress.XtraEditors" + AssemblyInfo.VSuffix,
+                "DevExpress.XtraGrid" + AssemblyInfo.VSuffix,
                 "DevExpress.XtraPivotGrid" + AssemblyInfo.VSuffix,
                 "DevExpress.XtraLayout" + AssemblyInfo.VSuffix,
                 "DevExpress.XtraPrinting" + AssemblyInfo.VSuffix,

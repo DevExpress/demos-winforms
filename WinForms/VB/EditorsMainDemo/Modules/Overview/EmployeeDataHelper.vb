@@ -354,11 +354,11 @@ Namespace DevExpress.XtraEditors.Demos.Modules.Overview
         Private Function CreatePersonPrefixImageCollection() As SvgImageCollection
             Dim ret As SvgImageCollection = New SvgImageCollection()
             ret.ImageSize = New Size(16, 16)
-            ret.Add(Properties.Resources.Doctor)
-            ret.Add(Properties.Resources.Mr)
-            ret.Add(Properties.Resources.Ms)
-            ret.Add(Properties.Resources.Miss)
-            ret.Add(Properties.Resources.Mrs)
+            ret.Add("Doctor", "business%20objects/bo_lead")
+            ret.Add("Mr", "windemoicons/windemo_mr")
+            ret.Add("Ms", "windemoicons/windemo_ms")
+            ret.Add("Miss", "windemoicons/windemo_miss")
+            ret.Add("Mrs", "windemoicons/windemo_mrs")
             Return ret
         End Function
 

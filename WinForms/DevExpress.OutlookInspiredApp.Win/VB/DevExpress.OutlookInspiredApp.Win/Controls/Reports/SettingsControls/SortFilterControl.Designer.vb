@@ -80,8 +80,7 @@ Namespace DevExpress.DevAV
             AddHandler Me.dateEdit1.DateTimeChanged, New System.EventHandler(AddressOf Me.dateEdit1_DateTimeChanged)
             Me.btnOrderDate.Checked = True
             Me.btnOrderDate.GroupIndex = 1
-            Me.btnOrderDate.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.btnOrderDate.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.SortByOrderDate.svg"
+            Me.btnOrderDate.ImageUri.Uri = "icon/calendar_sort_ascending_by_date"
             Me.btnOrderDate.Location = New System.Drawing.Point(0, 0)
             Me.btnOrderDate.MaximumSize = New System.Drawing.Size(0, 40)
             Me.btnOrderDate.MinimumSize = New System.Drawing.Size(0, 40)
@@ -93,8 +92,7 @@ Namespace DevExpress.DevAV
             Me.btnOrderDate.Text = "Sort by Order Date"
             AddHandler Me.btnOrderDate.CheckedChanged, New System.EventHandler(AddressOf Me.btnOrderDate_CheckedChanged)
             Me.btnInvoice.GroupIndex = 1
-            Me.btnInvoice.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.btnInvoice.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.SortByInvoice.svg"
+            Me.btnInvoice.ImageUri.Uri = "icon/document_sort_descending"
             Me.btnInvoice.Location = New System.Drawing.Point(0, 40)
             Me.btnInvoice.MaximumSize = New System.Drawing.Size(0, 40)
             Me.btnInvoice.MinimumSize = New System.Drawing.Size(0, 40)

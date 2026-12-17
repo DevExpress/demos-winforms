@@ -22,7 +22,6 @@ Namespace DevExpress.XtraEditors.Demos
         ''' </summary>
         Private Sub InitializeComponent()
             Me.components = New System.ComponentModel.Container()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.XtraEditors.Demos.MultiEditors))
             Me.gridView1 = New DevExpress.XtraGrid.Views.Grid.GridView()
             Me.gridColumn1 = New DevExpress.XtraGrid.Columns.GridColumn()
             Me.gridColumn2 = New DevExpress.XtraGrid.Columns.GridColumn()
@@ -185,14 +184,14 @@ Namespace DevExpress.XtraEditors.Demos
             ' 
             ' svgImageCollection1
             ' 
-            Me.svgImageCollection1.Add("Beverages", CType((resources.GetObject("svgImageCollection1.Beverages")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("condiments", CType((resources.GetObject("svgImageCollection1.condiments")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("confections", CType((resources.GetObject("svgImageCollection1.confections")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("DairyProduct", CType((resources.GetObject("svgImageCollection1.DairyProduct")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("grains_cereals", CType((resources.GetObject("svgImageCollection1.grains_cereals")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("MeatPoultry", CType((resources.GetObject("svgImageCollection1.MeatPoultry")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("produce", CType((resources.GetObject("svgImageCollection1.produce")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Seafood", CType((resources.GetObject("svgImageCollection1.Seafood")), DevExpress.Utils.Svg.SvgImage))
+            Me.svgImageCollection1.Add("Beverages", "windemoicons/windemo_beverages")
+            Me.svgImageCollection1.Add("condiments", "windemoicons/windemo_condiments")
+            Me.svgImageCollection1.Add("confections", "windemoicons/windemo_confections")
+            Me.svgImageCollection1.Add("DairyProduct", "windemoicons/windemo_dairyproduct")
+            Me.svgImageCollection1.Add("grains_cereals", "windemoicons/windemo_grains_cereals")
+            Me.svgImageCollection1.Add("MeatPoultry", "windemoicons/windemo_meatpoultry")
+            Me.svgImageCollection1.Add("produce", "windemoicons/windemo_produce")
+            Me.svgImageCollection1.Add("Seafood", "windemoicons/windemo_seafood")
             ' 
             ' repositoryItemProgressBar1
             ' 

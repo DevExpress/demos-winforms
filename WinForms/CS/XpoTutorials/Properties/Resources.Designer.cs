@@ -147,16 +147,6 @@ namespace DevExpress.Xpo.Demos.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap Wizard_32x32 {
-            get {
-                object obj = ResourceManager.GetObject("Wizard_32x32", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized resource of type System.Drawing.Bitmap.
-        /// </summary>
         internal static System.Drawing.Bitmap Xpo_LargeIcon {
             get {
                 object obj = ResourceManager.GetObject("Xpo_LargeIcon", resourceCulture);

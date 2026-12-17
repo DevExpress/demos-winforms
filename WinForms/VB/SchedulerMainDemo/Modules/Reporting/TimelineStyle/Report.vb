@@ -1,3 +1,4 @@
+Imports System.ComponentModel
 Imports DevExpress.XtraScheduler.Reporting
 
 Namespace DevExpress.XtraScheduler.Demos.Reporting.TimelineStyle
@@ -16,6 +17,7 @@ Namespace DevExpress.XtraScheduler.Demos.Reporting.TimelineStyle
             InitializeComponent()
         End Sub
 
+        <DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)>
         Public Property VisibleIntervalCount As Integer
             Get
                 Return reportTimelineView1.VisibleIntervalCount
@@ -26,6 +28,7 @@ Namespace DevExpress.XtraScheduler.Demos.Reporting.TimelineStyle
             End Set
         End Property
 
+        <DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)>
         Public Property VisibleResourceCount As Integer
             Get
                 Return reportTimelineView1.VisibleResourceCount
@@ -42,6 +45,7 @@ Namespace DevExpress.XtraScheduler.Demos.Reporting.TimelineStyle
             End Get
         End Property
 
+        <DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)>
         Public Property FirstLevelTimeScale As String
             Get
                 Return firstTimeScale
@@ -54,6 +58,7 @@ Namespace DevExpress.XtraScheduler.Demos.Reporting.TimelineStyle
             End Set
         End Property
 
+        <DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)>
         Public Property SecondLevelTimeScale As String
             Get
                 Return secondTimeScale

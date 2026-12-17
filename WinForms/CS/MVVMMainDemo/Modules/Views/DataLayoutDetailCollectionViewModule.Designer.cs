@@ -196,7 +196,7 @@
             this.bbiSave.Caption = "Save";
             this.bbiSave.Enabled = false;
             this.bbiSave.Id = 2;
-            this.bbiSave.ImageOptions.SvgImage = global::DevExpress.MVVM.Demos.Properties.Resources.Save;
+            this.bbiSave.ImageOptions.ImageUri.Uri = "outlook%20inspired/save";
             this.bbiSave.Name = "bbiSave";
             // 
             // bbiReset
@@ -204,7 +204,7 @@
             this.bbiReset.Caption = "Reset Changes";
             this.bbiReset.Enabled = false;
             this.bbiReset.Id = 5;
-            this.bbiReset.ImageOptions.SvgImage = global::DevExpress.MVVM.Demos.Properties.Resources.ResetView;
+            this.bbiReset.ImageOptions.ImageUri.Uri = "windemoicons/mvvmmaindemo/mvvmmaindemo_resetview";
             this.bbiReset.Name = "bbiReset";
             // 
             // ribbonPage1
@@ -343,7 +343,7 @@
             // 
             this.bbiTransaction_DetailsNew.Caption = "New";
             this.bbiTransaction_DetailsNew.Id = 0;
-            this.bbiTransaction_DetailsNew.ImageOptions.SvgImage = global::DevExpress.MVVM.Demos.Properties.Resources._new;
+            this.bbiTransaction_DetailsNew.ImageOptions.ImageUri.Uri = "windemoicons/windemo_new";
             this.bbiTransaction_DetailsNew.Name = "bbiTransaction_DetailsNew";
             this.bbiTransaction_DetailsNew.PaintStyle = DevExpress.XtraBars.BarItemPaintStyle.CaptionGlyph;
             // 
@@ -351,7 +351,7 @@
             // 
             this.bbiTransaction_DetailsEdit.Caption = "Edit";
             this.bbiTransaction_DetailsEdit.Id = 1;
-            this.bbiTransaction_DetailsEdit.ImageOptions.SvgImage = global::DevExpress.MVVM.Demos.Properties.Resources.Action_Edit;
+            this.bbiTransaction_DetailsEdit.ImageOptions.ImageUri.Uri = "xaf/action_edit";
             this.bbiTransaction_DetailsEdit.Name = "bbiTransaction_DetailsEdit";
             this.bbiTransaction_DetailsEdit.PaintStyle = DevExpress.XtraBars.BarItemPaintStyle.CaptionGlyph;
             // 
@@ -359,7 +359,7 @@
             // 
             this.bbiTransaction_DetailsDelete.Caption = "Delete";
             this.bbiTransaction_DetailsDelete.Id = 2;
-            this.bbiTransaction_DetailsDelete.ImageOptions.SvgImage = global::DevExpress.MVVM.Demos.Properties.Resources.Action_Delete;
+            this.bbiTransaction_DetailsDelete.ImageOptions.ImageUri.Uri = "xaf/action_delete";
             this.bbiTransaction_DetailsDelete.Name = "bbiTransaction_DetailsDelete";
             this.bbiTransaction_DetailsDelete.PaintStyle = DevExpress.XtraBars.BarItemPaintStyle.CaptionGlyph;
             // 
@@ -367,7 +367,7 @@
             // 
             this.bbiTransaction_DetailsRefresh.Caption = "Refresh";
             this.bbiTransaction_DetailsRefresh.Id = 3;
-            this.bbiTransaction_DetailsRefresh.ImageOptions.SvgImage = global::DevExpress.MVVM.Demos.Properties.Resources.Refresh;
+            this.bbiTransaction_DetailsRefresh.ImageOptions.ImageUri.Uri = "xaf/action_refresh";
             this.bbiTransaction_DetailsRefresh.Name = "bbiTransaction_DetailsRefresh";
             this.bbiTransaction_DetailsRefresh.PaintStyle = DevExpress.XtraBars.BarItemPaintStyle.CaptionGlyph;
             // 

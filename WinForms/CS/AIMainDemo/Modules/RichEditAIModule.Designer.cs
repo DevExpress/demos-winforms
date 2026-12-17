@@ -410,9 +410,7 @@
             this.documentViewsRibbonPageGroup1 = new DevExpress.XtraRichEdit.UI.DocumentViewsRibbonPageGroup();
             this.showRibbonPageGroup1 = new DevExpress.XtraRichEdit.UI.ShowRibbonPageGroup();
             this.zoomRibbonPageGroup1 = new DevExpress.XtraRichEdit.UI.ZoomRibbonPageGroup();
-            this.ucDisclaimerPanel1 = new DevExpress.AI.Demos.ucDisclaimerPanel();
             this.Root = new DevExpress.XtraLayout.LayoutControlGroup();
-            this.lciUcDisclaimerPanel1 = new DevExpress.XtraLayout.LayoutControlItem();
             this.layoutControlItem2 = new DevExpress.XtraLayout.LayoutControlItem();
             this.richEditBarController1 = new DevExpress.XtraRichEdit.UI.RichEditBarController(this.components);
             this.behaviorManager1 = new DevExpress.Utils.Behaviors.BehaviorManager(this.components);
@@ -428,7 +426,6 @@
             ((System.ComponentModel.ISupportInitialize)(this.repositoryItemBorderLineWeight1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.repositoryItemFloatingObjectOutlineWeight1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.Root)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.lciUcDisclaimerPanel1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.layoutControlItem2)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.richEditBarController1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.behaviorManager1)).BeginInit();
@@ -438,7 +435,6 @@
             // 
             this.layoutControl1.AllowCustomization = false;
             this.layoutControl1.Controls.Add(this.roundedSkinPanel1);
-            this.layoutControl1.Controls.Add(this.ucDisclaimerPanel1);
             this.layoutControl1.Dock = System.Windows.Forms.DockStyle.Fill;
             this.layoutControl1.Location = new System.Drawing.Point(0, 202);
             this.layoutControl1.Name = "layoutControl1";
@@ -3098,41 +3094,23 @@
             this.zoomRibbonPageGroup1.ItemLinks.Add(this.zoomInItem1);
             this.zoomRibbonPageGroup1.Name = "zoomRibbonPageGroup1";
             // 
-            // ucDisclaimerPanel1
-            // 
-            this.ucDisclaimerPanel1.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            this.ucDisclaimerPanel1.Location = new System.Drawing.Point(0, 0);
-            this.ucDisclaimerPanel1.Name = "ucDisclaimerPanel1";
-            this.ucDisclaimerPanel1.Size = new System.Drawing.Size(784, 103);
-            this.ucDisclaimerPanel1.TabIndex = 5;
-            // 
             // Root
             // 
             this.Root.EnableIndentsWithoutBorders = DevExpress.Utils.DefaultBoolean.False;
             this.Root.GroupBordersVisible = false;
             this.Root.Items.AddRange(new DevExpress.XtraLayout.BaseLayoutItem[] {
-            this.lciUcDisclaimerPanel1,
             this.layoutControlItem2});
             this.Root.Name = "Root";
             this.Root.Size = new System.Drawing.Size(784, 230);
             this.Root.TextVisible = false;
             // 
-            // lciUcDisclaimerPanel1
-            // 
-            this.lciUcDisclaimerPanel1.Control = this.ucDisclaimerPanel1;
-            this.lciUcDisclaimerPanel1.Location = new System.Drawing.Point(0, 0);
-            this.lciUcDisclaimerPanel1.Name = "lciUcDisclaimerPanel1";
-            this.lciUcDisclaimerPanel1.Padding = new DevExpress.XtraLayout.Utils.Padding(0, 0, 0, 0);
-            this.lciUcDisclaimerPanel1.Size = new System.Drawing.Size(784, 103);
-            this.lciUcDisclaimerPanel1.TextVisible = false;
-            // 
             // layoutControlItem2
             // 
             this.layoutControlItem2.Control = this.roundedSkinPanel1;
-            this.layoutControlItem2.Location = new System.Drawing.Point(0, 103);
+            this.layoutControlItem2.Location = new System.Drawing.Point(0, 0);
             this.layoutControlItem2.Name = "layoutControlItem2";
             this.layoutControlItem2.Padding = new DevExpress.XtraLayout.Utils.Padding(0, 0, 0, 0);
-            this.layoutControlItem2.Size = new System.Drawing.Size(784, 127);
+            this.layoutControlItem2.Size = new System.Drawing.Size(784, 230);
             this.layoutControlItem2.TextVisible = false;
             // 
             // richEditBarController1
@@ -3452,7 +3430,6 @@
             ((System.ComponentModel.ISupportInitialize)(this.repositoryItemBorderLineWeight1)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.repositoryItemFloatingObjectOutlineWeight1)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.Root)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.lciUcDisclaimerPanel1)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.layoutControlItem2)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.richEditBarController1)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.behaviorManager1)).EndInit();
@@ -3830,8 +3807,6 @@
         private XtraRichEdit.UI.ShowRibbonPageGroup showRibbonPageGroup1;
         private XtraRichEdit.UI.ZoomRibbonPageGroup zoomRibbonPageGroup1;
         private XtraRichEdit.RichEditControl richEditControl1;
-        private ucDisclaimerPanel ucDisclaimerPanel1;
-        private XtraLayout.LayoutControlItem lciUcDisclaimerPanel1;
         private XtraEditors.RoundedSkinPanel roundedSkinPanel1;
         private XtraLayout.LayoutControlItem layoutControlItem2;
     }

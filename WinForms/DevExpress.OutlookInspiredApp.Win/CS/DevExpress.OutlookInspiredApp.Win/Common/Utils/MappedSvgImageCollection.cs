@@ -7,7 +7,6 @@ namespace DevExpress.Utils {
     public class MappedSvgInfoCreator : SvgImageInfoCreator {
         public override SvgImageInfo Create(string name, DxImageUri imageUri, Size size) {
             imageUri.ResourceType = typeof(DevAV.MainForm);
-            imageUri.Uri = FluentIconHelper.GetFluentIconName(imageUri.Uri);
             return base.Create(name, imageUri, size);
         }
     }

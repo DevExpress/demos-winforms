@@ -107,7 +107,6 @@ namespace DevExpress.XtraScheduler.Demos {
             SchedulerControl scheduler = (SchedulerControl)sender;
             if(e.Menu.Id == SchedulerMenuItemId.AppointmentMenu) {
                 int openAppointmentGroupIndex = FindMenuAppointmentItemsGroupLastIndex(e.Menu);
-                //Image sendMenuItemImage = DemoUtils.GetResourceImage("Images.Send_16x16.png");
                 DXMenuItem sendMenuItem = new DXMenuItem("Send", (s, ea) => { iCalendarMessageSender.ExportAppointments(ParentForm, scheduler.DataStorage, scheduler.SelectedAppointments); });
                 sendMenuItem.BeginGroup = true;
                 sendMenuItem.SvgImage = DemoUtils.GetResourceSvgImage("Images.Forward.svg");

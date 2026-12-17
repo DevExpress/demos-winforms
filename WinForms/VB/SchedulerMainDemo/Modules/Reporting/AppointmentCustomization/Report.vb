@@ -3,6 +3,7 @@ Imports DevExpress.XtraScheduler.Reporting
 Imports System.Drawing
 Imports DevExpress.XtraScheduler.Drawing
 Imports DevExpress.Utils
+Imports System.ComponentModel
 
 Namespace DevExpress.XtraScheduler.Demos.Reporting.AppointmentCustomization
 
@@ -43,6 +44,7 @@ Namespace DevExpress.XtraScheduler.Demos.Reporting.AppointmentCustomization
             fCustomImages = DevExpress.Utils.Controls.ImageHelper.CreateImageCollectionFromResources(DemoUtils.FindResourceName("Images.appointment_icons.png"), Reflection.Assembly.GetExecutingAssembly(), New Size(15, 15))
         End Sub
 
+        <DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)>
         Public Property AllowInitAppointmentText As Boolean
             Get
                 Return _allowInitAppointmentText
@@ -53,6 +55,7 @@ Namespace DevExpress.XtraScheduler.Demos.Reporting.AppointmentCustomization
             End Set
         End Property
 
+        <DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)>
         Public Property AllowInitAppointmentImages As Boolean
             Get
                 Return _allowInitAppointmentImages
@@ -63,6 +66,7 @@ Namespace DevExpress.XtraScheduler.Demos.Reporting.AppointmentCustomization
             End Set
         End Property
 
+        <DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)>
         Public Property ShowStartTime As Boolean
             Get
                 Return _showStartTime
@@ -73,6 +77,7 @@ Namespace DevExpress.XtraScheduler.Demos.Reporting.AppointmentCustomization
             End Set
         End Property
 
+        <DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)>
         Public Property ShowEndTime As Boolean
             Get
                 Return _showEndTime
@@ -83,6 +88,7 @@ Namespace DevExpress.XtraScheduler.Demos.Reporting.AppointmentCustomization
             End Set
         End Property
 
+        <DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)>
         Public Property StatusDisplayType As AppointmentStatusDisplayType
             Get
                 Return _statusDisplayType
@@ -93,6 +99,7 @@ Namespace DevExpress.XtraScheduler.Demos.Reporting.AppointmentCustomization
             End Set
         End Property
 
+        <DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)>
         Public Property TimeDisplayType As AppointmentTimeDisplayType
             Get
                 Return _timeDisplayType
@@ -103,6 +110,7 @@ Namespace DevExpress.XtraScheduler.Demos.Reporting.AppointmentCustomization
             End Set
         End Property
 
+        <DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)>
         Public Property ShowBell As Boolean
             Get
                 Return _showBell
@@ -113,6 +121,7 @@ Namespace DevExpress.XtraScheduler.Demos.Reporting.AppointmentCustomization
             End Set
         End Property
 
+        <DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)>
         Public Property ShowRecurrence As Boolean
             Get
                 Return _showRecurrence

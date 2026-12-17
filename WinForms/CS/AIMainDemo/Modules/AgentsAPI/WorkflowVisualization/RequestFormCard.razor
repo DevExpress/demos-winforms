@@ -1,0 +1,117 @@
+﻿@namespace DevExpress.AI.Demos
+@using System
+@using System.Collections.Generic
+@using System.Threading.Tasks
+@using DevExpress.AI.Demos.Agents.WorkflowVisualization
+@using DevExpress.AIIntegration.Agents.Workflows
+@using DevExpress.AIIntegration.Blazor.Chat
+@using DevExpress.Blazor
+@using Microsoft.AspNetCore.Components
+@using Microsoft.Extensions.AI
+
+@* The workflow waits at a request port: the employee checks or revises the request that the workflow prepared. *@
+<div class="wfv-card">
+    <div class="wfv-card-title">@Title</div>
+    @if(Form.Mode == RequestFormMode.Rejected && !string.IsNullOrEmpty(Form.Purchase.ManagerComment)) {
+        <div class="wfv-quote">@PurchaseCatalog.Manager: “@Form.Purchase.ManagerComment”</div>
+    }
+    <div class="wfv-card-note">@Note</div>
+    <div class="wfv-form">
+        @* The supplier's offer is for this item, price and date: after the supplier is chosen, they do not change. *@
+        <label for="@FieldId("item")">Item</label>
+        <DxTextBox InputId="@FieldId("item")" @bind-Text="item" Enabled="@(IsEnabled && !IsSupplierChosen)" />
+        <label for="@FieldId("quantity")">Quantity</label>
+        <DxSpinEdit InputId="@FieldId("quantity")" @bind-Value="quantity" MinValue="0" Enabled="@IsEnabled" />
+        <label for="@FieldId("price")">Unit price ($)</label>
+        <DxSpinEdit InputId="@FieldId("price")" @bind-Value="unitPrice" MinValue="0m" Enabled="@(IsEnabled && !IsSupplierChosen)" />
+        <label for="@FieldId("cost-center")">Cost center</label>
+        <DxComboBox InputId="@FieldId("cost-center")" Data="@PurchaseCatalog.CostCenters" @bind-Value="costCenter" Enabled="@IsEnabled" />
+        <label for="@FieldId("needed-by")">Needed by</label>
+        <DxDateEdit InputId="@FieldId("needed-by")" @bind-Date="neededBy" Enabled="@(IsEnabled && !IsSupplierChosen)" />
+    </div>
+    <div class="wfv-total">
+        <span>Estimated total:</span>
+        <strong>@(quantity > 0 && unitPrice > 0 ? PurchaseFormat.Money(quantity * unitPrice) : "—")</strong>
+    </div>
+    @if(error != null) {
+        <div class="wfv-form-error" role="alert">@error</div>
+    }
+    <div class="wfv-actions">
+        <DxButton Text="Confirm" RenderStyle="ButtonRenderStyle.Primary" Enabled="@IsEnabled" Click="ConfirmAsync" />
+        <DxButton Text="Cancel request" RenderStyle="ButtonRenderStyle.Secondary" RenderStyleMode="ButtonRenderStyleMode.Outline" Enabled="@IsEnabled" Click="CancelAsync" />
+    </div>
+</div>
+
+@code {
+    string item = string.Empty;
+    int quantity;
+    decimal unitPrice;
+    string costCenter = string.Empty;
+    DateTime neededBy;
+    string error = null!;
+    bool submitting;
+
+    [CascadingParameter] public IAIChat Chat { get; set; } = default!;
+    [Parameter, EditorRequired] public WorkflowRequest Request { get; set; } = default!;
+    [Parameter, EditorRequired] public RequestForm Form { get; set; } = default!;
+    [Parameter] public bool CanAnswer { get; set; }
+
+    bool IsEnabled => CanAnswer && !submitting;
+    bool IsSupplierChosen => Form.Purchase.Supplier != null;
+
+    // The chat can show several forms: the request ID keeps the editor IDs unique, so each label reads its own editor.
+    string FieldId(string name) => Request.Id + "-" + name;
+
+    string Title => Form.Mode == RequestFormMode.Rejected ? "Check the revised request"
+        : Form.Mode == RequestFormMode.OverBudget ? "Reduce the total to stay under budget"
+        : "Check request details";
+
+    string Note => Form.Mode == RequestFormMode.Rejected
+        ? "AI agent reduced the quantity to keep the total under " + PurchaseFormat.Money(PurchaseCatalog.ApprovalLimit) + ". Change values as needed."
+        : Form.Mode == RequestFormMode.OverBudget
+            ? PurchaseFormat.Money(PurchaseCatalog.AvailableBudget) + " is left in the " + Form.Purchase.Request.CostCenter + " budget. " +
+                (IsSupplierChosen ? "Change the quantity." : "Change the quantity or the unit price.")
+            : "AI agent populated these fields based on your message. Review and update field values as necessary.";
+
+    protected override void OnInitialized() {
+        PurchaseRequest request = Form.Purchase.Request;
+        item = request.Item;
+        quantity = request.Quantity;
+        unitPrice = request.UnitPrice;
+        costCenter = request.CostCenter;
+        neededBy = request.NeededBy;
+    }
+
+    string Validate() {
+        if(string.IsNullOrWhiteSpace(item))
+            return "Enter an Item name.";
+        if(quantity < 1)
+            return "Quantity must be 1 or more.";
+        if(unitPrice <= 0)
+            return "Enter a Unit Price.";
+        if(Form.Mode == RequestFormMode.Rejected && quantity * unitPrice > PurchaseCatalog.ApprovalLimit)
+            return PurchaseCatalog.Manager + " asked to keep the total under " + PurchaseFormat.Money(PurchaseCatalog.ApprovalLimit) + ".";
+        return null!;
+    }
+
+    async Task ConfirmAsync() {
+        error = Validate();
+        if(error != null)
+            return;
+        var request = new PurchaseRequest { Item = item.Trim(), Quantity = quantity, UnitPrice = unitPrice, CostCenter = costCenter, NeededBy = neededBy.Date };
+        await RespondAsync(new RequestFormAnswer { Confirmed = true, Request = request });
+    }
+
+    Task CancelAsync() => RespondAsync(new RequestFormAnswer { Confirmed = false, Request = Form.Purchase.Request });
+
+    // The answer goes to the run that waits for it: the chat sends it to the workflow response provider.
+    async Task RespondAsync(RequestFormAnswer answer) {
+        submitting = true;
+        try {
+            await Chat.SendMessageAsync(new List<AIContent> { new WorkflowExternalResponseContent(Request.Id, answer) });
+        }
+        finally {
+            submitting = false;
+        }
+    }
+}

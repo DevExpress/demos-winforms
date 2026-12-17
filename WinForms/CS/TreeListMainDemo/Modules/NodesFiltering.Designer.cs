@@ -145,12 +145,12 @@ namespace DevExpress.XtraTreeList.Demos {
             // 
             // svgImageCollection1
             // 
-            this.svgImageCollection1.Add("User", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.User"))));
-            this.svgImageCollection1.Add("Marketing", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Marketing"))));
-            this.svgImageCollection1.Add("Employeer", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Employeer"))));
-            this.svgImageCollection1.Add("User1", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.User1"))));
-            this.svgImageCollection1.Add("Engineering", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Engineering"))));
-            this.svgImageCollection1.Add("Sales", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Sales"))));
+            this.svgImageCollection1.Add("User", "icon%20builder/actions_user");
+            this.svgImageCollection1.Add("Marketing", "windemoicons/treelistmaindemo/treelistmaindemo_marketing");
+            this.svgImageCollection1.Add("Employeer", "windemoicons/windemo_employeer");
+            this.svgImageCollection1.Add("User1", "windemoicons/treelistmaindemo/treelistmaindemo_user1");
+            this.svgImageCollection1.Add("Engineering", "windemoicons/treelistmaindemo/treelistmaindemo_engineering");
+            this.svgImageCollection1.Add("Sales", "windemoicons/treelistmaindemo/treelistmaindemo_marketing");
             // 
             // sidePanel1
             // 

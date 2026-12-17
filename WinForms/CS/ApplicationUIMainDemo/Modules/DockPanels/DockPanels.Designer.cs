@@ -19,7 +19,6 @@ namespace DevExpress.ApplicationUI.Demos {
         /// </summary>
         private void InitializeComponent() {
             this.components = new System.ComponentModel.Container();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(DockPanels));
             DevExpress.Utils.SuperToolTip superToolTip1 = new DevExpress.Utils.SuperToolTip();
             DevExpress.Utils.ToolTipTitleItem toolTipTitleItem1 = new DevExpress.Utils.ToolTipTitleItem();
             DevExpress.Utils.SuperToolTip superToolTip2 = new DevExpress.Utils.SuperToolTip();
@@ -70,20 +69,20 @@ namespace DevExpress.ApplicationUI.Demos {
             // 
             // containerImageCollection
             // 
-            this.containerImageCollection.Add("SimpleDockPanel", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("containerImageCollection.SimpleDockPanel"))));
-            this.containerImageCollection.Add("CenterPanel", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("containerImageCollection.CenterPanel"))));
-            this.containerImageCollection.Add("TabContainer", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("containerImageCollection.TabContainer"))));
-            this.containerImageCollection.Add("HorizontalContainer", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("containerImageCollection.HorizontalContainer"))));
-            this.containerImageCollection.Add("VerticalContainer", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("containerImageCollection.VerticalContainer"))));
+            this.containerImageCollection.Add("SimpleDockPanel", "windemoicons/applicationuimaindemo/applicationuimaindemo_simpledockpanel");
+            this.containerImageCollection.Add("CenterPanel", "windemoicons/applicationuimaindemo/applicationuimaindemo_centerpanel");
+            this.containerImageCollection.Add("TabContainer", "windemoicons/applicationuimaindemo/applicationuimaindemo_tabcontainer");
+            this.containerImageCollection.Add("HorizontalContainer", "windemoicons/applicationuimaindemo/applicationuimaindemo_horizontalcontainer");
+            this.containerImageCollection.Add("VerticalContainer", "windemoicons/applicationuimaindemo/applicationuimaindemo_verticalcontainer");
             // 
             // dockImageCollection
             // 
-            this.dockImageCollection.Add("Left", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("dockImageCollection.Left"))));
-            this.dockImageCollection.Add("Top", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("dockImageCollection.Top"))));
-            this.dockImageCollection.Add("Center", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("dockImageCollection.Center"))));
-            this.dockImageCollection.Add("Float", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("dockImageCollection.Float"))));
-            this.dockImageCollection.Add("Bottom", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("dockImageCollection.Bottom"))));
-            this.dockImageCollection.Add("Right", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("dockImageCollection.Right"))));
+            this.dockImageCollection.Add("Left", "windemoicons/applicationuimaindemo/applicationuimaindemo_left");
+            this.dockImageCollection.Add("Top", "windemoicons/applicationuimaindemo/applicationuimaindemo_top");
+            this.dockImageCollection.Add("Center", "windemoicons/applicationuimaindemo/applicationuimaindemo_center");
+            this.dockImageCollection.Add("Float", "windemoicons/applicationuimaindemo/applicationuimaindemo_float");
+            this.dockImageCollection.Add("Bottom", "windemoicons/applicationuimaindemo/applicationuimaindemo_bottom");
+            this.dockImageCollection.Add("Right", "windemoicons/applicationuimaindemo/applicationuimaindemo_right");
             // 
             // toolbarPanel
             // 

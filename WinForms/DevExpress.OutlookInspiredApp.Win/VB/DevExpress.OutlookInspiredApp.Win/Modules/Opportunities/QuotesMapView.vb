@@ -3,7 +3,6 @@ Imports System.Linq
 Imports DevExpress.DevAV.ViewModels
 Imports DevExpress.XtraMap
 Imports DevExpress.Map.Dashboard
-Imports DevExpress.DevAV.Common.Utils
 
 Namespace DevExpress.DevAV.Modules
 
@@ -18,7 +17,6 @@ Namespace DevExpress.DevAV.Modules
             BindCommands()
             BindMap()
             AddHandler LookAndFeel.StyleChanged, AddressOf LookAndFeel_StyleChanged
-            SwapFluentIcons(Me)
         End Sub
 
         Protected Overrides Sub OnMVVMContextReleasing()

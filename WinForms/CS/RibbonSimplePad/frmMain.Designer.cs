@@ -323,8 +323,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             this.iWeb.Description = "Opens the web page.";
             this.iWeb.Hint = "DevExpress on the Web";
             this.iWeb.Id = 21;
-            this.iWeb.ImageOptions.ImageIndex = 24;
-            this.iWeb.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("iWeb.ImageOptions.SvgImage")));
+            this.iWeb.ImageOptions.ImageUri.Uri = "business%20objects/bo_address";
             this.iWeb.Name = "iWeb";
             this.iWeb.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.iWeb_ItemClick);
             // 
@@ -336,8 +335,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             this.iAbout.Description = "Displays the description of this program.";
             this.iAbout.Hint = "Displays the About dialog";
             this.iAbout.Id = 22;
-            this.iAbout.ImageOptions.ImageIndex = 28;
-            this.iAbout.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("iAbout.ImageOptions.SvgImage")));
+            this.iAbout.ImageOptions.ImageUri.Uri = "spreadsheet/functionsinformation";
             this.iAbout.Name = "iAbout";
             this.iAbout.Visibility = DevExpress.XtraBars.BarItemVisibility.Never;
             this.iAbout.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.iAbout_ItemClick);
@@ -351,8 +349,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             this.iCenter.GroupIndex = 1;
             this.iCenter.Hint = "Center";
             this.iCenter.Id = 28;
-            this.iCenter.ImageOptions.ImageIndex = 19;
-            this.iCenter.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("iCenter.ImageOptions.SvgImage")));
+            this.iCenter.ImageOptions.ImageUri.Uri = "format/aligncenter";
             this.iCenter.ItemShortcut = new DevExpress.XtraBars.BarShortcut((System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.E));
             this.iCenter.Name = "iCenter";
             this.iCenter.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.iAlign_ItemClick);
@@ -364,7 +361,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             this.iSelectAll.Description = "Selects all text in the active document.";
             this.iSelectAll.Hint = "Selects all text in the active document.";
             this.iSelectAll.Id = 13;
-            this.iSelectAll.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("iSelectAll.ImageOptions.SvgImage")));
+            this.iSelectAll.ImageOptions.ImageUri.Uri = "pdf%20viewer/selectall";
             this.iSelectAll.ItemShortcut = new DevExpress.XtraBars.BarShortcut((System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.A));
             this.iSelectAll.Name = "iSelectAll";
             this.iSelectAll.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.iSelectAll_ItemClick);
@@ -376,8 +373,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             this.iCopy.Description = "Copies the selection to the Clipboard.";
             this.iCopy.Hint = "Copy";
             this.iCopy.Id = 10;
-            this.iCopy.ImageOptions.ImageIndex = 1;
-            this.iCopy.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("iCopy.ImageOptions.SvgImage")));
+            this.iCopy.ImageOptions.ImageUri.Uri = "edit/copy";
             this.iCopy.ItemShortcut = new DevExpress.XtraBars.BarShortcut((System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.C));
             this.iCopy.Name = "iCopy";
             this.iCopy.RibbonStyle = ((DevExpress.XtraBars.Ribbon.RibbonItemStyles)((DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithText | DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithoutText)));
@@ -390,8 +386,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             this.iCut.Description = "Removes the selection from the active document and places it on the Clipboard.";
             this.iCut.Hint = "Cut";
             this.iCut.Id = 9;
-            this.iCut.ImageOptions.ImageIndex = 2;
-            this.iCut.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("iCut.ImageOptions.SvgImage")));
+            this.iCut.ImageOptions.ImageUri.Uri = "outlook%20inspired/cut";
             this.iCut.ItemShortcut = new DevExpress.XtraBars.BarShortcut((System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.X));
             this.iCut.Name = "iCut";
             this.iCut.RibbonStyle = ((DevExpress.XtraBars.Ribbon.RibbonItemStyles)((DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithText | DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithoutText)));
@@ -405,8 +400,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
     "lection. This command is available only if you have cut or copied a text.";
             this.iPaste.Hint = "Paste";
             this.iPaste.Id = 11;
-            this.iPaste.ImageOptions.ImageIndex = 8;
-            this.iPaste.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("iPaste.ImageOptions.SvgImage")));
+            this.iPaste.ImageOptions.ImageUri.Uri = "edit/paste";
             this.iPaste.ItemShortcut = new DevExpress.XtraBars.BarShortcut((System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.V));
             this.iPaste.Name = "iPaste";
             this.iPaste.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.iPaste_ItemClick);
@@ -419,8 +413,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
     "ailable only if a text is selected. ";
             this.iClear.Hint = "Clear";
             this.iClear.Id = 12;
-            this.iClear.ImageOptions.ImageIndex = 13;
-            this.iClear.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("iClear.ImageOptions.SvgImage")));
+            this.iClear.ImageOptions.ImageUri.Uri = "dashboards/removedataitems";
             this.iClear.Name = "iClear";
             this.iClear.RibbonStyle = ((DevExpress.XtraBars.Ribbon.RibbonItemStyles)((DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithText | DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithoutText)));
             this.iClear.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.iClear_ItemClick);
@@ -434,8 +427,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             this.iFont.DropDownControl = this.gddFont;
             this.iFont.Hint = "Font Dialog";
             this.iFont.Id = 17;
-            this.iFont.ImageOptions.ImageIndex = 4;
-            this.iFont.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("iFont.ImageOptions.SvgImage")));
+            this.iFont.ImageOptions.ImageUri.Uri = "outlook%20inspired/fontcolor";
             this.iFont.Name = "iFont";
             this.iFont.RibbonStyle = ((DevExpress.XtraBars.Ribbon.RibbonItemStyles)((DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithText | DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithoutText)));
             this.iFont.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.iFont_ItemClick);
@@ -706,9 +698,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             this.idNew.DropDownControl = this.pmNew;
             this.idNew.Hint = "Creates a new, blank file";
             this.idNew.Id = 0;
-            this.idNew.ImageOptions.ImageIndex = 6;
-            this.idNew.ImageOptions.LargeImageIndex = 0;
-            this.idNew.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("idNew.ImageOptions.SvgImage")));
+            this.idNew.ImageOptions.ImageUri.Uri = "actions/new";
             this.idNew.Name = "idNew";
             this.idNew.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.idNew_ItemClick);
             // 
@@ -728,9 +718,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             this.iNew.Description = "Creates a new, blank file.";
             this.iNew.Hint = "Creates a new, blank file";
             this.iNew.Id = 0;
-            this.iNew.ImageOptions.ImageIndex = 6;
-            this.iNew.ImageOptions.LargeImageIndex = 0;
-            this.iNew.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("iNew.ImageOptions.SvgImage")));
+            this.iNew.ImageOptions.ImageUri.Uri = "actions/new";
             this.iNew.Name = "iNew";
             this.iNew.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.idNew_ItemClick);
             // 
@@ -742,8 +730,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             this.iTemplate.Enabled = false;
             this.iTemplate.Hint = "Creates a new template";
             this.iTemplate.Id = 1;
-            this.iTemplate.ImageOptions.ImageIndex = 6;
-            this.iTemplate.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("iTemplate.ImageOptions.SvgImage")));
+            this.iTemplate.ImageOptions.ImageUri.Uri = "actions/new";
             this.iTemplate.Name = "iTemplate";
             // 
             // iOpen
@@ -753,9 +740,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             this.iOpen.Description = "Opens a file.";
             this.iOpen.Hint = "Open a file";
             this.iOpen.Id = 1;
-            this.iOpen.ImageOptions.ImageIndex = 7;
-            this.iOpen.ImageOptions.LargeImageIndex = 9;
-            this.iOpen.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("iOpen.ImageOptions.SvgImage")));
+            this.iOpen.ImageOptions.ImageUri.Uri = "actions/open";
             this.iOpen.ItemShortcut = new DevExpress.XtraBars.BarShortcut((System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.O));
             this.iOpen.Name = "iOpen";
             this.iOpen.RibbonStyle = ((DevExpress.XtraBars.Ribbon.RibbonItemStyles)((DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithText | DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithoutText)));
@@ -768,9 +753,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             this.sbiSave.Description = "Saves the active document";
             this.sbiSave.Hint = "Saves the active document";
             this.sbiSave.Id = 0;
-            this.sbiSave.ImageOptions.ImageIndex = 10;
-            this.sbiSave.ImageOptions.LargeImageIndex = 2;
-            this.sbiSave.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("sbiSave.ImageOptions.SvgImage")));
+            this.sbiSave.ImageOptions.ImageUri.Uri = "outlook%20inspired/save";
             this.sbiSave.LinksPersistInfo.AddRange(new DevExpress.XtraBars.LinkPersistInfo[] {
             new DevExpress.XtraBars.LinkPersistInfo(this.iSave),
             new DevExpress.XtraBars.LinkPersistInfo(this.iSaveAs)});
@@ -785,9 +768,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             this.iSave.Description = "Saves the active document with its current file name.";
             this.iSave.Hint = "Saves the active document with its current file name";
             this.iSave.Id = 3;
-            this.iSave.ImageOptions.ImageIndex = 10;
-            this.iSave.ImageOptions.LargeImageIndex = 7;
-            this.iSave.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("iSave.ImageOptions.SvgImage")));
+            this.iSave.ImageOptions.ImageUri.Uri = "outlook%20inspired/save";
             this.iSave.Name = "iSave";
             this.iSave.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithText;
             this.iSave.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.iSave_ItemClick);
@@ -799,9 +780,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             this.iSaveAs.Description = "Saves the active document with a different file name.";
             this.iSaveAs.Hint = "Saves the active document with a different file name";
             this.iSaveAs.Id = 4;
-            this.iSaveAs.ImageOptions.ImageIndex = 21;
-            this.iSaveAs.ImageOptions.LargeImageIndex = 2;
-            this.iSaveAs.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("iSaveAs.ImageOptions.SvgImage")));
+            this.iSaveAs.ImageOptions.ImageUri.Uri = "save/saveas";
             this.iSaveAs.Name = "iSaveAs";
             this.iSaveAs.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.iSaveAs_ItemClick);
             // 
@@ -812,9 +791,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             this.iPrint.Description = "Prints the active document.";
             this.iPrint.Hint = "Prints the active document";
             this.iPrint.Id = 5;
-            this.iPrint.ImageOptions.ImageIndex = 9;
-            this.iPrint.ImageOptions.LargeImageIndex = 6;
-            this.iPrint.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("iPrint.ImageOptions.SvgImage")));
+            this.iPrint.ImageOptions.ImageUri.Uri = "print/print";
             this.iPrint.Name = "iPrint";
             this.iPrint.RibbonStyle = ((DevExpress.XtraBars.Ribbon.RibbonItemStyles)((DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithText | DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithoutText)));
             this.iPrint.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.iPrint_ItemClick);
@@ -826,9 +803,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             this.iClose.Description = "Closes the active document.";
             this.iClose.Hint = "Closes the active document";
             this.iClose.Id = 2;
-            this.iClose.ImageOptions.ImageIndex = 12;
-            this.iClose.ImageOptions.LargeImageIndex = 8;
-            this.iClose.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("iClose.ImageOptions.SvgImage")));
+            this.iClose.ImageOptions.ImageUri.Uri = "richedit/clearheaderandfooter";
             this.iClose.Name = "iClose";
             this.iClose.RibbonStyle = ((DevExpress.XtraBars.Ribbon.RibbonItemStyles)((DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithText | DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithoutText)));
             this.iClose.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.iClose_ItemClick);
@@ -877,8 +852,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             this.iUndo.Description = "Reverses the last command or deletes the last entry you typed.";
             this.iUndo.Hint = "Undo";
             this.iUndo.Id = 8;
-            this.iUndo.ImageOptions.ImageIndex = 11;
-            this.iUndo.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("iUndo.ImageOptions.SvgImage")));
+            this.iUndo.ImageOptions.ImageUri.Uri = "dashboards/undo";
             this.iUndo.ItemShortcut = new DevExpress.XtraBars.BarShortcut((System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.Z));
             this.iUndo.Name = "iUndo";
             this.iUndo.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.iUndo_ItemClick);
@@ -890,8 +864,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             this.iReplace.Description = "Searches for and replaces the specified text.";
             this.iReplace.Hint = "Replace";
             this.iReplace.Id = 15;
-            this.iReplace.ImageOptions.ImageIndex = 14;
-            this.iReplace.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("iReplace.ImageOptions.SvgImage")));
+            this.iReplace.ImageOptions.ImageUri.Uri = "format/replace";
             this.iReplace.ItemShortcut = new DevExpress.XtraBars.BarShortcut((System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.H));
             this.iReplace.Name = "iReplace";
             this.iReplace.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.iReplace_ItemClick);
@@ -903,9 +876,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             this.iExit.Description = "Closes this program after prompting you to save unsaved document.";
             this.iExit.Hint = "Closes this program after prompting you to save unsaved document.";
             this.iExit.Id = 6;
-            this.iExit.ImageOptions.ImageIndex = 22;
-            this.iExit.ImageOptions.LargeImageIndex = 1;
-            this.iExit.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("iExit.ImageOptions.SvgImage")));
+            this.iExit.ImageOptions.ImageUri.Uri = "richedit/clearheaderandfooter";
             this.iExit.Name = "iExit";
             this.iExit.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.iExit_ItemClick);
             // 
@@ -929,8 +900,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             this.iBullets.Description = "Adds bullets to or removes bullets from selected paragraphs.";
             this.iBullets.Hint = "Bullets";
             this.iBullets.Id = 18;
-            this.iBullets.ImageOptions.ImageIndex = 0;
-            this.iBullets.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("iBullets.ImageOptions.SvgImage")));
+            this.iBullets.ImageOptions.ImageUri.Uri = "outlook%20inspired/listbullets";
             this.iBullets.Name = "iBullets";
             this.iBullets.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.iBullets_ItemClick);
             // 
@@ -942,7 +912,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             this.iProtected.Hint = "Protects the selected text";
             this.iProtected.Id = 19;
             this.iProtected.ImageOptions.CheckedSvgImage = global::DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources._private;
-            this.iProtected.ImageOptions.SvgImage = global::DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.security_unlock;
+            this.iProtected.ImageOptions.ImageUri.Uri = "icon%20builder/security_unlock";
             this.iProtected.Name = "iProtected";
             this.iProtected.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.iProtected_ItemClick);
             // 
@@ -955,8 +925,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
     "button removes bold formatting.";
             this.iBold.Hint = "Bold";
             this.iBold.Id = 24;
-            this.iBold.ImageOptions.ImageIndex = 15;
-            this.iBold.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("iBold.ImageOptions.SvgImage")));
+            this.iBold.ImageOptions.ImageUri.Uri = "outlook%20inspired/bold";
             this.iBold.ItemShortcut = new DevExpress.XtraBars.BarShortcut((System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.B));
             this.iBold.Name = "iBold";
             this.iBold.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.iFontStyle_ItemClick);
@@ -970,8 +939,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
     "ing button removes italic formatting.";
             this.iItalic.Hint = "Italic";
             this.iItalic.Id = 25;
-            this.iItalic.ImageOptions.ImageIndex = 16;
-            this.iItalic.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("iItalic.ImageOptions.SvgImage")));
+            this.iItalic.ImageOptions.ImageUri.Uri = "format/italic";
             this.iItalic.ItemShortcut = new DevExpress.XtraBars.BarShortcut((System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.I));
             this.iItalic.Name = "iItalic";
             this.iItalic.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.iFontStyle_ItemClick);
@@ -985,8 +953,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
     "cking button removes underlining.";
             this.iUnderline.Hint = "Underline";
             this.iUnderline.Id = 26;
-            this.iUnderline.ImageOptions.ImageIndex = 17;
-            this.iUnderline.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("iUnderline.ImageOptions.SvgImage")));
+            this.iUnderline.ImageOptions.ImageUri.Uri = "format/underline";
             this.iUnderline.ItemShortcut = new DevExpress.XtraBars.BarShortcut((System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.U));
             this.iUnderline.Name = "iUnderline";
             this.iUnderline.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.iFontStyle_ItemClick);
@@ -1000,8 +967,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             this.iAlignLeft.GroupIndex = 1;
             this.iAlignLeft.Hint = "Align Left";
             this.iAlignLeft.Id = 27;
-            this.iAlignLeft.ImageOptions.ImageIndex = 18;
-            this.iAlignLeft.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("iAlignLeft.ImageOptions.SvgImage")));
+            this.iAlignLeft.ImageOptions.ImageUri.Uri = "format/alignleft";
             this.iAlignLeft.ItemShortcut = new DevExpress.XtraBars.BarShortcut((System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.L));
             this.iAlignLeft.Name = "iAlignLeft";
             this.iAlignLeft.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.iAlign_ItemClick);
@@ -1015,8 +981,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             this.iAlignRight.GroupIndex = 1;
             this.iAlignRight.Hint = "Align Right";
             this.iAlignRight.Id = 29;
-            this.iAlignRight.ImageOptions.ImageIndex = 20;
-            this.iAlignRight.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("iAlignRight.ImageOptions.SvgImage")));
+            this.iAlignRight.ImageOptions.ImageUri.Uri = "format/alignright";
             this.iAlignRight.ItemShortcut = new DevExpress.XtraBars.BarShortcut((System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.R));
             this.iAlignRight.Name = "iAlignRight";
             this.iAlignRight.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.iAlign_ItemClick);
@@ -1030,8 +995,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             this.iFontColor.DropDownControl = this.gddFontColor;
             this.iFontColor.Hint = "Font Color";
             this.iFontColor.Id = 30;
-            this.iFontColor.ImageOptions.ImageIndex = 5;
-            this.iFontColor.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("iFontColor.ImageOptions.SvgImage")));
+            this.iFontColor.ImageOptions.ImageUri.Uri = "richedit/fontcolor";
             this.iFontColor.Name = "iFontColor";
             this.iFontColor.RibbonStyle = ((DevExpress.XtraBars.Ribbon.RibbonItemStyles)((DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithText | DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithoutText)));
             this.iFontColor.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.iFontColor_ItemClick);
@@ -1081,8 +1045,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             // 
             this.siModified.CategoryGuid = new System.Guid("77795bb7-9bc5-4dd2-a297-cc758682e23d");
             this.siModified.Id = 1;
-            this.siModified.ImageOptions.ImageIndex = 27;
-            this.siModified.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("siModified.ImageOptions.SvgImage")));
+            this.siModified.ImageOptions.ImageUri.Uri = "icon%20builder/actions_info";
             this.siModified.Name = "siModified";
             // 
             // siDocName
@@ -1135,9 +1098,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             this.sbiPaste.Description = "Inserts the contents of the Clipboard at the insertion point";
             this.sbiPaste.Hint = "Inserts the contents of the Clipboard at the insertion point";
             this.sbiPaste.Id = 1;
-            this.sbiPaste.ImageOptions.ImageIndex = 8;
-            this.sbiPaste.ImageOptions.LargeImageIndex = 3;
-            this.sbiPaste.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("sbiPaste.ImageOptions.SvgImage")));
+            this.sbiPaste.ImageOptions.ImageUri.Uri = "edit/paste";
             this.sbiPaste.LinksPersistInfo.AddRange(new DevExpress.XtraBars.LinkPersistInfo[] {
             new DevExpress.XtraBars.LinkPersistInfo(this.iPaste),
             new DevExpress.XtraBars.LinkPersistInfo(this.iPasteSpecial)});
@@ -1153,8 +1114,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             this.iPasteSpecial.Enabled = false;
             this.iPasteSpecial.Hint = "Opens the Paste Special dialog";
             this.iPasteSpecial.Id = 3;
-            this.iPasteSpecial.ImageOptions.ImageIndex = 8;
-            this.iPasteSpecial.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("iPasteSpecial.ImageOptions.SvgImage")));
+            this.iPasteSpecial.ImageOptions.ImageUri.Uri = "outlook%20inspired/pastespecial";
             this.iPasteSpecial.Name = "iPasteSpecial";
             // 
             // sbiFind
@@ -1164,9 +1124,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             this.sbiFind.Description = "Searches for the specified text";
             this.sbiFind.Hint = "Searches for the specified text";
             this.sbiFind.Id = 2;
-            this.sbiFind.ImageOptions.ImageIndex = 3;
-            this.sbiFind.ImageOptions.LargeImageIndex = 4;
-            this.sbiFind.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("sbiFind.ImageOptions.SvgImage")));
+            this.sbiFind.ImageOptions.ImageUri.Uri = "find/find";
             this.sbiFind.LinksPersistInfo.AddRange(new DevExpress.XtraBars.LinkPersistInfo[] {
             new DevExpress.XtraBars.LinkPersistInfo(this.iFind),
             new DevExpress.XtraBars.LinkPersistInfo(this.iReplace)});
@@ -1182,9 +1140,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             this.iLargeUndo.CategoryGuid = new System.Guid("7c2486e1-92ea-4293-ad55-b819f61ff7f1");
             this.iLargeUndo.Hint = "Undo";
             this.iLargeUndo.Id = 0;
-            this.iLargeUndo.ImageOptions.ImageIndex = 11;
-            this.iLargeUndo.ImageOptions.LargeImageIndex = 5;
-            this.iLargeUndo.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("iLargeUndo.ImageOptions.SvgImage")));
+            this.iLargeUndo.ImageOptions.ImageUri.Uri = "dashboards/undo";
             this.iLargeUndo.Name = "iLargeUndo";
             this.iLargeUndo.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.iUndo_ItemClick);
             // 
@@ -1196,8 +1152,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             this.iPaintStyle.Description = "Select a paint scheme";
             this.iPaintStyle.Hint = "Select a paint scheme";
             this.iPaintStyle.Id = 7;
-            this.iPaintStyle.ImageOptions.ImageIndex = 26;
-            this.iPaintStyle.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("iPaintStyle.ImageOptions.SvgImage")));
+            this.iPaintStyle.ImageOptions.ImageUri.Uri = "outlook%20inspired/shading";
             this.iPaintStyle.Name = "iPaintStyle";
             this.iPaintStyle.VisibleInSearchMenu = false;
             // 
@@ -1309,10 +1264,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             // 
             this.bbColorMix.Caption = "&Color Mix";
             this.bbColorMix.Id = 238;
-            this.bbColorMix.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("bbColorMix.ImageOptions.Image")));
-            this.bbColorMix.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("bbColorMix.ImageOptions.LargeImage")));
-            this.bbColorMix.ImageOptions.LargeImageIndex = 0;
-            this.bbColorMix.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("bbColorMix.ImageOptions.SvgImage")));
+            this.bbColorMix.ImageOptions.ImageUri.Uri = "dashboards/editcolors";
             this.bbColorMix.Name = "bbColorMix";
             this.bbColorMix.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.bbColorMix_ItemClick);
             // 
@@ -1320,7 +1272,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             // 
             this.barButtonItem1.Caption = "Share";
             this.barButtonItem1.Id = 420;
-            this.barButtonItem1.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("barButtonItem1.ImageOptions.SvgImage")));
+            this.barButtonItem1.ImageOptions.ImageUri.Uri = "dashboards/imageimport";
             this.barButtonItem1.ItemAppearance.Normal.BackColor = DevExpress.LookAndFeel.DXSkinColors.FillColors.Primary;
             this.barButtonItem1.ItemAppearance.Normal.Options.UseBackColor = true;
             this.barButtonItem1.Name = "barButtonItem1";
@@ -1330,21 +1282,21 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             // 
             this.biOnlineHelp.Caption = "Online Help";
             this.biOnlineHelp.Id = 423;
-            this.biOnlineHelp.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("biOnlineHelp.ImageOptions.SvgImage")));
+            this.biOnlineHelp.ImageOptions.ImageUri.Uri = "outlook%20inspired/needassistance";
             this.biOnlineHelp.Name = "biOnlineHelp";
             // 
             // biGettingStarted
             // 
             this.biGettingStarted.Caption = "Getting Started";
             this.biGettingStarted.Id = 424;
-            this.biGettingStarted.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("biGettingStarted.ImageOptions.SvgImage")));
+            this.biGettingStarted.ImageOptions.ImageUri.Uri = "spreadsheet/logical";
             this.biGettingStarted.Name = "biGettingStarted";
             // 
             // biContact
             // 
             this.biContact.Caption = "Contact Us";
             this.biContact.Id = 425;
-            this.biContact.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("biContact.ImageOptions.SvgImage")));
+            this.biContact.ImageOptions.ImageUri.Uri = "outlook%20inspired/glyph_mail";
             this.biContact.Name = "biContact";
             // 
             // rgbiColorScheme
@@ -1405,14 +1357,14 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             // 
             this.biPageColor.Caption = "Page Color";
             this.biPageColor.Id = 438;
-            this.biPageColor.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("biPageColor.ImageOptions.SvgImage")));
+            this.biPageColor.ImageOptions.ImageUri.Uri = "spreadsheet/fillbackground";
             this.biPageColor.Name = "biPageColor";
             // 
             // biPageBorders
             // 
             this.biPageBorders.Caption = "Page Borders";
             this.biPageBorders.Id = 439;
-            this.biPageBorders.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("biPageBorders.ImageOptions.SvgImage")));
+            this.biPageBorders.ImageOptions.ImageUri.Uri = "richedit/pagemarginsnarrow";
             this.biPageBorders.Name = "biPageBorders";
             this.biPageBorders.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.barButtonItem2_ItemClick);
             // 
@@ -1486,8 +1438,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             // 
             // ribbonPageGroup1
             // 
-            this.ribbonPageGroup1.ImageOptions.ImageIndex = 1;
-            this.ribbonPageGroup1.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("ribbonPageGroup1.ImageOptions.SvgImage")));
+            this.ribbonPageGroup1.ImageOptions.ImageUri.Uri = "edit/copy";
             this.ribbonPageGroup1.ItemLinks.Add(this.idNew);
             this.ribbonPageGroup1.ItemLinks.Add(this.iOpen);
             this.ribbonPageGroup1.ItemLinks.Add(this.iClose);
@@ -1514,8 +1465,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             // 
             // ribbonPageGroup2
             // 
-            this.ribbonPageGroup2.ImageOptions.ImageIndex = 2;
-            this.ribbonPageGroup2.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("ribbonPageGroup2.ImageOptions.SvgImage")));
+            this.ribbonPageGroup2.ImageOptions.ImageUri.Uri = "outlook%20inspired/cut";
             this.ribbonPageGroup2.ItemLinks.Add(this.sbiPaste);
             this.ribbonPageGroup2.ItemLinks.Add(this.iCut);
             this.ribbonPageGroup2.ItemLinks.Add(this.iCopy);
@@ -1537,8 +1487,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             // ribbonPageGroup3
             // 
             this.ribbonPageGroup3.CaptionButtonVisible = DevExpress.Utils.DefaultBoolean.False;
-            this.ribbonPageGroup3.ImageOptions.ImageIndex = 26;
-            this.ribbonPageGroup3.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("ribbonPageGroup3.ImageOptions.SvgImage")));
+            this.ribbonPageGroup3.ImageOptions.ImageUri.Uri = "spreadsheet/fillbackground";
             this.ribbonPageGroup3.ItemLinks.Add(this.bgFontStyle);
             this.ribbonPageGroup3.ItemLinks.Add(this.bgFont);
             this.ribbonPageGroup3.ItemLinks.Add(this.bgBullets);
@@ -1549,8 +1498,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             // ribbonPageGroup4
             // 
             this.ribbonPageGroup4.CaptionButtonVisible = DevExpress.Utils.DefaultBoolean.False;
-            this.ribbonPageGroup4.ImageOptions.ImageIndex = 3;
-            this.ribbonPageGroup4.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("ribbonPageGroup4.ImageOptions.SvgImage")));
+            this.ribbonPageGroup4.ImageOptions.ImageUri.Uri = "find/find";
             this.ribbonPageGroup4.ItemLinks.Add(this.sbiFind);
             this.ribbonPageGroup4.Name = "ribbonPageGroup4";
             this.ribbonPageGroup4.Text = "Find";
@@ -1566,8 +1514,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             // 
             this.ribbonPageGroup9.Alignment = DevExpress.XtraBars.Ribbon.RibbonPageGroupAlignment.Far;
             this.ribbonPageGroup9.AllowTextClipping = false;
-            this.ribbonPageGroup9.ImageOptions.ImageIndex = 22;
-            this.ribbonPageGroup9.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("ribbonPageGroup9.ImageOptions.SvgImage")));
+            this.ribbonPageGroup9.ImageOptions.ImageUri.Uri = "richedit/clearheaderandfooter";
             this.ribbonPageGroup9.ItemLinks.Add(this.iExit);
             this.ribbonPageGroup9.Name = "ribbonPageGroup9";
             toolTipTitleItem4.Text = "Save File Dialog";
@@ -1592,7 +1539,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             // 
             // rpgFont
             // 
-            this.rpgFont.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("rpgFont.ImageOptions.SvgImage")));
+            this.rpgFont.ImageOptions.ImageUri.Uri = "outlook%20inspired/changetextcase";
             this.rpgFont.ItemLinks.Add(this.rgbiFont);
             this.rpgFont.Name = "rpgFont";
             toolTipTitleItem5.Text = "Font Dialog";
@@ -1608,7 +1555,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             // 
             // rpgFontColor
             // 
-            this.rpgFontColor.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("rpgFontColor.ImageOptions.SvgImage")));
+            this.rpgFontColor.ImageOptions.ImageUri.Uri = "richedit/fontcolor";
             this.rpgFontColor.ItemLinks.Add(this.rgbiFontColor);
             this.rpgFontColor.Name = "rpgFontColor";
             toolTipTitleItem6.Text = "Color Edit";
@@ -1639,7 +1586,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             // ribbonPageGroup10
             // 
             this.ribbonPageGroup10.CaptionButtonVisible = DevExpress.Utils.DefaultBoolean.False;
-            this.ribbonPageGroup10.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("ribbonPageGroup10.ImageOptions.SvgImage")));
+            this.ribbonPageGroup10.ImageOptions.ImageUri.Uri = "dashboards/editcolors";
             this.ribbonPageGroup10.ItemLinks.Add(this.rgbiSkins);
             this.ribbonPageGroup10.ItemLinks.Add(this.skinPaletteRibbonGalleryBarItem1);
             this.ribbonPageGroup10.Name = "ribbonPageGroup10";
@@ -1654,7 +1601,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             // 
             // rpgHelp
             // 
-            this.rpgHelp.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("rpgHelp.ImageOptions.SvgImage")));
+            this.rpgHelp.ImageOptions.ImageUri.Uri = "outlook%20inspired/needassistance";
             this.rpgHelp.ItemLinks.Add(this.iWeb);
             this.rpgHelp.ItemLinks.Add(this.biOnlineHelp);
             this.rpgHelp.ItemLinks.Add(this.biGettingStarted);
@@ -1833,7 +1780,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             this.recentPinItem2.Caption = "DevExpress Online Help";
             this.recentPinItem2.Description = "Get help using DevExpress components";
             this.recentPinItem2.GlyphAlignment = DevExpress.XtraBars.Ribbon.RecentPinItemGlyphAlignment.Center;
-            this.recentPinItem2.ImageOptions.ItemNormal.SvgImage = global::DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.DevExpressOnlineHelp;
+            this.recentPinItem2.ImageOptions.ItemNormal.ImageUri.Uri = "windemoicons/ribbonsimplepad/ribbonsimplepad_devexpressonlinehelp";
             this.recentPinItem2.Name = "recentPinItem2";
             this.recentPinItem2.PinButtonVisibility = DevExpress.XtraBars.Ribbon.RecentPinButtonVisibility.Never;
             // 
@@ -1842,7 +1789,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             this.recentPinItem3.Caption = "Getting Started";
             this.recentPinItem3.Description = "See what\'s new and find resources to help you learn the basics quickly.";
             this.recentPinItem3.GlyphAlignment = DevExpress.XtraBars.Ribbon.RecentPinItemGlyphAlignment.Center;
-            this.recentPinItem3.ImageOptions.ItemNormal.SvgImage = global::DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.GettingStarted;
+            this.recentPinItem3.ImageOptions.ItemNormal.ImageUri.Uri = "windemoicons/ribbonsimplepad/ribbonsimplepad_gettingstarted";
             this.recentPinItem3.Name = "recentPinItem3";
             this.recentPinItem3.PinButtonVisibility = DevExpress.XtraBars.Ribbon.RecentPinButtonVisibility.Never;
             // 
@@ -1851,7 +1798,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             this.recentPinItem4.Caption = "Contact Us";
             this.recentPinItem4.Description = "Let us know if you need help or how we can make our components better";
             this.recentPinItem4.GlyphAlignment = DevExpress.XtraBars.Ribbon.RecentPinItemGlyphAlignment.Center;
-            this.recentPinItem4.ImageOptions.ItemNormal.SvgImage = global::DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.ContactUs;
+            this.recentPinItem4.ImageOptions.ItemNormal.ImageUri.Uri = "windemoicons/windemo_contactus";
             this.recentPinItem4.Name = "recentPinItem4";
             this.recentPinItem4.PinButtonVisibility = DevExpress.XtraBars.Ribbon.RecentPinButtonVisibility.Never;
             // 
@@ -1885,7 +1832,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             // 
             this.recentStackPanel1.Caption = "Computer";
             this.recentStackPanel1.CaptionToContentIndent = 46;
-            this.recentStackPanel1.ImageOptions.SvgImage = global::DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.Electronics_DesktopMac;
+            this.recentStackPanel1.ImageOptions.ImageUri.Uri = "icon%20builder/electronics_desktopmac";
             this.recentStackPanel1.Name = "recentStackPanel1";
             // 
             // recentStackPanel2
@@ -1901,7 +1848,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             // recentTabItem1
             // 
             this.recentTabItem1.Caption = "Recent Documents";
-            this.recentTabItem1.ImageOptions.ItemNormal.SvgImage = global::DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.Recent_Documents;
+            this.recentTabItem1.ImageOptions.ItemNormal.ImageUri.Uri = "windemoicons/ribbonsimplepad/ribbonsimplepad_recent%20documents";
             this.recentTabItem1.Name = "recentTabItem1";
             this.recentTabItem1.TabPanel = this.recentStackPanel3;
             // 
@@ -1909,13 +1856,13 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             // 
             this.recentStackPanel3.Caption = "Recent Documents";
             this.recentStackPanel3.CaptionToContentIndent = 46;
-            this.recentStackPanel3.ImageOptions.SvgImage = global::DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.Recent_Documents;
+            this.recentStackPanel3.ImageOptions.ImageUri.Uri = "windemoicons/ribbonsimplepad/ribbonsimplepad_recent%20documents";
             this.recentStackPanel3.Name = "recentStackPanel3";
             // 
             // recentTabItem2
             // 
             this.recentTabItem2.Caption = "Computer";
-            this.recentTabItem2.ImageOptions.ItemNormal.SvgImage = global::DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.Electronics_DesktopMac;
+            this.recentTabItem2.ImageOptions.ItemNormal.ImageUri.Uri = "icon%20builder/electronics_desktopmac";
             this.recentTabItem2.Name = "recentTabItem2";
             this.recentTabItem2.TabPanel = this.recentStackPanel4;
             // 
@@ -1923,7 +1870,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             // 
             this.recentStackPanel4.Caption = "Computer";
             this.recentStackPanel4.CaptionToContentIndent = 46;
-            this.recentStackPanel4.ImageOptions.SvgImage = global::DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.Electronics_DesktopMac;
+            this.recentStackPanel4.ImageOptions.ImageUri.Uri = "icon%20builder/electronics_desktopmac";
             this.recentStackPanel4.Name = "recentStackPanel4";
             // 
             // backstageViewClientControl8
@@ -1956,7 +1903,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             // 
             this.recentStackPanel5.Caption = "Computer";
             this.recentStackPanel5.CaptionToContentIndent = 46;
-            this.recentStackPanel5.ImageOptions.SvgImage = global::DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.Electronics_DesktopMac;
+            this.recentStackPanel5.ImageOptions.ImageUri.Uri = "icon%20builder/electronics_desktopmac";
             this.recentStackPanel5.Name = "recentStackPanel5";
             // 
             // recentStackPanel6
@@ -1971,7 +1918,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             // recentTabItem3
             // 
             this.recentTabItem3.Caption = "Computer";
-            this.recentTabItem3.ImageOptions.ItemNormal.SvgImage = global::DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.Electronics_DesktopMac;
+            this.recentTabItem3.ImageOptions.ItemNormal.ImageUri.Uri = "icon%20builder/electronics_desktopmac";
             this.recentTabItem3.Name = "recentTabItem3";
             this.recentTabItem3.TabPanel = this.recentStackPanel7;
             // 
@@ -1979,7 +1926,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             // 
             this.recentStackPanel7.Caption = "Computer";
             this.recentStackPanel7.CaptionToContentIndent = 46;
-            this.recentStackPanel7.ImageOptions.SvgImage = global::DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.Electronics_DesktopMac;
+            this.recentStackPanel7.ImageOptions.ImageUri.Uri = "icon%20builder/electronics_desktopmac";
             this.recentStackPanel7.Name = "recentStackPanel7";
             // 
             // backstageViewClientControl11
@@ -2139,7 +2086,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             // printButton
             // 
             this.printButton.ImageOptions.Location = DevExpress.XtraEditors.ImageLocation.TopCenter;
-            this.printButton.ImageOptions.SvgImage = global::DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.Print;
+            this.printButton.ImageOptions.ImageUri.Uri = "print/print";
             this.printButton.Location = new System.Drawing.Point(3, 3);
             this.printButton.Name = "printButton";
             this.printButton.Size = new System.Drawing.Size(78, 74);
@@ -2492,7 +2439,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             // recentTabItem4
             // 
             this.recentTabItem4.Caption = "Export To";
-            this.recentTabItem4.ImageOptions.ItemNormal.SvgImage = global::DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.ExportTo;
+            this.recentTabItem4.ImageOptions.ItemNormal.ImageUri.Uri = "export/export";
             this.recentTabItem4.Name = "recentTabItem4";
             this.recentTabItem4.TabPanel = this.recentStackPanel11;
             // 
@@ -2500,7 +2447,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             // 
             this.recentStackPanel11.Caption = "Export To";
             this.recentStackPanel11.CaptionToContentIndent = 46;
-            this.recentStackPanel11.ImageOptions.SvgImage = global::DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.ExportTo;
+            this.recentStackPanel11.ImageOptions.ImageUri.Uri = "export/export";
             this.recentStackPanel11.Items.AddRange(new DevExpress.XtraBars.Ribbon.RecentItemBase[] {
             this.recentControlRecentItem1,
             this.recentControlRecentItem2,
@@ -2517,7 +2464,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             this.recentControlRecentItem1.Caption = "PDF  File";
             this.recentControlRecentItem1.Description = "Adobe Portable Document Format";
             this.recentControlRecentItem1.GlyphAlignment = DevExpress.XtraBars.Ribbon.RecentPinItemGlyphAlignment.Center;
-            this.recentControlRecentItem1.ImageOptions.ItemNormal.SvgImage = global::DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.ExportToPDF;
+            this.recentControlRecentItem1.ImageOptions.ItemNormal.ImageUri.Uri = "xaf/action_export_topdf";
             this.recentControlRecentItem1.Name = "recentControlRecentItem1";
             this.recentControlRecentItem1.PinButtonVisibility = DevExpress.XtraBars.Ribbon.RecentPinButtonVisibility.Never;
             // 
@@ -2526,7 +2473,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             this.recentControlRecentItem2.Caption = "HTML File";
             this.recentControlRecentItem2.Description = "Web Page";
             this.recentControlRecentItem2.GlyphAlignment = DevExpress.XtraBars.Ribbon.RecentPinItemGlyphAlignment.Center;
-            this.recentControlRecentItem2.ImageOptions.ItemNormal.SvgImage = global::DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.Action_Export_ToHTML;
+            this.recentControlRecentItem2.ImageOptions.ItemNormal.ImageUri.Uri = "xaf/action_export_tohtml";
             this.recentControlRecentItem2.Name = "recentControlRecentItem2";
             this.recentControlRecentItem2.PinButtonVisibility = DevExpress.XtraBars.Ribbon.RecentPinButtonVisibility.Never;
             // 
@@ -2535,7 +2482,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             this.recentControlRecentItem4.Caption = "MHT File";
             this.recentControlRecentItem4.Description = "Single File Web Page";
             this.recentControlRecentItem4.GlyphAlignment = DevExpress.XtraBars.Ribbon.RecentPinItemGlyphAlignment.Center;
-            this.recentControlRecentItem4.ImageOptions.ItemNormal.SvgImage = global::DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.ExportToMHT;
+            this.recentControlRecentItem4.ImageOptions.ItemNormal.ImageUri.Uri = "export/exporttomht";
             this.recentControlRecentItem4.Name = "recentControlRecentItem4";
             this.recentControlRecentItem4.PinButtonVisibility = DevExpress.XtraBars.Ribbon.RecentPinButtonVisibility.Never;
             // 
@@ -2544,7 +2491,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             this.recentControlRecentItem5.Caption = "RTF File";
             this.recentControlRecentItem5.Description = "Rich Text Format";
             this.recentControlRecentItem5.GlyphAlignment = DevExpress.XtraBars.Ribbon.RecentPinItemGlyphAlignment.Center;
-            this.recentControlRecentItem5.ImageOptions.ItemNormal.SvgImage = global::DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.ExportToRTF;
+            this.recentControlRecentItem5.ImageOptions.ItemNormal.ImageUri.Uri = "export/exporttortf";
             this.recentControlRecentItem5.Name = "recentControlRecentItem5";
             this.recentControlRecentItem5.PinButtonVisibility = DevExpress.XtraBars.Ribbon.RecentPinButtonVisibility.Never;
             // 
@@ -2553,7 +2500,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             this.recentControlRecentItem6.Caption = "XLS File";
             this.recentControlRecentItem6.Description = "Microsoft Excel 2000-2003 Workbook";
             this.recentControlRecentItem6.GlyphAlignment = DevExpress.XtraBars.Ribbon.RecentPinItemGlyphAlignment.Center;
-            this.recentControlRecentItem6.ImageOptions.ItemNormal.SvgImage = global::DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.Action_Export_ToXls;
+            this.recentControlRecentItem6.ImageOptions.ItemNormal.ImageUri.Uri = "xaf/action_export_toxls";
             this.recentControlRecentItem6.Name = "recentControlRecentItem6";
             this.recentControlRecentItem6.PinButtonVisibility = DevExpress.XtraBars.Ribbon.RecentPinButtonVisibility.Never;
             // 
@@ -2562,7 +2509,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             this.recentControlRecentItem7.Caption = "XLSX File";
             this.recentControlRecentItem7.Description = "Microsoft Excel 2007-2016 Workbook";
             this.recentControlRecentItem7.GlyphAlignment = DevExpress.XtraBars.Ribbon.RecentPinItemGlyphAlignment.Center;
-            this.recentControlRecentItem7.ImageOptions.ItemNormal.SvgImage = global::DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.Action_Export_ToXLSX;
+            this.recentControlRecentItem7.ImageOptions.ItemNormal.ImageUri.Uri = "xaf/action_export_toxlsx";
             this.recentControlRecentItem7.Name = "recentControlRecentItem7";
             this.recentControlRecentItem7.PinButtonVisibility = DevExpress.XtraBars.Ribbon.RecentPinButtonVisibility.Never;
             // 
@@ -2571,7 +2518,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             this.recentControlRecentItem8.Caption = "CSV File";
             this.recentControlRecentItem8.Description = "Comma-Separated Values Text";
             this.recentControlRecentItem8.GlyphAlignment = DevExpress.XtraBars.Ribbon.RecentPinItemGlyphAlignment.Center;
-            this.recentControlRecentItem8.ImageOptions.ItemNormal.SvgImage = global::DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.Action_Export_ToCSV;
+            this.recentControlRecentItem8.ImageOptions.ItemNormal.ImageUri.Uri = "xaf/action_export_tocsv";
             this.recentControlRecentItem8.Name = "recentControlRecentItem8";
             this.recentControlRecentItem8.PinButtonVisibility = DevExpress.XtraBars.Ribbon.RecentPinButtonVisibility.Never;
             // 
@@ -2580,7 +2527,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             this.recentControlRecentItem9.Caption = "Text File";
             this.recentControlRecentItem9.Description = "Plain Text";
             this.recentControlRecentItem9.GlyphAlignment = DevExpress.XtraBars.Ribbon.RecentPinItemGlyphAlignment.Center;
-            this.recentControlRecentItem9.ImageOptions.ItemNormal.SvgImage = global::DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.Action_Export_ToText;
+            this.recentControlRecentItem9.ImageOptions.ItemNormal.ImageUri.Uri = "xaf/action_export_totext";
             this.recentControlRecentItem9.Name = "recentControlRecentItem9";
             this.recentControlRecentItem9.PinButtonVisibility = DevExpress.XtraBars.Ribbon.RecentPinButtonVisibility.Never;
             // 
@@ -2591,7 +2538,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             this.backstageViewTabItem3.ContentControl = this.backstageViewClientControl9;
             this.backstageViewTabItem3.GlyphHorizontalAlignment = DevExpress.Utils.Drawing.ItemHorizontalAlignment.Center;
             this.backstageViewTabItem3.GlyphLocation = DevExpress.Utils.Drawing.ItemLocation.Top;
-            this.backstageViewTabItem3.ImageOptions.ItemNormal.SvgImage = global::DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.open;
+            this.backstageViewTabItem3.ImageOptions.ItemNormal.ImageUri.Uri = "diagramicons/open";
             this.backstageViewTabItem3.Name = "backstageViewTabItem3";
             // 
             // bvItemSave
@@ -2600,7 +2547,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             this.bvItemSave.CaptionHorizontalAlignment = DevExpress.Utils.Drawing.ItemHorizontalAlignment.Center;
             this.bvItemSave.GlyphHorizontalAlignment = DevExpress.Utils.Drawing.ItemHorizontalAlignment.Center;
             this.bvItemSave.GlyphLocation = DevExpress.Utils.Drawing.ItemLocation.Top;
-            this.bvItemSave.ImageOptions.ItemNormal.SvgImage = global::DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.save;
+            this.bvItemSave.ImageOptions.ItemNormal.ImageUri.Uri = "diagramicons/save";
             this.bvItemSave.Name = "bvItemSave";
             this.bvItemSave.ItemClick += new DevExpress.XtraBars.Ribbon.BackstageViewItemEventHandler(this.bvItemSave_ItemClick);
             // 
@@ -2611,7 +2558,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             this.backstageViewTabItem1.ContentControl = this.backstageViewClientControl8;
             this.backstageViewTabItem1.GlyphHorizontalAlignment = DevExpress.Utils.Drawing.ItemHorizontalAlignment.Center;
             this.backstageViewTabItem1.GlyphLocation = DevExpress.Utils.Drawing.ItemLocation.Top;
-            this.backstageViewTabItem1.ImageOptions.ItemNormal.SvgImage = global::DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.saveas;
+            this.backstageViewTabItem1.ImageOptions.ItemNormal.ImageUri.Uri = "save/saveas";
             this.backstageViewTabItem1.Name = "backstageViewTabItem1";
             // 
             // printTabItem
@@ -2621,7 +2568,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             this.printTabItem.ContentControl = this.backstageViewClientControl11;
             this.printTabItem.GlyphHorizontalAlignment = DevExpress.Utils.Drawing.ItemHorizontalAlignment.Center;
             this.printTabItem.GlyphLocation = DevExpress.Utils.Drawing.ItemLocation.Top;
-            this.printTabItem.ImageOptions.ItemNormal.SvgImage = global::DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.Print;
+            this.printTabItem.ImageOptions.ItemNormal.ImageUri.Uri = "print/print";
             this.printTabItem.Name = "printTabItem";
             this.printTabItem.SelectedChanged += new DevExpress.XtraBars.Ribbon.BackstageViewItemEventHandler(this.onTabPrint_SelectedChanged);
             // 
@@ -2632,8 +2579,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             this.backstageViewTabItem4.ContentControl = this.backstageViewClientControl10;
             this.backstageViewTabItem4.GlyphHorizontalAlignment = DevExpress.Utils.Drawing.ItemHorizontalAlignment.Center;
             this.backstageViewTabItem4.GlyphLocation = DevExpress.Utils.Drawing.ItemLocation.Top;
-            this.backstageViewTabItem4.ImageOptions.ItemNormal.SvgImage = global::DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.ExportTo;
-            this.backstageViewTabItem4.ImageOptions.ItemNormal.SvgImageSize = new System.Drawing.Size(32, 32);
+            this.backstageViewTabItem4.ImageOptions.ItemNormal.ImageUri.Uri = "export/export";
             this.backstageViewTabItem4.Name = "backstageViewTabItem4";
             // 
             // backstageViewTabItem6
@@ -2643,7 +2589,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             this.backstageViewTabItem6.ContentControl = this.backstageViewClientControl2;
             this.backstageViewTabItem6.GlyphHorizontalAlignment = DevExpress.Utils.Drawing.ItemHorizontalAlignment.Center;
             this.backstageViewTabItem6.GlyphLocation = DevExpress.Utils.Drawing.ItemLocation.Top;
-            this.backstageViewTabItem6.ImageOptions.ItemNormal.SvgImage = global::DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.actions_question;
+            this.backstageViewTabItem6.ImageOptions.ItemNormal.ImageUri.Uri = "icon%20builder/actions_question";
             this.backstageViewTabItem6.Name = "backstageViewTabItem6";
             this.backstageViewTabItem6.Selected = true;
             // 

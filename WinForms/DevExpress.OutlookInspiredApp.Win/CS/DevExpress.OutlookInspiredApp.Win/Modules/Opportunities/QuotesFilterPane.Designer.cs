@@ -34,8 +34,7 @@ namespace DevExpress.DevAV.Modules {
             
             
             this.btnNewQuote.Dock = System.Windows.Forms.DockStyle.Top;
-            this.btnNewQuote.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.btnNewQuote.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.NewOpportunities.svg?Size=16x16";
+            this.btnNewQuote.ImageOptions.ImageUri.Uri = "icon/trend_add;Size16";
             this.btnNewQuote.Location = new System.Drawing.Point(0, 0);
             this.btnNewQuote.MaximumSize = new System.Drawing.Size(170, 28);
             this.btnNewQuote.Name = "btnNewQuote";

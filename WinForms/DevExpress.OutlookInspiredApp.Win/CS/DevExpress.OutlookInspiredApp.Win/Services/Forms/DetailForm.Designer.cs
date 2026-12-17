@@ -61,8 +61,7 @@ namespace DevExpress.DevAV {
             this.biGetStarted.Caption = "Getting Started";
             this.biGetStarted.Id = 1;
             this.biGetStarted.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.biGetStarted.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.biGetStarted.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.GettingStarted.svg";
+            this.biGetStarted.ImageOptions.ImageUri.Uri = "icon/getting_started;Neutral";
             this.biGetStarted.Name = "biGetStarted";
             
             
@@ -70,8 +69,7 @@ namespace DevExpress.DevAV {
             this.biGetSupport.Caption = "Support";
             this.biGetSupport.Id = 2;
             this.biGetSupport.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.biGetSupport.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.biGetSupport.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Support.svg";
+            this.biGetSupport.ImageOptions.ImageUri.Uri = "icon/support_agent";
             this.biGetSupport.Name = "biGetSupport";
             
             
@@ -79,8 +77,7 @@ namespace DevExpress.DevAV {
             this.biBuyNow.Caption = "Buy Now";
             this.biBuyNow.Id = 3;
             this.biBuyNow.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.biBuyNow.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.biBuyNow.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Buy.svg";
+            this.biBuyNow.ImageOptions.ImageUri.Uri = "icon/cart;Neutral";
             this.biBuyNow.Name = "biBuyNow";
             
             
@@ -88,8 +85,7 @@ namespace DevExpress.DevAV {
             this.biAbout.Caption = "About";
             this.biAbout.Id = 4;
             this.biAbout.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.biAbout.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.biAbout.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.About.svg";
+            this.biAbout.ImageOptions.ImageUri.Uri = "icon/info";
             this.biAbout.Name = "biAbout";
             
             

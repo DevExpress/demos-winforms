@@ -27,7 +27,6 @@
             DevExpress.XtraLayout.ColumnDefinition columnDefinition2 = new DevExpress.XtraLayout.ColumnDefinition();
             DevExpress.XtraLayout.RowDefinition rowDefinition1 = new DevExpress.XtraLayout.RowDefinition();
             DevExpress.XtraLayout.RowDefinition rowDefinition2 = new DevExpress.XtraLayout.RowDefinition();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ModuleTimeSpanEdit));
             this.layoutControl1 = new DevExpress.XtraLayout.LayoutControl();
             this.cbEditStyle = new DevExpress.XtraEditors.ImageComboBoxEdit();
             this.tseMaxValue = new DevExpress.XtraEditors.TimeSpanEdit();
@@ -343,7 +342,7 @@
             // 
             // layoutControlGroup4
             // 
-            this.layoutControlGroup4.CaptionImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("layoutControlGroup4.CaptionImageOptions.SvgImage")));
+            this.layoutControlGroup4.CaptionImageOptions.ImageUri.Uri = "icon%20builder/actions_info";
             this.layoutControlGroup4.CaptionImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.layoutControlGroup4.Items.AddRange(new DevExpress.XtraLayout.BaseLayoutItem[] {
             this.layoutControlItem12});

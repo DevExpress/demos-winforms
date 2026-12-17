@@ -580,7 +580,7 @@ Namespace DevExpress.XtraEditors.Demos.Modules.Overview
             Me.HomePhoneTextEdit.Location = New System.Drawing.Point(87, 220)
             Me.HomePhoneTextEdit.MenuManager = Me.ribbonControl1
             Me.HomePhoneTextEdit.Name = "HomePhoneTextEdit"
-            editorButtonImageOptions1.SvgImage = CType((resources.GetObject("editorButtonImageOptions1.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            editorButtonImageOptions1.ImageUri.Uri = "business%20objects/bo_phone"
             editorButtonImageOptions1.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.HomePhoneTextEdit.Properties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Glyph, "", -1, True, True, False, editorButtonImageOptions1, New DevExpress.Utils.KeyShortcut(System.Windows.Forms.Keys.None), serializableAppearanceObject1, serializableAppearanceObject2, serializableAppearanceObject3, serializableAppearanceObject4, "", Nothing, Nothing, DevExpress.Utils.ToolTipAnchor.[Default])})
             Me.HomePhoneTextEdit.Properties.ValidateOnEnterKey = True
@@ -595,7 +595,7 @@ Namespace DevExpress.XtraEditors.Demos.Modules.Overview
             Me.MobilePhoneTextEdit.Location = New System.Drawing.Point(87, 248)
             Me.MobilePhoneTextEdit.MenuManager = Me.ribbonControl1
             Me.MobilePhoneTextEdit.Name = "MobilePhoneTextEdit"
-            editorButtonImageOptions2.SvgImage = CType((resources.GetObject("editorButtonImageOptions2.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            editorButtonImageOptions2.ImageUri.Uri = "windemoicons/editorsmaindemo/editorsmaindemo_editorbuttonimageoptions2"
             editorButtonImageOptions2.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.MobilePhoneTextEdit.Properties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Glyph, "", -1, True, True, False, editorButtonImageOptions2, New DevExpress.Utils.KeyShortcut(System.Windows.Forms.Keys.None), serializableAppearanceObject5, serializableAppearanceObject6, serializableAppearanceObject7, serializableAppearanceObject8, "", Nothing, Nothing, DevExpress.Utils.ToolTipAnchor.[Default])})
             Me.MobilePhoneTextEdit.Properties.ValidateOnEnterKey = True
@@ -610,7 +610,7 @@ Namespace DevExpress.XtraEditors.Demos.Modules.Overview
             Me.EmailTextEdit.Location = New System.Drawing.Point(87, 276)
             Me.EmailTextEdit.MenuManager = Me.ribbonControl1
             Me.EmailTextEdit.Name = "EmailTextEdit"
-            editorButtonImageOptions3.SvgImage = CType((resources.GetObject("editorButtonImageOptions3.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            editorButtonImageOptions3.ImageUri.Uri = "windemoicons/windemo_contactus"
             editorButtonImageOptions3.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.EmailTextEdit.Properties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Glyph, "", -1, True, True, False, editorButtonImageOptions3, New DevExpress.Utils.KeyShortcut(System.Windows.Forms.Keys.None), serializableAppearanceObject9, serializableAppearanceObject10, serializableAppearanceObject11, serializableAppearanceObject12, "", Nothing, Nothing, DevExpress.Utils.ToolTipAnchor.[Default])})
             Me.EmailTextEdit.Properties.ValidateOnEnterKey = True

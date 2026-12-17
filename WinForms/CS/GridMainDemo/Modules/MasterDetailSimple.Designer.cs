@@ -25,7 +25,6 @@ namespace DevExpress.XtraGrid.Demos {
         /// the contents of this method with the code editor.
         /// </summary>
         private void InitializeComponent() {
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(MasterDetailSimple));
             DevExpress.XtraGrid.GridLevelNode gridLevelNode1 = new DevExpress.XtraGrid.GridLevelNode();
             this.gridView2 = new DevExpress.XtraGrid.Views.Grid.GridView();
             this.colProductName = new DevExpress.XtraGrid.Columns.GridColumn();
@@ -145,7 +144,7 @@ namespace DevExpress.XtraGrid.Demos {
             this.colUnitPrice.DisplayFormat.FormatString = "c";
             this.colUnitPrice.DisplayFormat.FormatType = DevExpress.Utils.FormatType.Numeric;
             this.colUnitPrice.FieldName = "UnitPrice";
-            this.colUnitPrice.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("colUnitPrice.ImageOptions.SvgImage")));
+            this.colUnitPrice.ImageOptions.ImageUri.Uri = "dashboards/currency";
             this.colUnitPrice.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.colUnitPrice.Name = "colUnitPrice";
             this.colUnitPrice.Visible = true;
@@ -266,7 +265,7 @@ namespace DevExpress.XtraGrid.Demos {
             // colCategoryName
             // 
             this.colCategoryName.FieldName = "CategoryName";
-            this.colCategoryName.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("colCategoryName.ImageOptions.SvgImage")));
+            this.colCategoryName.ImageOptions.ImageUri.Uri = "icon%20builder/actions_rating";
             this.colCategoryName.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.colCategoryName.Name = "colCategoryName";
             this.colCategoryName.Visible = true;

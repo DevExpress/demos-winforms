@@ -120,40 +120,6 @@
   <metadata name="notificationManager.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
     <value>17, 17</value>
   </metadata>
-  <assembly alias="DevExpress.Data.v26.1" name="DevExpress.Data.v26.1, Culture=neutral"></assembly>
-  <data name="ribbonControl.ApplicationButtonImageOptions.SvgImage" type="DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        AAEAAAD/////AQAAAAAAAAAMAgAAAFlEZXZFeHByZXNzLkRhdGEudjI1LjIsIFZlcnNpb249MjUuMi4w
-        LjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49Nzk4NjhiODE0N2I1ZWFlNAUBAAAAHURl
-        dkV4cHJlc3MuVXRpbHMuU3ZnLlN2Z0ltYWdlAQAAAAREYXRhBwICAAAACQMAAAAPAwAAAI8BAAAC77u/
-        PD94bWwgdmVyc2lvbj0nMS4wJyBlbmNvZGluZz0nVVRGLTgnPz4NCjxzdmcgdmlld0JveD0iMCAwIDMy
-        IDMyIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGlkPSJMYXllcl80Ij4NCiAgPGRl
-        ZnM+DQogICAgPHN0eWxlPgogICAgICAuQmxhY2sgewogICAgICAgIGZpbGw6ICM3MjcyNzI7CiAgICAg
-        IH0KICAgIDwvc3R5bGU+DQogIDwvZGVmcz4NCiAgPHJlY3QgeD0iMiIgeT0iOCIgd2lkdGg9IjI4IiBo
-        ZWlnaHQ9IjIiIGNsYXNzPSJCbGFjayIgLz4NCiAgPHJlY3QgeD0iMiIgeT0iMTYiIHdpZHRoPSIyOCIg
-        aGVpZ2h0PSIyIiBjbGFzcz0iQmxhY2siIC8+DQogIDxyZWN0IHg9IjIiIHk9IjI0IiB3aWR0aD0iMjgi
-        IGhlaWdodD0iMiIgY2xhc3M9IkJsYWNrIiAvPg0KPC9zdmc+Cw==
-</value>
-  </data>
-  <data name="bciShowChatControl.ImageOptions.SvgImage" type="DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        AAEAAAD/////AQAAAAAAAAAMAgAAAFlEZXZFeHByZXNzLkRhdGEudjI1LjIsIFZlcnNpb249MjUuMi4w
-        LjAsIEN1bHR1cmU9bmV1dHJhbCwgUHVibGljS2V5VG9rZW49Nzk4NjhiODE0N2I1ZWFlNAUBAAAAHURl
-        dkV4cHJlc3MuVXRpbHMuU3ZnLlN2Z0ltYWdlAQAAAAREYXRhBwICAAAACQMAAAAPAwAAALACAAAC77u/
-        PD94bWwgdmVyc2lvbj0nMS4wJyBlbmNvZGluZz0nVVRGLTgnPz4NCjxzdmcgdmlld0JveD0iMCAwIDMy
-        IDMyIiB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIGlkPSJMYXllcl80Ij4NCiAgPGRl
-        ZnM+DQogICAgPHN0eWxlPi5CbHVle2ZpbGw6IzExNzdkNztzdHJva2Utd2lkdGg6MHB4O308L3N0eWxl
-        Pg0KICA8L2RlZnM+DQogIDxwYXRoIGQ9Ik0xMS43MSw4LjI1Yy0xLjEsNi4xMi01LjM0LDEwLjM2LTEx
-        LjQ3LDExLjQ3LS4zMy4wNi0uMzMuNTEsMCwuNTcsNi4xMiwxLjEsMTAuMzYsNS4zNCwxMS40NywxMS40
-        Ny4wNi4zMy41MS4zMy41NywwLDEuMS02LjEyLDUuMzQtMTAuMzYsMTEuNDctMTEuNDcuMzMtLjA2LjMz
-        LS41MSwwLS41Ny02LjEyLTEuMS0xMC4zNi01LjM0LTExLjQ3LTExLjQ3LS4wNi0uMzMtLjUxLS4zMy0u
-        NTcsMFoiIGNsYXNzPSJCbHVlIiAvPg0KICA8cGF0aCBkPSJNMjMuODEuMTdjLS43NCw0LjA4LTMuNTYs
-        Ni45MS03LjY0LDcuNjQtLjIyLjA0LS4yMi4zNCwwLC4zOCw0LjA4Ljc0LDYuOTEsMy41Niw3LjY0LDcu
-        NjQuMDQuMjIuMzQuMjIuMzgsMCwuNzQtNC4wOCwzLjU2LTYuOTEsNy42NC03LjY0LjIyLS4wNC4yMi0u
-        MzQsMC0uMzgtNC4wOC0uNzQtNi45MS0zLjU2LTcuNjQtNy42NC0uMDQtLjIyLS4zNC0uMjItLjM4LDBa
-        IiBjbGFzcz0iQmx1ZSIgLz4NCjwvc3ZnPgs=
-</value>
-  </data>
   <metadata name="dockManager.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
     <value>331, 17</value>
   </metadata>

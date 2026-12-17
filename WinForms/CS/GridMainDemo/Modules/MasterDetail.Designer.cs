@@ -424,7 +424,7 @@ namespace DevExpress.XtraGrid.Demos {
             // 
             resources.ApplyResources(this.colContactName, "colContactName");
             this.colContactName.FieldName = "ContactName";
-            this.colContactName.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("colContactName.ImageOptions.SvgImage")));
+            this.colContactName.ImageOptions.ImageUri.Uri = "icon%20builder/security_personalid";
             this.colContactName.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.colContactName.Name = "colContactName";
             this.colContactName.RowIndex = 1;
@@ -446,7 +446,7 @@ namespace DevExpress.XtraGrid.Demos {
             this.gridBand1.Columns.Add(this.colAddress);
             this.gridBand1.Columns.Add(this.colPhone);
             this.gridBand1.Columns.Add(this.colFax);
-            this.gridBand1.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("gridBand1.ImageOptions.SvgImage")));
+            this.gridBand1.ImageOptions.ImageUri.Uri = "business%20objects/bo_address";
             this.gridBand1.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.gridBand1.VisibleIndex = 1;
             // 
@@ -603,7 +603,7 @@ namespace DevExpress.XtraGrid.Demos {
             this.colUnitPrice1.DisplayFormat.FormatString = "c";
             this.colUnitPrice1.DisplayFormat.FormatType = DevExpress.Utils.FormatType.Numeric;
             this.colUnitPrice1.FieldName = "UnitPrice";
-            this.colUnitPrice1.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("colUnitPrice1.ImageOptions.SvgImage")));
+            this.colUnitPrice1.ImageOptions.ImageUri.Uri = "icon%20builder/shopping_shoppingcart";
             this.colUnitPrice1.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.colUnitPrice1.Name = "colUnitPrice1";
             // 
@@ -613,7 +613,7 @@ namespace DevExpress.XtraGrid.Demos {
             this.colSubTotal.DisplayFormat.FormatString = "c";
             this.colSubTotal.DisplayFormat.FormatType = DevExpress.Utils.FormatType.Numeric;
             this.colSubTotal.FieldName = "SubTotal";
-            this.colSubTotal.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("colSubTotal.ImageOptions.SvgImage")));
+            this.colSubTotal.ImageOptions.ImageUri.Uri = "data/summary";
             this.colSubTotal.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.colSubTotal.Name = "colSubTotal";
             this.colSubTotal.OptionsColumn.AllowEdit = false;
@@ -634,9 +634,9 @@ namespace DevExpress.XtraGrid.Demos {
             // 
             // svgImageCollection1
             // 
-            this.svgImageCollection1.Add("AutoZoom", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.AutoZoom"))));
-            this.svgImageCollection1.Add("ManualZoom", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.ManualZoom"))));
-            this.svgImageCollection1.Add("NoZoom", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.NoZoom"))));
+            this.svgImageCollection1.Add("AutoZoom", "windemoicons/gridmaindemo/gridmaindemo_autozoom");
+            this.svgImageCollection1.Add("ManualZoom", "dashboards/zoom");
+            this.svgImageCollection1.Add("NoZoom", "windemoicons/gridmaindemo/gridmaindemo_nozoom");
             this.svgImageCollection1.Add("category", "image://svgimages/business objects/bo_category.svg");
             this.svgImageCollection1.Add("product", "image://svgimages/business objects/bo_product.svg");
             // 

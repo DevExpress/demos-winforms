@@ -285,7 +285,7 @@
             // labelHint
             // 
             this.labelHint.ImageAlignToText = DevExpress.XtraEditors.ImageAlignToText.LeftCenter;
-            this.labelHint.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("labelHint.ImageOptions.SvgImage")));
+            this.labelHint.ImageOptions.ImageUri.Uri = "icon%20builder/actions_info";
             this.labelHint.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.labelHint.Location = new System.Drawing.Point(17, 15);
             this.labelHint.Margin = new System.Windows.Forms.Padding(17, 3, 3, 3);

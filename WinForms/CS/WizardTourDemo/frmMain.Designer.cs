@@ -105,7 +105,6 @@
             this.wpProgress,
             this.wpRobotTest,
             this.completionWizardPage1});
-            this.wizardControl1.Size = new System.Drawing.Size(677, 432);
             this.wizardControl1.SelectedPageChanged += new DevExpress.XtraWizard.WizardPageChangedEventHandler(this.wizardControl1_SelectedPageChanged);
             this.wizardControl1.SelectedPageChanging += new DevExpress.XtraWizard.WizardPageChangingEventHandler(this.wizardControl1_SelectedPageChanging);
             this.wizardControl1.CancelClick += new System.ComponentModel.CancelEventHandler(this.wizardControl1_CancelClick);

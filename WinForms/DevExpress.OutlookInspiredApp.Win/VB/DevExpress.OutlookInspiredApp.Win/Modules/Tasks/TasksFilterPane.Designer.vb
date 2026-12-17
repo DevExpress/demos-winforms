@@ -39,8 +39,7 @@ Namespace DevExpress.DevAV.Modules
             CType((Me.accordionControl), System.ComponentModel.ISupportInitialize).BeginInit()
             CType((Me.accordionLayoutControlItem), System.ComponentModel.ISupportInitialize).BeginInit()
             Me.SuspendLayout()
-            Me.btnNewTask.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.btnNewTask.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.NewTasks.svg?Size=16x16"
+            Me.btnNewTask.ImageUri.Uri = "icon/clipboard_add;Size16"
             Me.btnNewTask.Location = New System.Drawing.Point(14, 14)
             Me.btnNewTask.MaximumSize = New System.Drawing.Size(150, 0)
             Me.btnNewTask.MinimumSize = New System.Drawing.Size(150, 0)

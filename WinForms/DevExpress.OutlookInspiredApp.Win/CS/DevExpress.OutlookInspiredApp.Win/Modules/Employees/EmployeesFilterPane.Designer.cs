@@ -34,8 +34,7 @@ namespace DevExpress.DevAV.Modules {
             
             
             this.btnNewEmployee.Dock = System.Windows.Forms.DockStyle.Top;
-            this.btnNewEmployee.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.btnNewEmployee.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.NewEmploye.svg?Size=16x16";
+            this.btnNewEmployee.ImageOptions.ImageUri.Uri = "icon/user_add;Size16";
             this.btnNewEmployee.Location = new System.Drawing.Point(0, 0);
             this.btnNewEmployee.MaximumSize = new System.Drawing.Size(170, 28);
             this.btnNewEmployee.Name = "btnNewEmployee";

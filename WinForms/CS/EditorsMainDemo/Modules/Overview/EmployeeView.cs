@@ -3,8 +3,9 @@
         public EmployeeView() {
             InitializeComponent();
             StatusImageComboBoxEdit.Properties.Items.AddEnum<EmployeeStatus>();
-            EditorHelpers.CreatePersonPrefixImageComboBox(PrefixImageComboBoxEdit.Properties, null);
-            colPriority.ColumnEdit = EditorHelpers.CreateTaskPriorityImageComboBox(null, gridControlTasks.RepositoryItems);
+            var prefixEdit = EditorHelpers.CreatePersonPrefixImageComboBox(PrefixImageComboBoxEdit.Properties, null);
+            var priorityEdit = EditorHelpers.CreateTaskPriorityImageComboBox(null, gridControlTasks.RepositoryItems);
+            colPriority.ColumnEdit = priorityEdit;
             DepartmentImageComboBoxEdit.Properties.Items.AddEnum<EmployeeDepartment>();
             StateImageComboBoxEdit.Properties.Items.AddEnum<StateEnum>();
             this.bindingSource.Add(EmployeeDataHelper.CreateDefaultEmployee());

@@ -55,7 +55,10 @@ namespace DevExpress.XtraGrid.Demos {
         string tblLookUp = "Products";
         protected override DataSet InitNWindXMLData(string dataFileName) {
             DataSet ds = new DataSet();
-            ds.ReadXml(dataFileName);
+            // The file declares Discount as float. Load it as decimal to keep money calculations exact.
+            ds.ReadXmlSchema(dataFileName);
+            ds.Tables[tblGrid].Columns["Discount"].DataType = typeof(decimal);
+            ds.ReadXml(dataFileName, XmlReadMode.IgnoreSchema);
             gridControl1.DataSource = ds.Tables[tblGrid];
             repositoryItemLookUpEdit1.DataSource = ds.Tables[tblLookUp];
             return ds;

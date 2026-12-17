@@ -30,7 +30,7 @@
         public void LoadFromStream(string fileName, Stream stream) {
             Name = fileName;
             byte[] bytes = new byte[stream.Length];
-            stream.Read(bytes, 0, bytes.Length);
+            stream.ReadExactly(bytes);
             Content = bytes;
         }
         public void SaveToStream(Stream stream) {

@@ -60,15 +60,5 @@ Namespace DevExpress.XtraRichEdit.Demos.Properties
                 DevExpress.XtraRichEdit.Demos.Properties.Resources.resourceCulture = value
             End Set
         End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        ''' </summary>
-        Friend Shared ReadOnly Property InsertDocumentProperty As DevExpress.Utils.Svg.SvgImage
-            Get
-                Dim obj As Object = DevExpress.XtraRichEdit.Demos.Properties.Resources.ResourceManager.GetObject("InsertDocumentProperty", DevExpress.XtraRichEdit.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), DevExpress.Utils.Svg.SvgImage)
-            End Get
-        End Property
     End Class
 End Namespace

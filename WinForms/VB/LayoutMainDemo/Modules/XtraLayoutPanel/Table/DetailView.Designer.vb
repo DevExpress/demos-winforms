@@ -26,7 +26,6 @@ Namespace DevExpress.XtraLayout.Demos.Modules.XtraLayoutPanel
         ''' </summary>
         Private Sub InitializeComponent()
             Me.components = New System.ComponentModel.Container()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.XtraLayout.Demos.Modules.XtraLayoutPanel.DetailView))
             Me.tablePanel = New DevExpress.Utils.Layout.TablePanel()
             Me.deHireDate = New DevExpress.XtraEditors.DateEdit()
             Me.deBirthDate = New DevExpress.XtraEditors.DateEdit()
@@ -189,10 +188,10 @@ Namespace DevExpress.XtraLayout.Demos.Modules.XtraLayoutPanel
             ' 
             ' imageList
             ' 
-            Me.imageList.Add("Actions_AddColumn", CType((resources.GetObject("imageList.Actions_AddColumn")), DevExpress.Utils.Svg.SvgImage))
-            Me.imageList.Add("Actions_AddColumn_Hot", CType((resources.GetObject("imageList.Actions_AddColumn_Hot")), DevExpress.Utils.Svg.SvgImage))
-            Me.imageList.Add("Actions_AddRow", CType((resources.GetObject("imageList.Actions_AddRow")), DevExpress.Utils.Svg.SvgImage))
-            Me.imageList.Add("Actions_AddRow_Hot", CType((resources.GetObject("imageList.Actions_AddRow_Hot")), DevExpress.Utils.Svg.SvgImage))
+            Me.imageList.Add("Actions_AddColumn", "windemoicons/layoutmaindemo/layoutmaindemo_actions_addcolumn")
+            Me.imageList.Add("Actions_AddColumn_Hot", "windemoicons/layoutmaindemo/layoutmaindemo_actions_addcolumn_hot")
+            Me.imageList.Add("Actions_AddRow", "windemoicons/layoutmaindemo/layoutmaindemo_actions_addrow")
+            Me.imageList.Add("Actions_AddRow_Hot", "windemoicons/layoutmaindemo/layoutmaindemo_actions_addrow_hot")
             ' 
             ' stackPanel
             ' 

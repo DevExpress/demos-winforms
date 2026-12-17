@@ -18,7 +18,6 @@ namespace DevExpress.DevAV.Modules {
             BindEditors();
             UpdateColors();
             LookAndFeel.StyleChanged += LookAndFeel_StyleChanged;
-            FluentIconHelper.SwapFluentIcons(this);
         }
         protected override void OnDisposing() {
             LookAndFeel.StyleChanged -= LookAndFeel_StyleChanged;

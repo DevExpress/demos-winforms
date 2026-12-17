@@ -19,12 +19,6 @@ Namespace DevExpress.AI.Demos
             Else
                 richEditControl1.Options.VerticalScrollbar.Visibility = RichEditScrollbarVisibility.Hidden
             End If
-
-            UpdatePaddings()
-        End Sub
-
-        Protected Overrides Sub UpdatePaddings()
-            UpdateBottomSpacings(lciUcDisclaimerPanel1, ucDisclaimerPanel1.RoundedPanelOffset)
         End Sub
     End Class
 End Namespace

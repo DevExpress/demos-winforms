@@ -164,26 +164,6 @@ Namespace PhotoViewer.Properties
         ''' <summary>
         '''   Looks up a localized resource of type System.Drawing.Bitmap.
         ''' </summary>
-        Friend Shared ReadOnly Property Back_16x16 As System.Drawing.Bitmap
-            Get
-                Dim obj As Object = PhotoViewer.Properties.Resources.ResourceManager.GetObject("Back_16x16", PhotoViewer.Properties.Resources.resourceCulture)
-                Return CType((obj), System.Drawing.Bitmap)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type System.Drawing.Bitmap.
-        ''' </summary>
-        Friend Shared ReadOnly Property Back_32x32 As System.Drawing.Bitmap
-            Get
-                Dim obj As Object = PhotoViewer.Properties.Resources.ResourceManager.GetObject("Back_32x32", PhotoViewer.Properties.Resources.resourceCulture)
-                Return CType((obj), System.Drawing.Bitmap)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type System.Drawing.Bitmap.
-        ''' </summary>
         Friend Shared ReadOnly Property Cancel_16x16 As System.Drawing.Bitmap
             Get
                 Dim obj As Object = PhotoViewer.Properties.Resources.ResourceManager.GetObject("Cancel_16x16", PhotoViewer.Properties.Resources.resourceCulture)
@@ -394,26 +374,6 @@ Namespace PhotoViewer.Properties
         ''' <summary>
         '''   Looks up a localized resource of type System.Drawing.Bitmap.
         ''' </summary>
-        Friend Shared ReadOnly Property Forward_16x16 As System.Drawing.Bitmap
-            Get
-                Dim obj As Object = PhotoViewer.Properties.Resources.ResourceManager.GetObject("Forward_16x16", PhotoViewer.Properties.Resources.resourceCulture)
-                Return CType((obj), System.Drawing.Bitmap)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type System.Drawing.Bitmap.
-        ''' </summary>
-        Friend Shared ReadOnly Property Forward_32x32 As System.Drawing.Bitmap
-            Get
-                Dim obj As Object = PhotoViewer.Properties.Resources.ResourceManager.GetObject("Forward_32x32", PhotoViewer.Properties.Resources.resourceCulture)
-                Return CType((obj), System.Drawing.Bitmap)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type System.Drawing.Bitmap.
-        ''' </summary>
         Friend Shared ReadOnly Property GenerateData_16x16 As System.Drawing.Bitmap
             Get
                 Dim obj As Object = PhotoViewer.Properties.Resources.ResourceManager.GetObject("GenerateData_16x16", PhotoViewer.Properties.Resources.resourceCulture)
@@ -457,36 +417,6 @@ Namespace PhotoViewer.Properties
         Friend Shared ReadOnly Property ItemMarked_16x16 As System.Drawing.Bitmap
             Get
                 Dim obj As Object = PhotoViewer.Properties.Resources.ResourceManager.GetObject("ItemMarked_16x16", PhotoViewer.Properties.Resources.resourceCulture)
-                Return CType((obj), System.Drawing.Bitmap)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type System.Drawing.Bitmap.
-        ''' </summary>
-        Friend Shared ReadOnly Property ItemMarked_32x32 As System.Drawing.Bitmap
-            Get
-                Dim obj As Object = PhotoViewer.Properties.Resources.ResourceManager.GetObject("ItemMarked_32x32", PhotoViewer.Properties.Resources.resourceCulture)
-                Return CType((obj), System.Drawing.Bitmap)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type System.Drawing.Bitmap.
-        ''' </summary>
-        Friend Shared ReadOnly Property Library_16x16 As System.Drawing.Bitmap
-            Get
-                Dim obj As Object = PhotoViewer.Properties.Resources.ResourceManager.GetObject("Library_16x16", PhotoViewer.Properties.Resources.resourceCulture)
-                Return CType((obj), System.Drawing.Bitmap)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type System.Drawing.Bitmap.
-        ''' </summary>
-        Friend Shared ReadOnly Property Library_32x32 As System.Drawing.Bitmap
-            Get
-                Dim obj As Object = PhotoViewer.Properties.Resources.ResourceManager.GetObject("Library_32x32", PhotoViewer.Properties.Resources.resourceCulture)
                 Return CType((obj), System.Drawing.Bitmap)
             End Get
         End Property
@@ -707,36 +637,6 @@ Namespace PhotoViewer.Properties
         Friend Shared ReadOnly Property Slideshow_32x32 As System.Drawing.Bitmap
             Get
                 Dim obj As Object = PhotoViewer.Properties.Resources.ResourceManager.GetObject("Slideshow_32x32", PhotoViewer.Properties.Resources.resourceCulture)
-                Return CType((obj), System.Drawing.Bitmap)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type System.Drawing.Bitmap.
-        ''' </summary>
-        Friend Shared ReadOnly Property Tile As System.Drawing.Bitmap
-            Get
-                Dim obj As Object = PhotoViewer.Properties.Resources.ResourceManager.GetObject("Tile", PhotoViewer.Properties.Resources.resourceCulture)
-                Return CType((obj), System.Drawing.Bitmap)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type System.Drawing.Bitmap.
-        ''' </summary>
-        Friend Shared ReadOnly Property Undo_16x16 As System.Drawing.Bitmap
-            Get
-                Dim obj As Object = PhotoViewer.Properties.Resources.ResourceManager.GetObject("Undo_16x16", PhotoViewer.Properties.Resources.resourceCulture)
-                Return CType((obj), System.Drawing.Bitmap)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type System.Drawing.Bitmap.
-        ''' </summary>
-        Friend Shared ReadOnly Property Undo_32x32 As System.Drawing.Bitmap
-            Get
-                Dim obj As Object = PhotoViewer.Properties.Resources.ResourceManager.GetObject("Undo_32x32", PhotoViewer.Properties.Resources.resourceCulture)
                 Return CType((obj), System.Drawing.Bitmap)
             End Get
         End Property

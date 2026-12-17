@@ -110,15 +110,6 @@ namespace DevExpress.XtraScheduler.Demos {
         public static void FillStorageResources(ISchedulerStorage storage) {
             FillStorageCollection(storage.Resources.Items, resDataResourceName);
         }
-        public static string FindResourceName(string resourceName) {
-            string[] resourceNames = System.Reflection.Assembly.GetExecutingAssembly().GetManifestResourceNames();
-            if(resourceNames.Contains(resourceName))
-                return resourceName;
-            int indx = resourceName.IndexOf('.');
-            if(indx < 0 || indx == resourceName.Length - 1)
-                return "";
-            return FindResourceName(resourceName.Substring(indx + 1));
-        }
         public static Stream GetResourceStream(string resourceName) {
             Stream result = System.Reflection.Assembly.GetExecutingAssembly().GetManifestResourceStream("DevExpress.XtraScheduler.Demos." + resourceName);
             if(result != null)
@@ -133,10 +124,6 @@ namespace DevExpress.XtraScheduler.Demos {
             if(indx < 0 || indx == resourceName.Length - 1)
                 return result;
             return GetResourceStream(resourceName.Substring(indx + 1));
-        }
-        public static Image GetResourceImage(string resourceName) {
-            using(Stream stream = GetResourceStream(resourceName))
-                return Image.FromStream(stream);
         }
         public static SvgImage GetResourceSvgImage(string resourceName) {
             using(Stream stream = GetResourceStream(resourceName))

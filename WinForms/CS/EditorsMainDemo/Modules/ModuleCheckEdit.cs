@@ -60,7 +60,7 @@ namespace DevExpress.XtraEditors.Demos {
                 imageCollection.ImageSize = CheckBoxImageProvider.GetImageSize(ScaleDPI);
                 int imageIndex = 0;
                 foreach(CheckBoxStyle style in Enum.GetValues(typeof(CheckBoxStyle))) {
-                    Image image = CheckBoxImageProvider.GetCheckBoxImage(LookAndFeel, style, ScaleDPI);
+                    Image image = CheckBoxImageProvider.GetCheckBoxImage(LookAndFeel, style, ScaleDPI, this.lbStyle);
                     if(image == null)
                         continue;
                     imageCollection.Images.Add(image);
@@ -245,12 +245,13 @@ namespace DevExpress.XtraEditors.Demos {
             }
             return info;
         }
-        public static Image GetCheckBoxImage(UserLookAndFeel lookAndFeel, CheckBoxStyle style, ScaleHelper scaleDPI) {
+        public static Image GetCheckBoxImage(UserLookAndFeel lookAndFeel, CheckBoxStyle style, ScaleHelper scaleDPI, IDXImageUriIconSizeProvider sizeProvider = null) {
+
 
             if(style == CheckBoxStyle.Default || style == CheckBoxStyle.Custom)
                 return null;
-            Image checkedImage = GetCheckBoxImage(style, CheckState.Checked, lookAndFeel, scaleDPI);
-            Image uncheckedImage = GetCheckBoxImage(style, CheckState.Unchecked, lookAndFeel, scaleDPI);
+            Image checkedImage = GetCheckBoxImage(style, CheckState.Checked, lookAndFeel, scaleDPI, sizeProvider);
+            Image uncheckedImage = GetCheckBoxImage(style, CheckState.Unchecked, lookAndFeel, scaleDPI, sizeProvider);
             if(checkedImage == null || uncheckedImage == null)
                 return null;
             Size imageSize = GetImageSize(scaleDPI);
@@ -263,7 +264,7 @@ namespace DevExpress.XtraEditors.Demos {
             uncheckedImage.Dispose();
             return bmp;
         }
-        static Image GetCheckBoxImage(CheckBoxStyle style, CheckState state, UserLookAndFeel lookAndFeel, ScaleHelper scaleDPI) {
+        static Image GetCheckBoxImage(CheckBoxStyle style, CheckState state, UserLookAndFeel lookAndFeel, ScaleHelper scaleDPI, IDXImageUriIconSizeProvider sizeProvider = null) {
             if(style == CheckBoxStyle.CheckBox || style == CheckBoxStyle.Radio) {
                 Size imageSize = GetImageSizeCore(scaleDPI);
                 Bitmap checkBoxBitmap = new Bitmap(imageSize.Width, imageSize.Height);
@@ -275,7 +276,7 @@ namespace DevExpress.XtraEditors.Demos {
                 return checkBoxBitmap;
             }
             string resourceName = string.Format("DevExpress.XtraEditors.Images.SVG.CheckEdit.{0}_{1}.svg", style, state);
-            var svgImage = ResourceImageHelper.CreateSvgImageFromResources(resourceName, typeof(CheckEdit).GetAssembly());
+            var svgImage = ResourceImageHelper.CreateSvgImageFromResources(resourceName, typeof(CheckEdit).Assembly, sizeProvider);
             if(svgImage == null)
                 return null;
             var svgBitmap = new SvgBitmap(svgImage);
@@ -284,4 +285,3 @@ namespace DevExpress.XtraEditors.Demos {
         }
     }
 }
-

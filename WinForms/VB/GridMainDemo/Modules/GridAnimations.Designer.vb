@@ -62,7 +62,7 @@ Namespace DevExpress.XtraGrid.Demos
             resources.ApplyResources(Me.gridColumn2, "gridColumn2")
             Me.gridColumn2.ColumnEdit = Me.repositoryItemImageComboBox2
             Me.gridColumn2.FieldName = "Read"
-            Me.gridColumn2.ImageOptions.SvgImage = CType((resources.GetObject("gridColumn2.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.gridColumn2.ImageOptions.ImageUri.Uri = "actions/new"
             Me.gridColumn2.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.gridColumn2.Name = "gridColumn2"
             Me.gridColumn2.OptionsColumn.AllowEdit = False
@@ -91,7 +91,7 @@ Namespace DevExpress.XtraGrid.Demos
             resources.ApplyResources(Me.colPriority, "colPriority")
             Me.colPriority.ColumnEdit = Me.repositoryItemPictureEdit1
             Me.colPriority.FieldName = "gridColumn1"
-            Me.colPriority.ImageOptions.SvgImage = CType((resources.GetObject("colPriority.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.colPriority.ImageOptions.ImageUri.Uri = "scheduling/highimportance"
             Me.colPriority.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.colPriority.Name = "colPriority"
             Me.colPriority.OptionsColumn.AllowEdit = False
@@ -150,7 +150,7 @@ Namespace DevExpress.XtraGrid.Demos
             resources.ApplyResources(Me.gridColumn3, "gridColumn3")
             Me.gridColumn3.ColumnEdit = Me.repositoryItemImageComboBox3
             Me.gridColumn3.FieldName = "Attachment"
-            Me.gridColumn3.ImageOptions.SvgImage = CType((resources.GetObject("gridColumn3.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.gridColumn3.ImageOptions.ImageUri.Uri = "business%20objects/bo_fileattachment"
             Me.gridColumn3.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.gridColumn3.Name = "gridColumn3"
             Me.gridColumn3.OptionsColumn.AllowEdit = False

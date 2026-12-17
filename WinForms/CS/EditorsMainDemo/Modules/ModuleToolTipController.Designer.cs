@@ -23,7 +23,6 @@
         /// the contents of this method with the code editor.
         /// </summary>
         
-        System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ModuleToolTipController));
 
         private void InitializeComponent() {
             this.components = new System.ComponentModel.Container();
@@ -100,7 +99,6 @@
             this.layoutControlGroup10 = new DevExpress.XtraLayout.LayoutControlGroup();
             this.layoutControlItem16 = new DevExpress.XtraLayout.LayoutControlItem();
             this.toolTipStyleController = new DevExpress.Utils.ToolTipController(this.components);
-            this.svgImageCollection1 = new DevExpress.Utils.SvgImageCollection(this.components);
             this.behaviorManager1 = new DevExpress.Utils.Behaviors.BehaviorManager(this.components);
             this.tabPane1 = new DevExpress.XtraBars.Navigation.TabPane();
             this.tabNavigationPage1 = new DevExpress.XtraBars.Navigation.TabNavigationPage();
@@ -169,7 +167,6 @@
             ((System.ComponentModel.ISupportInitialize)(this.layoutControlItem15)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.layoutControlGroup10)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.layoutControlItem16)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.svgImageCollection1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.behaviorManager1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.tabPane1)).BeginInit();
             this.tabPane1.SuspendLayout();
@@ -994,11 +991,6 @@
             this.toolTipStyleController.ShowBeak = true;
             this.toolTipStyleController.ToolTipType = DevExpress.Utils.ToolTipType.SuperTip;
             // 
-            // svgImageCollection1
-            // 
-            this.svgImageCollection1.Add("task", "image://svgimages/outlook inspired/task.svg");
-            this.svgImageCollection1.Add("shipmentawaiting", "image://svgimages/outlook inspired/shipmentawaiting.svg");
-            // 
             // tabPane1
             // 
             this.tabPane1.Controls.Add(this.tabNavigationPage1);
@@ -1013,9 +1005,9 @@
             this.tabNavigationPage2,
             this.tabNavigationPage3,
             this.tabNavigationPage4});
-            this.tabPane1.RegularSize = new System.Drawing.Size(875, 599);
+            this.tabPane1.RegularSize = new System.Drawing.Size(719, 525);
             this.tabPane1.SelectedPage = this.tabNavigationPage1;
-            this.tabPane1.Size = new System.Drawing.Size(875, 599);
+            this.tabPane1.Size = new System.Drawing.Size(719, 525);
             this.tabPane1.TabIndex = 6;
             this.tabPane1.Text = "tabPane1";
             // 
@@ -1024,7 +1016,7 @@
             this.tabNavigationPage1.Caption = "Flyout tooltip";
             this.tabNavigationPage1.Controls.Add(this.layoutControl4);
             this.tabNavigationPage1.Name = "tabNavigationPage1";
-            this.tabNavigationPage1.Size = new System.Drawing.Size(875, 566);
+            this.tabNavigationPage1.Size = new System.Drawing.Size(719, 492);
             // 
             // tabNavigationPage2
             // 
@@ -1054,7 +1046,7 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.Controls.Add(this.tabPane1);
             this.Name = "ModuleToolTipController";
-            this.Size = new System.Drawing.Size(875, 599);
+            this.Size = new System.Drawing.Size(719, 525);
             this.Load += new System.EventHandler(this.ModuleToolTipController_Load);
             ((System.ComponentModel.ISupportInitialize)(this.pceToolTipLocation.Properties)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.popupContainerControl1)).EndInit();
@@ -1118,7 +1110,6 @@
             ((System.ComponentModel.ISupportInitialize)(this.layoutControlItem15)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.layoutControlGroup10)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.layoutControlItem16)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.svgImageCollection1)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.behaviorManager1)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.tabPane1)).EndInit();
             this.tabPane1.ResumeLayout(false);
@@ -1187,7 +1178,6 @@
         private XtraLayout.LayoutControlGroup layoutControlGroup10;
         private XtraLayout.LayoutControlItem layoutControlItem16;
         private XtraLayout.EmptySpaceItem emptySpaceItem1;
-        private Utils.SvgImageCollection svgImageCollection1;
         private XtraLayout.LayoutControl layoutControl4;
         private CheckEdit checkEditShowBeak;
         private LabelControl flyoutLabel;

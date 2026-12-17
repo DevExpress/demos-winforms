@@ -370,7 +370,7 @@ Namespace DevExpress.XtraVerticalGrid.Demos
 
         Public Class PCConfiguration
 
-            Private _ComputerId As Integer, _Discount As Double, _ModelPrice As Decimal, _AverageRating As Single, _ProcName As String, _ProcPrice As Decimal, _ProcTrademark As String, _ProcSocket As String, _ProcBaseFrequency As String, _ProcMaxFrequency As String, _ProcNumberCores As Integer, _ProcTDP As String, _ProcReleaseYear As Integer, _ProcAverageRating As Single, _MotName As String, _MotPrice As Decimal, _MotTrademark As String, _MotFormFactor As String, _MotSocket As String, _MotChipset As String, _MotMinMemoryFrequency As String, _MotMaxMemoryFrequency As String, _MotAmountMemorySlots As Integer, _MotSoundAdapterChipset As String, _MotSoundScheme As String, _MotNetworkAdapterChipset As String, _MotReleaseYear As Integer, _MotAverageRating As Single, _VidName As String, _VidPrice As Decimal, _VidTrademark As String, _VidGraphicsProcessor As String, _VidNominalFrequencyVideoChip As String, _VidTurboFrequency As String, _VidMemoryType As String, _VidMemorySize As String, _VidConnectionInterface As String, _VidMaximumResolution As String, _VidReleaseYear As Integer, _VidAverageRating As Single, _GamName As String, _GamPrice As Decimal, _GamTrademark As String, _GamType As String, _GamBacklight As String, _GamReleaseYear As Integer, _GamAverageRating As Single, _RamName As String, _RamPrice As Decimal, _RamTrademark As String, _RamMemoryType As String, _RamMemorySize As String, _RamClockFrequency As String, _RamReleaseYear As Integer, _RamAverageRating As Single, _PowName As String, _PowPrice As Decimal, _PowTrademark As String, _PowPower As String, _PowCPUPower As String, _PowVideoCard As String, _PowReleaseYear As Integer, _PowAverageRating As Single
+            Private _ComputerId As Integer, _Discount As Decimal, _ModelPrice As Decimal, _AverageRating As Single, _ProcName As String, _ProcPrice As Decimal, _ProcTrademark As String, _ProcSocket As String, _ProcBaseFrequency As String, _ProcMaxFrequency As String, _ProcNumberCores As Integer, _ProcTDP As String, _ProcReleaseYear As Integer, _ProcAverageRating As Single, _MotName As String, _MotPrice As Decimal, _MotTrademark As String, _MotFormFactor As String, _MotSocket As String, _MotChipset As String, _MotMinMemoryFrequency As String, _MotMaxMemoryFrequency As String, _MotAmountMemorySlots As Integer, _MotSoundAdapterChipset As String, _MotSoundScheme As String, _MotNetworkAdapterChipset As String, _MotReleaseYear As Integer, _MotAverageRating As Single, _VidName As String, _VidPrice As Decimal, _VidTrademark As String, _VidGraphicsProcessor As String, _VidNominalFrequencyVideoChip As String, _VidTurboFrequency As String, _VidMemoryType As String, _VidMemorySize As String, _VidConnectionInterface As String, _VidMaximumResolution As String, _VidReleaseYear As Integer, _VidAverageRating As Single, _GamName As String, _GamPrice As Decimal, _GamTrademark As String, _GamType As String, _GamBacklight As String, _GamReleaseYear As Integer, _GamAverageRating As Single, _RamName As String, _RamPrice As Decimal, _RamTrademark As String, _RamMemoryType As String, _RamMemorySize As String, _RamClockFrequency As String, _RamReleaseYear As Integer, _RamAverageRating As Single, _PowName As String, _PowPrice As Decimal, _PowTrademark As String, _PowPower As String, _PowCPUPower As String, _PowVideoCard As String, _PowReleaseYear As Integer, _PowAverageRating As Single
 
             Public Sub New(ByVal computer As Computer, ByVal id As Integer, ByVal rnd As DevExpress.Data.Utils.NonCryptographicRandom)
                 ComputerId = id
@@ -446,8 +446,8 @@ Namespace DevExpress.XtraVerticalGrid.Demos
                 PowReleaseYear = powerSupply.ReleaseYear
                 PowAverageRating = powerSupply.AverageRating
                 '
-                Discount = Math.Round(0.1 * rnd.Next(1, 5), 2)
-                ModelPrice = Decimal.Round(computer.Price - (computer.Price * CDec(Discount)), 2)
+                Discount = 0.1D * rnd.Next(1, 5)
+                ModelPrice = Decimal.Round(computer.Price - computer.Price * Discount, 2)
                 Dim rating As Decimal = CDec(processor.AverageRating) * 10.0D + CDec(videoCard.AverageRating) * 9.0D + CDec(ram.AverageRating) * 8.0D + CDec(motherboard.AverageRating) * 7.0D + CDec(powerSupply.AverageRating) * 6.0D + CDec(gamingChassis.AverageRating) * 5.0D
                 AverageRating = CSng(Math.Round(rating / 45.0D, 2))
             End Sub
@@ -462,12 +462,12 @@ Namespace DevExpress.XtraVerticalGrid.Demos
                 End Set
             End Property
 
-            Public Property Discount As Double
+            Public Property Discount As Decimal
                 Get
                     Return _Discount
                 End Get
 
-                Private Set(ByVal value As Double)
+                Private Set(ByVal value As Decimal)
                     _Discount = value
                 End Set
             End Property

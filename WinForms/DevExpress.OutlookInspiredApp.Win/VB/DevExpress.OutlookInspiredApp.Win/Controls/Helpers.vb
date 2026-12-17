@@ -1,4 +1,5 @@
 Imports System
+Imports DevExpress.IconLibrary
 Imports System.Collections.Generic
 Imports System.ComponentModel
 Imports System.Drawing
@@ -168,6 +169,7 @@ Namespace DevExpress.DevAV
     Friend Module GalleryItemAppearances
 
         Public Sub Apply(ByVal galleryItem As RibbonGalleryBarItem)
+            galleryItem.Gallery.ImageSize = New Size(16, 16)
             galleryItem.Gallery.Appearance.ItemCaptionAppearance.Normal.Font = AppearanceObject.DefaultFont
             galleryItem.Gallery.Appearance.ItemCaptionAppearance.Normal.Options.UseFont = True
             galleryItem.Gallery.Appearance.ItemCaptionAppearance.Normal.TextOptions.HAlignment = HorzAlignment.Near
@@ -516,7 +518,13 @@ Namespace DevExpress.DevAV
 
         Public Function CreateTaskPriorityImageComboBox(ByVal Optional edit As RepositoryItemImageComboBox = Nothing, ByVal Optional collection As RepositoryItemCollection = Nothing) As RepositoryItemImageComboBox
             Dim ret As RepositoryItemImageComboBox = CreateEnumImageComboBox(Of EmployeeTaskPriority)(edit, collection)
-            ret.SmallImages = CreateTaskPrioritySvgImageCollection()
+            Dim images As SvgImageCollection = New SvgImageCollection()
+            images.ImageSize = New Size(16, 16)
+            For Each priority As EmployeeTaskPriority In [Enum].GetValues(GetType(EmployeeTaskPriority))
+                images.Add("signal_bar_" & (CInt(priority) + 1), CStr(GetTaskPriorityIcon(priority)))
+            Next
+
+            ret.SmallImages = images
             If edit Is Nothing Then ret.GlyphAlignment = HorzAlignment.Center
             Return ret
         End Function
@@ -524,48 +532,40 @@ Namespace DevExpress.DevAV
         Private Function CreatePersonPrefixImageCollection() As SvgImageCollection
             Dim svgImageCollection As SvgImageCollection = New SvgImageCollection()
             svgImageCollection.ImageSize = New Size(16, 16)
-            svgImageCollection.Add(SvgImage.FromResources(GetFluentIconName("DevExpress.DevAV.Resources.PersonPrefix." & "Doctor.svg"), GetType(EditorHelpers).Assembly))
-            svgImageCollection.Add(SvgImage.FromResources(GetFluentIconName("DevExpress.DevAV.Resources.PersonPrefix." & "Mr.svg"), GetType(EditorHelpers).Assembly))
-            svgImageCollection.Add(SvgImage.FromResources(GetFluentIconName("DevExpress.DevAV.Resources.PersonPrefix." & "Ms.svg"), GetType(EditorHelpers).Assembly))
-            svgImageCollection.Add(SvgImage.FromResources(GetFluentIconName("DevExpress.DevAV.Resources.PersonPrefix." & "Miss.svg"), GetType(EditorHelpers).Assembly))
-            svgImageCollection.Add(SvgImage.FromResources(GetFluentIconName("DevExpress.DevAV.Resources.PersonPrefix." & "Mrs.svg"), GetType(EditorHelpers).Assembly))
+            svgImageCollection.Add("doctor", CStr(Icons.GraduationCap))
+            svgImageCollection.Add("mr", CStr(Icons.UserMale))
+            svgImageCollection.Add("ms", CStr(Icons.UserFemaleRed))
+            svgImageCollection.Add("miss", CStr(Icons.UserFemaleGreen))
+            svgImageCollection.Add("mrs", CStr(Icons.UserFemale))
             Return svgImageCollection
         End Function
 
-        Private Function CreateTaskPrioritySvgImageCollection() As SvgImageCollection
-            Dim ret As SvgImageCollection = New SvgImageCollection()
-            ret.ImageSize = New Size(16, 16)
-            ret.Add(SvgImage.FromResources(GetFluentIconName("DevExpress.DevAV.Resources.signal-bar-1-dx_desktop-regular-blue-16.svg"), GetType(MainForm).Assembly))
-            ret.Add(SvgImage.FromResources(GetFluentIconName("DevExpress.DevAV.Resources.signal-bar-2-dx_desktop-regular-blue-16.svg"), GetType(MainForm).Assembly))
-            ret.Add(SvgImage.FromResources(GetFluentIconName("DevExpress.DevAV.Resources.signal-bar-3-dx_desktop-regular-blue-16.svg"), GetType(MainForm).Assembly))
-            ret.Add(SvgImage.FromResources(GetFluentIconName("DevExpress.DevAV.Resources.signal-bar-dx_desktop-regular-blue-16.svg"), GetType(MainForm).Assembly))
-            Return ret
-        End Function
+        Public Function GetTaskPriorityIcon(ByVal priority As EmployeeTaskPriority, ByVal Optional preferredSize As IconSize? = Nothing) As IconLibrary.Icon
+            Dim icon As IconLibrary.Icon
+            Select Case priority
+                Case EmployeeTaskPriority.Low
+                    icon = Icons.BarRating1
+                Case EmployeeTaskPriority.Normal
+                    icon = Icons.BarRating2
+                Case EmployeeTaskPriority.High
+                    icon = Icons.BarRating3
+                Case EmployeeTaskPriority.Urgent
+                    icon = Icons.BarRating4
+                Case Else
+                    icon = Icons.BarRating0
+            End Select
 
-        Private Function CreateTaskPriorityImageCollection() As ImageCollection
-            Dim ret As ImageCollection = New ImageCollection()
-            ret.ImageSize = New Size(16, 16)
-            ret.AddImage(Properties.Resources.LowPriority)
-            ret.AddImage(Properties.Resources.NormalPriority)
-            ret.AddImage(Properties.Resources.MediumPriority)
-            ret.AddImage(Properties.Resources.HighPriority)
-            Return ret
+            If preferredSize.HasValue Then icon.Size = preferredSize.Value
+            Return icon
         End Function
 
         Friend Function CreatePaymentStatusImageCollection(ByVal provider As ISkinProvider) As Object
-            Dim ret As SvgImageCollection = New SvgImageCollection()
-            ret.Add(SvgImage.FromResources(GetFluentIconName("DevExpress.DevAV.Resources.Orders.Payment" & "Unpaid.svg"), GetType(EditorHelpers).Assembly))
-            ret.Add(SvgImage.FromResources(GetFluentIconName("DevExpress.DevAV.Resources.Orders.Payment" & "Paid.svg"), GetType(EditorHelpers).Assembly))
-            ret.Add(SvgImage.FromResources(GetFluentIconName("DevExpress.DevAV.Resources.Orders.Payment" & "Refund.svg"), GetType(EditorHelpers).Assembly))
-            ret.Add(SvgImage.FromResources(GetFluentIconName("DevExpress.DevAV.Resources.Orders.Payment" & "Other.svg"), GetType(EditorHelpers).Assembly))
+            Dim ret As SvgImageCollection = New SvgImageCollection From {{"payment_unpaid", CStr(Icons.Forbidden)}, {"payment_paid", CStr(Icons.Checkmark)}, {"payment_refund", CStr(Icons.ArrowCounterclockwiseBlue)}, {"payment_other", CStr(Icons.MoneyCoins)}}
             Return ret
         End Function
 
         Friend Function CreateShipmentStatusImageCollection(ByVal provider As ISkinProvider) As Object
-            Dim ret As SvgImageCollection = New SvgImageCollection()
-            ret.Add(SvgImage.FromResources(GetFluentIconName("DevExpress.DevAV.Resources.Orders.Shipment" & "Awaiting.svg"), GetType(EditorHelpers).Assembly))
-            ret.Add(SvgImage.FromResources(GetFluentIconName("DevExpress.DevAV.Resources.Orders.Shipment" & "Transit.svg"), GetType(EditorHelpers).Assembly))
-            ret.Add(SvgImage.FromResources(GetFluentIconName("DevExpress.DevAV.Resources.Orders.Shipment" & "Received.svg"), GetType(EditorHelpers).Assembly))
+            Dim ret As SvgImageCollection = New SvgImageCollection From {{"shipment_awaiting", CStr(Icons.ClockAllDay)}, {"shipment_transit", CStr(Icons.DeliveryTruck)}, {"shipment_received", CStr(Icons.BoxIsometric)}}
             Return ret
         End Function
 
@@ -600,44 +600,30 @@ Namespace DevExpress.DevAV
         Private Function CreateAzureManeuverTypeSvgImageCollection() As SvgImageCollection
             Dim ret As SvgImageCollection = New SvgImageCollection()
             ret.ImageSize = New Size(32, 32)
-            ret.Add(SvgImage.FromResources(GetFluentIconName("icon_A_32"), GetType(MainForm).Assembly))
-            ret.Add(SvgImage.FromResources(GetFluentIconName("icon_arrow_left_32"), GetType(MainForm).Assembly))
-            ret.Add(SvgImage.FromResources(GetFluentIconName("icon_arrow_right_32"), GetType(MainForm).Assembly))
-            ret.Add(SvgImage.FromResources(GetFluentIconName("icon_B_32"), GetType(MainForm).Assembly))
-            ret.Add(SvgImage.FromResources(GetFluentIconName("icon_arrow_uturn_32"), GetType(MainForm).Assembly))
-            ret.Add(SvgImage.FromResources(GetFluentIconName("icon_arrow_bear_left_32"), GetType(MainForm).Assembly))
-            ret.Add(SvgImage.FromResources(GetFluentIconName("icon_arrow_bear_right_32"), GetType(MainForm).Assembly))
-            ret.Add(SvgImage.FromResources(GetFluentIconName("icon_arrow_forward_32"), GetType(MainForm).Assembly))
-            Return ret
-        End Function
-
-        Private Function CreateAzureManeuverTypeImageCollection() As ImageCollection
-            Dim ret As ImageCollection = New ImageCollection()
-            ret.ImageSize = New Size(32, 32)
-            ret.AddImage(Properties.Resources.icon_A_32)
-            ret.AddImage(Properties.Resources.icon_arrow_left_32)
-            ret.AddImage(Properties.Resources.icon_arrow_right_32)
-            ret.AddImage(Properties.Resources.icon_B_32)
-            ret.AddImage(Properties.Resources.icon_arrow_uturn_32)
-            ret.AddImage(Properties.Resources.icon_arrow_bear_left_32)
-            ret.AddImage(Properties.Resources.icon_arrow_bear_right_32)
-            ret.AddImage(Properties.Resources.icon_arrow_forward_32)
+            ret.Add("icon_A_32", CStr(Icons.RouteStart))
+            ret.Add("icon_arrow_left_32", CStr(Icons.ArrowTurnLeft))
+            ret.Add("icon_arrow_right_32", CStr(Icons.ArrowTurnRight))
+            ret.Add("icon_B_32", CStr(Icons.RouteEnd))
+            ret.Add("icon_arrow_uturn_32", CStr(Icons.ArrowTurnLeftDown))
+            ret.Add("icon_arrow_bear_left_32", CStr(Icons.ArrowTurnUpLeft))
+            ret.Add("icon_arrow_bear_right_32", CStr(Icons.ArrowTurnUpRight))
+            ret.Add("icon_arrow_forward_32", CStr(Icons.ArrowForward))
             Return ret
         End Function
 
         Public Function CreateEnumImageComboBox(Of TEnum)(ByVal container As XtraEditors.Container.EditorContainer, ByVal Optional displayTextConverter As Converter(Of TEnum, String) = Nothing) As RepositoryItemImageComboBox
-            Return CreatEdit(Of RepositoryItemImageComboBox)(Nothing, If(container IsNot Nothing, container.RepositoryItems, Nothing), Sub(e) e.Items.AddEnum(displayTextConverter))
+            Return CreateEdit(Of RepositoryItemImageComboBox)(Nothing, If(container IsNot Nothing, container.RepositoryItems, Nothing), Sub(e) e.Items.AddEnum(displayTextConverter))
         End Function
 
         Public Function CreateEnumImageComboBox(Of TEnum)(ByVal Optional edit As RepositoryItemImageComboBox = Nothing, ByVal Optional collection As RepositoryItemCollection = Nothing, ByVal Optional displayTextConverter As Converter(Of TEnum, String) = Nothing) As RepositoryItemImageComboBox
-            Return CreatEdit(edit, collection, Sub(e) e.Items.AddEnum(displayTextConverter))
+            Return CreateEdit(edit, collection, Sub(e) e.Items.AddEnum(displayTextConverter))
         End Function
 
         Public Function CreatDateEdit(ByVal Optional edit As RepositoryItemDateEdit = Nothing, ByVal Optional collection As RepositoryItemCollection = Nothing) As RepositoryItemDateEdit
-            Return CreatEdit(edit, collection)
+            Return CreateEdit(edit, collection)
         End Function
 
-        Public Function CreatEdit(Of TEdit As {RepositoryItem, New})(ByVal Optional edit As TEdit = Nothing, ByVal Optional collection As RepositoryItemCollection = Nothing, ByVal Optional initialize As Action(Of TEdit) = Nothing) As TEdit
+        Public Function CreateEdit(Of TEdit As {RepositoryItem, New})(ByVal Optional edit As TEdit = Nothing, ByVal Optional collection As RepositoryItemCollection = Nothing, ByVal Optional initialize As Action(Of TEdit) = Nothing) As TEdit
             edit = If(edit, New TEdit())
             If collection IsNot Nothing Then collection.Add(edit)
             If initialize IsNot Nothing Then initialize(edit)
@@ -689,17 +675,17 @@ Namespace DevExpress.DevAV
         Public Function AddColumn(Of T)(ByVal expression As Expression(Of Func(Of TEntity, T)), ByVal Optional repositoryItem As RepositoryItem = Nothing, ByVal Optional clauseClass As FilterColumnClauseClass = FilterColumnClauseClass.String, ByVal Optional caption As String = Nothing) As FilterColumnCollectionBuilder(Of TEntity)
             If repositoryItem Is Nothing Then
                 If GetType(T) Is GetType(Boolean) OrElse GetType(T) Is GetType(Boolean?) Then
-                    repositoryItem = EditorHelpers.CreatEdit(Of RepositoryItemCheckEdit)()
+                    repositoryItem = EditorHelpers.CreateEdit(Of RepositoryItemCheckEdit)()
                     clauseClass = FilterColumnClauseClass.Generic
                 End If
 
                 If GetType(T) Is GetType(Double) OrElse GetType(T) Is GetType(Double?) OrElse GetType(T) Is GetType(Decimal) OrElse GetType(T) Is GetType(Decimal?) Then
-                    repositoryItem = EditorHelpers.CreatEdit(Of RepositoryItemSpinEdit)()
+                    repositoryItem = EditorHelpers.CreateEdit(Of RepositoryItemSpinEdit)()
                     clauseClass = FilterColumnClauseClass.Generic
                 End If
 
                 If GetType(T) Is GetType(Integer) OrElse GetType(T) Is GetType(Integer?) Then
-                    Dim spinEdit = EditorHelpers.CreatEdit(Of RepositoryItemSpinEdit)()
+                    Dim spinEdit = EditorHelpers.CreateEdit(Of RepositoryItemSpinEdit)()
                     spinEdit.IsFloatValue = False
                     repositoryItem = spinEdit
                     clauseClass = FilterColumnClauseClass.Generic
@@ -891,14 +877,10 @@ Namespace DevExpress.DevAV
             Return svgBitmap.Render(imageSize, pallete)
         End Function
 
-        Public Function CreateTaskPriorityImages(ByVal skinProvider As ISkinProvider, ByVal rootPath As String) As Dictionary(Of EmployeeTaskPriority, SvgImage)
-            Dim result = New Dictionary(Of EmployeeTaskPriority, SvgImage)()
-            Dim asm = GetType(MainForm).Assembly
-            result.Add(EmployeeTaskPriority.Low, SvgImage.FromResources(GetFluentIconName(String.Concat(rootPath, "PriorityLow.svg")), asm))
-            result.Add(EmployeeTaskPriority.Normal, SvgImage.FromResources(GetFluentIconName(String.Concat(rootPath, "PriorityNormal.svg")), asm))
-            result.Add(EmployeeTaskPriority.High, SvgImage.FromResources(GetFluentIconName(String.Concat(rootPath, "PriorityHigh.svg")), asm))
-            result.Add(EmployeeTaskPriority.Urgent, SvgImage.FromResources(GetFluentIconName(String.Concat(rootPath, "PriorityUrgent.svg")), asm))
-            Return result
+        Public Function FromIconUri(ByVal iconUri As String) As SvgImage
+            Using dxImageUri = New DxImageUri(iconUri)
+                Return dxImageUri.GetSvgImage()
+            End Using
         End Function
     End Module
 End Namespace

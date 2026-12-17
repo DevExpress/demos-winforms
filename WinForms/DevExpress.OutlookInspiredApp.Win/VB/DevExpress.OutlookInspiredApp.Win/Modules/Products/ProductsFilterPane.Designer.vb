@@ -33,8 +33,7 @@ Namespace DevExpress.DevAV.Modules
             Me.navigationContainer.SuspendLayout()
             Me.SuspendLayout()
             Me.btnNewProduct.Dock = System.Windows.Forms.DockStyle.Top
-            Me.btnNewProduct.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.btnNewProduct.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.NewProduct.svg?Size=16x16"
+            Me.btnNewProduct.ImageOptions.ImageUri.Uri = "icon/box_add;Size16"
             Me.btnNewProduct.Location = New System.Drawing.Point(0, 0)
             Me.btnNewProduct.MaximumSize = New System.Drawing.Size(160, 28)
             Me.btnNewProduct.Name = "btnNewProduct"

@@ -114,8 +114,7 @@ namespace DevExpress.DevAV.Modules {
             this.biClose.Caption = "Close";
             this.biClose.Id = 2;
             this.biClose.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.biClose.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.biClose.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Close.svg";
+            this.biClose.ImageOptions.ImageUri.Uri = "icon/close_circle";
             this.biClose.ItemShortcut = new DevExpress.XtraBars.BarShortcut(System.Windows.Forms.Keys.Escape);
             this.biClose.Name = "biClose";
             
@@ -124,8 +123,7 @@ namespace DevExpress.DevAV.Modules {
             this.biPrint.Caption = "Print";
             this.biPrint.Id = 8;
             this.biPrint.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.biPrint.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.biPrint.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Print.svg";
+            this.biPrint.ImageOptions.ImageUri.Uri = "icon/printer";
             this.biPrint.Name = "biPrint";
             
             
@@ -133,8 +131,7 @@ namespace DevExpress.DevAV.Modules {
             this.barExportItem.Caption = "Export";
             this.barExportItem.Id = 11;
             this.barExportItem.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.barExportItem.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.barExportItem.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Export.svg";
+            this.barExportItem.ImageOptions.ImageUri.Uri = "icon/save_export";
             this.barExportItem.ImageOptions.LargeImageIndex = 50;
             this.barExportItem.Name = "barExportItem";
             

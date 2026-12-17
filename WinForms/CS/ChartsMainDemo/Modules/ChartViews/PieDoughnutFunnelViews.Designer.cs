@@ -17,7 +17,6 @@
         /// </summary>
         private void InitializeComponent() {
             this.components = new System.ComponentModel.Container();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(PieDoughnutFunnelViewsDemo));
             DevExpress.XtraCharts.Series series1 = new DevExpress.XtraCharts.Series();
             DevExpress.XtraCharts.PieSeriesLabel pieSeriesLabel1 = new DevExpress.XtraCharts.PieSeriesLabel();
             DevExpress.XtraCharts.SeriesPoint seriesPoint1 = new DevExpress.XtraCharts.SeriesPoint("Russia", new object[] {
@@ -84,6 +83,7 @@
             DevExpress.XtraCharts.ChartTitle chartTitle5 = new DevExpress.XtraCharts.ChartTitle();
             DevExpress.XtraCharts.Legend legend1 = new DevExpress.XtraCharts.Legend();
             DevExpress.XtraCharts.CustomLegendItem customLegendItem1 = new DevExpress.XtraCharts.CustomLegendItem();
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(PieDoughnutFunnelViewsDemo));
             DevExpress.XtraCharts.CustomLegendItem customLegendItem2 = new DevExpress.XtraCharts.CustomLegendItem();
             DevExpress.XtraCharts.CustomLegendItem customLegendItem3 = new DevExpress.XtraCharts.CustomLegendItem();
             DevExpress.XtraCharts.CustomLegendItem customLegendItem4 = new DevExpress.XtraCharts.CustomLegendItem();
@@ -251,8 +251,7 @@
             this.documentPie.ControlName = "dockPanelPie";
             this.documentPie.FloatLocation = new System.Drawing.Point(0, 0);
             this.documentPie.FloatSize = new System.Drawing.Size(200, 200);
-            this.documentPie.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("documentPie.ImageOptions.SvgImage")));
-            this.documentPie.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
+            this.documentPie.ImageOptions.ImageUri.Uri = "business%20objects/bo_dashboard";
             this.documentPie.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.False;
             this.documentPie.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.True;
             this.documentPie.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.False;
@@ -263,8 +262,7 @@
             this.documentDoughnut.ControlName = "dockPanelDoughnut";
             this.documentDoughnut.FloatLocation = new System.Drawing.Point(0, 0);
             this.documentDoughnut.FloatSize = new System.Drawing.Size(200, 200);
-            this.documentDoughnut.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("documentDoughnut.ImageOptions.SvgImage")));
-            this.documentDoughnut.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
+            this.documentDoughnut.ImageOptions.ImageUri.Uri = "chart/charttype_doughnut";
             this.documentDoughnut.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.False;
             this.documentDoughnut.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.True;
             this.documentDoughnut.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.False;
@@ -275,8 +273,7 @@
             this.documentNestedDoughnut.ControlName = "dockPanelNestedDoughnut";
             this.documentNestedDoughnut.FloatLocation = new System.Drawing.Point(0, 0);
             this.documentNestedDoughnut.FloatSize = new System.Drawing.Size(200, 200);
-            this.documentNestedDoughnut.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("documentNestedDoughnut.ImageOptions.SvgImage")));
-            this.documentNestedDoughnut.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
+            this.documentNestedDoughnut.ImageOptions.ImageUri.Uri = "chart/charttype_nesteddoughnut";
             this.documentNestedDoughnut.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.False;
             this.documentNestedDoughnut.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.True;
             this.documentNestedDoughnut.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.False;
@@ -287,8 +284,7 @@
             this.documentFunnel.ControlName = "dockPanelFunnel";
             this.documentFunnel.FloatLocation = new System.Drawing.Point(0, 0);
             this.documentFunnel.FloatSize = new System.Drawing.Size(200, 200);
-            this.documentFunnel.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("documentFunnel.ImageOptions.SvgImage")));
-            this.documentFunnel.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
+            this.documentFunnel.ImageOptions.ImageUri.Uri = "chart/charttype_funnel";
             this.documentFunnel.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.False;
             this.documentFunnel.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.True;
             this.documentFunnel.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.False;

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<totalinfo>
+	<controls>
+		<controlentry>
+			<control>
+				<name>gridControl1</name>
+				<windowcaption>DateTimeOffset columns</windowcaption>
+				<description>Departure and Arrival columns use a RepositoryItemDateEdit with the DateTimeOffset mask to display DateTimeOffset values in the selected time zone. The Arrival (Destination Time) column uses a RepositoryItemDateTimeOffsetEdit to display original values with associated UTC offsets.</description>
+				<memberlist>EditorContainer.TimeZone, WindowsFormsSettings.TimeZoneInfo</memberlist>
+				<dtimage/>
+			</control>
+		</controlentry>
+		<controlentry>
+			<control>
+				<name>airportsEdit</name>
+				<windowcaption>Time zone</windowcaption>
+				<description>Displays departures from the selected airport and sets the GridControl's time zone to the airport's time zone. Departure and Arrival columns display values in this time zone.</description>
+				<memberlist>EditorContainer.TimeZone</memberlist>
+				<dtimage/>
+			</control>
+		</controlentry>
+	</controls>
+</totalinfo>

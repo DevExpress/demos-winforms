@@ -17,7 +17,6 @@
         /// </summary>
         private void InitializeComponent() {
             this.components = new System.ComponentModel.Container();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Bar3DViewsDemo));
             DevExpress.XtraCharts.XYDiagram3D xyDiagram3D1 = new DevExpress.XtraCharts.XYDiagram3D();
             DevExpress.XtraCharts.Bar3DSeriesLabel bar3DSeriesLabel1 = new DevExpress.XtraCharts.Bar3DSeriesLabel();
             DevExpress.XtraCharts.SideBySideBar3DSeriesView sideBySideBar3DSeriesView1 = new DevExpress.XtraCharts.SideBySideBar3DSeriesView();
@@ -191,8 +190,7 @@
             this.documentBar3D.ControlName = "dockPanelBar3D";
             this.documentBar3D.FloatLocation = new System.Drawing.Point(0, 0);
             this.documentBar3D.FloatSize = new System.Drawing.Size(200, 200);
-            this.documentBar3D.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("documentBar3D.ImageOptions.SvgImage")));
-            this.documentBar3D.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
+            this.documentBar3D.ImageOptions.ImageUri.Uri = "chart/charttype_bar3d";
             this.documentBar3D.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.False;
             this.documentBar3D.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.True;
             this.documentBar3D.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.False;
@@ -203,8 +201,7 @@
             this.documentManhattanBar.ControlName = "dockPanelManhattanBar";
             this.documentManhattanBar.FloatLocation = new System.Drawing.Point(113, 130);
             this.documentManhattanBar.FloatSize = new System.Drawing.Size(200, 200);
-            this.documentManhattanBar.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("documentManhattanBar.ImageOptions.SvgImage")));
-            this.documentManhattanBar.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
+            this.documentManhattanBar.ImageOptions.ImageUri.Uri = "chart/charttype_manhattanbar";
             this.documentManhattanBar.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.False;
             this.documentManhattanBar.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.True;
             this.documentManhattanBar.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.False;
@@ -215,8 +212,7 @@
             this.documentStackedBar3D.ControlName = "dockPanelStackedBar3D";
             this.documentStackedBar3D.FloatLocation = new System.Drawing.Point(0, 0);
             this.documentStackedBar3D.FloatSize = new System.Drawing.Size(200, 200);
-            this.documentStackedBar3D.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("documentStackedBar3D.ImageOptions.SvgImage")));
-            this.documentStackedBar3D.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
+            this.documentStackedBar3D.ImageOptions.ImageUri.Uri = "chart/charttype_bar3dstacked";
             this.documentStackedBar3D.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.False;
             this.documentStackedBar3D.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.True;
             this.documentStackedBar3D.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.False;
@@ -227,8 +223,7 @@
             this.documentStackedBar3DSideBySide.ControlName = "dockPanelStackedBar3DSideBySide";
             this.documentStackedBar3DSideBySide.FloatLocation = new System.Drawing.Point(0, 0);
             this.documentStackedBar3DSideBySide.FloatSize = new System.Drawing.Size(200, 200);
-            this.documentStackedBar3DSideBySide.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("documentStackedBar3DSideBySide.ImageOptions.SvgImage")));
-            this.documentStackedBar3DSideBySide.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
+            this.documentStackedBar3DSideBySide.ImageOptions.ImageUri.Uri = "chart/charttype_sidebysidebar3dstacked";
             this.documentStackedBar3DSideBySide.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.False;
             this.documentStackedBar3DSideBySide.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.True;
             this.documentStackedBar3DSideBySide.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.False;
@@ -239,8 +234,7 @@
             this.documentFullStackedBar3D.ControlName = "dockPanelFullStackedBar3D";
             this.documentFullStackedBar3D.FloatLocation = new System.Drawing.Point(0, 0);
             this.documentFullStackedBar3D.FloatSize = new System.Drawing.Size(200, 200);
-            this.documentFullStackedBar3D.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("documentFullStackedBar3D.ImageOptions.SvgImage")));
-            this.documentFullStackedBar3D.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
+            this.documentFullStackedBar3D.ImageOptions.ImageUri.Uri = "chart/charttype_bar3dstacked100";
             this.documentFullStackedBar3D.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.False;
             this.documentFullStackedBar3D.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.True;
             this.documentFullStackedBar3D.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.False;
@@ -251,8 +245,7 @@
             this.documentFullStackedBar3DSideBySide.ControlName = "dockPanelFullStackedBar3DSideBySide";
             this.documentFullStackedBar3DSideBySide.FloatLocation = new System.Drawing.Point(464, 120);
             this.documentFullStackedBar3DSideBySide.FloatSize = new System.Drawing.Size(200, 200);
-            this.documentFullStackedBar3DSideBySide.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("documentFullStackedBar3DSideBySide.ImageOptions.SvgImage")));
-            this.documentFullStackedBar3DSideBySide.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
+            this.documentFullStackedBar3DSideBySide.ImageOptions.ImageUri.Uri = "chart/charttype_sidebysidebar3dstacked100";
             this.documentFullStackedBar3DSideBySide.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.False;
             this.documentFullStackedBar3DSideBySide.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.True;
             this.documentFullStackedBar3DSideBySide.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.False;

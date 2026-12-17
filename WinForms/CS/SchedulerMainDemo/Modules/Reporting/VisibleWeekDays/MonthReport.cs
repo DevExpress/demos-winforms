@@ -1,4 +1,5 @@
-using System;
+﻿using System;
+using System.ComponentModel;
 using DevExpress.XtraScheduler.Reporting;
 
 namespace DevExpress.XtraScheduler.Demos.Reporting.VisibleWeekDays
@@ -12,6 +13,7 @@ namespace DevExpress.XtraScheduler.Demos.Reporting.VisibleWeekDays
 
 			InitializeComponent();
 		}
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public WeekDays VisibleWeekDays {
             get { return this.horizontalWeek1.VisibleWeekDays; }
             set { this.horizontalWeek1.VisibleWeekDays = value; }

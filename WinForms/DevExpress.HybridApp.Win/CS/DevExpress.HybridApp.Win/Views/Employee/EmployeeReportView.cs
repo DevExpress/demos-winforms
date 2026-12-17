@@ -83,6 +83,7 @@ namespace DevExpress.DevAV.Views {
             ((WindowsUIButton)windowsUIButtonPanel.Buttons[0]).Enabled = documentViewer.Zoom < documentViewer.MaxZoom;
             ((WindowsUIButton)windowsUIButtonPanel.Buttons[1]).Enabled = documentViewer.Zoom > documentViewer.MinZoom;
         }
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public string SelectedPrinter {
             get { return (string)cbPrinters.EditValue; }
             set { cbPrinters.EditValue = value; }

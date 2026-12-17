@@ -121,7 +121,7 @@
     <value>spreadsheetControl1</value>
   </data>
   <data name="&gt;&gt;spreadsheetControl1.Type" xml:space="preserve">
-    <value>DevExpress.XtraSpreadsheet.SpreadsheetControl, DevExpress.XtraSpreadsheet.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraSpreadsheet.SpreadsheetControl, DevExpress.XtraSpreadsheet.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;spreadsheetControl1.Parent" xml:space="preserve">
     <value>$this</value>
@@ -133,7 +133,7 @@
     <value>ribbonControl1</value>
   </data>
   <data name="&gt;&gt;ribbonControl1.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.Ribbon.RibbonControl, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.Ribbon.RibbonControl, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;ribbonControl1.Parent" xml:space="preserve">
     <value>$this</value>
@@ -152,67 +152,67 @@
     <value>chartToolsRibbonPageCategory1</value>
   </data>
   <data name="&gt;&gt;chartToolsRibbonPageCategory1.Type" xml:space="preserve">
-    <value>DevExpress.XtraSpreadsheet.UI.ChartToolsRibbonPageCategory, DevExpress.XtraSpreadsheet.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraSpreadsheet.UI.ChartToolsRibbonPageCategory, DevExpress.XtraSpreadsheet.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;chartsDesignRibbonPage1.Name" xml:space="preserve">
     <value>chartsDesignRibbonPage1</value>
   </data>
   <data name="&gt;&gt;chartsDesignRibbonPage1.Type" xml:space="preserve">
-    <value>DevExpress.XtraSpreadsheet.UI.ChartsDesignRibbonPage, DevExpress.XtraSpreadsheet.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraSpreadsheet.UI.ChartsDesignRibbonPage, DevExpress.XtraSpreadsheet.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;pivotTableToolsRibbonPageCategory1.Name" xml:space="preserve">
     <value>pivotTableToolsRibbonPageCategory1</value>
   </data>
   <data name="&gt;&gt;pivotTableToolsRibbonPageCategory1.Type" xml:space="preserve">
-    <value>DevExpress.XtraSpreadsheet.UI.PivotTableToolsRibbonPageCategory, DevExpress.XtraSpreadsheet.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraSpreadsheet.UI.PivotTableToolsRibbonPageCategory, DevExpress.XtraSpreadsheet.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;pivotTableAnalyzeRibbonPage1.Name" xml:space="preserve">
     <value>pivotTableAnalyzeRibbonPage1</value>
   </data>
   <data name="&gt;&gt;pivotTableAnalyzeRibbonPage1.Type" xml:space="preserve">
-    <value>DevExpress.XtraSpreadsheet.UI.PivotTableAnalyzeRibbonPage, DevExpress.XtraSpreadsheet.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraSpreadsheet.UI.PivotTableAnalyzeRibbonPage, DevExpress.XtraSpreadsheet.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;fileRibbonPage1.Name" xml:space="preserve">
     <value>fileRibbonPage1</value>
   </data>
   <data name="&gt;&gt;fileRibbonPage1.Type" xml:space="preserve">
-    <value>DevExpress.XtraSpreadsheet.UI.FileRibbonPage, DevExpress.XtraSpreadsheet.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraSpreadsheet.UI.FileRibbonPage, DevExpress.XtraSpreadsheet.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;homeRibbonPage1.Name" xml:space="preserve">
     <value>homeRibbonPage1</value>
   </data>
   <data name="&gt;&gt;homeRibbonPage1.Type" xml:space="preserve">
-    <value>DevExpress.XtraSpreadsheet.UI.HomeRibbonPage, DevExpress.XtraSpreadsheet.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraSpreadsheet.UI.HomeRibbonPage, DevExpress.XtraSpreadsheet.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;insertRibbonPage1.Name" xml:space="preserve">
     <value>insertRibbonPage1</value>
   </data>
   <data name="&gt;&gt;insertRibbonPage1.Type" xml:space="preserve">
-    <value>DevExpress.XtraSpreadsheet.UI.InsertRibbonPage, DevExpress.XtraSpreadsheet.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraSpreadsheet.UI.InsertRibbonPage, DevExpress.XtraSpreadsheet.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;formulasRibbonPage1.Name" xml:space="preserve">
     <value>formulasRibbonPage1</value>
   </data>
   <data name="&gt;&gt;formulasRibbonPage1.Type" xml:space="preserve">
-    <value>DevExpress.XtraSpreadsheet.UI.FormulasRibbonPage, DevExpress.XtraSpreadsheet.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraSpreadsheet.UI.FormulasRibbonPage, DevExpress.XtraSpreadsheet.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;dataRibbonPage1.Name" xml:space="preserve">
     <value>dataRibbonPage1</value>
   </data>
   <data name="&gt;&gt;dataRibbonPage1.Type" xml:space="preserve">
-    <value>DevExpress.XtraSpreadsheet.UI.DataRibbonPage, DevExpress.XtraSpreadsheet.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraSpreadsheet.UI.DataRibbonPage, DevExpress.XtraSpreadsheet.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;reviewRibbonPage1.Name" xml:space="preserve">
     <value>reviewRibbonPage1</value>
   </data>
   <data name="&gt;&gt;reviewRibbonPage1.Type" xml:space="preserve">
-    <value>DevExpress.XtraSpreadsheet.UI.ReviewRibbonPage, DevExpress.XtraSpreadsheet.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraSpreadsheet.UI.ReviewRibbonPage, DevExpress.XtraSpreadsheet.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;viewRibbonPage1.Name" xml:space="preserve">
     <value>viewRibbonPage1</value>
   </data>
   <data name="&gt;&gt;viewRibbonPage1.Type" xml:space="preserve">
-    <value>DevExpress.XtraSpreadsheet.UI.ViewRibbonPage, DevExpress.XtraSpreadsheet.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraSpreadsheet.UI.ViewRibbonPage, DevExpress.XtraSpreadsheet.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;$this.Name" xml:space="preserve">
     <value>CustomDrawModule</value>

@@ -1,7 +1,5 @@
 Imports System.Collections.Generic
-Imports System.Drawing
 Imports DevExpress.DXperience.Demos
-Imports DevExpress.Utils
 Imports RibbonReportDesigner
 
 Namespace XtraReportsDemos.AIOperations
@@ -26,11 +24,13 @@ Namespace XtraReportsDemos.AIOperations
 
         Protected Overrides Function GetFeatureInfos() As IEnumerable(Of FeatureTileInfo)
             Return {New FeatureTileInfo() With {.Caption = "Localization", .Description = "Use AI-powered localization to translate report content to a different language with a single click.
-<href=https://docs.devexpress.com/XtraReports/405435>Learn More</href>", .Image = GetImage("LocalizationThumb")}, New FeatureTileInfo() With {.Caption = "Report Creation", .Description = "Run the Report Wizard to generate a new report layout based on a natural language prompt.
-<href=https://docs.devexpress.com/XtraReports/405460>Learn More</href>", .Image = GetImage("WizardThumb")}, New FeatureTileInfo() With {.Caption = "Report Modification", .Description = "Chat with an AI Assistant to make adjustments to your report layout (available for .NET 8+).
-<href=https://docs.devexpress.com/XtraReports/405498>Learn More</href>", .Image = GetImage("ChatThumb")}, New FeatureTileInfo() With {.Caption = "Test Data Preview", .Description = "Preview your report with AI-generated test data before connecting to a live source.
-<href=https://docs.devexpress.com/XtraReports/405566>Learn More</href>", .Image = GetImage("FakeDataThumb")}, New FeatureTileInfo() With {.Caption = "Prompt-to-Expression", .Description = "Generate a data binding expression or a filter condition based on a natural language prompt.
-<href=https://docs.devexpress.com/XtraReports/405646>Learn More</href>", .Image = GetImage("ExpressionsThumb")}}
+<href=https://docs.devexpress.com/XtraReports/405435>Learn More</href>"}, New FeatureTileInfo() With {.Caption = "Report Creation", .Description = "Run the Report Wizard to generate a new report layout based on a natural language prompt.
+<href=https://docs.devexpress.com/XtraReports/405460>Learn More</href>"}, New FeatureTileInfo() With {.Caption = "Report Modification", .Description = "Chat with an AI Assistant to make adjustments to your report layout (available for .NET 8+).
+<href=https://docs.devexpress.com/XtraReports/405498>Learn More</href>"}, New FeatureTileInfo() With {.Caption = "Test Data Preview", .Description = "Preview your report with AI-generated test data before connecting to a live source.
+<href=https://docs.devexpress.com/XtraReports/405566>Learn More</href>"}, New FeatureTileInfo() With {.Caption = "Prompt-to-Expression", .Description = "Generate a data binding expression or a filter condition based on a natural language prompt.
+<href=https://docs.devexpress.com/XtraReports/405646>Learn More</href>"}, New FeatureTileInfo() With {.Caption = "Report Troubleshooting", .Description = "Use an AI Assistant to troubleshoot report design-related issues: apply fixes automatically or review suggestions manually.
+<href=https://docs.devexpress.com/XtraReports/405702/ai-powered-functionality/desktop-reporting>Learn More</href>"}, New FeatureTileInfo() With {.Caption = "Report Optimization", .Description = "Use an AI Assistant to optimize report design and generate cleaner, more consistent layouts (with fewer redundant elements and styles).
+<href=https://docs.devexpress.com/XtraReports/405702/ai-powered-functionality/desktop-reporting>Learn More</href>"}}
         End Function
 
         Protected Overrides Function CreateDesignerForm() As MainFormBase
@@ -51,10 +51,6 @@ Namespace XtraReportsDemos.AIOperations
         Private Sub UpdateBottomSpacings()
             lciHeader.Spacing = New DevExpress.XtraLayout.Utils.Padding(lciHeader.Spacing.Left, lciHeader.Spacing.Right, lciHeader.Spacing.Top, -ucDisclaimerPanel1.RoundedPanelOffset \ 2)
         End Sub
-
-        Private Shared Function GetImage(ByVal name As String) As Image
-            Return ResourceImageHelperCore.CreateImageFromResources(String.Format("XtraReportsDemos.Resources.AI.{0}.png", name), GetType(AIReportDesignerForm).Assembly)
-        End Function
 
 #Region "Windows Form Designer generated code"
         Private Overloads Sub InitializeComponent()

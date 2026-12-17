@@ -40,6 +40,7 @@ using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
+using DevExpress.Data.Helpers;
 using DevExpress.Spreadsheet;
 using Range = DevExpress.Spreadsheet.CellRange;
 namespace DevExpress.DevAV.Reports.Spreadsheet {
@@ -259,8 +260,8 @@ namespace DevExpress.DevAV.Reports.Spreadsheet {
 			}));
 		}
 		void UpdateTotalValues() {
-			order.SaleAmount = (decimal)CellsHelper.GetOrderCellValue(CellsKind.SubTotal, actualOrderItems, Invoice).NumericValue;
-			order.TotalAmount = (decimal)CellsHelper.GetOrderCellValue(CellsKind.TotalDue, actualOrderItems, Invoice).NumericValue;
+			order.SaleAmount = DecimalConverterWithRounding.FromDouble(CellsHelper.GetOrderCellValue(CellsKind.SubTotal, actualOrderItems, Invoice).NumericValue);
+			order.TotalAmount = DecimalConverterWithRounding.FromDouble(CellsHelper.GetOrderCellValue(CellsKind.TotalDue, actualOrderItems, Invoice).NumericValue);
 		}
 		#region Utils
 		bool AllowChangeOrder() {

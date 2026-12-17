@@ -121,8 +121,38 @@
     <value>17, 17</value>
   </metadata>
   <metadata name="behaviorManager1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
-    <value>470, 17</value>
+    <value>334, 17</value>
   </metadata>
+  <data name="aiReportPrompt11.Text" xml:space="preserve">
+    <value>Create an invoice report (a bill sent to a customer). At the top, display company name and logo, invoice number, invoice date, due date, and customer's billing address. List billed items in a table. Each table row must display item description, quantity, unit price, and line total. Add a summary under the table: subtotal, tax, and grand total. At the bottom of the report, add a short payment note and a thank-you message. Style it with a light gray header, bordered cells, and emphasized totals.</value>
+  </data>
+  <data name="aiReportPrompt12.Text" xml:space="preserve">
+    <value>Create a purchase order report (an order form sent to a supplier). At the top, display company name and logo, PO number, order date, required delivery date, and vendor's name and address. List order items in a table. Each table row must display item code, description, quantity, unit price, and line total. Add a summary under the table: subtotal, tax, and order grand total. At the end of the report, display a field for special instructions and an authorized-by signature line. Use bordered cells and emphasized totals.</value>
+  </data>
+  <data name="aiReportPrompt13.Text" xml:space="preserve">
+    <value>Create a sales order report for customer purchases. At the top, display company name and logo, order number and date, and customer's billing and shipping addresses. List order items in a table. Each table row must display a SKU number, description, quantity, unit price, discount, and line total. Add a summary under the table: subtotal, tax, and order grand total. At the end of the report, display a field for special instructions and a customer signature line. Use bordered cells and highlight the order total.</value>
+  </data>
+  <data name="aiReportPrompt14.Text" xml:space="preserve">
+    <value>Create an employee payslip report (one payslip per page). At the top of the page, display company name and logo, employee information (ID, name, and department), pay period, and pay date. Below that header section, place side-by-side tables for earnings (basic salary, allowances, overtime) and deductions (income tax, social security, and insurance). Each table must include current-period and year-to-date amounts. After the tables, display net pay total and leave-balance summary. Use bordered section panels and emphasized net pay.</value>
+  </data>
+  <data name="aiReportPrompt15.Text" xml:space="preserve">
+    <value>Create a packing slip for a shipment. In the header, display company name and logo, packing slip number, ship date, and sales order reference. Place the ship-from and ship-to addresses side by side. Display carrier name, tracking number, and package count. Include an items table. Each row must display item code, description, quantity ordered, quantity shipped, and backorder quantity. In the footer, summarize total items, packages, and weight. Add a field for handling instructions, a signature-required checkbox, a received-by line, and a tracking barcode. Keep styles simple and printer-friendly (black-and-white). Use a large font size for address fields.</value>
+  </data>
+  <data name="aiReportPrompt16.Text" xml:space="preserve">
+    <value>Create a quote report for a customer. At the top, display company name and logo, quote number, quote date, valid-until date, sales representative name, and customer name and address. List the quoted products or services in a table. Each row must include item description, quantity, unit price, and line total. After the table, display subtotal, discount, tax, and total quoted price. At the end of the report, display notes with terms and conditions, customer acceptance statement, and a signature placeholder. Highlight the total quoted price and the valid-until date.</value>
+  </data>
+  <data name="aiReportPrompt17.Text" xml:space="preserve">
+    <value>Create an account statement report for a customer. Display statement period, account number, customer name and address. Add a statement summary section that includes previous balance, payments, new charges, current balance, and amount due. List transactions in a table. Each row must include transaction date, type, reference number, charges, payments, and running balance. Add an aging summary broken into current, 31–60 days, 61–90 days, and over 90 days. Include a tear-off payment remittance section at the bottom. Use conditional formatting to flag overdue aging amounts. Emphasize total amount due.</value>
+  </data>
+  <data name="aiReportPrompt18.Text" xml:space="preserve">
+    <value>Create an inventory report for a warehouse. Use landscape orientation. At the top, display the warehouse name and report date, and a summary of total items, total inventory value, and low-stock count. List the stock in a table grouped by product category. Each row must include item code, description, location, quantity on hand, reorder point, incoming stock, unit cost, and total value. Add a highlighted reorder-alert section that lists items below reorder point and their suggested order quantities. Use conditional formatting to highlight low-stock items. Emphasize category totals.</value>
+  </data>
+  <data name="aiReportPrompt19.Text" xml:space="preserve">
+    <value>Create a sales performance report. Use landscape page orientation. The report should display a KPI summary including total revenue, number of orders, average order value, and year-over-year growth. Include a sales-by-representative table. Each row must display order count, revenue, percentage of total, and target vs. actual. Add report period information and page numbers in the footer. The report should look like a modern dashboard, with bold KPI figures and conditional formatting (green for positive, red for negative).</value>
+  </data>
+  <data name="aiReportPrompt20.Text" xml:space="preserve">
+    <value>Create an employee directory report. Display the company name, logo, and report date. List the employees in a table grouped by department. Group headers should include the department name and employee count. Each row displays the employee photo, name, job title, phone number, clickable email address, and office location. After the table, add a summary with the grand total employee count. The report should be easy to scan. Use alternating row colors, highlighted group sections, and compact spacing.</value>
+  </data>
   <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a"></assembly>
   <data name="AIReportDesignerForm.IconOptions.Icon" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>

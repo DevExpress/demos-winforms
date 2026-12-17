@@ -121,10 +121,4 @@
   <data name="CrossCursor" type="System.Resources.ResXFileRef, System.Windows.Forms">
     <value>..\Images\CrossCursor.cur;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </data>
-  <data name="Designer" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Designer.svg;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
-  <data name="Palette" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Palette.svg;System.Byte[], mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
-  </data>
 </root>

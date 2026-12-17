@@ -385,7 +385,7 @@ Namespace DevExpress.XtraGrid.Demos
             ' 
             Me.bgcDescription.ColumnEdit = Me.repositoryItemMemoEdit1
             Me.bgcDescription.FieldName = "Description"
-            Me.bgcDescription.ImageOptions.SvgImage = CType((resources.GetObject("bgcDescription.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.bgcDescription.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_bgcdescription"
             Me.bgcDescription.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.bgcDescription.Name = "bgcDescription"
             Me.bgcDescription.OptionsFilter.AllowFilter = False
@@ -408,7 +408,7 @@ Namespace DevExpress.XtraGrid.Demos
             Me.gbPerfomance.Columns.Add(Me.bgcCylinders)
             Me.gbPerfomance.Columns.Add(Me.bgcTransmissionType)
             Me.gbPerfomance.Columns.Add(Me.bgcTransmissionSpeeds)
-            Me.gbPerfomance.ImageOptions.SvgImage = CType((resources.GetObject("gbPerfomance.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.gbPerfomance.ImageOptions.ImageUri.Uri = "icon%20builder/business_barchart"
             Me.gbPerfomance.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.gbPerfomance.VisibleIndex = 1
             ' 
@@ -671,7 +671,7 @@ Namespace DevExpress.XtraGrid.Demos
             ' 
             Me.gcImage.FieldName = "Photo"
             resources.ApplyResources(Me.gcImage, "gcImage")
-            Me.gcImage.ImageOptions.SvgImage = CType((resources.GetObject("gcImage.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.gcImage.ImageOptions.ImageUri.Uri = "dashboards/images"
             Me.gcImage.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.gcImage.Name = "gcImage"
             Me.gcImage.OptionsColumn.AllowFocus = False
@@ -772,7 +772,7 @@ Namespace DevExpress.XtraGrid.Demos
             ' 
             resources.ApplyResources(Me.bcLogo, "bcLogo")
             Me.bcLogo.FieldName = "TrademarkImage"
-            Me.bcLogo.ImageOptions.SvgImage = CType((resources.GetObject("bcLogo.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.bcLogo.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_bclogo"
             Me.bcLogo.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.bcLogo.Name = "bcLogo"
             Me.bcLogo.OptionsColumn.AllowFocus = False
@@ -902,7 +902,7 @@ Namespace DevExpress.XtraGrid.Demos
             resources.ApplyResources(Me.gridBand5, "gridBand5")
             Me.gridBand5.Columns.Add(Me.bcPhoto)
             Me.gridBand5.Columns.Add(Me.bcDescription)
-            Me.gridBand5.ImageOptions.SvgImage = CType((resources.GetObject("gridBand5.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.gridBand5.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_bgcdescription"
             Me.gridBand5.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.gridBand5.VisibleIndex = 2
             ' 

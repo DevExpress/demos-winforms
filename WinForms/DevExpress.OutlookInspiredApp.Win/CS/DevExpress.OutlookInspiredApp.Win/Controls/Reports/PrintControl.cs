@@ -19,7 +19,6 @@ namespace DevExpress.DevAV {
 
             moduleLayout.BackColor = ColorHelper.GetControlColor(LookAndFeel);
             LookAndFeel.StyleChanged += LookAndFeel_StyleChanged;
-            FluentIconHelper.SwapFluentIcons(btnPrint);
         }
         void CreatePrinterItemContainer() {
             try {

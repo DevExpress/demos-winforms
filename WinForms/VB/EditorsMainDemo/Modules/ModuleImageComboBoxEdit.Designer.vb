@@ -19,7 +19,6 @@ Namespace DevExpress.XtraEditors.Demos
         ''' </summary>
         Private Sub InitializeComponent()
             Me.components = New System.ComponentModel.Container()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.XtraEditors.Demos.ModuleImageComboBoxEdit))
             Me.layoutControl1 = New DevExpress.XtraLayout.LayoutControl()
             Me.ceLargeImages = New DevExpress.XtraEditors.CheckEdit()
             Me.icbAlignment = New DevExpress.XtraEditors.ImageComboBoxEdit()
@@ -213,16 +212,16 @@ Namespace DevExpress.XtraEditors.Demos
             ' 
             ' svgImageCollection1
             ' 
-            Me.svgImageCollection1.Add("Time", CType((resources.GetObject("svgImageCollection1.Time")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Design", CType((resources.GetObject("svgImageCollection1.Design")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Mail", CType((resources.GetObject("svgImageCollection1.Mail")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Pie", CType((resources.GetObject("svgImageCollection1.Pie")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Actions_32x32_Home", CType((resources.GetObject("svgImageCollection1.Actions_32x32_Home")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Tag", CType((resources.GetObject("svgImageCollection1.Tag")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("PersonalID", CType((resources.GetObject("svgImageCollection1.PersonalID")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Database", CType((resources.GetObject("svgImageCollection1.Database")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("task", CType((resources.GetObject("svgImageCollection1.task")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Video", CType((resources.GetObject("svgImageCollection1.Video")), DevExpress.Utils.Svg.SvgImage))
+            Me.svgImageCollection1.Add("Time", "spreadsheet/time")
+            Me.svgImageCollection1.Add("Design", "windemoicons/windemo_design")
+            Me.svgImageCollection1.Add("Mail", "windemoicons/windemo_contactus")
+            Me.svgImageCollection1.Add("Pie", "business%20objects/bo_dashboard")
+            Me.svgImageCollection1.Add("Actions_32x32_Home", "business%20objects/bo_address")
+            Me.svgImageCollection1.Add("Tag", "windemoicons/windemo_tag")
+            Me.svgImageCollection1.Add("PersonalID", "icon%20builder/security_personalid")
+            Me.svgImageCollection1.Add("Database", "icon%20builder/actions_database")
+            Me.svgImageCollection1.Add("task", "windemoicons/windemo_task")
+            Me.svgImageCollection1.Add("Video", "windemoicons/windemo_video")
             ' 
             ' cePopupSizeable
             ' 
@@ -672,16 +671,16 @@ Namespace DevExpress.XtraEditors.Demos
             ' svgImageCollection2
             ' 
             Me.svgImageCollection2.ImageSize = New System.Drawing.Size(32, 32)
-            Me.svgImageCollection2.Add("Time", CType((resources.GetObject("svgImageCollection2.Time")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection2.Add("Design", CType((resources.GetObject("svgImageCollection2.Design")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection2.Add("Mail", CType((resources.GetObject("svgImageCollection2.Mail")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection2.Add("Pie", CType((resources.GetObject("svgImageCollection2.Pie")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection2.Add("Actions_32x32_Home", CType((resources.GetObject("svgImageCollection2.Actions_32x32_Home")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection2.Add("Tag", CType((resources.GetObject("svgImageCollection2.Tag")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection2.Add("PersonalID", CType((resources.GetObject("svgImageCollection2.PersonalID")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection2.Add("Database", CType((resources.GetObject("svgImageCollection2.Database")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection2.Add("task", CType((resources.GetObject("svgImageCollection2.task")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection2.Add("Video", CType((resources.GetObject("svgImageCollection2.Video")), DevExpress.Utils.Svg.SvgImage))
+            Me.svgImageCollection2.Add("Time", "spreadsheet/time")
+            Me.svgImageCollection2.Add("Design", "windemoicons/windemo_design")
+            Me.svgImageCollection2.Add("Mail", "windemoicons/windemo_contactus")
+            Me.svgImageCollection2.Add("Pie", "business%20objects/bo_dashboard")
+            Me.svgImageCollection2.Add("Actions_32x32_Home", "business%20objects/bo_address")
+            Me.svgImageCollection2.Add("Tag", "windemoicons/windemo_tag")
+            Me.svgImageCollection2.Add("PersonalID", "icon%20builder/security_personalid")
+            Me.svgImageCollection2.Add("Database", "icon%20builder/actions_database")
+            Me.svgImageCollection2.Add("task", "windemoicons/windemo_task")
+            Me.svgImageCollection2.Add("Video", "windemoicons/windemo_video")
             ' 
             ' tabPane1
             ' 

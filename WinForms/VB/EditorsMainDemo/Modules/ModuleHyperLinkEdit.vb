@@ -15,7 +15,7 @@ Namespace DevExpress.XtraEditors.Demos
 
         Public Sub New()
             InitializeComponent()
-            hyperLinkImage = hyperLinkEditSample.Properties.ContextImageOptions.SvgImage
+            hyperLinkImageUri = hyperLinkEditSample.Properties.ContextImageOptions.ImageUri.Uri
             If tabPane1 IsNot Nothing Then AddHandler tabPane1.SelectedPageChanged, AddressOf OnSelectedPageChanged
         End Sub
 
@@ -31,7 +31,7 @@ Namespace DevExpress.XtraEditors.Demos
             End Get
         End Property
 
-        Private hyperLinkImage As Utils.Svg.SvgImage = Nothing
+        Private hyperLinkImageUri As String = Nothing
 
         Private updateValues As Boolean = False
 
@@ -108,13 +108,13 @@ Namespace DevExpress.XtraEditors.Demos
         ' </teCaption>
         ' <sbImageSet>
         Private Sub sbImageSet_Click(ByVal sender As Object, ByVal e As EventArgs)
-            hyperLinkEditSample.Properties.ContextImageOptions.SvgImage = hyperLinkImage
+            hyperLinkEditSample.Properties.ContextImageOptions.ImageUri.Uri = hyperLinkImageUri
         End Sub
 
         ' </sbImageSet>
         ' <sbImageClear>
         Private Sub sbImageClear_Click(ByVal sender As Object, ByVal e As EventArgs)
-            hyperLinkEditSample.Properties.ContextImageOptions.SvgImage = Nothing
+            hyperLinkEditSample.Properties.ContextImageOptions.ImageUri.Uri = Nothing
         End Sub
 
         ' </sbImageClear>

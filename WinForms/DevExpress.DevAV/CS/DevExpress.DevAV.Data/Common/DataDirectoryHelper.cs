@@ -2,7 +2,6 @@ using System;
 using System.Diagnostics;
 using System.IO;
 using System.Runtime.InteropServices;
-using System.Security;
 using System.Threading;
 using DevExpress.Data.Utils;
 
@@ -42,6 +41,7 @@ namespace DevExpress.Internal {
                 exit = false;
             }
             else {
+#pragma warning disable DX0015 
                 foreach(Process process in Process.GetProcessesByName(SafeEnvironment.ProcessName)) {
                     if(process.Id != SafeEnvironment.ProcessId) {
                         IntPtr mainHWnd = process.MainWindowHandle;
@@ -52,22 +52,20 @@ namespace DevExpress.Internal {
                         }
                     }
                 }
+#pragma warning restore DX0015
                 exit = true;
             }
             return mutex;
         }
         static class WinApiHelper {
-            [SecuritySafeCritical]
             public static bool SetForegroundWindow(IntPtr hwnd) {
                 return Import.SetForegroundWindow(hwnd);
             }
-            [SecuritySafeCritical]
             public static bool RestoreWindowAsync(IntPtr hwnd) {
                 int showFlags = IsMaximized(hwnd) ?
                     (int)Import.ShowWindowCommands.ShowMaximized : (int)Import.ShowWindowCommands.Restore;
                 return Import.ShowWindowAsync(hwnd, showFlags);
             }
-            [SecuritySafeCritical]
             public static bool IsMaximized(IntPtr hwnd) {
                 Import.WINDOWPLACEMENT placement = new Import.WINDOWPLACEMENT();
                 placement.length = Marshal.SizeOf(placement);
@@ -75,7 +73,6 @@ namespace DevExpress.Internal {
                     return false;
                 return placement.showCmd == Import.ShowWindowCommands.ShowMaximized;
             }
-            [SecuritySafeCritical]
             static class Import {
                 [DllImport("user32.dll")]
                 [return: MarshalAs(UnmanagedType.Bool)]

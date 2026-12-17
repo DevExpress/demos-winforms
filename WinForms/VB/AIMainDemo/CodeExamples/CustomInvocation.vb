@@ -1,7 +1,7 @@
 Imports System
 Imports System.Threading
 Imports System.Windows.Forms
-Imports Azure.AI.OpenAI
+Imports OpenAI
 Imports DevExpress.AIIntegration
 Imports DevExpress.AIIntegration.Extensions
 Imports DevExpress.DXperience.Demos.CodeDemo
@@ -47,10 +47,12 @@ Namespace DevExpress.AI.Demos
         Public Sub Invoke(ByVal layoutControl As DevExpress.XtraLayout.LayoutControl, ByVal button As DevExpress.XtraEditors.SimpleButton)
             ' setup container
             Dim defaultAIContainer As DevExpress.AIIntegration.AIExtensionsContainerDefault = New DevExpress.AIIntegration.AIExtensionsContainerDefault()
-            Dim AzureOpenAIEndpoint As String = "https://api.devexpress.com/demo-openai"
-            Dim AzureOpenAIKey As String = "DEMO"
-            Dim DeploymentName As String = "demo-mini"
-            Dim azureOpenAIClient As Microsoft.Extensions.AI.IChatClient = New Azure.AI.OpenAI.AzureOpenAIClient(CType((New System.Uri(CStr((AzureOpenAIEndpoint)))), System.Uri), CType((New System.ClientModel.ApiKeyCredential(CStr((AzureOpenAIKey)))), System.ClientModel.ApiKeyCredential)).GetChatClient(CStr((DeploymentName))).AsIChatClient()
+            Dim azureOpenAIEndpoint As String = DevExpress.Data.Utils.SafeEnvironment.GetEnvironmentVariable("AZURE_OPENAI_ENDPOINT")
+            Dim azureOpenAIKey As String = DevExpress.Data.Utils.SafeEnvironment.GetEnvironmentVariable("AZURE_OPENAI_API_KEY")
+            Dim deploymentName As String = "demo-mini"
+            Dim azureOpenAIV1Endpoint = New System.Uri($"{azureOpenAIEndpoint.TrimEnd("/"c)}/openai/v1")
+            Dim openAIClient = New OpenAI.OpenAIClient(New System.ClientModel.ApiKeyCredential(azureOpenAIKey), New OpenAI.OpenAIClientOptions With {.Endpoint = azureOpenAIV1Endpoint})
+            Dim azureOpenAIClient As Microsoft.Extensions.AI.IChatClient = openAIClient.GetChatClient(CStr((deploymentName))).AsIChatClient()
             defaultAIContainer.RegisterChatClient(azureOpenAIClient)
             ' register extensions
             defaultAIContainer.Register(Of DevExpress.AIIntegration.Extensions.ChangeStyleExtension)(GetType(DevExpress.AIIntegration.Extensions.ChangeStyleRequest))
@@ -68,10 +70,10 @@ Namespace DevExpress.AI.Demos
         Public Sub InvokeWithProcessing(ByVal layoutControl As DevExpress.XtraLayout.LayoutControl, ByVal button As DevExpress.XtraEditors.SimpleButton)
             ' setup container
             Dim defaultAIContainer As DevExpress.AIIntegration.AIExtensionsContainerDefault = New DevExpress.AIIntegration.AIExtensionsContainerDefault()
-            Dim AzureOpenAIEndpoint As String = "https://api.devexpress.com/demo-openai"
-            Dim AzureOpenAIKey As String = "DEMO"
-            Dim DeploymentName As String = "demo-mini"
-            Dim azureOpenAIClient As Microsoft.Extensions.AI.IChatClient = New Azure.AI.OpenAI.AzureOpenAIClient(CType((New System.Uri(CStr((AzureOpenAIEndpoint)))), System.Uri), CType((New System.ClientModel.ApiKeyCredential(CStr((AzureOpenAIKey)))), System.ClientModel.ApiKeyCredential)).GetChatClient(CStr((DeploymentName))).AsIChatClient()
+            Dim azureOpenAIEndpoint As String = DevExpress.Data.Utils.SafeEnvironment.GetEnvironmentVariable("AZURE_OPENAI_ENDPOINT")
+            Dim azureOpenAIKey As String = DevExpress.Data.Utils.SafeEnvironment.GetEnvironmentVariable("AZURE_OPENAI_API_KEY")
+            Dim deploymentName As String = "demo-mini"
+            Dim azureOpenAIClient As Microsoft.Extensions.AI.IChatClient = New OpenAI.OpenAIClient(CType((New System.ClientModel.ApiKeyCredential(CStr((azureOpenAIKey)))), System.ClientModel.ApiKeyCredential), CType((New OpenAI.OpenAIClientOptions With {.Endpoint = New System.Uri(CStr(($"{(azureOpenAIEndpoint.TrimEnd("/"c))}/openai/v1")))}), OpenAI.OpenAIClientOptions)).GetChatClient(CStr((deploymentName))).AsIChatClient()
             defaultAIContainer.RegisterChatClient(azureOpenAIClient)
             ' register extensions
             defaultAIContainer.Register(Of DevExpress.AIIntegration.Extensions.TranslateExtension)(GetType(DevExpress.AIIntegration.Extensions.TranslateRequest))

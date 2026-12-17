@@ -73,7 +73,7 @@
             // 
             this.bbiNew.Caption = "New";
             this.bbiNew.Id = 1;
-            this.bbiNew.ImageOptions.SvgImage = global::DevExpress.MVVM.Demos.Properties.Resources._new;
+            this.bbiNew.ImageOptions.ImageUri.Uri = "windemoicons/windemo_new";
             this.bbiNew.Name = "bbiNew";
             // 
             // bbiEdit
@@ -81,7 +81,7 @@
             this.bbiEdit.Caption = "Edit";
             this.bbiEdit.Enabled = false;
             this.bbiEdit.Id = 2;
-            this.bbiEdit.ImageOptions.SvgImage = global::DevExpress.MVVM.Demos.Properties.Resources.Action_Edit;
+            this.bbiEdit.ImageOptions.ImageUri.Uri = "xaf/action_edit";
             this.bbiEdit.Name = "bbiEdit";
             // 
             // bbiDelete
@@ -89,14 +89,14 @@
             this.bbiDelete.Caption = "Delete";
             this.bbiDelete.Enabled = false;
             this.bbiDelete.Id = 3;
-            this.bbiDelete.ImageOptions.SvgImage = global::DevExpress.MVVM.Demos.Properties.Resources.Action_Delete;
+            this.bbiDelete.ImageOptions.ImageUri.Uri = "xaf/action_delete";
             this.bbiDelete.Name = "bbiDelete";
             // 
             // bbiRefresh
             // 
             this.bbiRefresh.Caption = "Refresh";
             this.bbiRefresh.Id = 4;
-            this.bbiRefresh.ImageOptions.SvgImage = global::DevExpress.MVVM.Demos.Properties.Resources.Refresh;
+            this.bbiRefresh.ImageOptions.ImageUri.Uri = "xaf/action_refresh";
             this.bbiRefresh.Name = "bbiRefresh";
             // 
             // ribbonPage1

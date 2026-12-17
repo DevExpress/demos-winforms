@@ -26,7 +26,6 @@ Namespace DevExpress.ApplicationUI.Demos
         ''' </summary>
         Private Sub InitializeComponent()
             Me.components = New System.ComponentModel.Container()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.ApplicationUI.Demos.AlertInfoProperties))
             Me.icbImage = New DevExpress.XtraEditors.ImageComboBoxEdit()
             Me.svgImageCollection1 = New DevExpress.Utils.SvgImageCollection(Me.components)
             Me.AlertInfoPropertieslayoutControl1ConvertedLayout = New DevExpress.XtraLayout.LayoutControl()
@@ -74,11 +73,11 @@ Namespace DevExpress.ApplicationUI.Demos
             ' 
             ' svgImageCollection1
             ' 
-            Me.svgImageCollection1.Add("Scheduler", CType((resources.GetObject("svgImageCollection1.Scheduler")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("InsertListBox", CType((resources.GetObject("svgImageCollection1.InsertListBox")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Home", CType((resources.GetObject("svgImageCollection1.Home")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("BO_Department", CType((resources.GetObject("svgImageCollection1.BO_Department")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Products", CType((resources.GetObject("svgImageCollection1.Products")), DevExpress.Utils.Svg.SvgImage))
+            Me.svgImageCollection1.Add("Scheduler", "icon%20builder/actions_clock")
+            Me.svgImageCollection1.Add("InsertListBox", "dashboards/insertlistbox")
+            Me.svgImageCollection1.Add("Home", "business%20objects/bo_address")
+            Me.svgImageCollection1.Add("BO_Department", "business%20objects/bo_department")
+            Me.svgImageCollection1.Add("Products", "icon%20builder/shopping_box")
             ' 
             ' AlertInfoPropertieslayoutControl1ConvertedLayout
             ' 

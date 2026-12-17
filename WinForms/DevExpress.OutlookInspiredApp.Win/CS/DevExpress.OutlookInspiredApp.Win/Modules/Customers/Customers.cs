@@ -1,5 +1,6 @@
 namespace DevExpress.DevAV.Modules {
     using System;
+    using DevExpress.IconLibrary;
     using System.Collections.Generic;
     using System.Drawing;
     using System.Linq;
@@ -36,8 +37,9 @@ namespace DevExpress.DevAV.Modules {
             InitViewKind();
             InitViewLayout();
             initialColumns = gridView.Columns.ToList();
-            colLogo.ImageOptions.ImageUri.Uri = FluentIconHelper.GetFluentIconName("resource://DevExpress.DevAV.Resources.icon-brand-16.png");
-            FluentIconHelper.SwapFluentIcons(this);
+            var icon = Icons.Star;
+            icon.Size = IconSize.Size16;
+            colLogo.ImageOptions.ImageUri.Uri = icon;
         }
         protected override void OnDisposing() {
             CollectionPresenter.Dispose();

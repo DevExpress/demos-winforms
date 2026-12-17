@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using DevExpress.XtraScheduler.Reporting;
 using System.Drawing;
 using DevExpress.XtraScheduler.Drawing;
@@ -6,6 +6,7 @@ using DevExpress.XtraScheduler.Native;
 using System.Drawing.Drawing2D;
 using DevExpress.Utils.Controls;
 using DevExpress.Utils;
+using System.ComponentModel;
 
 namespace DevExpress.XtraScheduler.Demos.Reporting.CustomDraw {
 	/// <summary>
@@ -27,12 +28,19 @@ namespace DevExpress.XtraScheduler.Demos.Reporting.CustomDraw {
             this.carUsageImages = ImageHelper.CreateImageCollectionFromResources(DemoUtils.FindResourceName("Images.car_usage_types.png"), System.Reflection.Assembly.GetExecutingAssembly(), new Size(16, 16));
 			InitializeComponent();
 		}
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public bool AllowCustomDrawDayHeader { get { return _allowCustomDrawDayHeader; } set { _allowCustomDrawDayHeader = value;}  }
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public bool AllowCustomDrawResourceHeader { get { return _allowCustomDrawResourceHeader; } set { _allowCustomDrawResourceHeader = value; } }
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public bool AllowCustomDrawAllDayArea { get { return _allowCustomDrawAllDayArea; } set { _allowCustomDrawAllDayArea = value; } }
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public bool AllowCustomDrawTimeCell { get { return _allowCustomDrawTimeCell; } set { _allowCustomDrawTimeCell = value; } }
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public bool AllowCustomDrawTimeRuler { get { return _allowCustomDrawTimeRuler; } set { _allowCustomDrawTimeRuler = value; } }
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public bool AllowCustomDrawAppointment { get { return _allowCustomDrawAppointment; } set { _allowCustomDrawAppointment = value; } }
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public bool AllowCustomDrawAppointmentBackground { get { return _allowCustomDrawAppointmentBackground; } set { _allowCustomDrawAppointmentBackground = value; } }
 
         private void dayViewTimeCells1_CustomDrawTimeCell(object sender, CustomDrawObjectEventArgs e) {

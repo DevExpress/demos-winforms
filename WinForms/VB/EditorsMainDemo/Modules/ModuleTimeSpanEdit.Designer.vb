@@ -29,7 +29,6 @@ Namespace DevExpress.XtraEditors.Demos
             Dim columnDefinition2 As DevExpress.XtraLayout.ColumnDefinition = New DevExpress.XtraLayout.ColumnDefinition()
             Dim rowDefinition1 As DevExpress.XtraLayout.RowDefinition = New DevExpress.XtraLayout.RowDefinition()
             Dim rowDefinition2 As DevExpress.XtraLayout.RowDefinition = New DevExpress.XtraLayout.RowDefinition()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.XtraEditors.Demos.ModuleTimeSpanEdit))
             Me.layoutControl1 = New DevExpress.XtraLayout.LayoutControl()
             Me.cbEditStyle = New DevExpress.XtraEditors.ImageComboBoxEdit()
             Me.tseMaxValue = New DevExpress.XtraEditors.TimeSpanEdit()
@@ -325,7 +324,7 @@ Namespace DevExpress.XtraEditors.Demos
             ' 
             ' layoutControlGroup4
             ' 
-            Me.layoutControlGroup4.CaptionImageOptions.SvgImage = CType((resources.GetObject("layoutControlGroup4.CaptionImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.layoutControlGroup4.CaptionImageOptions.ImageUri.Uri = "icon%20builder/actions_info"
             Me.layoutControlGroup4.CaptionImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.layoutControlGroup4.Items.AddRange(New DevExpress.XtraLayout.BaseLayoutItem() {Me.layoutControlItem12})
             Me.layoutControlGroup4.Location = New System.Drawing.Point(0, 115)

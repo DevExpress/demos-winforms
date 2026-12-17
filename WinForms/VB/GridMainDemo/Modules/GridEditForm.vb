@@ -56,8 +56,7 @@ Namespace DevExpress.XtraGrid.Demos
             ParentFormMain.MainPage.Groups.Insert(3, pgOptions)
             Dim bItem As BarButtonItem = New BarButtonItem(ParentFormMain.Ribbon.Manager, "Options")
             bItem.Hint = pgOptions.Text
-            bItem.ImageOptions.SvgImage = Properties.Resources.Settings
-            bItem.ImageOptions.SvgImageSize = New Size(32, 32)
+            bItem.ImageOptions.ImageUri.Uri = "dashboards/scatterchartlabeloptions"
             AddHandler bItem.ItemClick, New ItemClickEventHandler(AddressOf OptionsItemClick)
             pgOptions.ItemLinks.Add(bItem)
         End Sub

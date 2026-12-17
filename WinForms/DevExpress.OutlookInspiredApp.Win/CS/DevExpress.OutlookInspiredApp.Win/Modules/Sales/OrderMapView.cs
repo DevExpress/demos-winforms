@@ -19,7 +19,6 @@ namespace DevExpress.DevAV.Modules {
             BindCommands();
             BindEditors();
             UpdateColors();
-            FluentIconHelper.SwapFluentIcons(this);
         }
         protected override void OnDisposing() {
             biPrint.ItemClick -= OnPrint;

@@ -26,7 +26,6 @@ Namespace DevExpress.XtraScheduler.Demos
         ''' </summary>
         Private Sub InitializeComponent()
             Me.components = New System.ComponentModel.Container()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.XtraScheduler.Demos.CommonRibbon))
             Dim editorButtonImageOptions1 As DevExpress.XtraEditors.Controls.EditorButtonImageOptions = New DevExpress.XtraEditors.Controls.EditorButtonImageOptions()
             Dim serializableAppearanceObject1 As DevExpress.Utils.SerializableAppearanceObject = New DevExpress.Utils.SerializableAppearanceObject()
             Dim serializableAppearanceObject2 As DevExpress.Utils.SerializableAppearanceObject = New DevExpress.Utils.SerializableAppearanceObject()
@@ -193,7 +192,7 @@ Namespace DevExpress.XtraScheduler.Demos
             Me.openScheduleItem1.Caption = "Import"
             Me.openScheduleItem1.Enabled = False
             Me.openScheduleItem1.Id = 1
-            Me.openScheduleItem1.ImageOptions.SvgImage = Global.DevExpress.XtraScheduler.Demos.Properties.Resources.Scheduler_Import
+            Me.openScheduleItem1.ImageOptions.ImageUri.Uri = "scheduling/import"
             Me.openScheduleItem1.Name = "openScheduleItem1"
             ' 
             ' saveScheduleItem1
@@ -201,9 +200,7 @@ Namespace DevExpress.XtraScheduler.Demos
             Me.saveScheduleItem1.Caption = "iCalendar"
             Me.saveScheduleItem1.Enabled = False
             Me.saveScheduleItem1.Id = 2
-            Me.saveScheduleItem1.ImageOptions.Image = CType((resources.GetObject("saveScheduleItem1.ImageOptions.Image")), System.Drawing.Image)
-            Me.saveScheduleItem1.ImageOptions.LargeImage = CType((resources.GetObject("saveScheduleItem1.ImageOptions.LargeImage")), System.Drawing.Image)
-            Me.saveScheduleItem1.ImageOptions.SvgImage = Global.DevExpress.XtraScheduler.Demos.Properties.Resources.Export1
+            Me.saveScheduleItem1.ImageOptions.ImageUri.Uri = "export/export"
             Me.saveScheduleItem1.Name = "saveScheduleItem1"
             ' 
             ' printPreviewItem1
@@ -211,9 +208,7 @@ Namespace DevExpress.XtraScheduler.Demos
             Me.printPreviewItem1.Caption = "Print"
             Me.printPreviewItem1.Enabled = False
             Me.printPreviewItem1.Id = 3
-            Me.printPreviewItem1.ImageOptions.Image = CType((resources.GetObject("printPreviewItem1.ImageOptions.Image")), System.Drawing.Image)
-            Me.printPreviewItem1.ImageOptions.LargeImage = CType((resources.GetObject("printPreviewItem1.ImageOptions.LargeImage")), System.Drawing.Image)
-            Me.printPreviewItem1.ImageOptions.SvgImage = Global.DevExpress.XtraScheduler.Demos.Properties.Resources.Scheduler_Print
+            Me.printPreviewItem1.ImageOptions.ImageUri.Uri = "dashboards/print"
             Me.printPreviewItem1.Name = "printPreviewItem1"
             ' 
             ' printItem1
@@ -464,9 +459,7 @@ Namespace DevExpress.XtraScheduler.Demos
             Me.changeAppointmentLabelItem1.ColorizeGlyph = False
             Me.changeAppointmentLabelItem1.Enabled = False
             Me.changeAppointmentLabelItem1.Id = 39
-            Me.changeAppointmentLabelItem1.ImageOptions.Image = CType((resources.GetObject("changeAppointmentLabelItem1.ImageOptions.Image")), System.Drawing.Image)
-            Me.changeAppointmentLabelItem1.ImageOptions.LargeImage = CType((resources.GetObject("changeAppointmentLabelItem1.ImageOptions.LargeImage")), System.Drawing.Image)
-            Me.changeAppointmentLabelItem1.ImageOptions.SvgImage = Global.DevExpress.XtraScheduler.Demos.Properties.Resources.Scheduler_Categorize
+            Me.changeAppointmentLabelItem1.ImageOptions.ImageUri.Uri = "scheduling/categorize"
             Me.changeAppointmentLabelItem1.Name = "changeAppointmentLabelItem1"
             ' 
             ' toggleRecurrenceItem1
@@ -499,16 +492,14 @@ Namespace DevExpress.XtraScheduler.Demos
             Me.bbiOpenCalendar.ButtonStyle = DevExpress.XtraBars.BarButtonStyle.DropDown
             Me.bbiOpenCalendar.Caption = "View"
             Me.bbiOpenCalendar.Id = 42
-            Me.bbiOpenCalendar.ImageOptions.SvgImage = Global.DevExpress.XtraScheduler.Demos.Properties.Resources.Calendar
+            Me.bbiOpenCalendar.ImageOptions.ImageUri.Uri = "scheduling/calendar"
             Me.bbiOpenCalendar.Name = "bbiOpenCalendar"
             ' 
             ' bbiNext7Days
             ' 
             Me.bbiNext7Days.Caption = "Next 7 Days"
             Me.bbiNext7Days.Id = 43
-            Me.bbiNext7Days.ImageOptions.Image = CType((resources.GetObject("bbiNext7Days.ImageOptions.Image")), System.Drawing.Image)
-            Me.bbiNext7Days.ImageOptions.LargeImage = CType((resources.GetObject("bbiNext7Days.ImageOptions.LargeImage")), System.Drawing.Image)
-            Me.bbiNext7Days.ImageOptions.SvgImage = Global.DevExpress.XtraScheduler.Demos.Properties.Resources.Scheduler_Next7Days
+            Me.bbiNext7Days.ImageOptions.ImageUri.Uri = "scheduling/next7days"
             Me.bbiNext7Days.Name = "bbiNext7Days"
             AddHandler Me.bbiNext7Days.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.OnBbiNext7DaysItemClick)
             ' 
@@ -516,7 +507,7 @@ Namespace DevExpress.XtraScheduler.Demos
             ' 
             Me.bbiOutlookImport.Caption = "Outlook Import"
             Me.bbiOutlookImport.Id = 44
-            Me.bbiOutlookImport.ImageOptions.SvgImage = Global.DevExpress.XtraScheduler.Demos.Properties.Resources.Scheduler_OutlookImport
+            Me.bbiOutlookImport.ImageOptions.ImageUri.Uri = "scheduling/outlookimport"
             Me.bbiOutlookImport.Name = "bbiOutlookImport"
             AddHandler Me.bbiOutlookImport.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.OnBbiOutlookImportItemClick)
             ' 
@@ -524,7 +515,7 @@ Namespace DevExpress.XtraScheduler.Demos
             ' 
             Me.bbiViewSettings.Caption = "View Settings"
             Me.bbiViewSettings.Id = 46
-            Me.bbiViewSettings.ImageOptions.SvgImage = Global.DevExpress.XtraScheduler.Demos.Properties.Resources.Scheduler_ViewSettings
+            Me.bbiViewSettings.ImageOptions.ImageUri.Uri = "scheduling/viewsettings"
             Me.bbiViewSettings.Name = "bbiViewSettings"
             AddHandler Me.bbiViewSettings.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.OnBbiViewSettingsItemClick)
             ' 
@@ -532,7 +523,7 @@ Namespace DevExpress.XtraScheduler.Demos
             ' 
             Me.bbiResetViewSettings.Caption = "Reset View"
             Me.bbiResetViewSettings.Id = 47
-            Me.bbiResetViewSettings.ImageOptions.SvgImage = Global.DevExpress.XtraScheduler.Demos.Properties.Resources.Scheduler_ResetView
+            Me.bbiResetViewSettings.ImageOptions.ImageUri.Uri = "scheduling/resetview"
             Me.bbiResetViewSettings.Name = "bbiResetViewSettings"
             AddHandler Me.bbiResetViewSettings.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.OnBbiResetViewSettingsItemClick)
             ' 
@@ -542,7 +533,7 @@ Namespace DevExpress.XtraScheduler.Demos
             Me.bbiShowOptionsPane.Caption = "Options"
             Me.bbiShowOptionsPane.DropDownEnabled = False
             Me.bbiShowOptionsPane.Id = 48
-            Me.bbiShowOptionsPane.ImageOptions.SvgImage = Global.DevExpress.XtraScheduler.Demos.Properties.Resources.Scheduler_Properties
+            Me.bbiShowOptionsPane.ImageOptions.ImageUri.Uri = "dashboards/scatterchartlabeloptions"
             Me.bbiShowOptionsPane.Name = "bbiShowOptionsPane"
             AddHandler Me.bbiShowOptionsPane.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.OnBbiShowOptionsPaneItemClick)
             ' 
@@ -551,9 +542,7 @@ Namespace DevExpress.XtraScheduler.Demos
             Me.btnIsPrivate.ButtonStyle = DevExpress.XtraBars.BarButtonStyle.Check
             Me.btnIsPrivate.Caption = "Private"
             Me.btnIsPrivate.Id = 50
-            Me.btnIsPrivate.ImageOptions.Image = CType((resources.GetObject("btnIsPrivate.ImageOptions.Image")), System.Drawing.Image)
-            Me.btnIsPrivate.ImageOptions.LargeImage = CType((resources.GetObject("btnIsPrivate.ImageOptions.LargeImage")), System.Drawing.Image)
-            Me.btnIsPrivate.ImageOptions.SvgImage = Global.DevExpress.XtraScheduler.Demos.Properties.Resources.[Private]
+            Me.btnIsPrivate.ImageOptions.ImageUri.Uri = "windemoicons/scheduleroutlookdemo/scheduleroutlookdemo_private"
             Me.btnIsPrivate.Name = "btnIsPrivate"
             Me.btnIsPrivate.RibbonStyle = CType(((DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithText Or DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithoutText)), DevExpress.XtraBars.Ribbon.RibbonItemStyles)
             AddHandler Me.btnIsPrivate.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.OnBtnIsPrivateItemClick)
@@ -564,9 +553,7 @@ Namespace DevExpress.XtraScheduler.Demos
             Me.bbiHighImportance.Caption = "High Importance"
             Me.bbiHighImportance.Hint = "Set this item as high priority."
             Me.bbiHighImportance.Id = 51
-            Me.bbiHighImportance.ImageOptions.Image = CType((resources.GetObject("bbiHighImportance.ImageOptions.Image")), System.Drawing.Image)
-            Me.bbiHighImportance.ImageOptions.LargeImage = CType((resources.GetObject("bbiHighImportance.ImageOptions.LargeImage")), System.Drawing.Image)
-            Me.bbiHighImportance.ImageOptions.SvgImage = Global.DevExpress.XtraScheduler.Demos.Properties.Resources.HighImportance
+            Me.bbiHighImportance.ImageOptions.ImageUri.Uri = "windemoicons/scheduleroutlookdemo/scheduleroutlookdemo_highimportance"
             Me.bbiHighImportance.Name = "bbiHighImportance"
             Me.bbiHighImportance.RibbonStyle = CType(((DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithText Or DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithoutText)), DevExpress.XtraBars.Ribbon.RibbonItemStyles)
             AddHandler Me.bbiHighImportance.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.OnBbiHightImportanceItemClick)
@@ -577,9 +564,7 @@ Namespace DevExpress.XtraScheduler.Demos
             Me.bbiLowImportance.Caption = "Low Importance"
             Me.bbiLowImportance.Hint = "Set this item as low priority."
             Me.bbiLowImportance.Id = 52
-            Me.bbiLowImportance.ImageOptions.Image = CType((resources.GetObject("bbiLowImportance.ImageOptions.Image")), System.Drawing.Image)
-            Me.bbiLowImportance.ImageOptions.LargeImage = CType((resources.GetObject("bbiLowImportance.ImageOptions.LargeImage")), System.Drawing.Image)
-            Me.bbiLowImportance.ImageOptions.SvgImage = Global.DevExpress.XtraScheduler.Demos.Properties.Resources.LowImportance
+            Me.bbiLowImportance.ImageOptions.ImageUri.Uri = "windemoicons/scheduleroutlookdemo/scheduleroutlookdemo_lowimportance"
             Me.bbiLowImportance.Name = "bbiLowImportance"
             Me.bbiLowImportance.RibbonStyle = CType(((DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithText Or DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithoutText)), DevExpress.XtraBars.Ribbon.RibbonItemStyles)
             AddHandler Me.bbiLowImportance.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.OnBbiLowImportanceItemClick)
@@ -588,9 +573,7 @@ Namespace DevExpress.XtraScheduler.Demos
             ' 
             Me.bbiForwardLetter.Caption = "Forward"
             Me.bbiForwardLetter.Id = 53
-            Me.bbiForwardLetter.ImageOptions.Image = CType((resources.GetObject("bbiForwardLetter.ImageOptions.Image")), System.Drawing.Image)
-            Me.bbiForwardLetter.ImageOptions.LargeImage = CType((resources.GetObject("bbiForwardLetter.ImageOptions.LargeImage")), System.Drawing.Image)
-            Me.bbiForwardLetter.ImageOptions.SvgImage = Global.DevExpress.XtraScheduler.Demos.Properties.Resources.Scheduler_Forward
+            Me.bbiForwardLetter.ImageOptions.ImageUri.Uri = "windemoicons/scheduleroutlookdemo/scheduleroutlookdemo_scheduler_forward"
             Me.bbiForwardLetter.Name = "bbiForwardLetter"
             AddHandler Me.bbiForwardLetter.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.barButtonItem1_ItemClick)
             ' 
@@ -600,7 +583,7 @@ Namespace DevExpress.XtraScheduler.Demos
             Me.bbiCopyDemoLink.Caption = "Copy Demo Link"
             Me.bbiCopyDemoLink.DropDownControl = Me.pmShareModule
             Me.bbiCopyDemoLink.Id = 54
-            Me.bbiCopyDemoLink.ImageOptions.SvgImage = CType((resources.GetObject("bbiCopyDemoLink.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.bbiCopyDemoLink.ImageOptions.ImageUri.Uri = "icon%20builder/actions_hyperlink"
             Me.bbiCopyDemoLink.Name = "bbiCopyDemoLink"
             AddHandler Me.bbiCopyDemoLink.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.OnBbiCopyDemoLinkItemClick)
             ' 
@@ -615,7 +598,7 @@ Namespace DevExpress.XtraScheduler.Demos
             ' 
             Me.bbiChCopyDemoLink.Caption = "Copy Link"
             Me.bbiChCopyDemoLink.Id = 3
-            Me.bbiChCopyDemoLink.ImageOptions.SvgImage = CType((resources.GetObject("bbiChCopyDemoLink.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.bbiChCopyDemoLink.ImageOptions.ImageUri.Uri = "icon%20builder/actions_hyperlink"
             Me.bbiChCopyDemoLink.Name = "bbiChCopyDemoLink"
             AddHandler Me.bbiChCopyDemoLink.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.OnBbiChCopyDemoLinkItemClick)
             ' 
@@ -623,7 +606,7 @@ Namespace DevExpress.XtraScheduler.Demos
             ' 
             Me.bbiChCopyHtmlDemoLink.Caption = "Copy HTML Link"
             Me.bbiChCopyHtmlDemoLink.Id = 4
-            Me.bbiChCopyHtmlDemoLink.ImageOptions.SvgImage = CType((resources.GetObject("bbiChCopyHtmlDemoLink.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.bbiChCopyHtmlDemoLink.ImageOptions.ImageUri.Uri = "icon%20builder/actions_hyperlink"
             Me.bbiChCopyHtmlDemoLink.Name = "bbiChCopyHtmlDemoLink"
             AddHandler Me.bbiChCopyHtmlDemoLink.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.OnBbiChCopyHtmlDemoLinkItemClick)
             ' 
@@ -778,7 +761,7 @@ Namespace DevExpress.XtraScheduler.Demos
             Me.repositoryItemRibbonSearchEdit4.AllowFocused = False
             Me.repositoryItemRibbonSearchEdit4.AutoHeight = False
             editorButtonImageOptions1.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[True]
-            editorButtonImageOptions1.SvgImage = CType((resources.GetObject("editorButtonImageOptions1.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            editorButtonImageOptions1.ImageUri.Uri = "windemoicons/scheduleroutlookdemo/scheduleroutlookdemo_editorbuttonimageoptions1"
             Me.repositoryItemRibbonSearchEdit4.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Search, "", -1, True, True, True, editorButtonImageOptions1, New DevExpress.Utils.KeyShortcut(System.Windows.Forms.Keys.None), serializableAppearanceObject1, serializableAppearanceObject2, serializableAppearanceObject3, serializableAppearanceObject4, "", Nothing, Nothing, DevExpress.Utils.ToolTipAnchor.[Default]), New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Clear, "", -1, True, False, False, editorButtonImageOptions2, New DevExpress.Utils.KeyShortcut(System.Windows.Forms.Keys.None), serializableAppearanceObject5, serializableAppearanceObject6, serializableAppearanceObject7, serializableAppearanceObject8, "", Nothing, Nothing, DevExpress.Utils.ToolTipAnchor.[Default])})
             Me.repositoryItemRibbonSearchEdit4.Name = "repositoryItemRibbonSearchEdit4"
             Me.repositoryItemRibbonSearchEdit4.NullText = "Search"
@@ -788,7 +771,7 @@ Namespace DevExpress.XtraScheduler.Demos
             Me.repositoryItemRibbonSearchEdit3.AllowFocused = False
             Me.repositoryItemRibbonSearchEdit3.AutoHeight = False
             editorButtonImageOptions3.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[True]
-            editorButtonImageOptions3.SvgImage = CType((resources.GetObject("editorButtonImageOptions3.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            editorButtonImageOptions3.ImageUri.Uri = "windemoicons/scheduleroutlookdemo/scheduleroutlookdemo_editorbuttonimageoptions1"
             Me.repositoryItemRibbonSearchEdit3.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Search, "", -1, True, True, True, editorButtonImageOptions3, New DevExpress.Utils.KeyShortcut(System.Windows.Forms.Keys.None), serializableAppearanceObject9, serializableAppearanceObject10, serializableAppearanceObject11, serializableAppearanceObject12, "", Nothing, Nothing, DevExpress.Utils.ToolTipAnchor.[Default]), New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Clear, "", -1, True, False, False, editorButtonImageOptions4, New DevExpress.Utils.KeyShortcut(System.Windows.Forms.Keys.None), serializableAppearanceObject13, serializableAppearanceObject14, serializableAppearanceObject15, serializableAppearanceObject16, "", Nothing, Nothing, DevExpress.Utils.ToolTipAnchor.[Default])})
             Me.repositoryItemRibbonSearchEdit3.Name = "repositoryItemRibbonSearchEdit3"
             Me.repositoryItemRibbonSearchEdit3.NullText = "Search"
@@ -798,7 +781,7 @@ Namespace DevExpress.XtraScheduler.Demos
             Me.repositoryItemRibbonSearchEdit2.AllowFocused = False
             Me.repositoryItemRibbonSearchEdit2.AutoHeight = False
             editorButtonImageOptions5.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[True]
-            editorButtonImageOptions5.SvgImage = CType((resources.GetObject("editorButtonImageOptions5.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            editorButtonImageOptions5.ImageUri.Uri = "windemoicons/scheduleroutlookdemo/scheduleroutlookdemo_editorbuttonimageoptions1"
             Me.repositoryItemRibbonSearchEdit2.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Search, "", -1, True, True, True, editorButtonImageOptions5, New DevExpress.Utils.KeyShortcut(System.Windows.Forms.Keys.None), serializableAppearanceObject17, serializableAppearanceObject18, serializableAppearanceObject19, serializableAppearanceObject20, "", Nothing, Nothing, DevExpress.Utils.ToolTipAnchor.[Default]), New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Clear, "", -1, True, False, False, editorButtonImageOptions6, New DevExpress.Utils.KeyShortcut(System.Windows.Forms.Keys.None), serializableAppearanceObject21, serializableAppearanceObject22, serializableAppearanceObject23, serializableAppearanceObject24, "", Nothing, Nothing, DevExpress.Utils.ToolTipAnchor.[Default])})
             Me.repositoryItemRibbonSearchEdit2.Name = "repositoryItemRibbonSearchEdit2"
             Me.repositoryItemRibbonSearchEdit2.NullText = "Search"
@@ -808,7 +791,7 @@ Namespace DevExpress.XtraScheduler.Demos
             Me.repositoryItemRibbonSearchEdit1.AllowFocused = False
             Me.repositoryItemRibbonSearchEdit1.AutoHeight = False
             editorButtonImageOptions7.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[True]
-            editorButtonImageOptions7.SvgImage = CType((resources.GetObject("editorButtonImageOptions7.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            editorButtonImageOptions7.ImageUri.Uri = "windemoicons/scheduleroutlookdemo/scheduleroutlookdemo_editorbuttonimageoptions1"
             Me.repositoryItemRibbonSearchEdit1.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Search, "", -1, True, True, True, editorButtonImageOptions7, New DevExpress.Utils.KeyShortcut(System.Windows.Forms.Keys.None), serializableAppearanceObject25, serializableAppearanceObject26, serializableAppearanceObject27, serializableAppearanceObject28, "", Nothing, Nothing, DevExpress.Utils.ToolTipAnchor.[Default]), New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Clear, "", -1, True, False, False, editorButtonImageOptions8, New DevExpress.Utils.KeyShortcut(System.Windows.Forms.Keys.None), serializableAppearanceObject29, serializableAppearanceObject30, serializableAppearanceObject31, serializableAppearanceObject32, "", Nothing, Nothing, DevExpress.Utils.ToolTipAnchor.[Default])})
             Me.repositoryItemRibbonSearchEdit1.Name = "repositoryItemRibbonSearchEdit1"
             Me.repositoryItemRibbonSearchEdit1.NullText = "Search"

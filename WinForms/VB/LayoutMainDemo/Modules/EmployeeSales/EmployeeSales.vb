@@ -1,5 +1,6 @@
 Imports DevExpress.LookAndFeel
 Imports DevExpress.XtraBars.Docking2010.Customization
+Imports DevExpress.Data.Helpers
 Imports DevExpress.XtraEditors
 Imports DevExpress.XtraGrid
 Imports DevExpress.XtraGrid.Views.BandedGrid
@@ -210,7 +211,7 @@ Namespace DevExpress.XtraLayout.Demos
                 Dim key As EmployeeProductKey = New EmployeeProductKey(row.EmployeeID, row.ProductID)
                 Dim oldResult As EmployeeProductAnalytics = Nothing
                 dictionary.TryGetValue(key, oldResult)
-                Dim totalSale As Decimal = New Decimal(Decimal.ToInt32(row.UnitPrice) * row.Quantity * (1F - row.Discount))
+                Dim totalSale As Decimal = Decimal.ToInt32(row.UnitPrice) * row.Quantity * (1 - DecimalConverterWithRounding.FromSingle(row.Discount))
                 Dim totalQuantities As Decimal = row.Quantity
                 If oldResult Is Nothing Then
                     oldResult = New EmployeeProductAnalytics(totalSale, key, totalQuantities, row.OrderDate, totalSale)

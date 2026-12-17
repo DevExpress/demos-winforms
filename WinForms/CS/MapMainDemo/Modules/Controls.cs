@@ -80,7 +80,6 @@ namespace DevExpress.XtraMap.Demos {
         #endregion
         #region initialize
         private void InitializeComponent() {
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(MapTutorialControl));
             ribbonControl1 = new DevExpress.XtraBars.Ribbon.RibbonControl();
             chkMiniMap = new DevExpress.XtraBars.BarCheckItem();
             chkShowNavPanel = new DevExpress.XtraBars.BarCheckItem();
@@ -115,7 +114,7 @@ namespace DevExpress.XtraMap.Demos {
             // 
             chkMiniMap.Caption = "Show Minimap";
             chkMiniMap.Id = 1;
-            chkMiniMap.ImageOptions.SvgImage = global::DevExpress.XtraMap.Demos.Properties.Resources.Travel_Map;
+            chkMiniMap.ImageOptions.ImageUri.Uri = "icon%20builder/travel_map";
             chkMiniMap.Name = "chkShowMiniMap";
             chkMiniMap.CheckedChanged += new DevExpress.XtraBars.ItemClickEventHandler(chkShowMiniMap_CheckedChanged);
             // 
@@ -124,7 +123,7 @@ namespace DevExpress.XtraMap.Demos {
             chkShowNavPanel.BindableChecked = true;
             chkShowNavPanel.Caption = "Show Navigation Panel";
             chkShowNavPanel.Checked = true;
-            chkShowNavPanel.ImageOptions.SvgImage = global::DevExpress.XtraMap.Demos.Properties.Resources.Action_NavigationBar;
+            chkShowNavPanel.ImageOptions.ImageUri.Uri = "icon%20builder/actions_navigationbar";
             chkShowNavPanel.Id = 2;
             chkShowNavPanel.Name = "chkShowNavPanel";
             chkShowNavPanel.CheckedChanged += new DevExpress.XtraBars.ItemClickEventHandler(chkShowNavPanel_CheckedChanged);
@@ -132,7 +131,7 @@ namespace DevExpress.XtraMap.Demos {
             // chkLockNavigation
             // 
             chkNavigation.Caption = "Lock Navigation";
-            chkNavigation.ImageOptions.SvgImage = global::DevExpress.XtraMap.Demos.Properties.Resources.LockNavigation;
+            chkNavigation.ImageOptions.ImageUri.Uri = "dashboards/locknavigation";
             chkNavigation.Id = 3;
             chkNavigation.Name = "chkLockNavigation";
             chkNavigation.CheckedChanged += new DevExpress.XtraBars.ItemClickEventHandler(chkLockNavigation_CheckedChanged);
@@ -144,7 +143,7 @@ namespace DevExpress.XtraMap.Demos {
             bbiZoomIn.Id = 4;
             bbiZoomIn.Name = "bbiZoomIn";
             bbiZoomIn.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(bbiZoomIn_ItemClick);
-            bbiZoomIn.ImageOptions.SvgImage = global::DevExpress.XtraMap.Demos.Properties.Resources.ZoomIn;
+            bbiZoomIn.ImageOptions.ImageUri.Uri = "windemoicons/mapmaindemo/mapmaindemo_zoomin";
             // 
             // bbiZoomOut
             // 
@@ -152,13 +151,13 @@ namespace DevExpress.XtraMap.Demos {
             bbiZoomOut.Id = 5;
             bbiZoomOut.Name = "bbiZoomOut";
             bbiZoomOut.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(bbiZoomOut_ItemClick);
-            bbiZoomOut.ImageOptions.SvgImage = global::DevExpress.XtraMap.Demos.Properties.Resources.ZoomOut;
+            bbiZoomOut.ImageOptions.ImageUri.Uri = "richedit/zoomout";
             // 
             // bbiInitialView
             // 
             bbiInitialView.Caption = "Initial View";
             bbiInitialView.Id = 6;
-            bbiInitialView.ImageOptions.SvgImage = global::DevExpress.XtraMap.Demos.Properties.Resources.InitialView;
+            bbiInitialView.ImageOptions.ImageUri.Uri = "windemoicons/mapmaindemo/mapmaindemo_initialview";
             bbiInitialView.Name = "bbiInitialView";
             bbiInitialView.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(bbiInitialView_ItemClick);
             // 

@@ -19,7 +19,6 @@ namespace DevExpress.XtraNavBar.Demos {
         /// </summary>
         private void InitializeComponent() {
             this.components = new System.ComponentModel.Container();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmNavBarNavigationPane));
             DevExpress.XtraGrid.StyleFormatCondition styleFormatCondition1 = new DevExpress.XtraGrid.StyleFormatCondition();
             this.gridColumn2 = new DevExpress.XtraGrid.Columns.GridColumn();
             this.navBarItem5 = new DevExpress.XtraNavBar.NavBarItem();
@@ -162,7 +161,7 @@ namespace DevExpress.XtraNavBar.Demos {
             // gridColumn2
             // 
             this.gridColumn2.FieldName = "Check";
-            this.gridColumn2.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("gridColumn2.ImageOptions.SvgImage")));
+            this.gridColumn2.ImageOptions.ImageUri.Uri = "icon%20builder/actions_check";
             this.gridColumn2.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.gridColumn2.Name = "gridColumn2";
             this.gridColumn2.OptionsColumn.AllowMove = false;
@@ -334,25 +333,25 @@ namespace DevExpress.XtraNavBar.Demos {
             // 
             // svgImageCollection1
             // 
-            this.svgImageCollection1.Add("Mail", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Mail"))));
-            this.svgImageCollection1.Add("Calendar", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Calendar"))));
+            this.svgImageCollection1.Add("Mail", "windemoicons/windemo_contactus");
+            this.svgImageCollection1.Add("Calendar", "windemoicons/navbarmaindemo/navbarmaindemo_calendar");
             this.svgImageCollection1.Add("bo_contact", "image://svgimages/business objects/bo_contact.svg");
-            this.svgImageCollection1.Add("task", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.task"))));
-            this.svgImageCollection1.Add("Notes", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Notes"))));
+            this.svgImageCollection1.Add("task", "windemoicons/windemo_task");
+            this.svgImageCollection1.Add("Notes", "windemoicons/windemo_notes");
             this.svgImageCollection1.Add("bo_address", "image://svgimages/business objects/bo_address.svg");
-            this.svgImageCollection1.Add("Delete", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Delete"))));
-            this.svgImageCollection1.Add("Document Properties", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Document Properties"))));
-            this.svgImageCollection1.Add("Draft", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Draft"))));
-            this.svgImageCollection1.Add("EnvelopeClose", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.EnvelopeClose"))));
-            this.svgImageCollection1.Add("EnvelopeOpen", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.EnvelopeOpen"))));
-            this.svgImageCollection1.Add("Inbox", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Inbox"))));
-            this.svgImageCollection1.Add("Outbox", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Outbox"))));
-            this.svgImageCollection1.Add("Sent", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Sent"))));
-            this.svgImageCollection1.Add("Action_New", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Action_New"))));
-            this.svgImageCollection1.Add("Action_Open", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Action_Open"))));
-            this.svgImageCollection1.Add("Actions_32x32_Arrow2Up", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Actions_32x32_Arrow2Up"))));
-            this.svgImageCollection1.Add("Arrow2Down", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Arrow2Down"))));
-            this.svgImageCollection1.Add("journal", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.journal"))));
+            this.svgImageCollection1.Add("Delete", "windemoicons/navbarmaindemo/navbarmaindemo_delete");
+            this.svgImageCollection1.Add("Document Properties", "richedit/documentproperties");
+            this.svgImageCollection1.Add("Draft", "windemoicons/navbarmaindemo/navbarmaindemo_draft");
+            this.svgImageCollection1.Add("EnvelopeClose", "windemoicons/windemo_contactus");
+            this.svgImageCollection1.Add("EnvelopeOpen", "windemoicons/navbarmaindemo/navbarmaindemo_envelopeopen");
+            this.svgImageCollection1.Add("Inbox", "windemoicons/navbarmaindemo/navbarmaindemo_navbaritem1");
+            this.svgImageCollection1.Add("Outbox", "windemoicons/navbarmaindemo/navbarmaindemo_navbaritem2");
+            this.svgImageCollection1.Add("Sent", "windemoicons/navbarmaindemo/navbarmaindemo_sent");
+            this.svgImageCollection1.Add("Action_New", "dashboards/new");
+            this.svgImageCollection1.Add("Action_Open", "xaf/action_open");
+            this.svgImageCollection1.Add("Actions_32x32_Arrow2Up", "windemoicons/windemo_btnupto");
+            this.svgImageCollection1.Add("Arrow2Down", "windemoicons/windemo_arrow2down");
+            this.svgImageCollection1.Add("journal", "windemoicons/navbarmaindemo/navbarmaindemo_journal");
             // 
             // navBarGroup2
             // 
@@ -490,24 +489,24 @@ namespace DevExpress.XtraNavBar.Demos {
             // svgImageCollection2
             // 
             this.svgImageCollection2.ImageSize = new System.Drawing.Size(32, 32);
-            this.svgImageCollection2.Add("Mail", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection2.Mail"))));
-            this.svgImageCollection2.Add("Calendar", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection2.Calendar"))));
+            this.svgImageCollection2.Add("Mail", "windemoicons/windemo_contactus");
+            this.svgImageCollection2.Add("Calendar", "windemoicons/navbarmaindemo/navbarmaindemo_calendar");
             this.svgImageCollection2.Add("bo_contact", "image://svgimages/business objects/bo_contact.svg");
-            this.svgImageCollection2.Add("task", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection2.task"))));
-            this.svgImageCollection2.Add("Notes", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection2.Notes"))));
-            this.svgImageCollection2.Add("Delete", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection2.Delete"))));
-            this.svgImageCollection2.Add("Document Properties", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection2.Document Properties"))));
-            this.svgImageCollection2.Add("Draft", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection2.Draft"))));
-            this.svgImageCollection2.Add("EnvelopeClose", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection2.EnvelopeClose"))));
-            this.svgImageCollection2.Add("EnvelopeOpen", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection2.EnvelopeOpen"))));
-            this.svgImageCollection2.Add("Inbox", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection2.Inbox"))));
-            this.svgImageCollection2.Add("Outbox", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection2.Outbox"))));
-            this.svgImageCollection2.Add("Sent", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection2.Sent"))));
-            this.svgImageCollection2.Add("Action_New", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection2.Action_New"))));
-            this.svgImageCollection2.Add("Action_Open", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection2.Action_Open"))));
-            this.svgImageCollection2.Add("Actions_32x32_Arrow2Up", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection2.Actions_32x32_Arrow2Up"))));
-            this.svgImageCollection2.Add("Arrow2Down", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection2.Arrow2Down"))));
-            this.svgImageCollection2.Add("journal", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection2.journal"))));
+            this.svgImageCollection2.Add("task", "windemoicons/windemo_task");
+            this.svgImageCollection2.Add("Notes", "windemoicons/windemo_notes");
+            this.svgImageCollection2.Add("Delete", "windemoicons/navbarmaindemo/navbarmaindemo_delete");
+            this.svgImageCollection2.Add("Document Properties", "richedit/documentproperties");
+            this.svgImageCollection2.Add("Draft", "windemoicons/navbarmaindemo/navbarmaindemo_draft");
+            this.svgImageCollection2.Add("EnvelopeClose", "windemoicons/windemo_contactus");
+            this.svgImageCollection2.Add("EnvelopeOpen", "windemoicons/navbarmaindemo/navbarmaindemo_envelopeopen");
+            this.svgImageCollection2.Add("Inbox", "windemoicons/navbarmaindemo/navbarmaindemo_navbaritem1");
+            this.svgImageCollection2.Add("Outbox", "windemoicons/navbarmaindemo/navbarmaindemo_navbaritem2");
+            this.svgImageCollection2.Add("Sent", "windemoicons/navbarmaindemo/navbarmaindemo_sent");
+            this.svgImageCollection2.Add("Action_New", "dashboards/new");
+            this.svgImageCollection2.Add("Action_Open", "xaf/action_open");
+            this.svgImageCollection2.Add("Actions_32x32_Arrow2Up", "windemoicons/windemo_btnupto");
+            this.svgImageCollection2.Add("Arrow2Down", "windemoicons/windemo_arrow2down");
+            this.svgImageCollection2.Add("journal", "windemoicons/navbarmaindemo/navbarmaindemo_journal");
             // 
             // pnlJournal
             // 
@@ -840,7 +839,7 @@ namespace DevExpress.XtraNavBar.Demos {
             // 
             this.gridColumn1.ColumnEdit = this.repositoryItemImageComboBox1;
             this.gridColumn1.FieldName = "Image";
-            this.gridColumn1.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("gridColumn1.ImageOptions.SvgImage")));
+            this.gridColumn1.ImageOptions.ImageUri.Uri = "actions/new";
             this.gridColumn1.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.gridColumn1.Name = "gridColumn1";
             this.gridColumn1.OptionsColumn.AllowEdit = false;

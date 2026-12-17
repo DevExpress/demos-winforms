@@ -1,4 +1,5 @@
-using System;
+﻿using System;
+using System.ComponentModel;
 using DevExpress.XtraScheduler.Reporting;
 
 namespace DevExpress.XtraScheduler.Demos.Reporting.MonthlyStyle {
@@ -11,14 +12,17 @@ namespace DevExpress.XtraScheduler.Demos.Reporting.MonthlyStyle {
             InitializeComponent();
         }
 
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public bool PrintExactlyOneMonth {
             get { return reportMonthView1.ExactlyOneMonth; }
             set { reportMonthView1.ExactlyOneMonth = value; }
         }
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public int VisibleResourceCount {
             get { return reportMonthView1.VisibleResourceCount; }
             set { reportMonthView1.VisibleResourceCount = value; }
         }
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public bool DontPrintWeekends {
             get { return horizontalWeek1.VisibleWeekDays.Equals(WeekDays.WorkDays); }
             set {
@@ -29,7 +33,9 @@ namespace DevExpress.XtraScheduler.Demos.Reporting.MonthlyStyle {
                 }
             }
         }
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public bool CompressWeekend { get { return horizontalWeek1.CompressWeekend; } set { horizontalWeek1.CompressWeekend = value; } }
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public int ColumnCount { 
             get { return reportMonthView1.VisibleWeekDayColumnCount; } 
             set {

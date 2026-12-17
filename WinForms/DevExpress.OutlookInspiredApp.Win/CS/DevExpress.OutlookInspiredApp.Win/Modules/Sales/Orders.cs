@@ -1,5 +1,6 @@
 namespace DevExpress.DevAV.Modules {
     using System.Drawing;
+    using DevExpress.IconLibrary;
     using System.Windows.Forms;
     using DevExpress.DevAV.Presenters;
     using DevExpress.DevAV.ViewModels;
@@ -28,7 +29,6 @@ namespace DevExpress.DevAV.Modules {
             InitViewKind();
             InitViewLayout();
             InitEditors();
-            FluentIconHelper.SwapFluentIcons(this);
         }
         protected override void OnDisposing() {
             CollectionPresenter.Dispose();
@@ -154,13 +154,14 @@ namespace DevExpress.DevAV.Modules {
                 .Build();
         }
 #endif
-        const string statusResourcePath = "DevExpress.DevAV.Resources.Orders.";
         void InitEditors() {
-            colPaymentStatus.ImageOptions.ImageUri.ResourceType = typeof(MainForm);
-            colPaymentStatus.ImageOptions.ImageUri.Uri = FluentIconHelper.GetFluentIconName(statusResourcePath + "Payment.svg");
+            var paymentIcon = Icons.Wallet;
+            paymentIcon.Size = IconSize.Size16;
+            colPaymentStatus.ImageOptions.ImageUri.Uri = paymentIcon;
             colPaymentStatus.ColumnEdit = EditorHelpers.CreatePaymentStatusImageComboBox(LookAndFeel, null, gridControl.RepositoryItems);
-            colShipmentStatus.ImageOptions.ImageUri.ResourceType = typeof(MainForm);
-            colShipmentStatus.ImageOptions.ImageUri.Uri = FluentIconHelper.GetFluentIconName(statusResourcePath + "Shipment.svg");
+            var shipmentIcon = Icons.DeliveryTruck;
+            shipmentIcon.Size = IconSize.Size16;
+            colShipmentStatus.ImageOptions.ImageUri.Uri = shipmentIcon;
             colShipmentStatus.ColumnEdit = EditorHelpers.CreateShipmentStatusImageComboBox(LookAndFeel, null, gridControl.RepositoryItems);
         }
         void UnsubscribeOrderViewEvents() {

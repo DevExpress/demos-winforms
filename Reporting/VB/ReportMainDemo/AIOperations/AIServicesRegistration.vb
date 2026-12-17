@@ -1,5 +1,5 @@
-Imports System
-Imports Azure.AI.OpenAI
+Imports OpenAI
+Imports DevExpress.AI.Demos
 Imports DevExpress.AIIntegration
 Imports Microsoft.Extensions.AI
 
@@ -12,9 +12,7 @@ Namespace XtraReportsDemos.AIOperations
         Public Sub RegisterIfNeeded()
             If isRegistered Then Return
             isRegistered = True
-            Dim azureOpenAIEndpoint = New Uri("https://api.devexpress.com/demo-openai") 'DevExpress proxy-server
-            Dim azureOpenAIKey = New ClientModel.ApiKeyCredential("DEMO") 'Demo key
-            Dim azureOpenAIClient As AzureOpenAIClient = New AzureOpenAIClient(azureOpenAIEndpoint, azureOpenAIKey, New AzureOpenAIClientOptions() With {.Transport = New PromoteHttpStatusErrorsPipelineTransport()})
+            Dim azureOpenAIClient As OpenAIClient = CreateClient(New PromoteHttpStatusErrorsPipelineTransport())
             Dim chatClient As IChatClient = azureOpenAIClient.GetResponsesClient().AsIChatClient("demo")
             Dim container = AIExtensionsContainerDesktop.Default
             container.RegisterChatClient(chatClient)

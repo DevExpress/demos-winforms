@@ -23,11 +23,11 @@ namespace DevExpress.ApplicationUI.Demos {
             Sample = CreateSample();
             if(Sample == null) 
                 return;
-            Sample.Closed += new EventHandler(Sample_Close);
+            Sample.FormClosed += Sample_Close;
             Sample.Show();
         }
-        void Sample_Close(object sender, EventArgs e) {
-            Sample.Closed -= new EventHandler(Sample_Close);
+        void Sample_Close(object sender, FormClosedEventArgs e) {
+            Sample.FormClosed -= Sample_Close;
             Sample.Dispose();
             Sample = null;
         }

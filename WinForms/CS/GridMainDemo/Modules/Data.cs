@@ -244,7 +244,7 @@ namespace DevExpress.XtraGrid.Demos {
         public int ProductID { get; set; }
         public decimal UnitPrice { get; set; }
         public int Quantity { get; set; }
-        public float Discount { get; set; }
+        public decimal Discount { get; set; }
         public bool Selector { get; set; }
         public static List<OrderItem> GetOrderItems(DataTable tbl) {
             List<OrderItem> ret = new List<OrderItem>(tbl.Rows.Count);
@@ -252,7 +252,7 @@ namespace DevExpress.XtraGrid.Demos {
                 ret.Add(new OrderItem() {
                     OrderID = (int)row["OrderID"],
                     ProductID = (int)row["ProductID"],
-                    Discount = (float)row["Discount"],
+                    Discount = (decimal)row["Discount"],
                     Quantity = (Int16)row["Quantity"],
                     UnitPrice = (decimal)row["UnitPrice"]
                 });
@@ -713,6 +713,77 @@ namespace DevExpress.XtraGrid.Demos {
             };
         }
     }
+    public class Airport {
+        public Airport(string airportCode, string cityName, string countryIsoCode, string timeZoneId) {
+            this.Code = airportCode;
+            this.City = cityName;
+            this.CountryCode = countryIsoCode;
+            this.Zone = TimeZoneInfo.FindSystemTimeZoneById(timeZoneId);
+        }
+        public string Code { get; }
+        public string City { get; }
+        public string CountryCode { get; }
+        public TimeZoneInfo Zone { get; }
+        public string Name { get { return $"{Code} ({City})"; } }
+        public string DisplayText { get { return $"{Name} {Zone.DisplayName}"; } }
+    }
+    public class Flight {
+        public Flight(string originCode, string destinationCode, DateTimeOffset departureTime, DateTimeOffset arrivalTime) {
+            this.Origin = originCode;
+            this.Destination = destinationCode;
+            this.Departure = departureTime;
+            this.Arrival = arrivalTime;
+        }
+        public string Origin { get; set; }
+        public string Destination { get; set; }
+        public DateTimeOffset Departure { get; set; }
+        public DateTimeOffset Arrival { get; set; }
+    }
+    public static class FlightDataGenerator {
+        static readonly Airport vancouver = new Airport("YVR", "Vancouver", "CA", "Pacific Standard Time");
+        static readonly Airport berlin = new Airport("BER", "Berlin", "DE", "W. Europe Standard Time");
+        static readonly Airport tokyo = new Airport("HND", "Tokyo", "JP", "Tokyo Standard Time");
+        static readonly Airport newYork = new Airport("JFK", "New York", "US", "Eastern Standard Time");
+        static readonly Airport london = new Airport("LHR", "London", "GB", "GMT Standard Time");
+        static readonly Airport dubai = new Airport("DXB", "Dubai", "AE", "Arabian Standard Time");
+        static readonly Airport sydney = new Airport("SYD", "Sydney", "AU", "AUS Eastern Standard Time");
+        public static Airport[] GetAirports() {
+            return new Airport[] { vancouver, berlin, tokyo, newYork, london, dubai, sydney };
+        }
+        public static Airport[] GetHubs() {
+            return new Airport[] { vancouver, berlin, tokyo };
+        }
+        public static List<Flight> GenerateFlights() {
+            DateTime today = DateTime.SpecifyKind(TutorialConstants.Today, DateTimeKind.Unspecified);
+            List<Flight> flights = new List<Flight>();
+            AddDailyFlights(flights, vancouver, berlin, 600, today);
+            AddDailyFlights(flights, vancouver, tokyo, 600, today);
+            AddDailyFlights(flights, vancouver, newYork, 330, today);
+            AddDailyFlights(flights, vancouver, london, 570, today);
+            AddDailyFlights(flights, vancouver, sydney, 930, today);
+            AddDailyFlights(flights, berlin, vancouver, 600, today);
+            AddDailyFlights(flights, berlin, tokyo, 780, today);
+            AddDailyFlights(flights, berlin, newYork, 540, today);
+            AddDailyFlights(flights, berlin, london, 120, today);
+            AddDailyFlights(flights, berlin, dubai, 360, today);
+            AddDailyFlights(flights, tokyo, vancouver, 570, today);
+            AddDailyFlights(flights, tokyo, berlin, 720, today);
+            AddDailyFlights(flights, tokyo, newYork, 750, today);
+            AddDailyFlights(flights, tokyo, dubai, 660, today);
+            AddDailyFlights(flights, tokyo, sydney, 570, today);
+            return flights;
+        }
+        static void AddDailyFlights(List<Flight> flights, Airport origin, Airport destination, int durationMinutes, DateTime today) {
+            TimeSpan departureTime = TimeSpan.FromMinutes(5 * TutorialConstants.Random.Next(24 * 60 / 5));
+            for(int day = -1; day <= 1; day++)
+                flights.Add(CreateFlight(origin, destination, durationMinutes, today.AddDays(day).Add(departureTime)));
+        }
+        static Flight CreateFlight(Airport origin, Airport destination, int durationMinutes, DateTime localDeparture) {
+            DateTimeOffset departure = new DateTimeOffset(localDeparture, origin.Zone.GetUtcOffset(localDeparture));
+            DateTimeOffset arrival = TimeZoneInfo.ConvertTime(departure.AddMinutes(durationMinutes), destination.Zone);
+            return new Flight(origin.Code, destination.Code, departure, arrival);
+        }
+    }
     public class DemoHelper {
         static SvgImageCollection categorySvgImagesCore;
         public static SvgImageCollection CategorySvgImages {
@@ -720,14 +791,14 @@ namespace DevExpress.XtraGrid.Demos {
                 if(categorySvgImagesCore == null) {
                     categorySvgImagesCore = new SvgImageCollection();
                     var @assembly = typeof(DemoHelper).Assembly;
-                    categorySvgImagesCore.Add(SvgImage.FromStream(ResourceImageHelper.FindStream("DevExpress.XtraGrid.Demos.Resources.Beverages.svg", @assembly)));
-                    categorySvgImagesCore.Add(SvgImage.FromStream(ResourceImageHelper.FindStream("DevExpress.XtraGrid.Demos.Resources.condiments.svg", @assembly)));
-                    categorySvgImagesCore.Add(SvgImage.FromStream(ResourceImageHelper.FindStream("DevExpress.XtraGrid.Demos.Resources.confections.svg", @assembly)));
-                    categorySvgImagesCore.Add(SvgImage.FromStream(ResourceImageHelper.FindStream("DevExpress.XtraGrid.Demos.Resources.DairyProduct.svg", @assembly)));
-                    categorySvgImagesCore.Add(SvgImage.FromStream(ResourceImageHelper.FindStream("DevExpress.XtraGrid.Demos.Resources.grains_cereals.svg", @assembly)));
-                    categorySvgImagesCore.Add(SvgImage.FromStream(ResourceImageHelper.FindStream("DevExpress.XtraGrid.Demos.Resources.MeatPoultry.svg", @assembly)));
-                    categorySvgImagesCore.Add(SvgImage.FromStream(ResourceImageHelper.FindStream("DevExpress.XtraGrid.Demos.Resources.produce.svg", @assembly)));
-                    categorySvgImagesCore.Add(SvgImage.FromStream(ResourceImageHelper.FindStream("DevExpress.XtraGrid.Demos.Resources.Seafood.svg", @assembly)));
+                    categorySvgImagesCore.Add("Beverages", "windemoicons/windemo_beverages");
+                    categorySvgImagesCore.Add("condiments", "windemoicons/windemo_condiments");
+                    categorySvgImagesCore.Add("confections", "windemoicons/windemo_confections");
+                    categorySvgImagesCore.Add("DairyProduct", "windemoicons/windemo_dairyproduct");
+                    categorySvgImagesCore.Add("grains_cereals", "windemoicons/windemo_grains_cereals");
+                    categorySvgImagesCore.Add("MeatPoultry", "windemoicons/windemo_meatpoultry");
+                    categorySvgImagesCore.Add("produce", "windemoicons/windemo_produce");
+                    categorySvgImagesCore.Add("Seafood", "windemoicons/windemo_seafood");
                 }
                 return categorySvgImagesCore;
             }

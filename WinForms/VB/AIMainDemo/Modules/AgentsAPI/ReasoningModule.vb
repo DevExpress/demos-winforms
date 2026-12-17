@@ -1,6 +1,7 @@
 #If NET
 using DevExpress.AIIntegration.Blazor.Chat;
 using DevExpress.AIIntegration.Blazor.Chat.WebView;
+using DevExpress.AIIntegration.Chat;
 using Microsoft.Extensions.AI;
 #End If
 Namespace DevExpress.AI.Demos
@@ -18,13 +19,8 @@ Namespace DevExpress.AI.Demos
 
         public ReasoningModule() {
             InitializeComponent();
+            ChatControl.VisibleContentType = AIChatVisibleContentTypes.Reasoning;
             ChatControl.Initialized += ChatControl_Initialized;
-            ChatControl.ContentFormat = ResponseContentFormat.PlainText;
-            ChatControl.SetMessageContentTemplate((message) => (builder) => {
-                builder.OpenComponent<ReasoningMessage>(0);
-                builder.AddAttribute(1, "Message", message);
-                builder.CloseComponent();
-            });
         }
 
         void ChatControl_Initialized(object sender, AIChatControlInitializedEventArgs e) {
@@ -38,7 +34,7 @@ Namespace DevExpress.AI.Demos
             new PromptSuggestion("Knights and Knaves", "Logical Deduction", "On an island, every person is either a knight (always tells the truth) or a knave (always lies). You meet two people, A and B. A says 'At least one of us is a knave.' What are A and B?", false)
         ];
         protected override string Icon => "&#x1F9E0;";
-        protected override string Title => "Responses API & Reasoning Models";
+        protected override string Title => "Reasoning Visualization";
         protected override string Description =>
             """
             Test the model's reasoning capabilities with logic puzzles, math problems,

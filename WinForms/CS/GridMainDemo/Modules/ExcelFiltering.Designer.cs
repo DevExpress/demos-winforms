@@ -44,7 +44,6 @@
             DevExpress.XtraEditors.FormatConditionIconSetIcon formatConditionIconSetIcon9 = new DevExpress.XtraEditors.FormatConditionIconSetIcon();
             DevExpress.XtraGrid.GridFormatRule gridFormatRule4 = new DevExpress.XtraGrid.GridFormatRule();
             DevExpress.XtraEditors.FormatConditionRuleDataBar formatConditionRuleDataBar1 = new DevExpress.XtraEditors.FormatConditionRuleDataBar();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ExcelFiltering));
             this.bcDiscount = new DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn();
             this.repositoryItemTextEdit4 = new DevExpress.XtraEditors.Repository.RepositoryItemTextEdit();
             this.bcMPGCity = new DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn();
@@ -442,8 +441,8 @@
             // 
             // svgImages
             // 
-            this.svgImages.Add("performance", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImages.performance"))));
-            this.svgImages.Add("Discount", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImages.Discount"))));
+            this.svgImages.Add("performance", "windemoicons/gridmaindemo/gridmaindemo_performance");
+            this.svgImages.Add("Discount", "icon%20builder/shopping_percent");
             // 
             // ExcelFiltering
             // 

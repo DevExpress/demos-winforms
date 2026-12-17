@@ -22,7 +22,6 @@ Namespace DevExpress.ApplicationUI.Demos
         ''' </summary>
         Private Sub InitializeComponent()
             Me.components = New System.ComponentModel.Container()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.ApplicationUI.Demos.DockPanels))
             Dim superToolTip1 As DevExpress.Utils.SuperToolTip = New DevExpress.Utils.SuperToolTip()
             Dim toolTipTitleItem1 As DevExpress.Utils.ToolTipTitleItem = New DevExpress.Utils.ToolTipTitleItem()
             Dim superToolTip2 As DevExpress.Utils.SuperToolTip = New DevExpress.Utils.SuperToolTip()
@@ -73,20 +72,20 @@ Namespace DevExpress.ApplicationUI.Demos
             ' 
             ' containerImageCollection
             ' 
-            Me.containerImageCollection.Add("SimpleDockPanel", CType((resources.GetObject("containerImageCollection.SimpleDockPanel")), DevExpress.Utils.Svg.SvgImage))
-            Me.containerImageCollection.Add("CenterPanel", CType((resources.GetObject("containerImageCollection.CenterPanel")), DevExpress.Utils.Svg.SvgImage))
-            Me.containerImageCollection.Add("TabContainer", CType((resources.GetObject("containerImageCollection.TabContainer")), DevExpress.Utils.Svg.SvgImage))
-            Me.containerImageCollection.Add("HorizontalContainer", CType((resources.GetObject("containerImageCollection.HorizontalContainer")), DevExpress.Utils.Svg.SvgImage))
-            Me.containerImageCollection.Add("VerticalContainer", CType((resources.GetObject("containerImageCollection.VerticalContainer")), DevExpress.Utils.Svg.SvgImage))
+            Me.containerImageCollection.Add("SimpleDockPanel", "windemoicons/applicationuimaindemo/applicationuimaindemo_simpledockpanel")
+            Me.containerImageCollection.Add("CenterPanel", "windemoicons/applicationuimaindemo/applicationuimaindemo_centerpanel")
+            Me.containerImageCollection.Add("TabContainer", "windemoicons/applicationuimaindemo/applicationuimaindemo_tabcontainer")
+            Me.containerImageCollection.Add("HorizontalContainer", "windemoicons/applicationuimaindemo/applicationuimaindemo_horizontalcontainer")
+            Me.containerImageCollection.Add("VerticalContainer", "windemoicons/applicationuimaindemo/applicationuimaindemo_verticalcontainer")
             ' 
             ' dockImageCollection
             ' 
-            Me.dockImageCollection.Add("Left", CType((resources.GetObject("dockImageCollection.Left")), DevExpress.Utils.Svg.SvgImage))
-            Me.dockImageCollection.Add("Top", CType((resources.GetObject("dockImageCollection.Top")), DevExpress.Utils.Svg.SvgImage))
-            Me.dockImageCollection.Add("Center", CType((resources.GetObject("dockImageCollection.Center")), DevExpress.Utils.Svg.SvgImage))
-            Me.dockImageCollection.Add("Float", CType((resources.GetObject("dockImageCollection.Float")), DevExpress.Utils.Svg.SvgImage))
-            Me.dockImageCollection.Add("Bottom", CType((resources.GetObject("dockImageCollection.Bottom")), DevExpress.Utils.Svg.SvgImage))
-            Me.dockImageCollection.Add("Right", CType((resources.GetObject("dockImageCollection.Right")), DevExpress.Utils.Svg.SvgImage))
+            Me.dockImageCollection.Add("Left", "windemoicons/applicationuimaindemo/applicationuimaindemo_left")
+            Me.dockImageCollection.Add("Top", "windemoicons/applicationuimaindemo/applicationuimaindemo_top")
+            Me.dockImageCollection.Add("Center", "windemoicons/applicationuimaindemo/applicationuimaindemo_center")
+            Me.dockImageCollection.Add("Float", "windemoicons/applicationuimaindemo/applicationuimaindemo_float")
+            Me.dockImageCollection.Add("Bottom", "windemoicons/applicationuimaindemo/applicationuimaindemo_bottom")
+            Me.dockImageCollection.Add("Right", "windemoicons/applicationuimaindemo/applicationuimaindemo_right")
             ' 
             ' toolbarPanel
             ' 

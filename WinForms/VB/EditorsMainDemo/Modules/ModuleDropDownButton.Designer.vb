@@ -19,7 +19,6 @@ Namespace DevExpress.XtraEditors.Demos
         ''' </summary>
         Private Sub InitializeComponent()
             Me.components = New System.ComponentModel.Container()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.XtraEditors.Demos.ModuleDropDownButton))
             Me.icbDropDownStyle = New DevExpress.XtraEditors.ImageComboBoxEdit()
             Me.layoutControl1 = New DevExpress.XtraLayout.LayoutControl()
             Me.sampleDropDownButton = New DevExpress.XtraEditors.DropDownButton()
@@ -217,21 +216,21 @@ Namespace DevExpress.XtraEditors.Demos
             ' 
             ' svgImageCollection2
             ' 
-            Me.svgImageCollection2.Add("Copy", CType((resources.GetObject("svgImageCollection2.Copy")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection2.Add("Paste", CType((resources.GetObject("svgImageCollection2.Paste")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection2.Add("Delete", CType((resources.GetObject("svgImageCollection2.Delete")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection2.Add("Open", CType((resources.GetObject("svgImageCollection2.Open")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection2.Add("Save", CType((resources.GetObject("svgImageCollection2.Save")), DevExpress.Utils.Svg.SvgImage))
+            Me.svgImageCollection2.Add("Copy", "dashboards/duplicate")
+            Me.svgImageCollection2.Add("Paste", "edit/paste")
+            Me.svgImageCollection2.Add("Delete", "outlook%20inspired/delete")
+            Me.svgImageCollection2.Add("Open", "windemoicons/editorsmaindemo/editorsmaindemo_folder")
+            Me.svgImageCollection2.Add("Save", "outlook%20inspired/save")
             ' 
             ' svgImageCollection1
             ' 
-            Me.svgImageCollection1.Add("Address", CType((resources.GetObject("svgImageCollection1.Address")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Contact", CType((resources.GetObject("svgImageCollection1.Contact")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Contract", CType((resources.GetObject("svgImageCollection1.Contract")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Customer", CType((resources.GetObject("svgImageCollection1.Customer")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Employeer", CType((resources.GetObject("svgImageCollection1.Employeer")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Report", CType((resources.GetObject("svgImageCollection1.Report")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("User", CType((resources.GetObject("svgImageCollection1.User")), DevExpress.Utils.Svg.SvgImage))
+            Me.svgImageCollection1.Add("Address", "business%20objects/bo_address")
+            Me.svgImageCollection1.Add("Contact", "icon%20builder/security_personalid")
+            Me.svgImageCollection1.Add("Contract", "windemoicons/editorsmaindemo/editorsmaindemo_contract")
+            Me.svgImageCollection1.Add("Customer", "icon%20builder/actions_user")
+            Me.svgImageCollection1.Add("Employeer", "windemoicons/windemo_employeer")
+            Me.svgImageCollection1.Add("Report", "icon%20builder/business_report")
+            Me.svgImageCollection1.Add("User", "windemoicons/editorsmaindemo/editorsmaindemo_user")
             ' 
             ' icbImageLocation
             ' 
@@ -302,7 +301,7 @@ Namespace DevExpress.XtraEditors.Demos
             ' 
             ' layoutControlGroup2
             ' 
-            Me.layoutControlGroup2.CaptionImageOptions.SvgImage = CType((resources.GetObject("layoutControlGroup2.CaptionImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.layoutControlGroup2.CaptionImageOptions.ImageUri.Uri = "windemoicons/windemo_order_id"
             Me.layoutControlGroup2.CaptionImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.layoutControlGroup2.Items.AddRange(New DevExpress.XtraLayout.BaseLayoutItem() {Me.layoutControlItem1, Me.layoutControlItem2})
             Me.layoutControlGroup2.Location = New System.Drawing.Point(268, 187)

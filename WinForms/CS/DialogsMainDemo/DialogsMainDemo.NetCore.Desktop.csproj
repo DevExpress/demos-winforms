@@ -8,7 +8,7 @@
   <PropertyGroup>
     <ProjectGuid>{4927F064-B574-0FD8-28DB-7FCC51371861}</ProjectGuid>
     <EnableDefaultItems>False</EnableDefaultItems>
-    <TargetFramework>net8.0-windows</TargetFramework>
+    <TargetFramework>net10.0-windows</TargetFramework>
     <UseWPF>True</UseWPF>
     <UseWindowsForms>True</UseWindowsForms>
     <EnableWindowsTargeting>True</EnableWindowsTargeting>
@@ -46,9 +46,9 @@
     <DefineConstants>TRACE;</DefineConstants>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="DevExpress.Win.BonusSkins" VersionOverride="26.1.7" />
-    <PackageReference Include="DevExpress.Win.Demos" VersionOverride="26.1.7" />
-    <PackageReference Include="DevExpress.Win.Design" VersionOverride="26.1.7" />
+    <PackageReference Include="DevExpress.Win.BonusSkins" VersionOverride="26.2.3" />
+    <PackageReference Include="DevExpress.Win.Demos" VersionOverride="26.2.3" />
+    <PackageReference Include="DevExpress.Win.Design" VersionOverride="26.2.3" />
     
     
     
@@ -153,21 +153,12 @@
   </ItemGroup>
   <ItemGroup>
     <EmbeddedResource Include="AppIcon.ico" />
-    <EmbeddedResource Include="Resources\open.svg" />
-    <EmbeddedResource Include="Resources\save.svg" />
     <EmbeddedResource Include="Resources\f3.svg" />
     <EmbeddedResource Include="Resources\f4.svg" />
     <EmbeddedResource Include="Resources\f5.svg" />
     <EmbeddedResource Include="Resources\f6.svg" />
     <EmbeddedResource Include="Resources\f7.svg" />
     <EmbeddedResource Include="Resources\f8.svg" />
-    <EmbeddedResource Include="Resources\car.svg" />
-    <EmbeddedResource Include="Resources\category.svg" />
-    <EmbeddedResource Include="Resources\folder.svg" />
-    <EmbeddedResource Include="Resources\navigateBack.svg" />
-    <EmbeddedResource Include="Resources\navigateForward.svg" />
-    <EmbeddedResource Include="Resources\navigateUp.svg" />
-    <EmbeddedResource Include="Resources\database.svg" />
   </ItemGroup>
   <ItemGroup>
     <EmbeddedResource Include="CodeInfo\Overview.xml" />

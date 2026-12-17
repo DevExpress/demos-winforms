@@ -3,7 +3,7 @@ namespace DevExpress.AI.Demos {
     using System;
     using System.Threading;
     using System.Windows.Forms;
-    using Azure.AI.OpenAI;
+    using OpenAI;
     using DevExpress.AIIntegration;
     using DevExpress.AIIntegration.Extensions;
     using DevExpress.DXperience.Demos.CodeDemo;
@@ -44,11 +44,15 @@ namespace DevExpress.AI.Demos {
         public static void Invoke(LayoutControl layoutControl, SimpleButton button) {
             // setup container
             AIExtensionsContainerDefault defaultAIContainer = new AIExtensionsContainerDefault();
-            string AzureOpenAIEndpoint = "https://api.devexpress.com/demo-openai";
-            string AzureOpenAIKey = "DEMO";
-            string DeploymentName = "demo-mini";
-            IChatClient azureOpenAIClient = new AzureOpenAIClient(new Uri(AzureOpenAIEndpoint),
-                                new System.ClientModel.ApiKeyCredential(AzureOpenAIKey)).GetChatClient(DeploymentName).AsIChatClient();
+            string azureOpenAIEndpoint = DevExpress.Data.Utils.SafeEnvironment.GetEnvironmentVariable("AZURE_OPENAI_ENDPOINT");
+            string azureOpenAIKey = DevExpress.Data.Utils.SafeEnvironment.GetEnvironmentVariable("AZURE_OPENAI_API_KEY");
+            string deploymentName = "demo-mini";
+            var azureOpenAIV1Endpoint = new Uri($"{azureOpenAIEndpoint.TrimEnd('/')}/openai/v1");
+            var openAIClient = new OpenAIClient(
+                new System.ClientModel.ApiKeyCredential(azureOpenAIKey),
+                new OpenAIClientOptions { Endpoint = azureOpenAIV1Endpoint }
+            );
+            IChatClient azureOpenAIClient = openAIClient.GetChatClient(deploymentName).AsIChatClient();
             defaultAIContainer.RegisterChatClient(azureOpenAIClient);
             // register extensions
             defaultAIContainer.Register<ChangeStyleExtension>(typeof(ChangeStyleRequest));
@@ -66,12 +70,12 @@ namespace DevExpress.AI.Demos {
         public static void InvokeWithProcessing(LayoutControl layoutControl, SimpleButton button) {
             // setup container
             AIExtensionsContainerDefault defaultAIContainer = new AIExtensionsContainerDefault();
-            string AzureOpenAIEndpoint = "https://api.devexpress.com/demo-openai";
-            string AzureOpenAIKey = "DEMO";
-            string DeploymentName = "demo-mini";
-            IChatClient azureOpenAIClient = new AzureOpenAIClient(new Uri(AzureOpenAIEndpoint),
-                                new System.ClientModel.ApiKeyCredential(AzureOpenAIKey))
-                .GetChatClient(DeploymentName)
+            string azureOpenAIEndpoint = DevExpress.Data.Utils.SafeEnvironment.GetEnvironmentVariable("AZURE_OPENAI_ENDPOINT");
+            string azureOpenAIKey = DevExpress.Data.Utils.SafeEnvironment.GetEnvironmentVariable("AZURE_OPENAI_API_KEY");
+            string deploymentName = "demo-mini";
+            IChatClient azureOpenAIClient = new OpenAIClient(new System.ClientModel.ApiKeyCredential(azureOpenAIKey),
+                                new OpenAIClientOptions { Endpoint = new Uri($"{azureOpenAIEndpoint.TrimEnd('/')}/openai/v1") })
+                .GetChatClient(deploymentName)
                 .AsIChatClient();
             defaultAIContainer.RegisterChatClient(azureOpenAIClient);
             // register extensions

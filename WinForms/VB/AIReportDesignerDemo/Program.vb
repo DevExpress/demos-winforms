@@ -5,9 +5,9 @@ Imports System.Linq
 Imports System.Net.Http
 Imports System.Threading
 Imports System.Windows.Forms
-Imports Azure.AI.OpenAI
+Imports OpenAI
+Imports DevExpress.AI.Demos
 Imports DevExpress.AIIntegration
-Imports DevExpress.Data.Utils
 Imports DevExpress.Internal
 Imports DevExpress.LookAndFeel
 Imports DevExpress.Utils
@@ -44,11 +44,13 @@ Namespace DevExpress.AI.ReportDesigner.Demo
             Call Application.EnableVisualStyles()
             Application.SetCompatibleTextRenderingDefault(False)
             UserLookAndFeel.Default.SetSkinStyle(SkinStyle.WXI)
+            If Not ReportDesignerForm.ShowStartScreen() Then Return
             Dim path As String = DevAVDataDirectoryHelper.GetFile("NWind.db")
             Dim directory As String = IO.Path.GetDirectoryName(path)
             SetDataDirectory(directory)
             XtraReports.Configuration.Settings.Default.UserDesignerOptions.ConvertBindingsToExpressions = XtraReports.UI.PromptBoolean.False
-            Dim azureOpenAIClient As AzureOpenAIClient = New AzureOpenAIClient(AzureOpenAIEndpointUri, AzureOpenAIKeyCredentials, New AzureOpenAIClientOptions() With {.Transport = New PromoteHttpStatusErrorsPipelineTransport()})
+            Call AskIfMissing()
+            Dim azureOpenAIClient As OpenAIClient = CreateClient(New PromoteHttpStatusErrorsPipelineTransport())
             Dim chatClient As IChatClient = azureOpenAIClient.GetResponsesClient().AsIChatClient("demo")
             '
             Dim container = AIExtensionsContainerDesktop.Default
@@ -63,51 +65,6 @@ Namespace DevExpress.AI.ReportDesigner.Demo
         End Sub
 
         '
-        Private ReadOnly Property AzureOpenAIEndpoint As String
-            Get
-                Dim lAzureOpenAIEndpoint As String = GetEnvironmentVariable("AZURE_OPENAI_ENDPOINT", IsDeveloperMode)
-                If String.IsNullOrEmpty(lAzureOpenAIEndpoint) Then lAzureOpenAIEndpoint = "https://api.devexpress.com/demo-openai" 'DevExpress proxy-server
-                Return lAzureOpenAIEndpoint
-            End Get
-        End Property
-
-        Private ReadOnly Property AzureOpenAIEndpointUri As Uri
-            Get
-                Return New Uri(AzureOpenAIEndpoint)
-            End Get
-        End Property
-
-        Private ReadOnly Property AzureOpenAIKey As String
-            Get
-                Dim lAzureOpenAIKey As String = GetEnvironmentVariable("AZURE_OPENAI_API_KEY", IsDeveloperMode)
-                If String.IsNullOrEmpty(lAzureOpenAIKey) Then lAzureOpenAIKey = "DEMO" 'Demo key
-                Return lAzureOpenAIKey
-            End Get
-        End Property
-
-        Private ReadOnly Property AzureOpenAIKeyCredentials As ClientModel.ApiKeyCredential
-            Get
-                Return New ClientModel.ApiKeyCredential(AzureOpenAIKey)
-            End Get
-        End Property
-
-        Private ReadOnly Property IsDeveloperMode As Boolean
-            Get
-                Return String.Equals(AssemblyInfo.Version, $"{AssemblyInfo.VersionShort}.0.0", StringComparison.InvariantCultureIgnoreCase)
-            End Get
-        End Property
-
-        Private Function GetEnvironmentVariable(ByVal variableName As String, ByVal Optional allowSetNewEnvironmentVariable As Boolean = False) As String
-            Dim environmentVariable As String = SafeEnvironment.GetEnvironmentVariable(variableName, EnvironmentVariableTarget.User)
-            If String.IsNullOrEmpty(environmentVariable) AndAlso allowSetNewEnvironmentVariable Then
-                environmentVariable = XtraInputBox.Show($"Please enter {variableName} variable.", variableName, String.Empty)
-                If String.IsNullOrEmpty(environmentVariable) Then Call Application.Exit()
-                SafeEnvironment.SetEnvironmentVariable(variableName, environmentVariable, EnvironmentVariableTarget.User)
-            End If
-
-            Return environmentVariable
-        End Function
-
 #Region "inner classes"
         Private Class PromoteHttpStatusErrorsPipelineTransport
             Inherits HttpClientPipelineTransport

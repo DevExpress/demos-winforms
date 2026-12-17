@@ -146,7 +146,7 @@ namespace DevExpress.XtraMap.Demos {
             this.btnCurrent.Caption = "Current Time";
             this.btnCurrent.CategoryGuid = new System.Guid("6ffddb2b-9015-4d97-a4c1-91613e0ef537");
             this.btnCurrent.Id = 6;
-            this.btnCurrent.ImageOptions.SvgImage = global::DevExpress.XtraMap.Demos.Properties.Resources.CurrentTime;
+            this.btnCurrent.ImageOptions.ImageUri.Uri = "windemoicons/mapmaindemo/mapmaindemo_currenttime";
             this.btnCurrent.Name = "btnCurrent";
             this.btnCurrent.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.btnCurrent_ItemClick);
             // 
@@ -175,7 +175,7 @@ namespace DevExpress.XtraMap.Demos {
             this.chkSteadily.Caption = "Steadily";
             this.chkSteadily.CategoryGuid = new System.Guid("6ffddb2b-9015-4d97-a4c1-91613e0ef537");
             this.chkSteadily.Id = 30;
-            this.chkSteadily.ImageOptions.SvgImage = global::DevExpress.XtraMap.Demos.Properties.Resources.Time;
+            this.chkSteadily.ImageOptions.ImageUri.Uri = "windemoicons/mapmaindemo/mapmaindemo_time";
             this.chkSteadily.Name = "chkSteadily";
             this.chkSteadily.CheckedChanged += new DevExpress.XtraBars.ItemClickEventHandler(this.chkSteadily_CheckedChanged);
             // 
@@ -184,7 +184,7 @@ namespace DevExpress.XtraMap.Demos {
             this.btnMinus.Caption = "Backward";
             this.btnMinus.CategoryGuid = new System.Guid("6ffddb2b-9015-4d97-a4c1-91613e0ef537");
             this.btnMinus.Id = 31;
-            this.btnMinus.ImageOptions.SvgImage = global::DevExpress.XtraMap.Demos.Properties.Resources.Backward;
+            this.btnMinus.ImageOptions.ImageUri.Uri = "xaf/action_navigation_history_forward";
             this.btnMinus.Name = "btnMinus";
             this.btnMinus.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.btnMinus_ItemClick);
             // 
@@ -193,7 +193,7 @@ namespace DevExpress.XtraMap.Demos {
             this.btnPlus.Caption = "Forward";
             this.btnPlus.CategoryGuid = new System.Guid("6ffddb2b-9015-4d97-a4c1-91613e0ef537");
             this.btnPlus.Id = 32;
-            this.btnPlus.ImageOptions.SvgImage = global::DevExpress.XtraMap.Demos.Properties.Resources.Forward;
+            this.btnPlus.ImageOptions.ImageUri.Uri = "xaf/action_navigation_history_back";
             this.btnPlus.Name = "btnPlus";
             this.btnPlus.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.btnPlus_ItemClick);
             // 
@@ -435,7 +435,7 @@ namespace DevExpress.XtraMap.Demos {
             this.ShowGridBarCheckItem.Caption = "Show Grid";
             this.ShowGridBarCheckItem.Checked = true;
             this.ShowGridBarCheckItem.Id = 8;
-            this.ShowGridBarCheckItem.ImageOptions.SvgImage = global::DevExpress.XtraMap.Demos.Properties.Resources.ShowGrid;
+            this.ShowGridBarCheckItem.ImageOptions.ImageUri.Uri = "windemoicons/mapmaindemo/mapmaindemo_showgrid";
             this.ShowGridBarCheckItem.Name = "ShowGridBarCheckItem";
             this.ShowGridBarCheckItem.CheckedChanged += new DevExpress.XtraBars.ItemClickEventHandler(this.OnShowGridCheckedChanged);
             // 

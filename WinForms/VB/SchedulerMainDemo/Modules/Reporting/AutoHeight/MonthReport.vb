@@ -1,3 +1,4 @@
+Imports System.ComponentModel
 Imports DevExpress.XtraScheduler.Reporting
 
 Namespace DevExpress.XtraScheduler.Demos.Reporting.AutoHeight
@@ -13,6 +14,7 @@ Namespace DevExpress.XtraScheduler.Demos.Reporting.AutoHeight
             InitializeComponent()
         End Sub
 
+        <DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)>
         Public Property CompressWeekend As Boolean
             Get
                 Return horizontalWeek.CompressWeekend
@@ -23,6 +25,7 @@ Namespace DevExpress.XtraScheduler.Demos.Reporting.AutoHeight
             End Set
         End Property
 
+        <DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)>
         Public Property CellsLayoutType As ControlContentLayoutType
             Get
                 Return horizontalWeek.VerticalLayoutType
@@ -33,6 +36,7 @@ Namespace DevExpress.XtraScheduler.Demos.Reporting.AutoHeight
             End Set
         End Property
 
+        <DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)>
         Public Property CellsHeight As Single Implements IAutoHeightReport.CellsHeight
             Get
                 Return horizontalWeek.HeightF
@@ -43,6 +47,7 @@ Namespace DevExpress.XtraScheduler.Demos.Reporting.AutoHeight
             End Set
         End Property
 
+        <DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)>
         Public Property CellsCanShrink As Boolean Implements IAutoHeightReport.CellsCanShrink
             Get
                 Return horizontalWeek.CanShrink
@@ -53,6 +58,7 @@ Namespace DevExpress.XtraScheduler.Demos.Reporting.AutoHeight
             End Set
         End Property
 
+        <DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)>
         Public Property CellsCanGrow As Boolean Implements IAutoHeightReport.CellsCanGrow
             Get
                 Return horizontalWeek.CanGrow

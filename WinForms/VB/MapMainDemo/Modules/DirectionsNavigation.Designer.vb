@@ -147,7 +147,7 @@ Namespace DevExpress.XtraMap.Demos
             Me.driveButton.CategoryGuid = New System.Guid("6ffddb2b-9015-4d97-a4c1-91613e0ef537")
             Me.driveButton.Enabled = False
             Me.driveButton.Id = 1
-            Me.driveButton.ImageOptions.SvgImage = Global.DevExpress.XtraMap.Demos.Properties.Resources.Action_Debug_Start
+            Me.driveButton.ImageOptions.ImageUri.Uri = "xaf/action_debug_start"
             Me.driveButton.Name = "driveButton"
             AddHandler Me.driveButton.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.OnDriveButtonClick)
             ' 
@@ -156,7 +156,7 @@ Namespace DevExpress.XtraMap.Demos
             Me.clearButton.Caption = "Clear"
             Me.clearButton.CategoryGuid = New System.Guid("6ffddb2b-9015-4d97-a4c1-91613e0ef537")
             Me.clearButton.Id = 2
-            Me.clearButton.ImageOptions.SvgImage = Global.DevExpress.XtraMap.Demos.Properties.Resources.Clear
+            Me.clearButton.ImageOptions.ImageUri.Uri = "xaf/action_close"
             Me.clearButton.Name = "clearButton"
             AddHandler Me.clearButton.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.OnClearButtonClick)
             ' 
@@ -166,7 +166,7 @@ Namespace DevExpress.XtraMap.Demos
             Me.stopButton.CategoryGuid = New System.Guid("6ffddb2b-9015-4d97-a4c1-91613e0ef537")
             Me.stopButton.Enabled = False
             Me.stopButton.Id = 3
-            Me.stopButton.ImageOptions.SvgImage = Global.DevExpress.XtraMap.Demos.Properties.Resources.[Stop]
+            Me.stopButton.ImageOptions.ImageUri.Uri = "windemoicons/mapmaindemo/mapmaindemo_stop"
             Me.stopButton.Name = "stopButton"
             AddHandler Me.stopButton.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.OnStopButtonClick)
             ' 

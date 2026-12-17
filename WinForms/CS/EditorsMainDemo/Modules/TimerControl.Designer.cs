@@ -25,7 +25,6 @@
         private void InitializeComponent() {
             this.components = new System.ComponentModel.Container();
             DevExpress.XtraBars.Docking2010.WindowsUIButtonImageOptions windowsUIButtonImageOptions1 = new DevExpress.XtraBars.Docking2010.WindowsUIButtonImageOptions();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(TimerControl));
             DevExpress.XtraBars.Docking2010.WindowsUIButtonImageOptions windowsUIButtonImageOptions2 = new DevExpress.XtraBars.Docking2010.WindowsUIButtonImageOptions();
             this.timeLabel = new DevExpress.XtraEditors.LabelControl();
             this.windowsUIButtonPanelStart = new DevExpress.XtraBars.Docking2010.WindowsUIButtonPanel();
@@ -53,7 +52,7 @@
             // windowsUIButtonPanelStart
             // 
             this.windowsUIButtonPanelStart.AllowGlyphSkinning = false;
-            windowsUIButtonImageOptions1.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("windowsUIButtonImageOptions1.SvgImage")));
+            windowsUIButtonImageOptions1.ImageUri.Uri = "outlook%20inspired/notstarted";
             this.windowsUIButtonPanelStart.Buttons.AddRange(new DevExpress.XtraEditors.ButtonPanel.IBaseButton[] {
             new DevExpress.XtraBars.Docking2010.WindowsUIButton("Start", false, windowsUIButtonImageOptions1, DevExpress.XtraBars.Docking2010.ButtonStyle.PushButton, "", -1, true, null, true, false, true, null, -1, false)});
             this.windowsUIButtonPanelStart.ContentAlignment = System.Drawing.ContentAlignment.MiddleRight;
@@ -73,7 +72,7 @@
             // windowsUIButtonPanelCancel
             // 
             this.windowsUIButtonPanelCancel.AllowGlyphSkinning = false;
-            windowsUIButtonImageOptions2.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("windowsUIButtonImageOptions2.SvgImage")));
+            windowsUIButtonImageOptions2.ImageUri.Uri = "outlook%20inspired/close";
             this.windowsUIButtonPanelCancel.Buttons.AddRange(new DevExpress.XtraEditors.ButtonPanel.IBaseButton[] {
             new DevExpress.XtraBars.Docking2010.WindowsUIButton("Cancel", false, windowsUIButtonImageOptions2, DevExpress.XtraBars.Docking2010.ButtonStyle.PushButton, "", -1, false, null, true, false, true, null, -1, false)});
             this.windowsUIButtonPanelCancel.ContentAlignment = System.Drawing.ContentAlignment.MiddleRight;

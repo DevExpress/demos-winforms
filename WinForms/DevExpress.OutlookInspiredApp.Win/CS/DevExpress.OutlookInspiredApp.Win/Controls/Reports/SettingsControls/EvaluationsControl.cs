@@ -8,7 +8,6 @@ namespace DevExpress.DevAV {
         bool defaultValue;
         public EvaluationsControl() {
             InitializeComponent();
-            FluentIconHelper.SwapFluentIcons(this);
         }
         public EvaluationsControl(Action<bool> callback, bool defaultValue)
             : this() {

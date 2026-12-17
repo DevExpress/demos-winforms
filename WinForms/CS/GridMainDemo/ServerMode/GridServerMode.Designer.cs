@@ -186,12 +186,12 @@ namespace DevExpress.XtraGrid.Demos {
             // 
             // svgImageCollection1
             // 
-            this.svgImageCollection1.Add("system.Drawing.Bitmap", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.system.Drawing.Bitmap"))));
-            this.svgImageCollection1.Add("system.Drawing.Bitmap_1", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.system.Drawing.Bitmap_1"))));
-            this.svgImageCollection1.Add("system.Drawing.Bitmap_2", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.system.Drawing.Bitmap_2"))));
-            this.svgImageCollection1.Add("system.Drawing.Bitmap_3", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.system.Drawing.Bitmap_3"))));
-            this.svgImageCollection1.Add("system.Drawing.Bitmap_4", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.system.Drawing.Bitmap_4"))));
-            this.svgImageCollection1.Add("Icon", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Icon"))));
+            this.svgImageCollection1.Add("system.Drawing.Bitmap", "icon%20builder/actions_arrow1down");
+            this.svgImageCollection1.Add("system.Drawing.Bitmap_1", "windemoicons/gridmaindemo/gridmaindemo_system_drawing_bitmap_1");
+            this.svgImageCollection1.Add("system.Drawing.Bitmap_2", "icon%20builder/actions_envelopeopen");
+            this.svgImageCollection1.Add("system.Drawing.Bitmap_3", "icon%20builder/actions_envelopeclose");
+            this.svgImageCollection1.Add("system.Drawing.Bitmap_4", "outlook%20inspired/attachfile");
+            this.svgImageCollection1.Add("Icon", "icon%20builder/actions_flag");
             // 
             // colPriority
             // 

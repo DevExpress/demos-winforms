@@ -3,7 +3,7 @@
   <PropertyGroup>
     <ProjectGuid>{B703200A-44DB-0316-0AAD-B0260AC0C4C3}</ProjectGuid>
     <EnableDefaultItems>False</EnableDefaultItems>
-    <TargetFramework>net8.0-windows</TargetFramework>
+    <TargetFramework>net10.0-windows</TargetFramework>
     <UseWPF>True</UseWPF>
     <UseWindowsForms>True</UseWindowsForms>
     <EnableWindowsTargeting>True</EnableWindowsTargeting>
@@ -41,9 +41,9 @@
     <DefineConstants>TRACE;</DefineConstants>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="DevExpress.Mvvm" VersionOverride="26.1.7" />
-    <PackageReference Include="DevExpress.ExpressApp.Win.All" VersionOverride="26.1.7" />
-    <PackageReference Include="DevExpress.Win.Demos" VersionOverride="26.1.7" />
+    <PackageReference Include="DevExpress.Mvvm" VersionOverride="26.2.3" />
+    <PackageReference Include="DevExpress.ExpressApp.Win.All" VersionOverride="26.2.3" />
+    <PackageReference Include="DevExpress.Win.Demos" VersionOverride="26.2.3" />
     
     
     

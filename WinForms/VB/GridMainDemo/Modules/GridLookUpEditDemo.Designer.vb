@@ -149,7 +149,7 @@ Namespace DevExpress.XtraGrid.Demos
             Me.colCategoryID.ColumnEdit = Me.repositoryItemImageComboBox1
             Me.colCategoryID.FieldName = "CategoryID"
             Me.colCategoryID.ImageOptions.Alignment = CType((resources.GetObject("colCategoryID.ImageOptions.Alignment")), System.Drawing.StringAlignment)
-            Me.colCategoryID.ImageOptions.SvgImage = CType((resources.GetObject("colCategoryID.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.colCategoryID.ImageOptions.ImageUri.Uri = "dashboards/new"
             Me.colCategoryID.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.colCategoryID.Name = "colCategoryID"
             Me.colCategoryID.OptionsColumn.AllowGroup = DevExpress.Utils.DefaultBoolean.[True]
@@ -222,7 +222,7 @@ Namespace DevExpress.XtraGrid.Demos
             Me.gridLookUpEdit2View.Columns.AddRange(New DevExpress.XtraGrid.Columns.GridColumn() {Me.colAddress, Me.colBirthDate, Me.colCity, Me.colCountry, Me.colEmployeeID1, Me.colExtension, Me.colFirstName1, Me.colHireDate, Me.colHomePhone, Me.colLastName1, Me.colNotes1, Me.colPhoto1, Me.colPostalCode, Me.colRegion, Me.colReportsTo, Me.colTitle, Me.colTitleOfCourtesy, Me.colName})
             contextButton1.AlignmentOptions.Position = DevExpress.Utils.ContextItemPosition.Far
             contextButton1.Id = New System.Guid("3c2a68ae-c0c8-45ae-9d32-ed4596b39df3")
-            contextButton1.ImageOptionsCollection.ItemNormal.SvgImage = CType((resources.GetObject("resource.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            contextButton1.ImageOptionsCollection.ItemNormal.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_contextbutton1"
             contextButton1.ImageOptionsCollection.ItemNormal.SvgImageSize = New System.Drawing.Size(16, 16)
             contextButton1.Name = "contextButton1"
             resources.ApplyResources(contextButton1, "contextButton1")
@@ -654,14 +654,14 @@ Namespace DevExpress.XtraGrid.Demos
             ' 
             ' svgImageCollection1
             ' 
-            Me.svgImageCollection1.Add("Beverages", CType((resources.GetObject("svgImageCollection1.Beverages")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("condiments", CType((resources.GetObject("svgImageCollection1.condiments")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("confections", CType((resources.GetObject("svgImageCollection1.confections")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("DairyProduct", CType((resources.GetObject("svgImageCollection1.DairyProduct")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("grains_cereals", CType((resources.GetObject("svgImageCollection1.grains_cereals")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("MeatPoultry", CType((resources.GetObject("svgImageCollection1.MeatPoultry")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("produce", CType((resources.GetObject("svgImageCollection1.produce")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Seafood", CType((resources.GetObject("svgImageCollection1.Seafood")), DevExpress.Utils.Svg.SvgImage))
+            Me.svgImageCollection1.Add("Beverages", "windemoicons/windemo_beverages")
+            Me.svgImageCollection1.Add("condiments", "windemoicons/windemo_condiments")
+            Me.svgImageCollection1.Add("confections", "windemoicons/windemo_confections")
+            Me.svgImageCollection1.Add("DairyProduct", "windemoicons/windemo_dairyproduct")
+            Me.svgImageCollection1.Add("grains_cereals", "windemoicons/windemo_grains_cereals")
+            Me.svgImageCollection1.Add("MeatPoultry", "windemoicons/windemo_meatpoultry")
+            Me.svgImageCollection1.Add("produce", "windemoicons/windemo_produce")
+            Me.svgImageCollection1.Add("Seafood", "windemoicons/windemo_seafood")
             ' 
             ' GridLookUpEditDemo
             ' 

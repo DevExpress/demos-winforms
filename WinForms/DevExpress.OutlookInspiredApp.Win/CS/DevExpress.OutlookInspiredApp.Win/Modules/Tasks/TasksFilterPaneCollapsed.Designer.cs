@@ -67,10 +67,8 @@ namespace DevExpress.DevAV.Modules {
             
             
             
-            this.btnNew.Image = global::DevExpress.DevAV.Properties.Resources.icon_new_employee_16;
             this.btnNew.ImageLocation = DevExpress.XtraEditors.ImageLocation.MiddleCenter;
-            this.btnNew.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.btnNew.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.NewEmploye.svg?Size=16x16";
+            this.btnNew.ImageUri.Uri = "icon/user_add;Size16";
             this.btnNew.Location = new System.Drawing.Point(12, 12);
             this.btnNew.Name = "btnNew";
             this.btnNew.Size = new System.Drawing.Size(46, 22);

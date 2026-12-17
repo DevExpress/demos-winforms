@@ -26,7 +26,6 @@ namespace DevExpress.DevAV {
             menuExport.BeforePopup += menuExport_BeforePopup;
             moduleLayout.BackColor = ColorHelper.GetControlColor(LookAndFeel);
             LookAndFeel.StyleChanged += LookAndFeel_StyleChanged;
-            FluentIconHelper.SwapFluentIcons(btnExport);
         }
         void LookAndFeel_StyleChanged(object sender, EventArgs e) {
             moduleLayout.BackColor = ColorHelper.GetControlColor(LookAndFeel);

@@ -118,14 +118,12 @@ Namespace DevExpress.DevAV.Modules
             Me.hiItemsCount.Name = "hiItemsCount"
             Me.biResetView.Caption = "Reset View"
             Me.biResetView.Id = 12
-            Me.biResetView.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.biResetView.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.ResetView.svg"
+            Me.biResetView.ImageOptions.ImageUri.Uri = "icon/arrow_counterclockwise"
             Me.biResetView.Name = "biResetView"
             Me.bsiDataPaneSubItem.Caption = "Data Pane"
             Me.bsiDataPaneSubItem.Id = 14
             Me.bsiDataPaneSubItem.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.bsiDataPaneSubItem.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.bsiDataPaneSubItem.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.DataPanel.svg"
+            Me.bsiDataPaneSubItem.ImageOptions.ImageUri.Uri = "icon/panel_data_text"
             Me.bsiDataPaneSubItem.ImageOptions.LargeImageIndex = 42
             Me.bsiDataPaneSubItem.LinksPersistInfo.AddRange(New DevExpress.XtraBars.LinkPersistInfo() {New DevExpress.XtraBars.LinkPersistInfo(Me.bmiHorizontalLayout), New DevExpress.XtraBars.LinkPersistInfo(Me.bmiVerticalLayout), New DevExpress.XtraBars.LinkPersistInfo(Me.bmiHideDetail)})
             Me.bsiDataPaneSubItem.Name = "bsiDataPaneSubItem"
@@ -134,46 +132,39 @@ Namespace DevExpress.DevAV.Modules
             Me.bmiHorizontalLayout.GroupIndex = 2
             Me.bmiHorizontalLayout.Id = 6
             Me.bmiHorizontalLayout.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.bmiHorizontalLayout.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.bmiHorizontalLayout.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.PanelRight.svg?Size=16x16"
+            Me.bmiHorizontalLayout.ImageOptions.ImageUri.Uri = "icon/panel_right_fill"
             Me.bmiHorizontalLayout.Name = "bmiHorizontalLayout"
             Me.bmiVerticalLayout.Caption = "Bottom"
             Me.bmiVerticalLayout.GroupIndex = 2
             Me.bmiVerticalLayout.Id = 7
             Me.bmiVerticalLayout.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.bmiVerticalLayout.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.bmiVerticalLayout.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.PanelBottom.svg?Size=16x16"
+            Me.bmiVerticalLayout.ImageOptions.ImageUri.Uri = "icon/panel_bottom_fill"
             Me.bmiVerticalLayout.Name = "bmiVerticalLayout"
             Me.bmiHideDetail.Caption = "Off"
             Me.bmiHideDetail.GroupIndex = 2
             Me.bmiHideDetail.Id = 7
             Me.bmiHideDetail.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.bmiHideDetail.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.bmiHideDetail.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.PanelOff.svg?Size=16x16"
+            Me.bmiHideDetail.ImageOptions.ImageUri.Uri = "icon/panel_right_eye_off"
             Me.bmiHideDetail.Name = "bmiHideDetail"
             Me.biAllowResize.ButtonStyle = DevExpress.XtraBars.BarButtonStyle.Check
             Me.biAllowResize.Caption = "Allow Resize"
             Me.biAllowResize.Down = True
             Me.biAllowResize.Id = 15
-            Me.biAllowResize.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.biAllowResize.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.AllowResize.svg"
+            Me.biAllowResize.ImageOptions.ImageUri.Uri = "icon/expand_view"
             Me.biAllowResize.Name = "biAllowResize"
             AddHandler Me.biAllowResize.DownChanged, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.OnAllowResizeDownChanged)
             Me.biPanelVisibility.Caption = "Panel Visibility"
             Me.biPanelVisibility.Id = 16
-            Me.biPanelVisibility.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.biPanelVisibility.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.PanelVisibility.svg"
+            Me.biPanelVisibility.ImageOptions.ImageUri.Uri = "icon/panel_left_eye"
             Me.biPanelVisibility.Name = "biPanelVisibility"
             Me.biFixedPanel.Caption = "Fixed Panel"
             Me.biFixedPanel.Id = 17
-            Me.biFixedPanel.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.biFixedPanel.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.FixedPanel.svg"
+            Me.biFixedPanel.ImageOptions.ImageUri.Uri = "icon/scale"
             Me.biFixedPanel.Name = "biFixedPanel"
             Me.bsiPanelVisibility.Caption = "Panel Visibility"
             Me.bsiPanelVisibility.Id = 19
             Me.bsiPanelVisibility.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.bsiPanelVisibility.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.bsiPanelVisibility.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.PanelVisibility.svg"
+            Me.bsiPanelVisibility.ImageOptions.ImageUri.Uri = "icon/panel_left_eye"
             Me.bsiPanelVisibility.ImageOptions.LargeImageIndex = 43
             Me.bsiPanelVisibility.LinksPersistInfo.AddRange(New DevExpress.XtraBars.LinkPersistInfo() {New DevExpress.XtraBars.LinkPersistInfo(Me.bciPanelVisibilityDefault), New DevExpress.XtraBars.LinkPersistInfo(Me.bciPanelVisibilityBoth), New DevExpress.XtraBars.LinkPersistInfo(Me.bciPanelVisibilityChart), New DevExpress.XtraBars.LinkPersistInfo(Me.bciPanelVisibilityTree)})
             Me.bsiPanelVisibility.Name = "bsiPanelVisibility"
@@ -204,8 +195,7 @@ Namespace DevExpress.DevAV.Modules
             AddHandler Me.bciPanelVisibilityTree.CheckedChanged, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.bciPanelVisibilityTree_PanelVisibilityItemClick)
             Me.bsiFixedPanel.Caption = "Fixed Panel"
             Me.bsiFixedPanel.Id = 24
-            Me.bsiFixedPanel.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.bsiFixedPanel.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.FixedPanel.svg"
+            Me.bsiFixedPanel.ImageOptions.ImageUri.Uri = "icon/scale"
             Me.bsiFixedPanel.LinksPersistInfo.AddRange(New DevExpress.XtraBars.LinkPersistInfo() {New DevExpress.XtraBars.LinkPersistInfo(Me.bciFixedPanelDefault), New DevExpress.XtraBars.LinkPersistInfo(Me.bciFixedPanelChart), New DevExpress.XtraBars.LinkPersistInfo(Me.bciFixedPanelNone), New DevExpress.XtraBars.LinkPersistInfo(Me.bciFixedPanelTree)})
             Me.bsiFixedPanel.Name = "bsiFixedPanel"
             Me.bciFixedPanelDefault.Caption = "Default"
@@ -235,26 +225,22 @@ Namespace DevExpress.DevAV.Modules
             Me.biNewTask.Caption = "New Task"
             Me.biNewTask.Id = 29
             Me.biNewTask.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.biNewTask.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.biNewTask.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.NewTask.svg"
+            Me.biNewTask.ImageOptions.ImageUri.Uri = "icon/clipboard_add"
             Me.biNewTask.Name = "biNewTask"
             Me.biDelete.Caption = "Delete"
             Me.biDelete.Id = 30
             Me.biDelete.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.biDelete.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.biDelete.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Delete.svg"
+            Me.biDelete.ImageOptions.ImageUri.Uri = "icon/close"
             Me.biDelete.Name = "biDelete"
             Me.biEdit.Caption = "Edit"
             Me.biEdit.Id = 31
             Me.biEdit.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.biEdit.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.biEdit.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Edit.svg"
+            Me.biEdit.ImageOptions.ImageUri.Uri = "icon/edit_pen"
             Me.biEdit.Name = "biEdit"
             Me.biViewSettings.Caption = "View Settings"
             Me.biViewSettings.Id = 32
             Me.biViewSettings.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.biViewSettings.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.biViewSettings.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.ViewSetting.svg"
+            Me.biViewSettings.ImageOptions.ImageUri.Uri = "icon/settings_gear"
             Me.biViewSettings.Name = "biViewSettings"
             Me.ribbonPage1.Groups.AddRange(New DevExpress.XtraBars.Ribbon.RibbonPageGroup() {Me.ribbonPageGroup1, Me.ribbonPageGroup4, Me.ribbonPageGroup5})
             Me.ribbonPage1.Name = "ribbonPage1"

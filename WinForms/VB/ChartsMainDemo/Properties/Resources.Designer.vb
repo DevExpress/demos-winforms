@@ -70,25 +70,5 @@ Namespace DevExpress.XtraCharts.Demos.Properties
                 Return CType((obj), Byte())
             End Get
         End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type System.Byte[].
-        ''' </summary>
-        Friend Shared ReadOnly Property Designer As Byte()
-            Get
-                Dim obj As Object = DevExpress.XtraCharts.Demos.Properties.Resources.ResourceManager.GetObject("Designer", DevExpress.XtraCharts.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), Byte())
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type System.Byte[].
-        ''' </summary>
-        Friend Shared ReadOnly Property Palette As Byte()
-            Get
-                Dim obj As Object = DevExpress.XtraCharts.Demos.Properties.Resources.ResourceManager.GetObject("Palette", DevExpress.XtraCharts.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), Byte())
-            End Get
-        End Property
     End Class
 End Namespace

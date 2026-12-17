@@ -123,7 +123,7 @@ Namespace DevExpress.XtraMap.Demos
             Me.barCheckItem1.Caption = "3"
             Me.barCheckItem1.GroupIndex = 1
             Me.barCheckItem1.Id = 7
-            Me.barCheckItem1.ImageOptions.SvgImage = Global.DevExpress.XtraMap.Demos.Properties.Resources.f3
+            Me.barCheckItem1.ImageOptions.ImageUri.Uri = "windemoicons/mapmaindemo/mapmaindemo_f3"
             Me.barCheckItem1.Name = "barCheckItem1"
             Me.barCheckItem1.Tag = 3
             AddHandler Me.barCheckItem1.CheckedChanged, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.OnPointsComplexityChanged)
@@ -135,7 +135,7 @@ Namespace DevExpress.XtraMap.Demos
             Me.barCheckItem2.Checked = True
             Me.barCheckItem2.GroupIndex = 1
             Me.barCheckItem2.Id = 8
-            Me.barCheckItem2.ImageOptions.SvgImage = Global.DevExpress.XtraMap.Demos.Properties.Resources.f4
+            Me.barCheckItem2.ImageOptions.ImageUri.Uri = "windemoicons/mapmaindemo/mapmaindemo_f4"
             Me.barCheckItem2.Name = "barCheckItem2"
             Me.barCheckItem2.Tag = 4
             AddHandler Me.barCheckItem2.CheckedChanged, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.OnPointsComplexityChanged)
@@ -145,7 +145,7 @@ Namespace DevExpress.XtraMap.Demos
             Me.barCheckItem3.Caption = "6"
             Me.barCheckItem3.GroupIndex = 1
             Me.barCheckItem3.Id = 9
-            Me.barCheckItem3.ImageOptions.SvgImage = Global.DevExpress.XtraMap.Demos.Properties.Resources.f6
+            Me.barCheckItem3.ImageOptions.ImageUri.Uri = "windemoicons/mapmaindemo/mapmaindemo_f6"
             Me.barCheckItem3.Name = "barCheckItem3"
             Me.barCheckItem3.Tag = 6
             AddHandler Me.barCheckItem3.CheckedChanged, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.OnPointsComplexityChanged)
@@ -155,7 +155,7 @@ Namespace DevExpress.XtraMap.Demos
             Me.barCheckItem4.Caption = "8"
             Me.barCheckItem4.GroupIndex = 1
             Me.barCheckItem4.Id = 10
-            Me.barCheckItem4.ImageOptions.SvgImage = Global.DevExpress.XtraMap.Demos.Properties.Resources.f8
+            Me.barCheckItem4.ImageOptions.ImageUri.Uri = "windemoicons/mapmaindemo/mapmaindemo_f8"
             Me.barCheckItem4.Name = "barCheckItem4"
             Me.barCheckItem4.Tag = 8
             AddHandler Me.barCheckItem4.CheckedChanged, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.OnPointsComplexityChanged)
@@ -245,7 +245,7 @@ Namespace DevExpress.XtraMap.Demos
             ' barButtonItem2
             ' 
             Me.barButtonItem2.Id = 7
-            Me.barButtonItem2.ImageOptions.SvgImage = Global.DevExpress.XtraMap.Demos.Properties.Resources.Color
+            Me.barButtonItem2.ImageOptions.ImageUri.Uri = "xaf/action_chooseskin"
             Me.barButtonItem2.Name = "barButtonItem2"
             AddHandler Me.barButtonItem2.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.OnShapesColorItemClick)
             ' 

@@ -13,6 +13,12 @@ Namespace DevExpress.XtraPivotGrid.Demos.Modules
             End Get
         End Property
 
+        Protected Overrides ReadOnly Property TakeScreenDelay As Integer
+            Get
+                Return 2000
+            End Get
+        End Property
+
         Public Sub New()
             CreateWaitDialog()
             InitializeComponent()

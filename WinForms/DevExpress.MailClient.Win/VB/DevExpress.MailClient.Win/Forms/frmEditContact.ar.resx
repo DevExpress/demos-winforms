@@ -487,8 +487,8 @@
   <data name="deBirthDate.Properties.CalendarTimeProperties.AutoHeight" type="System.Boolean, mscorlib">
     <value>True</value>
   </data>
-  <assembly alias="DevExpress.XtraEditors.v26.1" name="DevExpress.XtraEditors.v26.1, Culture=neutral"></assembly>
-  <data name="deBirthDate.Properties.CalendarTimeProperties.Mask.AutoComplete" type="DevExpress.XtraEditors.Mask.AutoCompleteType, DevExpress.XtraEditors.v26.1">
+  <assembly alias="DevExpress.XtraEditors.v26.2" name="DevExpress.XtraEditors.v26.2, Culture=neutral"></assembly>
+  <data name="deBirthDate.Properties.CalendarTimeProperties.Mask.AutoComplete" type="DevExpress.XtraEditors.Mask.AutoCompleteType, DevExpress.XtraEditors.v26.2">
     <value>Default</value>
   </data>
   <data name="deBirthDate.Properties.CalendarTimeProperties.Mask.BeepOnError" type="System.Boolean, mscorlib">
@@ -497,7 +497,7 @@
   <data name="deBirthDate.Properties.CalendarTimeProperties.Mask.IgnoreMaskBlank" type="System.Boolean, mscorlib">
     <value>True</value>
   </data>
-  <data name="deBirthDate.Properties.CalendarTimeProperties.Mask.MaskType" type="DevExpress.XtraEditors.Mask.MaskType, DevExpress.XtraEditors.v26.1">
+  <data name="deBirthDate.Properties.CalendarTimeProperties.Mask.MaskType" type="DevExpress.XtraEditors.Mask.MaskType, DevExpress.XtraEditors.v26.2">
     <value>DateTime</value>
   </data>
   <data name="deBirthDate.Properties.CalendarTimeProperties.Mask.PlaceHolder" type="System.Char, mscorlib" xml:space="preserve">
@@ -515,7 +515,7 @@
   <data name="deBirthDate.Properties.CalendarTimeProperties.NullValuePromptShowForEmptyValue" type="System.Boolean, mscorlib">
     <value>False</value>
   </data>
-  <data name="deBirthDate.Properties.Mask.AutoComplete" type="DevExpress.XtraEditors.Mask.AutoCompleteType, DevExpress.XtraEditors.v26.1">
+  <data name="deBirthDate.Properties.Mask.AutoComplete" type="DevExpress.XtraEditors.Mask.AutoCompleteType, DevExpress.XtraEditors.v26.2">
     <value>Default</value>
   </data>
   <data name="deBirthDate.Properties.Mask.BeepOnError" type="System.Boolean, mscorlib">
@@ -551,8 +551,8 @@
   <data name="icbGender.Properties.AutoHeight" type="System.Boolean, mscorlib">
     <value>True</value>
   </data>
-  <assembly alias="DevExpress.Data.v26.1" name="DevExpress.Data.v26.1, Culture=neutral"></assembly>
-  <data name="icbGender.Properties.GlyphAlignment" type="DevExpress.Utils.HorzAlignment, DevExpress.Data.v26.1">
+  <assembly alias="DevExpress.Data.v26.2" name="DevExpress.Data.v26.2, Culture=neutral"></assembly>
+  <data name="icbGender.Properties.GlyphAlignment" type="DevExpress.Utils.HorzAlignment, DevExpress.Data.v26.2">
     <value>Near</value>
   </data>
   <data name="icbGender.Properties.NullValuePromptShowForEmptyValue" type="System.Boolean, mscorlib">
@@ -570,7 +570,7 @@
   <data name="icbTitle.Properties.AutoHeight" type="System.Boolean, mscorlib">
     <value>True</value>
   </data>
-  <data name="icbTitle.Properties.GlyphAlignment" type="DevExpress.Utils.HorzAlignment, DevExpress.Data.v26.1">
+  <data name="icbTitle.Properties.GlyphAlignment" type="DevExpress.Utils.HorzAlignment, DevExpress.Data.v26.2">
     <value>Near</value>
   </data>
   <data name="icbTitle.Properties.NullValuePromptShowForEmptyValue" type="System.Boolean, mscorlib">
@@ -696,7 +696,7 @@
   <data name="teEmail.Properties.AutoHeight" type="System.Boolean, mscorlib">
     <value>True</value>
   </data>
-  <data name="teEmail.Properties.Mask.AutoComplete" type="DevExpress.XtraEditors.Mask.AutoCompleteType, DevExpress.XtraEditors.v26.1">
+  <data name="teEmail.Properties.Mask.AutoComplete" type="DevExpress.XtraEditors.Mask.AutoCompleteType, DevExpress.XtraEditors.v26.2">
     <value>Default</value>
   </data>
   <data name="teEmail.Properties.Mask.BeepOnError" type="System.Boolean, mscorlib">
@@ -705,7 +705,7 @@
   <data name="teEmail.Properties.Mask.IgnoreMaskBlank" type="System.Boolean, mscorlib">
     <value>True</value>
   </data>
-  <data name="teEmail.Properties.Mask.MaskType" type="DevExpress.XtraEditors.Mask.MaskType, DevExpress.XtraEditors.v26.1">
+  <data name="teEmail.Properties.Mask.MaskType" type="DevExpress.XtraEditors.Mask.MaskType, DevExpress.XtraEditors.v26.2">
     <value>None</value>
   </data>
   <data name="teEmail.Properties.Mask.PlaceHolder" type="System.Char, mscorlib" xml:space="preserve">
@@ -735,7 +735,7 @@
   <data name="teFirstName.Properties.AutoHeight" type="System.Boolean, mscorlib">
     <value>True</value>
   </data>
-  <data name="teFirstName.Properties.Mask.AutoComplete" type="DevExpress.XtraEditors.Mask.AutoCompleteType, DevExpress.XtraEditors.v26.1">
+  <data name="teFirstName.Properties.Mask.AutoComplete" type="DevExpress.XtraEditors.Mask.AutoCompleteType, DevExpress.XtraEditors.v26.2">
     <value>Default</value>
   </data>
   <data name="teFirstName.Properties.Mask.BeepOnError" type="System.Boolean, mscorlib">
@@ -744,7 +744,7 @@
   <data name="teFirstName.Properties.Mask.IgnoreMaskBlank" type="System.Boolean, mscorlib">
     <value>True</value>
   </data>
-  <data name="teFirstName.Properties.Mask.MaskType" type="DevExpress.XtraEditors.Mask.MaskType, DevExpress.XtraEditors.v26.1">
+  <data name="teFirstName.Properties.Mask.MaskType" type="DevExpress.XtraEditors.Mask.MaskType, DevExpress.XtraEditors.v26.2">
     <value>None</value>
   </data>
   <data name="teFirstName.Properties.Mask.PlaceHolder" type="System.Char, mscorlib" xml:space="preserve">
@@ -774,7 +774,7 @@
   <data name="teLastName.Properties.AutoHeight" type="System.Boolean, mscorlib">
     <value>True</value>
   </data>
-  <data name="teLastName.Properties.Mask.AutoComplete" type="DevExpress.XtraEditors.Mask.AutoCompleteType, DevExpress.XtraEditors.v26.1">
+  <data name="teLastName.Properties.Mask.AutoComplete" type="DevExpress.XtraEditors.Mask.AutoCompleteType, DevExpress.XtraEditors.v26.2">
     <value>Default</value>
   </data>
   <data name="teLastName.Properties.Mask.BeepOnError" type="System.Boolean, mscorlib">
@@ -783,7 +783,7 @@
   <data name="teLastName.Properties.Mask.IgnoreMaskBlank" type="System.Boolean, mscorlib">
     <value>True</value>
   </data>
-  <data name="teLastName.Properties.Mask.MaskType" type="DevExpress.XtraEditors.Mask.MaskType, DevExpress.XtraEditors.v26.1">
+  <data name="teLastName.Properties.Mask.MaskType" type="DevExpress.XtraEditors.Mask.MaskType, DevExpress.XtraEditors.v26.2">
     <value>None</value>
   </data>
   <data name="teLastName.Properties.Mask.PlaceHolder" type="System.Char, mscorlib" xml:space="preserve">
@@ -813,7 +813,7 @@
   <data name="teMiddleName.Properties.AutoHeight" type="System.Boolean, mscorlib">
     <value>True</value>
   </data>
-  <data name="teMiddleName.Properties.Mask.AutoComplete" type="DevExpress.XtraEditors.Mask.AutoCompleteType, DevExpress.XtraEditors.v26.1">
+  <data name="teMiddleName.Properties.Mask.AutoComplete" type="DevExpress.XtraEditors.Mask.AutoCompleteType, DevExpress.XtraEditors.v26.2">
     <value>Default</value>
   </data>
   <data name="teMiddleName.Properties.Mask.BeepOnError" type="System.Boolean, mscorlib">
@@ -822,7 +822,7 @@
   <data name="teMiddleName.Properties.Mask.IgnoreMaskBlank" type="System.Boolean, mscorlib">
     <value>True</value>
   </data>
-  <data name="teMiddleName.Properties.Mask.MaskType" type="DevExpress.XtraEditors.Mask.MaskType, DevExpress.XtraEditors.v26.1">
+  <data name="teMiddleName.Properties.Mask.MaskType" type="DevExpress.XtraEditors.Mask.MaskType, DevExpress.XtraEditors.v26.2">
     <value>None</value>
   </data>
   <data name="teMiddleName.Properties.Mask.PlaceHolder" type="System.Char, mscorlib" xml:space="preserve">
@@ -852,7 +852,7 @@
   <data name="tePhone.Properties.AutoHeight" type="System.Boolean, mscorlib">
     <value>True</value>
   </data>
-  <data name="tePhone.Properties.Mask.AutoComplete" type="DevExpress.XtraEditors.Mask.AutoCompleteType, DevExpress.XtraEditors.v26.1">
+  <data name="tePhone.Properties.Mask.AutoComplete" type="DevExpress.XtraEditors.Mask.AutoCompleteType, DevExpress.XtraEditors.v26.2">
     <value>Default</value>
   </data>
   <data name="tePhone.Properties.Mask.BeepOnError" type="System.Boolean, mscorlib">
@@ -888,7 +888,7 @@
   <data name="teZip.Properties.AutoHeight" type="System.Boolean, mscorlib">
     <value>True</value>
   </data>
-  <data name="teZip.Properties.Mask.AutoComplete" type="DevExpress.XtraEditors.Mask.AutoCompleteType, DevExpress.XtraEditors.v26.1">
+  <data name="teZip.Properties.Mask.AutoComplete" type="DevExpress.XtraEditors.Mask.AutoCompleteType, DevExpress.XtraEditors.v26.2">
     <value>Default</value>
   </data>
   <data name="teZip.Properties.Mask.BeepOnError" type="System.Boolean, mscorlib">

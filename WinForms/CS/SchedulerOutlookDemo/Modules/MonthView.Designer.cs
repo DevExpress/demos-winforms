@@ -22,9 +22,9 @@ namespace DevExpress.XtraScheduler.Demos {
 		/// </summary>
 		private void InitializeComponent() {
             this.components = new System.ComponentModel.Container();
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(MonthViewModule));
             DevExpress.XtraScheduler.TimeRuler timeRuler1 = new DevExpress.XtraScheduler.TimeRuler();
             DevExpress.XtraScheduler.TimeRuler timeRuler2 = new DevExpress.XtraScheduler.TimeRuler();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(MonthViewModule));
             this.schedulerControl = new DevExpress.XtraScheduler.SchedulerControl();
             this.schedulerDataStorage = new DevExpress.XtraScheduler.SchedulerDataStorage(this.components);
             this.svgImageCollection1 = new DevExpress.Utils.SvgImageCollection(this.components);
@@ -164,11 +164,11 @@ namespace DevExpress.XtraScheduler.Demos {
             // 
             // svgImageCollection1
             // 
-            this.svgImageCollection1.Add("Busy", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Busy"))));
-            this.svgImageCollection1.Add("Free", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Free"))));
-            this.svgImageCollection1.Add("OutOfOffice", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.OutOfOffice"))));
-            this.svgImageCollection1.Add("Tentative", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Tentative"))));
-            this.svgImageCollection1.Add("WorkingElsewhere", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.WorkingElsewhere"))));
+            this.svgImageCollection1.Add("Busy", "windemoicons/scheduleroutlookdemo/scheduleroutlookdemo_busy");
+            this.svgImageCollection1.Add("Free", "windemoicons/scheduleroutlookdemo/scheduleroutlookdemo_free");
+            this.svgImageCollection1.Add("OutOfOffice", "windemoicons/scheduleroutlookdemo/scheduleroutlookdemo_outofoffice");
+            this.svgImageCollection1.Add("Tentative", "windemoicons/scheduleroutlookdemo/scheduleroutlookdemo_tentative");
+            this.svgImageCollection1.Add("WorkingElsewhere", "windemoicons/scheduleroutlookdemo/scheduleroutlookdemo_workingelsewhere");
             // 
             // schedulerBarController1
             // 

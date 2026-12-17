@@ -22,7 +22,6 @@ Namespace DevExpress.XtraDiagram.Demos
         ''' </summary>
         Private Overloads Sub InitializeComponent()
             Me.components = New System.ComponentModel.Container()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.XtraDiagram.Demos.OrgChartModule))
             Dim superToolTip1 As DevExpress.Utils.SuperToolTip = New DevExpress.Utils.SuperToolTip()
             Dim toolTipTitleItem1 As DevExpress.Utils.ToolTipTitleItem = New DevExpress.Utils.ToolTipTitleItem()
             Dim superToolTip2 As DevExpress.Utils.SuperToolTip = New DevExpress.Utils.SuperToolTip()
@@ -421,32 +420,24 @@ Namespace DevExpress.XtraDiagram.Demos
             ' 
             Me.diagramCommandOpenFileBarButtonItem1.Id = 2
             Me.diagramCommandOpenFileBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandOpenFileBarButtonItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandOpenFileBarButtonItem1.ImageOptions.Image")), System.Drawing.Image)
-            Me.diagramCommandOpenFileBarButtonItem1.ImageOptions.LargeImage = CType((resources.GetObject("diagramCommandOpenFileBarButtonItem1.ImageOptions.LargeImage")), System.Drawing.Image)
             Me.diagramCommandOpenFileBarButtonItem1.Name = "diagramCommandOpenFileBarButtonItem1"
             ' 
             ' diagramCommandSaveFileBarButtonItem1
             ' 
             Me.diagramCommandSaveFileBarButtonItem1.Id = 3
             Me.diagramCommandSaveFileBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandSaveFileBarButtonItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandSaveFileBarButtonItem1.ImageOptions.Image")), System.Drawing.Image)
-            Me.diagramCommandSaveFileBarButtonItem1.ImageOptions.LargeImage = CType((resources.GetObject("diagramCommandSaveFileBarButtonItem1.ImageOptions.LargeImage")), System.Drawing.Image)
             Me.diagramCommandSaveFileBarButtonItem1.Name = "diagramCommandSaveFileBarButtonItem1"
             ' 
             ' diagramCommandSaveFileAsBarButtonItem1
             ' 
             Me.diagramCommandSaveFileAsBarButtonItem1.Id = 4
             Me.diagramCommandSaveFileAsBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandSaveFileAsBarButtonItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandSaveFileAsBarButtonItem1.ImageOptions.Image")), System.Drawing.Image)
-            Me.diagramCommandSaveFileAsBarButtonItem1.ImageOptions.LargeImage = CType((resources.GetObject("diagramCommandSaveFileAsBarButtonItem1.ImageOptions.LargeImage")), System.Drawing.Image)
             Me.diagramCommandSaveFileAsBarButtonItem1.Name = "diagramCommandSaveFileAsBarButtonItem1"
             ' 
             ' diagramCommandShowPrintPreviewBarButtonItem1
             ' 
             Me.diagramCommandShowPrintPreviewBarButtonItem1.Id = 5
             Me.diagramCommandShowPrintPreviewBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandShowPrintPreviewBarButtonItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandShowPrintPreviewBarButtonItem1.ImageOptions.Image")), System.Drawing.Image)
-            Me.diagramCommandShowPrintPreviewBarButtonItem1.ImageOptions.LargeImage = CType((resources.GetObject("diagramCommandShowPrintPreviewBarButtonItem1.ImageOptions.LargeImage")), System.Drawing.Image)
             Me.diagramCommandShowPrintPreviewBarButtonItem1.Name = "diagramCommandShowPrintPreviewBarButtonItem1"
             ' 
             ' diagramCommandPrintMenuBarSplitButtonItem1
@@ -455,8 +446,6 @@ Namespace DevExpress.XtraDiagram.Demos
             Me.diagramCommandPrintMenuBarSplitButtonItem1.DropDownControl = Me.PrintMenuPopupMenu
             Me.diagramCommandPrintMenuBarSplitButtonItem1.Id = 6
             Me.diagramCommandPrintMenuBarSplitButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandPrintMenuBarSplitButtonItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandPrintMenuBarSplitButtonItem1.ImageOptions.Image")), System.Drawing.Image)
-            Me.diagramCommandPrintMenuBarSplitButtonItem1.ImageOptions.LargeImage = CType((resources.GetObject("diagramCommandPrintMenuBarSplitButtonItem1.ImageOptions.LargeImage")), System.Drawing.Image)
             Me.diagramCommandPrintMenuBarSplitButtonItem1.Name = "diagramCommandPrintMenuBarSplitButtonItem1"
             ' 
             ' PrintMenuPopupMenu
@@ -470,16 +459,12 @@ Namespace DevExpress.XtraDiagram.Demos
             ' 
             Me.diagramCommandPrintBarButtonItem1.Id = 7
             Me.diagramCommandPrintBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandPrintBarButtonItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandPrintBarButtonItem1.ImageOptions.Image")), System.Drawing.Image)
-            Me.diagramCommandPrintBarButtonItem1.ImageOptions.LargeImage = CType((resources.GetObject("diagramCommandPrintBarButtonItem1.ImageOptions.LargeImage")), System.Drawing.Image)
             Me.diagramCommandPrintBarButtonItem1.Name = "diagramCommandPrintBarButtonItem1"
             ' 
             ' diagramCommandQuickPrintBarButtonItem1
             ' 
             Me.diagramCommandQuickPrintBarButtonItem1.Id = 8
             Me.diagramCommandQuickPrintBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandQuickPrintBarButtonItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandQuickPrintBarButtonItem1.ImageOptions.Image")), System.Drawing.Image)
-            Me.diagramCommandQuickPrintBarButtonItem1.ImageOptions.LargeImage = CType((resources.GetObject("diagramCommandQuickPrintBarButtonItem1.ImageOptions.LargeImage")), System.Drawing.Image)
             Me.diagramCommandQuickPrintBarButtonItem1.Name = "diagramCommandQuickPrintBarButtonItem1"
             ' 
             ' diagramCommandExportAsBarSplitButtonItem1
@@ -488,8 +473,6 @@ Namespace DevExpress.XtraDiagram.Demos
             Me.diagramCommandExportAsBarSplitButtonItem1.DropDownControl = Me.ExportAsPopupMenu
             Me.diagramCommandExportAsBarSplitButtonItem1.Id = 9
             Me.diagramCommandExportAsBarSplitButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandExportAsBarSplitButtonItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandExportAsBarSplitButtonItem1.ImageOptions.Image")), System.Drawing.Image)
-            Me.diagramCommandExportAsBarSplitButtonItem1.ImageOptions.LargeImage = CType((resources.GetObject("diagramCommandExportAsBarSplitButtonItem1.ImageOptions.LargeImage")), System.Drawing.Image)
             Me.diagramCommandExportAsBarSplitButtonItem1.MenuDrawMode = DevExpress.XtraBars.MenuDrawMode.LargeImagesText
             Me.diagramCommandExportAsBarSplitButtonItem1.Name = "diagramCommandExportAsBarSplitButtonItem1"
             Me.diagramCommandExportAsBarSplitButtonItem1.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.Large
@@ -510,8 +493,6 @@ Namespace DevExpress.XtraDiagram.Demos
             ' 
             Me.diagramCommandExportDiagram_PNGBarButtonItem1.Id = 10
             Me.diagramCommandExportDiagram_PNGBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandExportDiagram_PNGBarButtonItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandExportDiagram_PNGBarButtonItem1.ImageOptions.Image")), System.Drawing.Image)
-            Me.diagramCommandExportDiagram_PNGBarButtonItem1.ImageOptions.LargeImage = CType((resources.GetObject("diagramCommandExportDiagram_PNGBarButtonItem1.ImageOptions.LargeImage")), System.Drawing.Image)
             Me.diagramCommandExportDiagram_PNGBarButtonItem1.Name = "diagramCommandExportDiagram_PNGBarButtonItem1"
             Me.diagramCommandExportDiagram_PNGBarButtonItem1.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.Large
             ' 
@@ -519,8 +500,6 @@ Namespace DevExpress.XtraDiagram.Demos
             ' 
             Me.diagramCommandExportDiagram_JPEGBarButtonItem1.Id = 11
             Me.diagramCommandExportDiagram_JPEGBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandExportDiagram_JPEGBarButtonItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandExportDiagram_JPEGBarButtonItem1.ImageOptions.Image")), System.Drawing.Image)
-            Me.diagramCommandExportDiagram_JPEGBarButtonItem1.ImageOptions.LargeImage = CType((resources.GetObject("diagramCommandExportDiagram_JPEGBarButtonItem1.ImageOptions.LargeImage")), System.Drawing.Image)
             Me.diagramCommandExportDiagram_JPEGBarButtonItem1.Name = "diagramCommandExportDiagram_JPEGBarButtonItem1"
             Me.diagramCommandExportDiagram_JPEGBarButtonItem1.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.Large
             ' 
@@ -528,8 +507,6 @@ Namespace DevExpress.XtraDiagram.Demos
             ' 
             Me.diagramCommandExportDiagram_BMPBarButtonItem1.Id = 12
             Me.diagramCommandExportDiagram_BMPBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandExportDiagram_BMPBarButtonItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandExportDiagram_BMPBarButtonItem1.ImageOptions.Image")), System.Drawing.Image)
-            Me.diagramCommandExportDiagram_BMPBarButtonItem1.ImageOptions.LargeImage = CType((resources.GetObject("diagramCommandExportDiagram_BMPBarButtonItem1.ImageOptions.LargeImage")), System.Drawing.Image)
             Me.diagramCommandExportDiagram_BMPBarButtonItem1.Name = "diagramCommandExportDiagram_BMPBarButtonItem1"
             Me.diagramCommandExportDiagram_BMPBarButtonItem1.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.Large
             ' 
@@ -537,8 +514,6 @@ Namespace DevExpress.XtraDiagram.Demos
             ' 
             Me.diagramCommandExportDiagram_GIFBarButtonItem1.Id = 13
             Me.diagramCommandExportDiagram_GIFBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandExportDiagram_GIFBarButtonItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandExportDiagram_GIFBarButtonItem1.ImageOptions.Image")), System.Drawing.Image)
-            Me.diagramCommandExportDiagram_GIFBarButtonItem1.ImageOptions.LargeImage = CType((resources.GetObject("diagramCommandExportDiagram_GIFBarButtonItem1.ImageOptions.LargeImage")), System.Drawing.Image)
             Me.diagramCommandExportDiagram_GIFBarButtonItem1.Name = "diagramCommandExportDiagram_GIFBarButtonItem1"
             Me.diagramCommandExportDiagram_GIFBarButtonItem1.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.Large
             ' 
@@ -546,8 +521,6 @@ Namespace DevExpress.XtraDiagram.Demos
             ' 
             Me.diagramCommandExportToSvgBarButtonItem1.Id = 199
             Me.diagramCommandExportToSvgBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandExportToSvgBarButtonItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandExportToSvgBarButtonItem1.ImageOptions.Image")), System.Drawing.Image)
-            Me.diagramCommandExportToSvgBarButtonItem1.ImageOptions.LargeImage = CType((resources.GetObject("diagramCommandExportToSvgBarButtonItem1.ImageOptions.LargeImage")), System.Drawing.Image)
             Me.diagramCommandExportToSvgBarButtonItem1.Name = "diagramCommandExportToSvgBarButtonItem1"
             Me.diagramCommandExportToSvgBarButtonItem1.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.Large
             ' 
@@ -555,8 +528,6 @@ Namespace DevExpress.XtraDiagram.Demos
             ' 
             Me.diagramCommandExportToPdfBarButtonItem1.Id = 200
             Me.diagramCommandExportToPdfBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandExportToPdfBarButtonItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandExportToPdfBarButtonItem1.ImageOptions.Image")), System.Drawing.Image)
-            Me.diagramCommandExportToPdfBarButtonItem1.ImageOptions.LargeImage = CType((resources.GetObject("diagramCommandExportToPdfBarButtonItem1.ImageOptions.LargeImage")), System.Drawing.Image)
             Me.diagramCommandExportToPdfBarButtonItem1.Name = "diagramCommandExportToPdfBarButtonItem1"
             Me.diagramCommandExportToPdfBarButtonItem1.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.Large
             ' 
@@ -564,22 +535,18 @@ Namespace DevExpress.XtraDiagram.Demos
             ' 
             Me.diagramCommandNewFileBarButtonItem1.Id = 1
             Me.diagramCommandNewFileBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandNewFileBarButtonItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandNewFileBarButtonItem1.ImageOptions.Image")), System.Drawing.Image)
-            Me.diagramCommandNewFileBarButtonItem1.ImageOptions.LargeImage = CType((resources.GetObject("diagramCommandNewFileBarButtonItem1.ImageOptions.LargeImage")), System.Drawing.Image)
             Me.diagramCommandNewFileBarButtonItem1.Name = "diagramCommandNewFileBarButtonItem1"
             ' 
             ' diagramCommandUndoBarButtonItem1
             ' 
             Me.diagramCommandUndoBarButtonItem1.Id = 14
             Me.diagramCommandUndoBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandUndoBarButtonItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandUndoBarButtonItem1.ImageOptions.Image")), System.Drawing.Image)
             Me.diagramCommandUndoBarButtonItem1.Name = "diagramCommandUndoBarButtonItem1"
             ' 
             ' diagramCommandRedoBarButtonItem1
             ' 
             Me.diagramCommandRedoBarButtonItem1.Id = 15
             Me.diagramCommandRedoBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandRedoBarButtonItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandRedoBarButtonItem1.ImageOptions.Image")), System.Drawing.Image)
             Me.diagramCommandRedoBarButtonItem1.Name = "diagramCommandRedoBarButtonItem1"
             ' 
             ' diagramStatusBarShapeInfoBarStaticItem1
@@ -741,77 +708,66 @@ Namespace DevExpress.XtraDiagram.Demos
             ' 
             Me.diagramCommandBringForwardBarButtonItem1.Id = 38
             Me.diagramCommandBringForwardBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandBringForwardBarButtonItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandBringForwardBarButtonItem1.ImageOptions.Image")), System.Drawing.Image)
             Me.diagramCommandBringForwardBarButtonItem1.Name = "diagramCommandBringForwardBarButtonItem1"
             ' 
             ' diagramCommandBringToFrontBarButtonItem1
             ' 
             Me.diagramCommandBringToFrontBarButtonItem1.Id = 39
             Me.diagramCommandBringToFrontBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandBringToFrontBarButtonItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandBringToFrontBarButtonItem1.ImageOptions.Image")), System.Drawing.Image)
             Me.diagramCommandBringToFrontBarButtonItem1.Name = "diagramCommandBringToFrontBarButtonItem1"
             ' 
             ' diagramCommandSendBackwardBarButtonItem1
             ' 
             Me.diagramCommandSendBackwardBarButtonItem1.Id = 40
             Me.diagramCommandSendBackwardBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandSendBackwardBarButtonItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandSendBackwardBarButtonItem1.ImageOptions.Image")), System.Drawing.Image)
             Me.diagramCommandSendBackwardBarButtonItem1.Name = "diagramCommandSendBackwardBarButtonItem1"
             ' 
             ' diagramCommandSendToBackBarButtonItem1
             ' 
             Me.diagramCommandSendToBackBarButtonItem1.Id = 41
             Me.diagramCommandSendToBackBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandSendToBackBarButtonItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandSendToBackBarButtonItem1.ImageOptions.Image")), System.Drawing.Image)
             Me.diagramCommandSendToBackBarButtonItem1.Name = "diagramCommandSendToBackBarButtonItem1"
             ' 
             ' diagramCommandRotate_Right90BarButtonItem1
             ' 
             Me.diagramCommandRotate_Right90BarButtonItem1.Id = 47
             Me.diagramCommandRotate_Right90BarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandRotate_Right90BarButtonItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandRotate_Right90BarButtonItem1.ImageOptions.Image")), System.Drawing.Image)
             Me.diagramCommandRotate_Right90BarButtonItem1.Name = "diagramCommandRotate_Right90BarButtonItem1"
             ' 
             ' diagramCommandRotate_Left90BarButtonItem1
             ' 
             Me.diagramCommandRotate_Left90BarButtonItem1.Id = 48
             Me.diagramCommandRotate_Left90BarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandRotate_Left90BarButtonItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandRotate_Left90BarButtonItem1.ImageOptions.Image")), System.Drawing.Image)
             Me.diagramCommandRotate_Left90BarButtonItem1.Name = "diagramCommandRotate_Left90BarButtonItem1"
             ' 
             ' diagramCommandFlipImage_VerticalBarButtonItem1
             ' 
             Me.diagramCommandFlipImage_VerticalBarButtonItem1.Id = 49
             Me.diagramCommandFlipImage_VerticalBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandFlipImage_VerticalBarButtonItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandFlipImage_VerticalBarButtonItem1.ImageOptions.Image")), System.Drawing.Image)
             Me.diagramCommandFlipImage_VerticalBarButtonItem1.Name = "diagramCommandFlipImage_VerticalBarButtonItem1"
             ' 
             ' diagramCommandFlipImage_HorizontalBarButtonItem1
             ' 
             Me.diagramCommandFlipImage_HorizontalBarButtonItem1.Id = 50
             Me.diagramCommandFlipImage_HorizontalBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandFlipImage_HorizontalBarButtonItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandFlipImage_HorizontalBarButtonItem1.ImageOptions.Image")), System.Drawing.Image)
             Me.diagramCommandFlipImage_HorizontalBarButtonItem1.Name = "diagramCommandFlipImage_HorizontalBarButtonItem1"
             ' 
             ' diagramCommandSetSelectedImagesStretchMode_StretchBarCheckItem1
             ' 
             Me.diagramCommandSetSelectedImagesStretchMode_StretchBarCheckItem1.Id = 51
             Me.diagramCommandSetSelectedImagesStretchMode_StretchBarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandSetSelectedImagesStretchMode_StretchBarCheckItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandSetSelectedImagesStretchMode_StretchBarCheckItem1.ImageOptions.Imag" & "e")), System.Drawing.Image)
             Me.diagramCommandSetSelectedImagesStretchMode_StretchBarCheckItem1.Name = "diagramCommandSetSelectedImagesStretchMode_StretchBarCheckItem1"
             ' 
             ' diagramCommandSetSelectedImagesStretchMode_UniformBarCheckItem1
             ' 
             Me.diagramCommandSetSelectedImagesStretchMode_UniformBarCheckItem1.Id = 52
             Me.diagramCommandSetSelectedImagesStretchMode_UniformBarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandSetSelectedImagesStretchMode_UniformBarCheckItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandSetSelectedImagesStretchMode_UniformBarCheckItem1.ImageOptions.Imag" & "e")), System.Drawing.Image)
             Me.diagramCommandSetSelectedImagesStretchMode_UniformBarCheckItem1.Name = "diagramCommandSetSelectedImagesStretchMode_UniformBarCheckItem1"
             ' 
             ' diagramCommandSetSelectedImagesStretchMode_UniformToFillBarCheckItem1
             ' 
             Me.diagramCommandSetSelectedImagesStretchMode_UniformToFillBarCheckItem1.Id = 53
             Me.diagramCommandSetSelectedImagesStretchMode_UniformToFillBarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandSetSelectedImagesStretchMode_UniformToFillBarCheckItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandSetSelectedImagesStretchMode_UniformToFillBarCheckItem1.ImageOption" & "s.Image")), System.Drawing.Image)
             Me.diagramCommandSetSelectedImagesStretchMode_UniformToFillBarCheckItem1.Name = "diagramCommandSetSelectedImagesStretchMode_UniformToFillBarCheckItem1"
             ' 
             ' diagramCommandImageToolsSetImageScale_0_25BarCheckItem1
@@ -890,8 +846,6 @@ Namespace DevExpress.XtraDiagram.Demos
             ' 
             Me.diagramCommandFitToPageBarButtonItem1.Id = 67
             Me.diagramCommandFitToPageBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandFitToPageBarButtonItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandFitToPageBarButtonItem1.ImageOptions.Image")), System.Drawing.Image)
-            Me.diagramCommandFitToPageBarButtonItem1.ImageOptions.LargeImage = CType((resources.GetObject("diagramCommandFitToPageBarButtonItem1.ImageOptions.LargeImage")), System.Drawing.Image)
             Me.diagramCommandFitToPageBarButtonItem1.Name = "diagramCommandFitToPageBarButtonItem1"
             Me.diagramCommandFitToPageBarButtonItem1.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithText
             ' 
@@ -899,8 +853,6 @@ Namespace DevExpress.XtraDiagram.Demos
             ' 
             Me.diagramCommandFitToWidthBarButtonItem1.Id = 68
             Me.diagramCommandFitToWidthBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandFitToWidthBarButtonItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandFitToWidthBarButtonItem1.ImageOptions.Image")), System.Drawing.Image)
-            Me.diagramCommandFitToWidthBarButtonItem1.ImageOptions.LargeImage = CType((resources.GetObject("diagramCommandFitToWidthBarButtonItem1.ImageOptions.LargeImage")), System.Drawing.Image)
             Me.diagramCommandFitToWidthBarButtonItem1.Name = "diagramCommandFitToWidthBarButtonItem1"
             Me.diagramCommandFitToWidthBarButtonItem1.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithText
             ' 
@@ -908,8 +860,6 @@ Namespace DevExpress.XtraDiagram.Demos
             ' 
             Me.diagramCommandPageOrientation_HorizontalBarCheckItem1.Id = 72
             Me.diagramCommandPageOrientation_HorizontalBarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandPageOrientation_HorizontalBarCheckItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandPageOrientation_HorizontalBarCheckItem1.ImageOptions.Image")), System.Drawing.Image)
-            Me.diagramCommandPageOrientation_HorizontalBarCheckItem1.ImageOptions.LargeImage = CType((resources.GetObject("diagramCommandPageOrientation_HorizontalBarCheckItem1.ImageOptions.LargeImage")), System.Drawing.Image)
             Me.diagramCommandPageOrientation_HorizontalBarCheckItem1.Name = "diagramCommandPageOrientation_HorizontalBarCheckItem1"
             toolTipTitleItem23.Text = "Landscape"
             superToolTip23.Items.Add(toolTipTitleItem23)
@@ -919,8 +869,6 @@ Namespace DevExpress.XtraDiagram.Demos
             ' 
             Me.diagramCommandPageOrientation_VerticalBarCheckItem1.Id = 73
             Me.diagramCommandPageOrientation_VerticalBarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandPageOrientation_VerticalBarCheckItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandPageOrientation_VerticalBarCheckItem1.ImageOptions.Image")), System.Drawing.Image)
-            Me.diagramCommandPageOrientation_VerticalBarCheckItem1.ImageOptions.LargeImage = CType((resources.GetObject("diagramCommandPageOrientation_VerticalBarCheckItem1.ImageOptions.LargeImage")), System.Drawing.Image)
             Me.diagramCommandPageOrientation_VerticalBarCheckItem1.Name = "diagramCommandPageOrientation_VerticalBarCheckItem1"
             toolTipTitleItem24.Text = "Portrait"
             superToolTip24.Items.Add(toolTipTitleItem24)
@@ -931,8 +879,6 @@ Namespace DevExpress.XtraDiagram.Demos
             Me.diagramCommandPageSize_LetterBarCheckItem1.AllowHtmlText = DevExpress.Utils.DefaultBoolean.[True]
             Me.diagramCommandPageSize_LetterBarCheckItem1.Id = 74
             Me.diagramCommandPageSize_LetterBarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandPageSize_LetterBarCheckItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandPageSize_LetterBarCheckItem1.ImageOptions.Image")), System.Drawing.Image)
-            Me.diagramCommandPageSize_LetterBarCheckItem1.ImageOptions.LargeImage = CType((resources.GetObject("diagramCommandPageSize_LetterBarCheckItem1.ImageOptions.LargeImage")), System.Drawing.Image)
             Me.diagramCommandPageSize_LetterBarCheckItem1.ItemInMenuAppearance.Normal.Options.UseTextOptions = True
             Me.diagramCommandPageSize_LetterBarCheckItem1.ItemInMenuAppearance.Normal.TextOptions.WordWrap = DevExpress.Utils.WordWrap.Wrap
             Me.diagramCommandPageSize_LetterBarCheckItem1.ItemInMenuAppearance.Pressed.Options.UseTextOptions = True
@@ -948,8 +894,6 @@ Namespace DevExpress.XtraDiagram.Demos
             Me.diagramCommandPageSize_TabloidBarCheckItem1.AllowHtmlText = DevExpress.Utils.DefaultBoolean.[True]
             Me.diagramCommandPageSize_TabloidBarCheckItem1.Id = 75
             Me.diagramCommandPageSize_TabloidBarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandPageSize_TabloidBarCheckItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandPageSize_TabloidBarCheckItem1.ImageOptions.Image")), System.Drawing.Image)
-            Me.diagramCommandPageSize_TabloidBarCheckItem1.ImageOptions.LargeImage = CType((resources.GetObject("diagramCommandPageSize_TabloidBarCheckItem1.ImageOptions.LargeImage")), System.Drawing.Image)
             Me.diagramCommandPageSize_TabloidBarCheckItem1.ItemInMenuAppearance.Normal.Options.UseTextOptions = True
             Me.diagramCommandPageSize_TabloidBarCheckItem1.ItemInMenuAppearance.Normal.TextOptions.WordWrap = DevExpress.Utils.WordWrap.Wrap
             Me.diagramCommandPageSize_TabloidBarCheckItem1.ItemInMenuAppearance.Pressed.Options.UseTextOptions = True
@@ -965,8 +909,6 @@ Namespace DevExpress.XtraDiagram.Demos
             Me.diagramCommandPageSize_LegalBarCheckItem1.AllowHtmlText = DevExpress.Utils.DefaultBoolean.[True]
             Me.diagramCommandPageSize_LegalBarCheckItem1.Id = 76
             Me.diagramCommandPageSize_LegalBarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandPageSize_LegalBarCheckItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandPageSize_LegalBarCheckItem1.ImageOptions.Image")), System.Drawing.Image)
-            Me.diagramCommandPageSize_LegalBarCheckItem1.ImageOptions.LargeImage = CType((resources.GetObject("diagramCommandPageSize_LegalBarCheckItem1.ImageOptions.LargeImage")), System.Drawing.Image)
             Me.diagramCommandPageSize_LegalBarCheckItem1.ItemInMenuAppearance.Normal.Options.UseTextOptions = True
             Me.diagramCommandPageSize_LegalBarCheckItem1.ItemInMenuAppearance.Normal.TextOptions.WordWrap = DevExpress.Utils.WordWrap.Wrap
             Me.diagramCommandPageSize_LegalBarCheckItem1.ItemInMenuAppearance.Pressed.Options.UseTextOptions = True
@@ -982,8 +924,6 @@ Namespace DevExpress.XtraDiagram.Demos
             Me.diagramCommandPageSize_StatementBarCheckItem1.AllowHtmlText = DevExpress.Utils.DefaultBoolean.[True]
             Me.diagramCommandPageSize_StatementBarCheckItem1.Id = 77
             Me.diagramCommandPageSize_StatementBarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandPageSize_StatementBarCheckItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandPageSize_StatementBarCheckItem1.ImageOptions.Image")), System.Drawing.Image)
-            Me.diagramCommandPageSize_StatementBarCheckItem1.ImageOptions.LargeImage = CType((resources.GetObject("diagramCommandPageSize_StatementBarCheckItem1.ImageOptions.LargeImage")), System.Drawing.Image)
             Me.diagramCommandPageSize_StatementBarCheckItem1.ItemInMenuAppearance.Normal.Options.UseTextOptions = True
             Me.diagramCommandPageSize_StatementBarCheckItem1.ItemInMenuAppearance.Normal.TextOptions.WordWrap = DevExpress.Utils.WordWrap.Wrap
             Me.diagramCommandPageSize_StatementBarCheckItem1.ItemInMenuAppearance.Pressed.Options.UseTextOptions = True
@@ -999,8 +939,6 @@ Namespace DevExpress.XtraDiagram.Demos
             Me.diagramCommandPageSize_ExecutiveBarCheckItem1.AllowHtmlText = DevExpress.Utils.DefaultBoolean.[True]
             Me.diagramCommandPageSize_ExecutiveBarCheckItem1.Id = 78
             Me.diagramCommandPageSize_ExecutiveBarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandPageSize_ExecutiveBarCheckItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandPageSize_ExecutiveBarCheckItem1.ImageOptions.Image")), System.Drawing.Image)
-            Me.diagramCommandPageSize_ExecutiveBarCheckItem1.ImageOptions.LargeImage = CType((resources.GetObject("diagramCommandPageSize_ExecutiveBarCheckItem1.ImageOptions.LargeImage")), System.Drawing.Image)
             Me.diagramCommandPageSize_ExecutiveBarCheckItem1.ItemInMenuAppearance.Normal.Options.UseTextOptions = True
             Me.diagramCommandPageSize_ExecutiveBarCheckItem1.ItemInMenuAppearance.Normal.TextOptions.WordWrap = DevExpress.Utils.WordWrap.Wrap
             Me.diagramCommandPageSize_ExecutiveBarCheckItem1.ItemInMenuAppearance.Pressed.Options.UseTextOptions = True
@@ -1016,8 +954,6 @@ Namespace DevExpress.XtraDiagram.Demos
             Me.diagramCommandPageSize_A3BarCheckItem1.AllowHtmlText = DevExpress.Utils.DefaultBoolean.[True]
             Me.diagramCommandPageSize_A3BarCheckItem1.Id = 79
             Me.diagramCommandPageSize_A3BarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandPageSize_A3BarCheckItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandPageSize_A3BarCheckItem1.ImageOptions.Image")), System.Drawing.Image)
-            Me.diagramCommandPageSize_A3BarCheckItem1.ImageOptions.LargeImage = CType((resources.GetObject("diagramCommandPageSize_A3BarCheckItem1.ImageOptions.LargeImage")), System.Drawing.Image)
             Me.diagramCommandPageSize_A3BarCheckItem1.ItemInMenuAppearance.Normal.Options.UseTextOptions = True
             Me.diagramCommandPageSize_A3BarCheckItem1.ItemInMenuAppearance.Normal.TextOptions.WordWrap = DevExpress.Utils.WordWrap.Wrap
             Me.diagramCommandPageSize_A3BarCheckItem1.ItemInMenuAppearance.Pressed.Options.UseTextOptions = True
@@ -1033,8 +969,6 @@ Namespace DevExpress.XtraDiagram.Demos
             Me.diagramCommandPageSize_A4BarCheckItem1.AllowHtmlText = DevExpress.Utils.DefaultBoolean.[True]
             Me.diagramCommandPageSize_A4BarCheckItem1.Id = 80
             Me.diagramCommandPageSize_A4BarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandPageSize_A4BarCheckItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandPageSize_A4BarCheckItem1.ImageOptions.Image")), System.Drawing.Image)
-            Me.diagramCommandPageSize_A4BarCheckItem1.ImageOptions.LargeImage = CType((resources.GetObject("diagramCommandPageSize_A4BarCheckItem1.ImageOptions.LargeImage")), System.Drawing.Image)
             Me.diagramCommandPageSize_A4BarCheckItem1.ItemInMenuAppearance.Normal.Options.UseTextOptions = True
             Me.diagramCommandPageSize_A4BarCheckItem1.ItemInMenuAppearance.Normal.TextOptions.WordWrap = DevExpress.Utils.WordWrap.Wrap
             Me.diagramCommandPageSize_A4BarCheckItem1.ItemInMenuAppearance.Pressed.Options.UseTextOptions = True
@@ -1050,8 +984,6 @@ Namespace DevExpress.XtraDiagram.Demos
             Me.diagramCommandPageSize_A5BarCheckItem1.AllowHtmlText = DevExpress.Utils.DefaultBoolean.[True]
             Me.diagramCommandPageSize_A5BarCheckItem1.Id = 81
             Me.diagramCommandPageSize_A5BarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandPageSize_A5BarCheckItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandPageSize_A5BarCheckItem1.ImageOptions.Image")), System.Drawing.Image)
-            Me.diagramCommandPageSize_A5BarCheckItem1.ImageOptions.LargeImage = CType((resources.GetObject("diagramCommandPageSize_A5BarCheckItem1.ImageOptions.LargeImage")), System.Drawing.Image)
             Me.diagramCommandPageSize_A5BarCheckItem1.ItemInMenuAppearance.Normal.Options.UseTextOptions = True
             Me.diagramCommandPageSize_A5BarCheckItem1.ItemInMenuAppearance.Normal.TextOptions.WordWrap = DevExpress.Utils.WordWrap.Wrap
             Me.diagramCommandPageSize_A5BarCheckItem1.ItemInMenuAppearance.Pressed.Options.UseTextOptions = True
@@ -1067,8 +999,6 @@ Namespace DevExpress.XtraDiagram.Demos
             Me.diagramCommandPageSize_B4BarCheckItem1.AllowHtmlText = DevExpress.Utils.DefaultBoolean.[True]
             Me.diagramCommandPageSize_B4BarCheckItem1.Id = 82
             Me.diagramCommandPageSize_B4BarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandPageSize_B4BarCheckItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandPageSize_B4BarCheckItem1.ImageOptions.Image")), System.Drawing.Image)
-            Me.diagramCommandPageSize_B4BarCheckItem1.ImageOptions.LargeImage = CType((resources.GetObject("diagramCommandPageSize_B4BarCheckItem1.ImageOptions.LargeImage")), System.Drawing.Image)
             Me.diagramCommandPageSize_B4BarCheckItem1.ItemInMenuAppearance.Normal.Options.UseTextOptions = True
             Me.diagramCommandPageSize_B4BarCheckItem1.ItemInMenuAppearance.Normal.TextOptions.WordWrap = DevExpress.Utils.WordWrap.Wrap
             Me.diagramCommandPageSize_B4BarCheckItem1.ItemInMenuAppearance.Pressed.Options.UseTextOptions = True
@@ -1084,8 +1014,6 @@ Namespace DevExpress.XtraDiagram.Demos
             Me.diagramCommandPageSize_B5BarCheckItem1.AllowHtmlText = DevExpress.Utils.DefaultBoolean.[True]
             Me.diagramCommandPageSize_B5BarCheckItem1.Id = 83
             Me.diagramCommandPageSize_B5BarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandPageSize_B5BarCheckItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandPageSize_B5BarCheckItem1.ImageOptions.Image")), System.Drawing.Image)
-            Me.diagramCommandPageSize_B5BarCheckItem1.ImageOptions.LargeImage = CType((resources.GetObject("diagramCommandPageSize_B5BarCheckItem1.ImageOptions.LargeImage")), System.Drawing.Image)
             Me.diagramCommandPageSize_B5BarCheckItem1.ItemInMenuAppearance.Normal.Options.UseTextOptions = True
             Me.diagramCommandPageSize_B5BarCheckItem1.ItemInMenuAppearance.Normal.TextOptions.WordWrap = DevExpress.Utils.WordWrap.Wrap
             Me.diagramCommandPageSize_B5BarCheckItem1.ItemInMenuAppearance.Pressed.Options.UseTextOptions = True
@@ -1100,8 +1028,6 @@ Namespace DevExpress.XtraDiagram.Demos
             ' 
             Me.diagramCommandFitToDrawingBarButtonItem1.Id = 84
             Me.diagramCommandFitToDrawingBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandFitToDrawingBarButtonItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandFitToDrawingBarButtonItem1.ImageOptions.Image")), System.Drawing.Image)
-            Me.diagramCommandFitToDrawingBarButtonItem1.ImageOptions.LargeImage = CType((resources.GetObject("diagramCommandFitToDrawingBarButtonItem1.ImageOptions.LargeImage")), System.Drawing.Image)
             Me.diagramCommandFitToDrawingBarButtonItem1.Name = "diagramCommandFitToDrawingBarButtonItem1"
             Me.diagramCommandFitToDrawingBarButtonItem1.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithText
             ' 
@@ -1115,24 +1041,18 @@ Namespace DevExpress.XtraDiagram.Demos
             ' 
             Me.diagramCommandAutoSize_NoneBarCheckItem1.Id = 86
             Me.diagramCommandAutoSize_NoneBarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandAutoSize_NoneBarCheckItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandAutoSize_NoneBarCheckItem1.ImageOptions.Image")), System.Drawing.Image)
-            Me.diagramCommandAutoSize_NoneBarCheckItem1.ImageOptions.LargeImage = CType((resources.GetObject("diagramCommandAutoSize_NoneBarCheckItem1.ImageOptions.LargeImage")), System.Drawing.Image)
             Me.diagramCommandAutoSize_NoneBarCheckItem1.Name = "diagramCommandAutoSize_NoneBarCheckItem1"
             ' 
             ' diagramCommandAutoSize_AutoSizeBarCheckItem1
             ' 
             Me.diagramCommandAutoSize_AutoSizeBarCheckItem1.Id = 87
             Me.diagramCommandAutoSize_AutoSizeBarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandAutoSize_AutoSizeBarCheckItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandAutoSize_AutoSizeBarCheckItem1.ImageOptions.Image")), System.Drawing.Image)
-            Me.diagramCommandAutoSize_AutoSizeBarCheckItem1.ImageOptions.LargeImage = CType((resources.GetObject("diagramCommandAutoSize_AutoSizeBarCheckItem1.ImageOptions.LargeImage")), System.Drawing.Image)
             Me.diagramCommandAutoSize_AutoSizeBarCheckItem1.Name = "diagramCommandAutoSize_AutoSizeBarCheckItem1"
             ' 
             ' diagramCommandAutoSize_FillBarCheckItem1
             ' 
             Me.diagramCommandAutoSize_FillBarCheckItem1.Id = 88
             Me.diagramCommandAutoSize_FillBarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandAutoSize_FillBarCheckItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandAutoSize_FillBarCheckItem1.ImageOptions.Image")), System.Drawing.Image)
-            Me.diagramCommandAutoSize_FillBarCheckItem1.ImageOptions.LargeImage = CType((resources.GetObject("diagramCommandAutoSize_FillBarCheckItem1.ImageOptions.LargeImage")), System.Drawing.Image)
             Me.diagramCommandAutoSize_FillBarCheckItem1.Name = "diagramCommandAutoSize_FillBarCheckItem1"
             ' 
             ' diagramCommandThemesBarGalleryItem1
@@ -1151,8 +1071,6 @@ Namespace DevExpress.XtraDiagram.Demos
             ' 
             Me.diagramCommandReLayoutBarDropDownItem1.Id = 92
             Me.diagramCommandReLayoutBarDropDownItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandReLayoutBarDropDownItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandReLayoutBarDropDownItem1.ImageOptions.Image")), System.Drawing.Image)
-            Me.diagramCommandReLayoutBarDropDownItem1.ImageOptions.LargeImage = CType((resources.GetObject("diagramCommandReLayoutBarDropDownItem1.ImageOptions.LargeImage")), System.Drawing.Image)
             Me.diagramCommandReLayoutBarDropDownItem1.LinksPersistInfo.AddRange(New DevExpress.XtraBars.LinkPersistInfo() {New DevExpress.XtraBars.LinkPersistInfo(Me.diagramReLayoutTreeBarHeaderItem1), New DevExpress.XtraBars.LinkPersistInfo(Me.diagramCommandTreeLayout_DownBarButtonItem1), New DevExpress.XtraBars.LinkPersistInfo(Me.diagramCommandTreeLayout_UpBarButtonItem1), New DevExpress.XtraBars.LinkPersistInfo(Me.diagramCommandTreeLayout_RightBarButtonItem1), New DevExpress.XtraBars.LinkPersistInfo(Me.diagramCommandTreeLayout_LeftBarButtonItem1), New DevExpress.XtraBars.LinkPersistInfo(Me.diagramReLayoutTipOverTreeHeaderBarHeaderItem1), New DevExpress.XtraBars.LinkPersistInfo(Me.diagramCommandTipOverTreeLayout_LeftToRightBarButtonItem1), New DevExpress.XtraBars.LinkPersistInfo(Me.diagramCommandTipOverTreeLayout_RightToLeftBarButtonItem1), New DevExpress.XtraBars.LinkPersistInfo(Me.diagramReLayoutSugiyamaBarHeaderItem1), New DevExpress.XtraBars.LinkPersistInfo(Me.diagramCommandSugiyamaLayout_DownBarButtonItem1), New DevExpress.XtraBars.LinkPersistInfo(Me.diagramCommandSugiyamaLayout_UpBarButtonItem1), New DevExpress.XtraBars.LinkPersistInfo(Me.diagramCommandSugiyamaLayout_RightBarButtonItem1), New DevExpress.XtraBars.LinkPersistInfo(Me.diagramCommandSugiyamaLayout_LeftBarButtonItem1), New DevExpress.XtraBars.LinkPersistInfo(Me.diagramReLayoutCircularHeaderBarHeaderItem1), New DevExpress.XtraBars.LinkPersistInfo(Me.diagramCommandCircularLayoutBarButtonItem1)})
             Me.diagramCommandReLayoutBarDropDownItem1.MultiColumn = DevExpress.Utils.DefaultBoolean.[True]
             Me.diagramCommandReLayoutBarDropDownItem1.Name = "diagramCommandReLayoutBarDropDownItem1"
@@ -1166,32 +1084,24 @@ Namespace DevExpress.XtraDiagram.Demos
             ' 
             Me.diagramCommandTreeLayout_DownBarButtonItem1.Id = 94
             Me.diagramCommandTreeLayout_DownBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandTreeLayout_DownBarButtonItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandTreeLayout_DownBarButtonItem1.ImageOptions.Image")), System.Drawing.Image)
-            Me.diagramCommandTreeLayout_DownBarButtonItem1.ImageOptions.LargeImage = CType((resources.GetObject("diagramCommandTreeLayout_DownBarButtonItem1.ImageOptions.LargeImage")), System.Drawing.Image)
             Me.diagramCommandTreeLayout_DownBarButtonItem1.Name = "diagramCommandTreeLayout_DownBarButtonItem1"
             ' 
             ' diagramCommandTreeLayout_UpBarButtonItem1
             ' 
             Me.diagramCommandTreeLayout_UpBarButtonItem1.Id = 95
             Me.diagramCommandTreeLayout_UpBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandTreeLayout_UpBarButtonItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandTreeLayout_UpBarButtonItem1.ImageOptions.Image")), System.Drawing.Image)
-            Me.diagramCommandTreeLayout_UpBarButtonItem1.ImageOptions.LargeImage = CType((resources.GetObject("diagramCommandTreeLayout_UpBarButtonItem1.ImageOptions.LargeImage")), System.Drawing.Image)
             Me.diagramCommandTreeLayout_UpBarButtonItem1.Name = "diagramCommandTreeLayout_UpBarButtonItem1"
             ' 
             ' diagramCommandTreeLayout_RightBarButtonItem1
             ' 
             Me.diagramCommandTreeLayout_RightBarButtonItem1.Id = 96
             Me.diagramCommandTreeLayout_RightBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandTreeLayout_RightBarButtonItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandTreeLayout_RightBarButtonItem1.ImageOptions.Image")), System.Drawing.Image)
-            Me.diagramCommandTreeLayout_RightBarButtonItem1.ImageOptions.LargeImage = CType((resources.GetObject("diagramCommandTreeLayout_RightBarButtonItem1.ImageOptions.LargeImage")), System.Drawing.Image)
             Me.diagramCommandTreeLayout_RightBarButtonItem1.Name = "diagramCommandTreeLayout_RightBarButtonItem1"
             ' 
             ' diagramCommandTreeLayout_LeftBarButtonItem1
             ' 
             Me.diagramCommandTreeLayout_LeftBarButtonItem1.Id = 97
             Me.diagramCommandTreeLayout_LeftBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandTreeLayout_LeftBarButtonItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandTreeLayout_LeftBarButtonItem1.ImageOptions.Image")), System.Drawing.Image)
-            Me.diagramCommandTreeLayout_LeftBarButtonItem1.ImageOptions.LargeImage = CType((resources.GetObject("diagramCommandTreeLayout_LeftBarButtonItem1.ImageOptions.LargeImage")), System.Drawing.Image)
             Me.diagramCommandTreeLayout_LeftBarButtonItem1.Name = "diagramCommandTreeLayout_LeftBarButtonItem1"
             ' 
             ' diagramReLayoutTipOverTreeHeaderBarHeaderItem1
@@ -1203,16 +1113,12 @@ Namespace DevExpress.XtraDiagram.Demos
             ' 
             Me.diagramCommandTipOverTreeLayout_LeftToRightBarButtonItem1.Id = 99
             Me.diagramCommandTipOverTreeLayout_LeftToRightBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandTipOverTreeLayout_LeftToRightBarButtonItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandTipOverTreeLayout_LeftToRightBarButtonItem1.ImageOptions.Image")), System.Drawing.Image)
-            Me.diagramCommandTipOverTreeLayout_LeftToRightBarButtonItem1.ImageOptions.LargeImage = CType((resources.GetObject("diagramCommandTipOverTreeLayout_LeftToRightBarButtonItem1.ImageOptions.LargeImage" & "")), System.Drawing.Image)
             Me.diagramCommandTipOverTreeLayout_LeftToRightBarButtonItem1.Name = "diagramCommandTipOverTreeLayout_LeftToRightBarButtonItem1"
             ' 
             ' diagramCommandTipOverTreeLayout_RightToLeftBarButtonItem1
             ' 
             Me.diagramCommandTipOverTreeLayout_RightToLeftBarButtonItem1.Id = 100
             Me.diagramCommandTipOverTreeLayout_RightToLeftBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandTipOverTreeLayout_RightToLeftBarButtonItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandTipOverTreeLayout_RightToLeftBarButtonItem1.ImageOptions.Image")), System.Drawing.Image)
-            Me.diagramCommandTipOverTreeLayout_RightToLeftBarButtonItem1.ImageOptions.LargeImage = CType((resources.GetObject("diagramCommandTipOverTreeLayout_RightToLeftBarButtonItem1.ImageOptions.LargeImage" & "")), System.Drawing.Image)
             Me.diagramCommandTipOverTreeLayout_RightToLeftBarButtonItem1.Name = "diagramCommandTipOverTreeLayout_RightToLeftBarButtonItem1"
             ' 
             ' diagramReLayoutSugiyamaBarHeaderItem1
@@ -1224,32 +1130,24 @@ Namespace DevExpress.XtraDiagram.Demos
             ' 
             Me.diagramCommandSugiyamaLayout_DownBarButtonItem1.Id = 102
             Me.diagramCommandSugiyamaLayout_DownBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandSugiyamaLayout_DownBarButtonItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandSugiyamaLayout_DownBarButtonItem1.ImageOptions.Image")), System.Drawing.Image)
-            Me.diagramCommandSugiyamaLayout_DownBarButtonItem1.ImageOptions.LargeImage = CType((resources.GetObject("diagramCommandSugiyamaLayout_DownBarButtonItem1.ImageOptions.LargeImage")), System.Drawing.Image)
             Me.diagramCommandSugiyamaLayout_DownBarButtonItem1.Name = "diagramCommandSugiyamaLayout_DownBarButtonItem1"
             ' 
             ' diagramCommandSugiyamaLayout_UpBarButtonItem1
             ' 
             Me.diagramCommandSugiyamaLayout_UpBarButtonItem1.Id = 103
             Me.diagramCommandSugiyamaLayout_UpBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandSugiyamaLayout_UpBarButtonItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandSugiyamaLayout_UpBarButtonItem1.ImageOptions.Image")), System.Drawing.Image)
-            Me.diagramCommandSugiyamaLayout_UpBarButtonItem1.ImageOptions.LargeImage = CType((resources.GetObject("diagramCommandSugiyamaLayout_UpBarButtonItem1.ImageOptions.LargeImage")), System.Drawing.Image)
             Me.diagramCommandSugiyamaLayout_UpBarButtonItem1.Name = "diagramCommandSugiyamaLayout_UpBarButtonItem1"
             ' 
             ' diagramCommandSugiyamaLayout_RightBarButtonItem1
             ' 
             Me.diagramCommandSugiyamaLayout_RightBarButtonItem1.Id = 104
             Me.diagramCommandSugiyamaLayout_RightBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandSugiyamaLayout_RightBarButtonItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandSugiyamaLayout_RightBarButtonItem1.ImageOptions.Image")), System.Drawing.Image)
-            Me.diagramCommandSugiyamaLayout_RightBarButtonItem1.ImageOptions.LargeImage = CType((resources.GetObject("diagramCommandSugiyamaLayout_RightBarButtonItem1.ImageOptions.LargeImage")), System.Drawing.Image)
             Me.diagramCommandSugiyamaLayout_RightBarButtonItem1.Name = "diagramCommandSugiyamaLayout_RightBarButtonItem1"
             ' 
             ' diagramCommandSugiyamaLayout_LeftBarButtonItem1
             ' 
             Me.diagramCommandSugiyamaLayout_LeftBarButtonItem1.Id = 105
             Me.diagramCommandSugiyamaLayout_LeftBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandSugiyamaLayout_LeftBarButtonItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandSugiyamaLayout_LeftBarButtonItem1.ImageOptions.Image")), System.Drawing.Image)
-            Me.diagramCommandSugiyamaLayout_LeftBarButtonItem1.ImageOptions.LargeImage = CType((resources.GetObject("diagramCommandSugiyamaLayout_LeftBarButtonItem1.ImageOptions.LargeImage")), System.Drawing.Image)
             Me.diagramCommandSugiyamaLayout_LeftBarButtonItem1.Name = "diagramCommandSugiyamaLayout_LeftBarButtonItem1"
             ' 
             ' diagramReLayoutCircularHeaderBarHeaderItem1
@@ -1261,8 +1159,6 @@ Namespace DevExpress.XtraDiagram.Demos
             ' 
             Me.diagramCommandCircularLayoutBarButtonItem1.Id = 107
             Me.diagramCommandCircularLayoutBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandCircularLayoutBarButtonItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandCircularLayoutBarButtonItem1.ImageOptions.Image")), System.Drawing.Image)
-            Me.diagramCommandCircularLayoutBarButtonItem1.ImageOptions.LargeImage = CType((resources.GetObject("diagramCommandCircularLayoutBarButtonItem1.ImageOptions.LargeImage")), System.Drawing.Image)
             Me.diagramCommandCircularLayoutBarButtonItem1.Name = "diagramCommandCircularLayoutBarButtonItem1"
             ' 
             ' diagramCommandFontFamilyBarEditItem1
@@ -1297,7 +1193,6 @@ Namespace DevExpress.XtraDiagram.Demos
             ' 
             Me.diagramCommandIncreaseFontSizeBarButtonItem1.Id = 119
             Me.diagramCommandIncreaseFontSizeBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandIncreaseFontSizeBarButtonItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandIncreaseFontSizeBarButtonItem1.ImageOptions.Image")), System.Drawing.Image)
             Me.diagramCommandIncreaseFontSizeBarButtonItem1.Name = "diagramCommandIncreaseFontSizeBarButtonItem1"
             Me.diagramCommandIncreaseFontSizeBarButtonItem1.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithoutText
             ' 
@@ -1305,7 +1200,6 @@ Namespace DevExpress.XtraDiagram.Demos
             ' 
             Me.diagramCommandDecreaseFontSizeBarButtonItem1.Id = 120
             Me.diagramCommandDecreaseFontSizeBarButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandDecreaseFontSizeBarButtonItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandDecreaseFontSizeBarButtonItem1.ImageOptions.Image")), System.Drawing.Image)
             Me.diagramCommandDecreaseFontSizeBarButtonItem1.Name = "diagramCommandDecreaseFontSizeBarButtonItem1"
             Me.diagramCommandDecreaseFontSizeBarButtonItem1.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithoutText
             ' 
@@ -1313,7 +1207,6 @@ Namespace DevExpress.XtraDiagram.Demos
             ' 
             Me.diagramCommandToggleFontBoldBarCheckItem1.Id = 121
             Me.diagramCommandToggleFontBoldBarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandToggleFontBoldBarCheckItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandToggleFontBoldBarCheckItem1.ImageOptions.Image")), System.Drawing.Image)
             Me.diagramCommandToggleFontBoldBarCheckItem1.Name = "diagramCommandToggleFontBoldBarCheckItem1"
             Me.diagramCommandToggleFontBoldBarCheckItem1.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithoutText
             ' 
@@ -1321,7 +1214,6 @@ Namespace DevExpress.XtraDiagram.Demos
             ' 
             Me.diagramCommandToggleFontItalicBarCheckItem1.Id = 122
             Me.diagramCommandToggleFontItalicBarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandToggleFontItalicBarCheckItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandToggleFontItalicBarCheckItem1.ImageOptions.Image")), System.Drawing.Image)
             Me.diagramCommandToggleFontItalicBarCheckItem1.Name = "diagramCommandToggleFontItalicBarCheckItem1"
             Me.diagramCommandToggleFontItalicBarCheckItem1.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithoutText
             ' 
@@ -1329,7 +1221,6 @@ Namespace DevExpress.XtraDiagram.Demos
             ' 
             Me.diagramCommandToggleFontUnderlineBarCheckItem1.Id = 123
             Me.diagramCommandToggleFontUnderlineBarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandToggleFontUnderlineBarCheckItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandToggleFontUnderlineBarCheckItem1.ImageOptions.Image")), System.Drawing.Image)
             Me.diagramCommandToggleFontUnderlineBarCheckItem1.Name = "diagramCommandToggleFontUnderlineBarCheckItem1"
             Me.diagramCommandToggleFontUnderlineBarCheckItem1.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithoutText
             ' 
@@ -1337,7 +1228,6 @@ Namespace DevExpress.XtraDiagram.Demos
             ' 
             Me.diagramCommandToggleFontStrikethroughBarCheckItem1.Id = 124
             Me.diagramCommandToggleFontStrikethroughBarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandToggleFontStrikethroughBarCheckItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandToggleFontStrikethroughBarCheckItem1.ImageOptions.Image")), System.Drawing.Image)
             Me.diagramCommandToggleFontStrikethroughBarCheckItem1.Name = "diagramCommandToggleFontStrikethroughBarCheckItem1"
             Me.diagramCommandToggleFontStrikethroughBarCheckItem1.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithoutText
             ' 
@@ -1347,8 +1237,6 @@ Namespace DevExpress.XtraDiagram.Demos
             Me.diagramCommandForegroundColorBarSplitButtonItem1.Color = System.Drawing.Color.Empty
             Me.diagramCommandForegroundColorBarSplitButtonItem1.Id = 125
             Me.diagramCommandForegroundColorBarSplitButtonItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandForegroundColorBarSplitButtonItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandForegroundColorBarSplitButtonItem1.ImageOptions.Image")), System.Drawing.Image)
-            Me.diagramCommandForegroundColorBarSplitButtonItem1.ImageOptions.LargeImage = CType((resources.GetObject("diagramCommandForegroundColorBarSplitButtonItem1.ImageOptions.LargeImage")), System.Drawing.Image)
             Me.diagramCommandForegroundColorBarSplitButtonItem1.Name = "diagramCommandForegroundColorBarSplitButtonItem1"
             Me.diagramCommandForegroundColorBarSplitButtonItem1.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithoutText
             ' 
@@ -1356,7 +1244,6 @@ Namespace DevExpress.XtraDiagram.Demos
             ' 
             Me.diagramCommandSetVerticalAlignment_TopBarCheckItem1.Id = 126
             Me.diagramCommandSetVerticalAlignment_TopBarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandSetVerticalAlignment_TopBarCheckItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandSetVerticalAlignment_TopBarCheckItem1.ImageOptions.Image")), System.Drawing.Image)
             Me.diagramCommandSetVerticalAlignment_TopBarCheckItem1.Name = "diagramCommandSetVerticalAlignment_TopBarCheckItem1"
             Me.diagramCommandSetVerticalAlignment_TopBarCheckItem1.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithoutText
             ' 
@@ -1364,7 +1251,6 @@ Namespace DevExpress.XtraDiagram.Demos
             ' 
             Me.diagramCommandSetVerticalAlignment_CenterBarCheckItem1.Id = 127
             Me.diagramCommandSetVerticalAlignment_CenterBarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandSetVerticalAlignment_CenterBarCheckItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandSetVerticalAlignment_CenterBarCheckItem1.ImageOptions.Image")), System.Drawing.Image)
             Me.diagramCommandSetVerticalAlignment_CenterBarCheckItem1.Name = "diagramCommandSetVerticalAlignment_CenterBarCheckItem1"
             Me.diagramCommandSetVerticalAlignment_CenterBarCheckItem1.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithoutText
             ' 
@@ -1372,7 +1258,6 @@ Namespace DevExpress.XtraDiagram.Demos
             ' 
             Me.diagramCommandSetVerticalAlignment_BottomBarCheckItem1.Id = 128
             Me.diagramCommandSetVerticalAlignment_BottomBarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandSetVerticalAlignment_BottomBarCheckItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandSetVerticalAlignment_BottomBarCheckItem1.ImageOptions.Image")), System.Drawing.Image)
             Me.diagramCommandSetVerticalAlignment_BottomBarCheckItem1.Name = "diagramCommandSetVerticalAlignment_BottomBarCheckItem1"
             Me.diagramCommandSetVerticalAlignment_BottomBarCheckItem1.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithoutText
             ' 
@@ -1380,7 +1265,6 @@ Namespace DevExpress.XtraDiagram.Demos
             ' 
             Me.diagramCommandSetHorizontalAlignment_LeftBarCheckItem1.Id = 129
             Me.diagramCommandSetHorizontalAlignment_LeftBarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandSetHorizontalAlignment_LeftBarCheckItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandSetHorizontalAlignment_LeftBarCheckItem1.ImageOptions.Image")), System.Drawing.Image)
             Me.diagramCommandSetHorizontalAlignment_LeftBarCheckItem1.Name = "diagramCommandSetHorizontalAlignment_LeftBarCheckItem1"
             Me.diagramCommandSetHorizontalAlignment_LeftBarCheckItem1.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithoutText
             ' 
@@ -1388,7 +1272,6 @@ Namespace DevExpress.XtraDiagram.Demos
             ' 
             Me.diagramCommandSetHorizontalAlignment_CenterBarCheckItem1.Id = 130
             Me.diagramCommandSetHorizontalAlignment_CenterBarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandSetHorizontalAlignment_CenterBarCheckItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandSetHorizontalAlignment_CenterBarCheckItem1.ImageOptions.Image")), System.Drawing.Image)
             Me.diagramCommandSetHorizontalAlignment_CenterBarCheckItem1.Name = "diagramCommandSetHorizontalAlignment_CenterBarCheckItem1"
             Me.diagramCommandSetHorizontalAlignment_CenterBarCheckItem1.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithoutText
             ' 
@@ -1396,7 +1279,6 @@ Namespace DevExpress.XtraDiagram.Demos
             ' 
             Me.diagramCommandSetHorizontalAlignment_RightBarCheckItem1.Id = 131
             Me.diagramCommandSetHorizontalAlignment_RightBarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandSetHorizontalAlignment_RightBarCheckItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandSetHorizontalAlignment_RightBarCheckItem1.ImageOptions.Image")), System.Drawing.Image)
             Me.diagramCommandSetHorizontalAlignment_RightBarCheckItem1.Name = "diagramCommandSetHorizontalAlignment_RightBarCheckItem1"
             Me.diagramCommandSetHorizontalAlignment_RightBarCheckItem1.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithoutText
             ' 
@@ -1404,7 +1286,6 @@ Namespace DevExpress.XtraDiagram.Demos
             ' 
             Me.diagramCommandSelectRectangleToolBarCheckItem1.Id = 135
             Me.diagramCommandSelectRectangleToolBarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandSelectRectangleToolBarCheckItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandSelectRectangleToolBarCheckItem1.ImageOptions.Image")), System.Drawing.Image)
             Me.diagramCommandSelectRectangleToolBarCheckItem1.Name = "diagramCommandSelectRectangleToolBarCheckItem1"
             Me.diagramCommandSelectRectangleToolBarCheckItem1.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithText
             ' 
@@ -1412,7 +1293,6 @@ Namespace DevExpress.XtraDiagram.Demos
             ' 
             Me.diagramCommandSelectEllipseToolBarCheckItem1.Id = 136
             Me.diagramCommandSelectEllipseToolBarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandSelectEllipseToolBarCheckItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandSelectEllipseToolBarCheckItem1.ImageOptions.Image")), System.Drawing.Image)
             Me.diagramCommandSelectEllipseToolBarCheckItem1.Name = "diagramCommandSelectEllipseToolBarCheckItem1"
             Me.diagramCommandSelectEllipseToolBarCheckItem1.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithText
             ' 
@@ -1420,7 +1300,6 @@ Namespace DevExpress.XtraDiagram.Demos
             ' 
             Me.diagramCommandSelectRightTriangleToolBarCheckItem1.Id = 137
             Me.diagramCommandSelectRightTriangleToolBarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandSelectRightTriangleToolBarCheckItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandSelectRightTriangleToolBarCheckItem1.ImageOptions.Image")), System.Drawing.Image)
             Me.diagramCommandSelectRightTriangleToolBarCheckItem1.Name = "diagramCommandSelectRightTriangleToolBarCheckItem1"
             Me.diagramCommandSelectRightTriangleToolBarCheckItem1.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithText
             ' 
@@ -1428,7 +1307,6 @@ Namespace DevExpress.XtraDiagram.Demos
             ' 
             Me.diagramCommandSelectHexagonToolBarCheckItem1.Id = 138
             Me.diagramCommandSelectHexagonToolBarCheckItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.diagramCommandSelectHexagonToolBarCheckItem1.ImageOptions.Image = CType((resources.GetObject("diagramCommandSelectHexagonToolBarCheckItem1.ImageOptions.Image")), System.Drawing.Image)
             Me.diagramCommandSelectHexagonToolBarCheckItem1.Name = "diagramCommandSelectHexagonToolBarCheckItem1"
             Me.diagramCommandSelectHexagonToolBarCheckItem1.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithText
             ' 

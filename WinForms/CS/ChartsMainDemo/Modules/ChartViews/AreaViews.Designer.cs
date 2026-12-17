@@ -17,7 +17,6 @@
         /// </summary>
         private void InitializeComponent() {
             this.components = new System.ComponentModel.Container();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(AreaViewsDemo));
             DevExpress.XtraCharts.CrosshairFreePosition crosshairFreePosition1 = new DevExpress.XtraCharts.CrosshairFreePosition();
             DevExpress.XtraCharts.XYDiagram xyDiagram1 = new DevExpress.XtraCharts.XYDiagram();
             DevExpress.XtraCharts.AreaSeriesView areaSeriesView1 = new DevExpress.XtraCharts.AreaSeriesView();
@@ -464,8 +463,7 @@
             this.documentArea.ControlName = "dockPanelArea";
             this.documentArea.FloatLocation = new System.Drawing.Point(60, 125);
             this.documentArea.FloatSize = new System.Drawing.Size(200, 200);
-            this.documentArea.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("documentArea.ImageOptions.SvgImage")));
-            this.documentArea.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
+            this.documentArea.ImageOptions.ImageUri.Uri = "chart/charttype_area";
             this.documentArea.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.False;
             this.documentArea.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.True;
             this.documentArea.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.False;
@@ -476,8 +474,7 @@
             this.documentRangeArea.ControlName = "dockPanelRangeArea";
             this.documentRangeArea.FloatLocation = new System.Drawing.Point(104, 129);
             this.documentRangeArea.FloatSize = new System.Drawing.Size(200, 200);
-            this.documentRangeArea.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("documentRangeArea.ImageOptions.SvgImage")));
-            this.documentRangeArea.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
+            this.documentRangeArea.ImageOptions.ImageUri.Uri = "chart/charttype_rangearea";
             this.documentRangeArea.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.False;
             this.documentRangeArea.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.True;
             this.documentRangeArea.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.False;
@@ -488,8 +485,7 @@
             this.documentStepArea.ControlName = "dockPanelStepArea";
             this.documentStepArea.FloatLocation = new System.Drawing.Point(187, 123);
             this.documentStepArea.FloatSize = new System.Drawing.Size(200, 200);
-            this.documentStepArea.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("documentStepArea.ImageOptions.SvgImage")));
-            this.documentStepArea.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
+            this.documentStepArea.ImageOptions.ImageUri.Uri = "chart/charttype_steparea";
             this.documentStepArea.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.False;
             this.documentStepArea.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.True;
             this.documentStepArea.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.False;
@@ -500,8 +496,7 @@
             this.documentSplineArea.ControlName = "dockPanelSplineArea";
             this.documentSplineArea.FloatLocation = new System.Drawing.Point(257, 123);
             this.documentSplineArea.FloatSize = new System.Drawing.Size(200, 200);
-            this.documentSplineArea.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("documentSplineArea.ImageOptions.SvgImage")));
-            this.documentSplineArea.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
+            this.documentSplineArea.ImageOptions.ImageUri.Uri = "chart/charttype_splinearea";
             this.documentSplineArea.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.False;
             this.documentSplineArea.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.True;
             this.documentSplineArea.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.False;
@@ -512,8 +507,7 @@
             this.documentStackedArea.ControlName = "dockPanelStackedArea";
             this.documentStackedArea.FloatLocation = new System.Drawing.Point(161, 127);
             this.documentStackedArea.FloatSize = new System.Drawing.Size(200, 200);
-            this.documentStackedArea.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("documentStackedArea.ImageOptions.SvgImage")));
-            this.documentStackedArea.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
+            this.documentStackedArea.ImageOptions.ImageUri.Uri = "chart/charttype_areastacked";
             this.documentStackedArea.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.False;
             this.documentStackedArea.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.True;
             this.documentStackedArea.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.False;
@@ -524,8 +518,7 @@
             this.documentStackedStepArea.ControlName = "dockPanelStackedStepArea";
             this.documentStackedStepArea.FloatLocation = new System.Drawing.Point(388, 121);
             this.documentStackedStepArea.FloatSize = new System.Drawing.Size(200, 200);
-            this.documentStackedStepArea.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("documentStackedStepArea.ImageOptions.SvgImage")));
-            this.documentStackedStepArea.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
+            this.documentStackedStepArea.ImageOptions.ImageUri.Uri = "chart/charttype_areastepstacked";
             this.documentStackedStepArea.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.False;
             this.documentStackedStepArea.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.True;
             this.documentStackedStepArea.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.False;
@@ -536,8 +529,7 @@
             this.documentStackedSplineArea.ControlName = "dockPanelStackedSplineArea";
             this.documentStackedSplineArea.FloatLocation = new System.Drawing.Point(495, 125);
             this.documentStackedSplineArea.FloatSize = new System.Drawing.Size(200, 200);
-            this.documentStackedSplineArea.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("documentStackedSplineArea.ImageOptions.SvgImage")));
-            this.documentStackedSplineArea.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
+            this.documentStackedSplineArea.ImageOptions.ImageUri.Uri = "chart/charttype_splineareastacked";
             this.documentStackedSplineArea.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.False;
             this.documentStackedSplineArea.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.True;
             this.documentStackedSplineArea.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.False;
@@ -548,8 +540,7 @@
             this.documentFullStackedArea.ControlName = "dockPanelFullStackedArea";
             this.documentFullStackedArea.FloatLocation = new System.Drawing.Point(234, 120);
             this.documentFullStackedArea.FloatSize = new System.Drawing.Size(200, 200);
-            this.documentFullStackedArea.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("documentFullStackedArea.ImageOptions.SvgImage")));
-            this.documentFullStackedArea.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
+            this.documentFullStackedArea.ImageOptions.ImageUri.Uri = "chart/charttype_areastacked100";
             this.documentFullStackedArea.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.False;
             this.documentFullStackedArea.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.True;
             this.documentFullStackedArea.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.False;
@@ -560,8 +551,7 @@
             this.documentFullStackedStepArea.ControlName = "dockPanelFullStackedStepArea";
             this.documentFullStackedStepArea.FloatLocation = new System.Drawing.Point(538, 124);
             this.documentFullStackedStepArea.FloatSize = new System.Drawing.Size(200, 200);
-            this.documentFullStackedStepArea.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("documentFullStackedStepArea.ImageOptions.SvgImage")));
-            this.documentFullStackedStepArea.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
+            this.documentFullStackedStepArea.ImageOptions.ImageUri.Uri = "chart/charttype_areastepstacked100";
             this.documentFullStackedStepArea.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.False;
             this.documentFullStackedStepArea.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.True;
             this.documentFullStackedStepArea.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.False;
@@ -572,8 +562,7 @@
             this.documentPanelFullStackedSplineArea.ControlName = "dockPanelFullStackedSplineArea";
             this.documentPanelFullStackedSplineArea.FloatLocation = new System.Drawing.Point(0, 0);
             this.documentPanelFullStackedSplineArea.FloatSize = new System.Drawing.Size(200, 200);
-            this.documentPanelFullStackedSplineArea.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("documentPanelFullStackedSplineArea.ImageOptions.SvgImage")));
-            this.documentPanelFullStackedSplineArea.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
+            this.documentPanelFullStackedSplineArea.ImageOptions.ImageUri.Uri = "chart/charttype_splineareastacked100";
             this.documentPanelFullStackedSplineArea.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.False;
             this.documentPanelFullStackedSplineArea.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.True;
             this.documentPanelFullStackedSplineArea.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.False;

@@ -151,7 +151,7 @@ Namespace DevExpress.XtraGrid.Demos
             ' 
             resources.ApplyResources(Me.gridColumn1, "gridColumn1")
             Me.gridColumn1.FieldName = "OrderID"
-            Me.gridColumn1.ImageOptions.SvgImage = CType((resources.GetObject("gridColumn1.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.gridColumn1.ImageOptions.ImageUri.Uri = "windemoicons/windemo_order_id"
             Me.gridColumn1.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.gridColumn1.Name = "gridColumn1"
             ' 
@@ -160,7 +160,7 @@ Namespace DevExpress.XtraGrid.Demos
             resources.ApplyResources(Me.gridColumn2, "gridColumn2")
             Me.gridColumn2.ColumnEdit = Me.repositoryItemLookUpEdit1
             Me.gridColumn2.FieldName = "ProductID"
-            Me.gridColumn2.ImageOptions.SvgImage = CType((resources.GetObject("gridColumn2.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.gridColumn2.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_product"
             Me.gridColumn2.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.gridColumn2.Name = "gridColumn2"
             ' 
@@ -182,7 +182,7 @@ Namespace DevExpress.XtraGrid.Demos
             Me.gridColumn3.DisplayFormat.FormatString = "c"
             Me.gridColumn3.DisplayFormat.FormatType = DevExpress.Utils.FormatType.Numeric
             Me.gridColumn3.FieldName = "UnitPrice"
-            Me.gridColumn3.ImageOptions.SvgImage = CType((resources.GetObject("gridColumn3.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.gridColumn3.ImageOptions.ImageUri.Uri = "dashboards/currency"
             Me.gridColumn3.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.gridColumn3.Name = "gridColumn3"
             ' 
@@ -198,7 +198,7 @@ Namespace DevExpress.XtraGrid.Demos
             resources.ApplyResources(Me.gridColumn4, "gridColumn4")
             Me.gridColumn4.ColumnEdit = Me.repositoryItemSpinEdit1
             Me.gridColumn4.FieldName = "Quantity"
-            Me.gridColumn4.ImageOptions.SvgImage = CType((resources.GetObject("gridColumn4.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.gridColumn4.ImageOptions.ImageUri.Uri = "icon%20builder/shopping_shoppingbasket"
             Me.gridColumn4.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.gridColumn4.Name = "gridColumn4"
             ' 
@@ -217,7 +217,7 @@ Namespace DevExpress.XtraGrid.Demos
             Me.gridColumn5.DisplayFormat.FormatString = "p"
             Me.gridColumn5.DisplayFormat.FormatType = DevExpress.Utils.FormatType.Numeric
             Me.gridColumn5.FieldName = "Discount"
-            Me.gridColumn5.ImageOptions.SvgImage = CType((resources.GetObject("gridColumn5.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.gridColumn5.ImageOptions.ImageUri.Uri = "icon%20builder/shopping_percent"
             Me.gridColumn5.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.gridColumn5.Name = "gridColumn5"
             ' 

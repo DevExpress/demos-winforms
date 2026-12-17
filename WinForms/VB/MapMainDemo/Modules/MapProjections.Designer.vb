@@ -139,7 +139,7 @@ Namespace DevExpress.XtraMap.Demos
             Me.btnCurrent.Caption = "Current Time"
             Me.btnCurrent.CategoryGuid = New System.Guid("6ffddb2b-9015-4d97-a4c1-91613e0ef537")
             Me.btnCurrent.Id = 6
-            Me.btnCurrent.ImageOptions.SvgImage = Global.DevExpress.XtraMap.Demos.Properties.Resources.CurrentTime
+            Me.btnCurrent.ImageOptions.ImageUri.Uri = "windemoicons/mapmaindemo/mapmaindemo_currenttime"
             Me.btnCurrent.Name = "btnCurrent"
             AddHandler Me.btnCurrent.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.btnCurrent_ItemClick)
             ' 
@@ -166,7 +166,7 @@ Namespace DevExpress.XtraMap.Demos
             Me.chkSteadily.Caption = "Steadily"
             Me.chkSteadily.CategoryGuid = New System.Guid("6ffddb2b-9015-4d97-a4c1-91613e0ef537")
             Me.chkSteadily.Id = 30
-            Me.chkSteadily.ImageOptions.SvgImage = Global.DevExpress.XtraMap.Demos.Properties.Resources.Time
+            Me.chkSteadily.ImageOptions.ImageUri.Uri = "windemoicons/mapmaindemo/mapmaindemo_time"
             Me.chkSteadily.Name = "chkSteadily"
             AddHandler Me.chkSteadily.CheckedChanged, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.chkSteadily_CheckedChanged)
             ' 
@@ -175,7 +175,7 @@ Namespace DevExpress.XtraMap.Demos
             Me.btnMinus.Caption = "Backward"
             Me.btnMinus.CategoryGuid = New System.Guid("6ffddb2b-9015-4d97-a4c1-91613e0ef537")
             Me.btnMinus.Id = 31
-            Me.btnMinus.ImageOptions.SvgImage = Global.DevExpress.XtraMap.Demos.Properties.Resources.Backward
+            Me.btnMinus.ImageOptions.ImageUri.Uri = "xaf/action_navigation_history_forward"
             Me.btnMinus.Name = "btnMinus"
             AddHandler Me.btnMinus.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.btnMinus_ItemClick)
             ' 
@@ -184,7 +184,7 @@ Namespace DevExpress.XtraMap.Demos
             Me.btnPlus.Caption = "Forward"
             Me.btnPlus.CategoryGuid = New System.Guid("6ffddb2b-9015-4d97-a4c1-91613e0ef537")
             Me.btnPlus.Id = 32
-            Me.btnPlus.ImageOptions.SvgImage = Global.DevExpress.XtraMap.Demos.Properties.Resources.Forward
+            Me.btnPlus.ImageOptions.ImageUri.Uri = "xaf/action_navigation_history_back"
             Me.btnPlus.Name = "btnPlus"
             AddHandler Me.btnPlus.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.btnPlus_ItemClick)
             ' 
@@ -413,7 +413,7 @@ Namespace DevExpress.XtraMap.Demos
             Me.ShowGridBarCheckItem.Caption = "Show Grid"
             Me.ShowGridBarCheckItem.Checked = True
             Me.ShowGridBarCheckItem.Id = 8
-            Me.ShowGridBarCheckItem.ImageOptions.SvgImage = Global.DevExpress.XtraMap.Demos.Properties.Resources.ShowGrid
+            Me.ShowGridBarCheckItem.ImageOptions.ImageUri.Uri = "windemoicons/mapmaindemo/mapmaindemo_showgrid"
             Me.ShowGridBarCheckItem.Name = "ShowGridBarCheckItem"
             AddHandler Me.ShowGridBarCheckItem.CheckedChanged, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.OnShowGridCheckedChanged)
             ' 

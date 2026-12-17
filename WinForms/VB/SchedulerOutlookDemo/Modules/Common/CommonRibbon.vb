@@ -115,7 +115,6 @@ Namespace DevExpress.XtraScheduler.Demos
             Dim scheduler As DevExpress.XtraScheduler.SchedulerControl = CType(sender, DevExpress.XtraScheduler.SchedulerControl)
             If e.Menu.Id = DevExpress.XtraScheduler.SchedulerMenuItemId.AppointmentMenu Then
                 Dim openAppointmentGroupIndex As Integer = Me.FindMenuAppointmentItemsGroupLastIndex(e.Menu)
-                'Image sendMenuItemImage = DemoUtils.GetResourceImage("Images.Send_16x16.png");
                 Dim sendMenuItem As DevExpress.Utils.Menu.DXMenuItem = New DevExpress.Utils.Menu.DXMenuItem("Send", Sub(s, ea) Call DevExpress.XtraScheduler.Demos.iCalendarMessageSender.ExportAppointments(Me.ParentForm, scheduler.DataStorage, scheduler.SelectedAppointments))
                 sendMenuItem.BeginGroup = True
                 sendMenuItem.SvgImage = DevExpress.XtraScheduler.Demos.DemoUtils.GetResourceSvgImage("Images.Forward.svg")

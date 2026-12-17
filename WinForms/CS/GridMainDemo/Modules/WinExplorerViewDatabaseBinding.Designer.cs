@@ -25,7 +25,6 @@
         private void InitializeComponent() {
             DevExpress.XtraBars.Ribbon.GalleryItemGroup galleryItemGroup1 = new DevExpress.XtraBars.Ribbon.GalleryItemGroup();
             DevExpress.XtraBars.Ribbon.GalleryItem galleryItem1 = new DevExpress.XtraBars.Ribbon.GalleryItem();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(WinExplorerViewDatabaseBinding));
             DevExpress.XtraBars.Ribbon.GalleryItem galleryItem2 = new DevExpress.XtraBars.Ribbon.GalleryItem();
             DevExpress.XtraBars.Ribbon.GalleryItem galleryItem3 = new DevExpress.XtraBars.Ribbon.GalleryItem();
             DevExpress.XtraBars.Ribbon.GalleryItem galleryItem4 = new DevExpress.XtraBars.Ribbon.GalleryItem();
@@ -178,20 +177,20 @@
             this.rgbiViewStyles.Gallery.DrawImageBackground = false;
             galleryItemGroup1.Caption = "Group1";
             galleryItem1.Caption = "Extra large icons";
-            galleryItem1.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("resource.SvgImage")));
+            galleryItem1.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_galleryitem1";
             galleryItem2.Caption = "Large icons";
-            galleryItem2.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("resource.SvgImage1")));
+            galleryItem2.ImageOptions.ImageUri.Uri = "windemoicons/windemo_document4";
             galleryItem3.Caption = "Medium icons";
-            galleryItem3.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("resource.SvgImage2")));
+            galleryItem3.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_galleryitem3";
             galleryItem4.Caption = "Small icons";
-            galleryItem4.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("resource.SvgImage3")));
+            galleryItem4.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_galleryitem4";
             galleryItem5.Caption = "List";
-            galleryItem5.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("resource.SvgImage4")));
+            galleryItem5.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_galleryitem5";
             galleryItem6.Caption = "Tiles";
-            galleryItem6.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("resource.SvgImage5")));
+            galleryItem6.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_galleryitem6";
             galleryItem7.Caption = "Content";
             galleryItem7.Checked = true;
-            galleryItem7.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("resource.SvgImage6")));
+            galleryItem7.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_galleryitem7";
             galleryItemGroup1.Items.AddRange(new DevExpress.XtraBars.Ribbon.GalleryItem[] {
             galleryItem1,
             galleryItem2,
@@ -220,7 +219,7 @@
             // 
             this.bsSortBy.Caption = "Sort";
             this.bsSortBy.Id = 2;
-            this.bsSortBy.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("bsSortBy.ImageOptions.SvgImage")));
+            this.bsSortBy.ImageOptions.ImageUri.Uri = "data/sortasc";
             this.bsSortBy.LinksPersistInfo.AddRange(new DevExpress.XtraBars.LinkPersistInfo[] {
             new DevExpress.XtraBars.LinkPersistInfo(this.bcAscending),
             new DevExpress.XtraBars.LinkPersistInfo(this.bcDescending),
@@ -255,7 +254,7 @@
             // 
             this.bsGroupBy.Caption = "Group by";
             this.bsGroupBy.Id = 6;
-            this.bsGroupBy.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("bsGroupBy.ImageOptions.SvgImage")));
+            this.bsGroupBy.ImageOptions.ImageUri.Uri = "snap/groupby";
             this.bsGroupBy.LinksPersistInfo.AddRange(new DevExpress.XtraBars.LinkPersistInfo[] {
             new DevExpress.XtraBars.LinkPersistInfo(this.bcTrademark),
             new DevExpress.XtraBars.LinkPersistInfo(this.bcCategory),

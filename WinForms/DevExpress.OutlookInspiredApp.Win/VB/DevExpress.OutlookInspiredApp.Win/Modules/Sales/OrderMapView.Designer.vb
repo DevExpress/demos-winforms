@@ -102,21 +102,18 @@ Namespace DevExpress.DevAV.Modules
             Me.biClose.Caption = "Close"
             Me.biClose.Id = 2
             Me.biClose.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.biClose.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.biClose.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Close.svg"
+            Me.biClose.ImageOptions.ImageUri.Uri = "icon/close_circle"
             Me.biClose.ItemShortcut = New DevExpress.XtraBars.BarShortcut(System.Windows.Forms.Keys.Escape)
             Me.biClose.Name = "biClose"
             Me.biPrint.Caption = "Print"
             Me.biPrint.Id = 8
             Me.biPrint.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.biPrint.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.biPrint.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Print.svg"
+            Me.biPrint.ImageOptions.ImageUri.Uri = "icon/printer"
             Me.biPrint.Name = "biPrint"
             Me.barExportItem.Caption = "Export"
             Me.barExportItem.Id = 11
             Me.barExportItem.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.barExportItem.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.barExportItem.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Export.svg"
+            Me.barExportItem.ImageOptions.ImageUri.Uri = "icon/save_export"
             Me.barExportItem.ImageOptions.LargeImageIndex = 50
             Me.barExportItem.Name = "barExportItem"
             Me.ribbonPage1.Groups.AddRange(New DevExpress.XtraBars.Ribbon.RibbonPageGroup() {Me.ribbonPageGroup5, Me.ribbonPageGroup3})

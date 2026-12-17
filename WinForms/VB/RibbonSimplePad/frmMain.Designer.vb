@@ -325,8 +325,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             Me.iWeb.Description = "Opens the web page."
             Me.iWeb.Hint = "DevExpress on the Web"
             Me.iWeb.Id = 21
-            Me.iWeb.ImageOptions.ImageIndex = 24
-            Me.iWeb.ImageOptions.SvgImage = CType((resources.GetObject("iWeb.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.iWeb.ImageOptions.ImageUri.Uri = "business%20objects/bo_address"
             Me.iWeb.Name = "iWeb"
             AddHandler Me.iWeb.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.iWeb_ItemClick)
             ' 
@@ -338,8 +337,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             Me.iAbout.Description = "Displays the description of this program."
             Me.iAbout.Hint = "Displays the About dialog"
             Me.iAbout.Id = 22
-            Me.iAbout.ImageOptions.ImageIndex = 28
-            Me.iAbout.ImageOptions.SvgImage = CType((resources.GetObject("iAbout.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.iAbout.ImageOptions.ImageUri.Uri = "spreadsheet/functionsinformation"
             Me.iAbout.Name = "iAbout"
             Me.iAbout.Visibility = DevExpress.XtraBars.BarItemVisibility.Never
             AddHandler Me.iAbout.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.iAbout_ItemClick)
@@ -353,8 +351,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             Me.iCenter.GroupIndex = 1
             Me.iCenter.Hint = "Center"
             Me.iCenter.Id = 28
-            Me.iCenter.ImageOptions.ImageIndex = 19
-            Me.iCenter.ImageOptions.SvgImage = CType((resources.GetObject("iCenter.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.iCenter.ImageOptions.ImageUri.Uri = "format/aligncenter"
             Me.iCenter.ItemShortcut = New DevExpress.XtraBars.BarShortcut((System.Windows.Forms.Keys.Control Or System.Windows.Forms.Keys.E))
             Me.iCenter.Name = "iCenter"
             AddHandler Me.iCenter.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.iAlign_ItemClick)
@@ -366,7 +363,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             Me.iSelectAll.Description = "Selects all text in the active document."
             Me.iSelectAll.Hint = "Selects all text in the active document."
             Me.iSelectAll.Id = 13
-            Me.iSelectAll.ImageOptions.SvgImage = CType((resources.GetObject("iSelectAll.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.iSelectAll.ImageOptions.ImageUri.Uri = "pdf%20viewer/selectall"
             Me.iSelectAll.ItemShortcut = New DevExpress.XtraBars.BarShortcut((System.Windows.Forms.Keys.Control Or System.Windows.Forms.Keys.A))
             Me.iSelectAll.Name = "iSelectAll"
             AddHandler Me.iSelectAll.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.iSelectAll_ItemClick)
@@ -378,8 +375,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             Me.iCopy.Description = "Copies the selection to the Clipboard."
             Me.iCopy.Hint = "Copy"
             Me.iCopy.Id = 10
-            Me.iCopy.ImageOptions.ImageIndex = 1
-            Me.iCopy.ImageOptions.SvgImage = CType((resources.GetObject("iCopy.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.iCopy.ImageOptions.ImageUri.Uri = "edit/copy"
             Me.iCopy.ItemShortcut = New DevExpress.XtraBars.BarShortcut((System.Windows.Forms.Keys.Control Or System.Windows.Forms.Keys.C))
             Me.iCopy.Name = "iCopy"
             Me.iCopy.RibbonStyle = CType(((DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithText Or DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithoutText)), DevExpress.XtraBars.Ribbon.RibbonItemStyles)
@@ -392,8 +388,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             Me.iCut.Description = "Removes the selection from the active document and places it on the Clipboard."
             Me.iCut.Hint = "Cut"
             Me.iCut.Id = 9
-            Me.iCut.ImageOptions.ImageIndex = 2
-            Me.iCut.ImageOptions.SvgImage = CType((resources.GetObject("iCut.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.iCut.ImageOptions.ImageUri.Uri = "outlook%20inspired/cut"
             Me.iCut.ItemShortcut = New DevExpress.XtraBars.BarShortcut((System.Windows.Forms.Keys.Control Or System.Windows.Forms.Keys.X))
             Me.iCut.Name = "iCut"
             Me.iCut.RibbonStyle = CType(((DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithText Or DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithoutText)), DevExpress.XtraBars.Ribbon.RibbonItemStyles)
@@ -406,8 +401,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             Me.iPaste.Description = "Inserts the contents of the Clipboard at the insertion point, and replaces any se" & "lection. This command is available only if you have cut or copied a text."
             Me.iPaste.Hint = "Paste"
             Me.iPaste.Id = 11
-            Me.iPaste.ImageOptions.ImageIndex = 8
-            Me.iPaste.ImageOptions.SvgImage = CType((resources.GetObject("iPaste.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.iPaste.ImageOptions.ImageUri.Uri = "edit/paste"
             Me.iPaste.ItemShortcut = New DevExpress.XtraBars.BarShortcut((System.Windows.Forms.Keys.Control Or System.Windows.Forms.Keys.V))
             Me.iPaste.Name = "iPaste"
             AddHandler Me.iPaste.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.iPaste_ItemClick)
@@ -419,8 +413,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             Me.iClear.Description = "Deletes the selected text without putting it on the Clipboard. This command is av" & "ailable only if a text is selected. "
             Me.iClear.Hint = "Clear"
             Me.iClear.Id = 12
-            Me.iClear.ImageOptions.ImageIndex = 13
-            Me.iClear.ImageOptions.SvgImage = CType((resources.GetObject("iClear.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.iClear.ImageOptions.ImageUri.Uri = "dashboards/removedataitems"
             Me.iClear.Name = "iClear"
             Me.iClear.RibbonStyle = CType(((DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithText Or DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithoutText)), DevExpress.XtraBars.Ribbon.RibbonItemStyles)
             AddHandler Me.iClear.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.iClear_ItemClick)
@@ -434,8 +427,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             Me.iFont.DropDownControl = Me.gddFont
             Me.iFont.Hint = "Font Dialog"
             Me.iFont.Id = 17
-            Me.iFont.ImageOptions.ImageIndex = 4
-            Me.iFont.ImageOptions.SvgImage = CType((resources.GetObject("iFont.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.iFont.ImageOptions.ImageUri.Uri = "outlook%20inspired/fontcolor"
             Me.iFont.Name = "iFont"
             Me.iFont.RibbonStyle = CType(((DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithText Or DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithoutText)), DevExpress.XtraBars.Ribbon.RibbonItemStyles)
             AddHandler Me.iFont.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.iFont_ItemClick)
@@ -619,9 +611,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             Me.idNew.DropDownControl = Me.pmNew
             Me.idNew.Hint = "Creates a new, blank file"
             Me.idNew.Id = 0
-            Me.idNew.ImageOptions.ImageIndex = 6
-            Me.idNew.ImageOptions.LargeImageIndex = 0
-            Me.idNew.ImageOptions.SvgImage = CType((resources.GetObject("idNew.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.idNew.ImageOptions.ImageUri.Uri = "actions/new"
             Me.idNew.Name = "idNew"
             AddHandler Me.idNew.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.idNew_ItemClick)
             ' 
@@ -641,9 +631,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             Me.iNew.Description = "Creates a new, blank file."
             Me.iNew.Hint = "Creates a new, blank file"
             Me.iNew.Id = 0
-            Me.iNew.ImageOptions.ImageIndex = 6
-            Me.iNew.ImageOptions.LargeImageIndex = 0
-            Me.iNew.ImageOptions.SvgImage = CType((resources.GetObject("iNew.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.iNew.ImageOptions.ImageUri.Uri = "actions/new"
             Me.iNew.Name = "iNew"
             AddHandler Me.iNew.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.idNew_ItemClick)
             ' 
@@ -655,8 +643,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             Me.iTemplate.Enabled = False
             Me.iTemplate.Hint = "Creates a new template"
             Me.iTemplate.Id = 1
-            Me.iTemplate.ImageOptions.ImageIndex = 6
-            Me.iTemplate.ImageOptions.SvgImage = CType((resources.GetObject("iTemplate.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.iTemplate.ImageOptions.ImageUri.Uri = "actions/new"
             Me.iTemplate.Name = "iTemplate"
             ' 
             ' iOpen
@@ -666,9 +653,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             Me.iOpen.Description = "Opens a file."
             Me.iOpen.Hint = "Open a file"
             Me.iOpen.Id = 1
-            Me.iOpen.ImageOptions.ImageIndex = 7
-            Me.iOpen.ImageOptions.LargeImageIndex = 9
-            Me.iOpen.ImageOptions.SvgImage = CType((resources.GetObject("iOpen.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.iOpen.ImageOptions.ImageUri.Uri = "actions/open"
             Me.iOpen.ItemShortcut = New DevExpress.XtraBars.BarShortcut((System.Windows.Forms.Keys.Control Or System.Windows.Forms.Keys.O))
             Me.iOpen.Name = "iOpen"
             Me.iOpen.RibbonStyle = CType(((DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithText Or DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithoutText)), DevExpress.XtraBars.Ribbon.RibbonItemStyles)
@@ -681,9 +666,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             Me.sbiSave.Description = "Saves the active document"
             Me.sbiSave.Hint = "Saves the active document"
             Me.sbiSave.Id = 0
-            Me.sbiSave.ImageOptions.ImageIndex = 10
-            Me.sbiSave.ImageOptions.LargeImageIndex = 2
-            Me.sbiSave.ImageOptions.SvgImage = CType((resources.GetObject("sbiSave.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.sbiSave.ImageOptions.ImageUri.Uri = "outlook%20inspired/save"
             Me.sbiSave.LinksPersistInfo.AddRange(New DevExpress.XtraBars.LinkPersistInfo() {New DevExpress.XtraBars.LinkPersistInfo(Me.iSave), New DevExpress.XtraBars.LinkPersistInfo(Me.iSaveAs)})
             Me.sbiSave.MenuCaption = "Save"
             Me.sbiSave.Name = "sbiSave"
@@ -696,9 +679,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             Me.iSave.Description = "Saves the active document with its current file name."
             Me.iSave.Hint = "Saves the active document with its current file name"
             Me.iSave.Id = 3
-            Me.iSave.ImageOptions.ImageIndex = 10
-            Me.iSave.ImageOptions.LargeImageIndex = 7
-            Me.iSave.ImageOptions.SvgImage = CType((resources.GetObject("iSave.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.iSave.ImageOptions.ImageUri.Uri = "outlook%20inspired/save"
             Me.iSave.Name = "iSave"
             Me.iSave.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithText
             AddHandler Me.iSave.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.iSave_ItemClick)
@@ -710,9 +691,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             Me.iSaveAs.Description = "Saves the active document with a different file name."
             Me.iSaveAs.Hint = "Saves the active document with a different file name"
             Me.iSaveAs.Id = 4
-            Me.iSaveAs.ImageOptions.ImageIndex = 21
-            Me.iSaveAs.ImageOptions.LargeImageIndex = 2
-            Me.iSaveAs.ImageOptions.SvgImage = CType((resources.GetObject("iSaveAs.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.iSaveAs.ImageOptions.ImageUri.Uri = "save/saveas"
             Me.iSaveAs.Name = "iSaveAs"
             AddHandler Me.iSaveAs.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.iSaveAs_ItemClick)
             ' 
@@ -723,9 +702,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             Me.iPrint.Description = "Prints the active document."
             Me.iPrint.Hint = "Prints the active document"
             Me.iPrint.Id = 5
-            Me.iPrint.ImageOptions.ImageIndex = 9
-            Me.iPrint.ImageOptions.LargeImageIndex = 6
-            Me.iPrint.ImageOptions.SvgImage = CType((resources.GetObject("iPrint.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.iPrint.ImageOptions.ImageUri.Uri = "print/print"
             Me.iPrint.Name = "iPrint"
             Me.iPrint.RibbonStyle = CType(((DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithText Or DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithoutText)), DevExpress.XtraBars.Ribbon.RibbonItemStyles)
             AddHandler Me.iPrint.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.iPrint_ItemClick)
@@ -737,9 +714,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             Me.iClose.Description = "Closes the active document."
             Me.iClose.Hint = "Closes the active document"
             Me.iClose.Id = 2
-            Me.iClose.ImageOptions.ImageIndex = 12
-            Me.iClose.ImageOptions.LargeImageIndex = 8
-            Me.iClose.ImageOptions.SvgImage = CType((resources.GetObject("iClose.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.iClose.ImageOptions.ImageUri.Uri = "richedit/clearheaderandfooter"
             Me.iClose.Name = "iClose"
             Me.iClose.RibbonStyle = CType(((DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithText Or DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithoutText)), DevExpress.XtraBars.Ribbon.RibbonItemStyles)
             AddHandler Me.iClose.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.iClose_ItemClick)
@@ -788,8 +763,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             Me.iUndo.Description = "Reverses the last command or deletes the last entry you typed."
             Me.iUndo.Hint = "Undo"
             Me.iUndo.Id = 8
-            Me.iUndo.ImageOptions.ImageIndex = 11
-            Me.iUndo.ImageOptions.SvgImage = CType((resources.GetObject("iUndo.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.iUndo.ImageOptions.ImageUri.Uri = "dashboards/undo"
             Me.iUndo.ItemShortcut = New DevExpress.XtraBars.BarShortcut((System.Windows.Forms.Keys.Control Or System.Windows.Forms.Keys.Z))
             Me.iUndo.Name = "iUndo"
             AddHandler Me.iUndo.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.iUndo_ItemClick)
@@ -801,8 +775,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             Me.iReplace.Description = "Searches for and replaces the specified text."
             Me.iReplace.Hint = "Replace"
             Me.iReplace.Id = 15
-            Me.iReplace.ImageOptions.ImageIndex = 14
-            Me.iReplace.ImageOptions.SvgImage = CType((resources.GetObject("iReplace.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.iReplace.ImageOptions.ImageUri.Uri = "format/replace"
             Me.iReplace.ItemShortcut = New DevExpress.XtraBars.BarShortcut((System.Windows.Forms.Keys.Control Or System.Windows.Forms.Keys.H))
             Me.iReplace.Name = "iReplace"
             AddHandler Me.iReplace.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.iReplace_ItemClick)
@@ -814,9 +787,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             Me.iExit.Description = "Closes this program after prompting you to save unsaved document."
             Me.iExit.Hint = "Closes this program after prompting you to save unsaved document."
             Me.iExit.Id = 6
-            Me.iExit.ImageOptions.ImageIndex = 22
-            Me.iExit.ImageOptions.LargeImageIndex = 1
-            Me.iExit.ImageOptions.SvgImage = CType((resources.GetObject("iExit.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.iExit.ImageOptions.ImageUri.Uri = "richedit/clearheaderandfooter"
             Me.iExit.Name = "iExit"
             AddHandler Me.iExit.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.iExit_ItemClick)
             ' 
@@ -840,8 +811,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             Me.iBullets.Description = "Adds bullets to or removes bullets from selected paragraphs."
             Me.iBullets.Hint = "Bullets"
             Me.iBullets.Id = 18
-            Me.iBullets.ImageOptions.ImageIndex = 0
-            Me.iBullets.ImageOptions.SvgImage = CType((resources.GetObject("iBullets.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.iBullets.ImageOptions.ImageUri.Uri = "outlook%20inspired/listbullets"
             Me.iBullets.Name = "iBullets"
             AddHandler Me.iBullets.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.iBullets_ItemClick)
             ' 
@@ -853,7 +823,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             Me.iProtected.Hint = "Protects the selected text"
             Me.iProtected.Id = 19
             Me.iProtected.ImageOptions.CheckedSvgImage = Global.DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources._private
-            Me.iProtected.ImageOptions.SvgImage = Global.DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.security_unlock
+            Me.iProtected.ImageOptions.ImageUri.Uri = "icon%20builder/security_unlock"
             Me.iProtected.Name = "iProtected"
             AddHandler Me.iProtected.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.iProtected_ItemClick)
             ' 
@@ -865,8 +835,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             Me.iBold.Description = "Makes selected text and numbers bold. If the selection is already bold, clicking " & "button removes bold formatting."
             Me.iBold.Hint = "Bold"
             Me.iBold.Id = 24
-            Me.iBold.ImageOptions.ImageIndex = 15
-            Me.iBold.ImageOptions.SvgImage = CType((resources.GetObject("iBold.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.iBold.ImageOptions.ImageUri.Uri = "outlook%20inspired/bold"
             Me.iBold.ItemShortcut = New DevExpress.XtraBars.BarShortcut((System.Windows.Forms.Keys.Control Or System.Windows.Forms.Keys.B))
             Me.iBold.Name = "iBold"
             AddHandler Me.iBold.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.iFontStyle_ItemClick)
@@ -879,8 +848,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             Me.iItalic.Description = "Makes selected text and numbers italic. If the selection is already italic, click" & "ing button removes italic formatting."
             Me.iItalic.Hint = "Italic"
             Me.iItalic.Id = 25
-            Me.iItalic.ImageOptions.ImageIndex = 16
-            Me.iItalic.ImageOptions.SvgImage = CType((resources.GetObject("iItalic.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.iItalic.ImageOptions.ImageUri.Uri = "format/italic"
             Me.iItalic.ItemShortcut = New DevExpress.XtraBars.BarShortcut((System.Windows.Forms.Keys.Control Or System.Windows.Forms.Keys.I))
             Me.iItalic.Name = "iItalic"
             AddHandler Me.iItalic.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.iFontStyle_ItemClick)
@@ -893,8 +861,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             Me.iUnderline.Description = "Underlines selected text and numbers. If the selection is already underlined, cli" & "cking button removes underlining."
             Me.iUnderline.Hint = "Underline"
             Me.iUnderline.Id = 26
-            Me.iUnderline.ImageOptions.ImageIndex = 17
-            Me.iUnderline.ImageOptions.SvgImage = CType((resources.GetObject("iUnderline.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.iUnderline.ImageOptions.ImageUri.Uri = "format/underline"
             Me.iUnderline.ItemShortcut = New DevExpress.XtraBars.BarShortcut((System.Windows.Forms.Keys.Control Or System.Windows.Forms.Keys.U))
             Me.iUnderline.Name = "iUnderline"
             AddHandler Me.iUnderline.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.iFontStyle_ItemClick)
@@ -908,8 +875,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             Me.iAlignLeft.GroupIndex = 1
             Me.iAlignLeft.Hint = "Align Left"
             Me.iAlignLeft.Id = 27
-            Me.iAlignLeft.ImageOptions.ImageIndex = 18
-            Me.iAlignLeft.ImageOptions.SvgImage = CType((resources.GetObject("iAlignLeft.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.iAlignLeft.ImageOptions.ImageUri.Uri = "format/alignleft"
             Me.iAlignLeft.ItemShortcut = New DevExpress.XtraBars.BarShortcut((System.Windows.Forms.Keys.Control Or System.Windows.Forms.Keys.L))
             Me.iAlignLeft.Name = "iAlignLeft"
             AddHandler Me.iAlignLeft.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.iAlign_ItemClick)
@@ -923,8 +889,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             Me.iAlignRight.GroupIndex = 1
             Me.iAlignRight.Hint = "Align Right"
             Me.iAlignRight.Id = 29
-            Me.iAlignRight.ImageOptions.ImageIndex = 20
-            Me.iAlignRight.ImageOptions.SvgImage = CType((resources.GetObject("iAlignRight.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.iAlignRight.ImageOptions.ImageUri.Uri = "format/alignright"
             Me.iAlignRight.ItemShortcut = New DevExpress.XtraBars.BarShortcut((System.Windows.Forms.Keys.Control Or System.Windows.Forms.Keys.R))
             Me.iAlignRight.Name = "iAlignRight"
             AddHandler Me.iAlignRight.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.iAlign_ItemClick)
@@ -938,8 +903,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             Me.iFontColor.DropDownControl = Me.gddFontColor
             Me.iFontColor.Hint = "Font Color"
             Me.iFontColor.Id = 30
-            Me.iFontColor.ImageOptions.ImageIndex = 5
-            Me.iFontColor.ImageOptions.SvgImage = CType((resources.GetObject("iFontColor.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.iFontColor.ImageOptions.ImageUri.Uri = "richedit/fontcolor"
             Me.iFontColor.Name = "iFontColor"
             Me.iFontColor.RibbonStyle = CType(((DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithText Or DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithoutText)), DevExpress.XtraBars.Ribbon.RibbonItemStyles)
             AddHandler Me.iFontColor.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.iFontColor_ItemClick)
@@ -987,8 +951,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             ' 
             Me.siModified.CategoryGuid = New System.Guid("77795bb7-9bc5-4dd2-a297-cc758682e23d")
             Me.siModified.Id = 1
-            Me.siModified.ImageOptions.ImageIndex = 27
-            Me.siModified.ImageOptions.SvgImage = CType((resources.GetObject("siModified.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.siModified.ImageOptions.ImageUri.Uri = "icon%20builder/actions_info"
             Me.siModified.Name = "siModified"
             ' 
             ' siDocName
@@ -1041,9 +1004,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             Me.sbiPaste.Description = "Inserts the contents of the Clipboard at the insertion point"
             Me.sbiPaste.Hint = "Inserts the contents of the Clipboard at the insertion point"
             Me.sbiPaste.Id = 1
-            Me.sbiPaste.ImageOptions.ImageIndex = 8
-            Me.sbiPaste.ImageOptions.LargeImageIndex = 3
-            Me.sbiPaste.ImageOptions.SvgImage = CType((resources.GetObject("sbiPaste.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.sbiPaste.ImageOptions.ImageUri.Uri = "edit/paste"
             Me.sbiPaste.LinksPersistInfo.AddRange(New DevExpress.XtraBars.LinkPersistInfo() {New DevExpress.XtraBars.LinkPersistInfo(Me.iPaste), New DevExpress.XtraBars.LinkPersistInfo(Me.iPasteSpecial)})
             Me.sbiPaste.MenuCaption = "Paste"
             Me.sbiPaste.Name = "sbiPaste"
@@ -1057,8 +1018,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             Me.iPasteSpecial.Enabled = False
             Me.iPasteSpecial.Hint = "Opens the Paste Special dialog"
             Me.iPasteSpecial.Id = 3
-            Me.iPasteSpecial.ImageOptions.ImageIndex = 8
-            Me.iPasteSpecial.ImageOptions.SvgImage = CType((resources.GetObject("iPasteSpecial.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.iPasteSpecial.ImageOptions.ImageUri.Uri = "outlook%20inspired/pastespecial"
             Me.iPasteSpecial.Name = "iPasteSpecial"
             ' 
             ' sbiFind
@@ -1068,9 +1028,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             Me.sbiFind.Description = "Searches for the specified text"
             Me.sbiFind.Hint = "Searches for the specified text"
             Me.sbiFind.Id = 2
-            Me.sbiFind.ImageOptions.ImageIndex = 3
-            Me.sbiFind.ImageOptions.LargeImageIndex = 4
-            Me.sbiFind.ImageOptions.SvgImage = CType((resources.GetObject("sbiFind.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.sbiFind.ImageOptions.ImageUri.Uri = "find/find"
             Me.sbiFind.LinksPersistInfo.AddRange(New DevExpress.XtraBars.LinkPersistInfo() {New DevExpress.XtraBars.LinkPersistInfo(Me.iFind), New DevExpress.XtraBars.LinkPersistInfo(Me.iReplace)})
             Me.sbiFind.MenuCaption = "Find and Replace"
             Me.sbiFind.Name = "sbiFind"
@@ -1083,9 +1041,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             Me.iLargeUndo.CategoryGuid = New System.Guid("7c2486e1-92ea-4293-ad55-b819f61ff7f1")
             Me.iLargeUndo.Hint = "Undo"
             Me.iLargeUndo.Id = 0
-            Me.iLargeUndo.ImageOptions.ImageIndex = 11
-            Me.iLargeUndo.ImageOptions.LargeImageIndex = 5
-            Me.iLargeUndo.ImageOptions.SvgImage = CType((resources.GetObject("iLargeUndo.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.iLargeUndo.ImageOptions.ImageUri.Uri = "dashboards/undo"
             Me.iLargeUndo.Name = "iLargeUndo"
             AddHandler Me.iLargeUndo.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.iUndo_ItemClick)
             ' 
@@ -1097,8 +1053,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             Me.iPaintStyle.Description = "Select a paint scheme"
             Me.iPaintStyle.Hint = "Select a paint scheme"
             Me.iPaintStyle.Id = 7
-            Me.iPaintStyle.ImageOptions.ImageIndex = 26
-            Me.iPaintStyle.ImageOptions.SvgImage = CType((resources.GetObject("iPaintStyle.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.iPaintStyle.ImageOptions.ImageUri.Uri = "outlook%20inspired/shading"
             Me.iPaintStyle.Name = "iPaintStyle"
             Me.iPaintStyle.VisibleInSearchMenu = False
             ' 
@@ -1207,10 +1162,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             ' 
             Me.bbColorMix.Caption = "&Color Mix"
             Me.bbColorMix.Id = 238
-            Me.bbColorMix.ImageOptions.Image = CType((resources.GetObject("bbColorMix.ImageOptions.Image")), System.Drawing.Image)
-            Me.bbColorMix.ImageOptions.LargeImage = CType((resources.GetObject("bbColorMix.ImageOptions.LargeImage")), System.Drawing.Image)
-            Me.bbColorMix.ImageOptions.LargeImageIndex = 0
-            Me.bbColorMix.ImageOptions.SvgImage = CType((resources.GetObject("bbColorMix.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.bbColorMix.ImageOptions.ImageUri.Uri = "dashboards/editcolors"
             Me.bbColorMix.Name = "bbColorMix"
             AddHandler Me.bbColorMix.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.bbColorMix_ItemClick)
             ' 
@@ -1218,7 +1170,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             ' 
             Me.barButtonItem1.Caption = "Share"
             Me.barButtonItem1.Id = 420
-            Me.barButtonItem1.ImageOptions.SvgImage = CType((resources.GetObject("barButtonItem1.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.barButtonItem1.ImageOptions.ImageUri.Uri = "dashboards/imageimport"
             Me.barButtonItem1.ItemAppearance.Normal.BackColor = DevExpress.LookAndFeel.DXSkinColors.FillColors.Primary
             Me.barButtonItem1.ItemAppearance.Normal.Options.UseBackColor = True
             Me.barButtonItem1.Name = "barButtonItem1"
@@ -1228,21 +1180,21 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             ' 
             Me.biOnlineHelp.Caption = "Online Help"
             Me.biOnlineHelp.Id = 423
-            Me.biOnlineHelp.ImageOptions.SvgImage = CType((resources.GetObject("biOnlineHelp.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.biOnlineHelp.ImageOptions.ImageUri.Uri = "outlook%20inspired/needassistance"
             Me.biOnlineHelp.Name = "biOnlineHelp"
             ' 
             ' biGettingStarted
             ' 
             Me.biGettingStarted.Caption = "Getting Started"
             Me.biGettingStarted.Id = 424
-            Me.biGettingStarted.ImageOptions.SvgImage = CType((resources.GetObject("biGettingStarted.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.biGettingStarted.ImageOptions.ImageUri.Uri = "spreadsheet/logical"
             Me.biGettingStarted.Name = "biGettingStarted"
             ' 
             ' biContact
             ' 
             Me.biContact.Caption = "Contact Us"
             Me.biContact.Id = 425
-            Me.biContact.ImageOptions.SvgImage = CType((resources.GetObject("biContact.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.biContact.ImageOptions.ImageUri.Uri = "outlook%20inspired/glyph_mail"
             Me.biContact.Name = "biContact"
             ' 
             ' rgbiColorScheme
@@ -1293,14 +1245,14 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             ' 
             Me.biPageColor.Caption = "Page Color"
             Me.biPageColor.Id = 438
-            Me.biPageColor.ImageOptions.SvgImage = CType((resources.GetObject("biPageColor.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.biPageColor.ImageOptions.ImageUri.Uri = "spreadsheet/fillbackground"
             Me.biPageColor.Name = "biPageColor"
             ' 
             ' biPageBorders
             ' 
             Me.biPageBorders.Caption = "Page Borders"
             Me.biPageBorders.Id = 439
-            Me.biPageBorders.ImageOptions.SvgImage = CType((resources.GetObject("biPageBorders.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.biPageBorders.ImageOptions.ImageUri.Uri = "richedit/pagemarginsnarrow"
             Me.biPageBorders.Name = "biPageBorders"
             AddHandler Me.biPageBorders.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.barButtonItem2_ItemClick)
             ' 
@@ -1365,8 +1317,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             ' 
             ' ribbonPageGroup1
             ' 
-            Me.ribbonPageGroup1.ImageOptions.ImageIndex = 1
-            Me.ribbonPageGroup1.ImageOptions.SvgImage = CType((resources.GetObject("ribbonPageGroup1.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.ribbonPageGroup1.ImageOptions.ImageUri.Uri = "edit/copy"
             Me.ribbonPageGroup1.ItemLinks.Add(Me.idNew)
             Me.ribbonPageGroup1.ItemLinks.Add(Me.iOpen)
             Me.ribbonPageGroup1.ItemLinks.Add(Me.iClose)
@@ -1393,8 +1344,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             ' 
             ' ribbonPageGroup2
             ' 
-            Me.ribbonPageGroup2.ImageOptions.ImageIndex = 2
-            Me.ribbonPageGroup2.ImageOptions.SvgImage = CType((resources.GetObject("ribbonPageGroup2.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.ribbonPageGroup2.ImageOptions.ImageUri.Uri = "outlook%20inspired/cut"
             Me.ribbonPageGroup2.ItemLinks.Add(Me.sbiPaste)
             Me.ribbonPageGroup2.ItemLinks.Add(Me.iCut)
             Me.ribbonPageGroup2.ItemLinks.Add(Me.iCopy)
@@ -1416,8 +1366,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             ' ribbonPageGroup3
             ' 
             Me.ribbonPageGroup3.CaptionButtonVisible = DevExpress.Utils.DefaultBoolean.[False]
-            Me.ribbonPageGroup3.ImageOptions.ImageIndex = 26
-            Me.ribbonPageGroup3.ImageOptions.SvgImage = CType((resources.GetObject("ribbonPageGroup3.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.ribbonPageGroup3.ImageOptions.ImageUri.Uri = "spreadsheet/fillbackground"
             Me.ribbonPageGroup3.ItemLinks.Add(Me.bgFontStyle)
             Me.ribbonPageGroup3.ItemLinks.Add(Me.bgFont)
             Me.ribbonPageGroup3.ItemLinks.Add(Me.bgBullets)
@@ -1428,8 +1377,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             ' ribbonPageGroup4
             ' 
             Me.ribbonPageGroup4.CaptionButtonVisible = DevExpress.Utils.DefaultBoolean.[False]
-            Me.ribbonPageGroup4.ImageOptions.ImageIndex = 3
-            Me.ribbonPageGroup4.ImageOptions.SvgImage = CType((resources.GetObject("ribbonPageGroup4.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.ribbonPageGroup4.ImageOptions.ImageUri.Uri = "find/find"
             Me.ribbonPageGroup4.ItemLinks.Add(Me.sbiFind)
             Me.ribbonPageGroup4.Name = "ribbonPageGroup4"
             Me.ribbonPageGroup4.Text = "Find"
@@ -1445,8 +1393,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             ' 
             Me.ribbonPageGroup9.Alignment = DevExpress.XtraBars.Ribbon.RibbonPageGroupAlignment.Far
             Me.ribbonPageGroup9.AllowTextClipping = False
-            Me.ribbonPageGroup9.ImageOptions.ImageIndex = 22
-            Me.ribbonPageGroup9.ImageOptions.SvgImage = CType((resources.GetObject("ribbonPageGroup9.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.ribbonPageGroup9.ImageOptions.ImageUri.Uri = "richedit/clearheaderandfooter"
             Me.ribbonPageGroup9.ItemLinks.Add(Me.iExit)
             Me.ribbonPageGroup9.Name = "ribbonPageGroup9"
             toolTipTitleItem4.Text = "Save File Dialog"
@@ -1468,7 +1415,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             ' 
             ' rpgFont
             ' 
-            Me.rpgFont.ImageOptions.SvgImage = CType((resources.GetObject("rpgFont.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.rpgFont.ImageOptions.ImageUri.Uri = "outlook%20inspired/changetextcase"
             Me.rpgFont.ItemLinks.Add(Me.rgbiFont)
             Me.rpgFont.Name = "rpgFont"
             toolTipTitleItem5.Text = "Font Dialog"
@@ -1484,7 +1431,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             ' 
             ' rpgFontColor
             ' 
-            Me.rpgFontColor.ImageOptions.SvgImage = CType((resources.GetObject("rpgFontColor.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.rpgFontColor.ImageOptions.ImageUri.Uri = "richedit/fontcolor"
             Me.rpgFontColor.ItemLinks.Add(Me.rgbiFontColor)
             Me.rpgFontColor.Name = "rpgFontColor"
             toolTipTitleItem6.Text = "Color Edit"
@@ -1514,7 +1461,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             ' ribbonPageGroup10
             ' 
             Me.ribbonPageGroup10.CaptionButtonVisible = DevExpress.Utils.DefaultBoolean.[False]
-            Me.ribbonPageGroup10.ImageOptions.SvgImage = CType((resources.GetObject("ribbonPageGroup10.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.ribbonPageGroup10.ImageOptions.ImageUri.Uri = "dashboards/editcolors"
             Me.ribbonPageGroup10.ItemLinks.Add(Me.rgbiSkins)
             Me.ribbonPageGroup10.ItemLinks.Add(Me.skinPaletteRibbonGalleryBarItem1)
             Me.ribbonPageGroup10.Name = "ribbonPageGroup10"
@@ -1528,7 +1475,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             ' 
             ' rpgHelp
             ' 
-            Me.rpgHelp.ImageOptions.SvgImage = CType((resources.GetObject("rpgHelp.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.rpgHelp.ImageOptions.ImageUri.Uri = "outlook%20inspired/needassistance"
             Me.rpgHelp.ItemLinks.Add(Me.iWeb)
             Me.rpgHelp.ItemLinks.Add(Me.biOnlineHelp)
             Me.rpgHelp.ItemLinks.Add(Me.biGettingStarted)
@@ -1699,7 +1646,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             Me.recentPinItem2.Caption = "DevExpress Online Help"
             Me.recentPinItem2.Description = "Get help using DevExpress components"
             Me.recentPinItem2.GlyphAlignment = DevExpress.XtraBars.Ribbon.RecentPinItemGlyphAlignment.Center
-            Me.recentPinItem2.ImageOptions.ItemNormal.SvgImage = Global.DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.DevExpressOnlineHelp
+            Me.recentPinItem2.ImageOptions.ItemNormal.ImageUri.Uri = "windemoicons/ribbonsimplepad/ribbonsimplepad_devexpressonlinehelp"
             Me.recentPinItem2.Name = "recentPinItem2"
             Me.recentPinItem2.PinButtonVisibility = DevExpress.XtraBars.Ribbon.RecentPinButtonVisibility.Never
             ' 
@@ -1708,7 +1655,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             Me.recentPinItem3.Caption = "Getting Started"
             Me.recentPinItem3.Description = "See what's new and find resources to help you learn the basics quickly."
             Me.recentPinItem3.GlyphAlignment = DevExpress.XtraBars.Ribbon.RecentPinItemGlyphAlignment.Center
-            Me.recentPinItem3.ImageOptions.ItemNormal.SvgImage = Global.DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.GettingStarted
+            Me.recentPinItem3.ImageOptions.ItemNormal.ImageUri.Uri = "windemoicons/ribbonsimplepad/ribbonsimplepad_gettingstarted"
             Me.recentPinItem3.Name = "recentPinItem3"
             Me.recentPinItem3.PinButtonVisibility = DevExpress.XtraBars.Ribbon.RecentPinButtonVisibility.Never
             ' 
@@ -1717,7 +1664,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             Me.recentPinItem4.Caption = "Contact Us"
             Me.recentPinItem4.Description = "Let us know if you need help or how we can make our components better"
             Me.recentPinItem4.GlyphAlignment = DevExpress.XtraBars.Ribbon.RecentPinItemGlyphAlignment.Center
-            Me.recentPinItem4.ImageOptions.ItemNormal.SvgImage = Global.DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.ContactUs
+            Me.recentPinItem4.ImageOptions.ItemNormal.ImageUri.Uri = "windemoicons/windemo_contactus"
             Me.recentPinItem4.Name = "recentPinItem4"
             Me.recentPinItem4.PinButtonVisibility = DevExpress.XtraBars.Ribbon.RecentPinButtonVisibility.Never
             ' 
@@ -1751,7 +1698,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             ' 
             Me.recentStackPanel1.Caption = "Computer"
             Me.recentStackPanel1.CaptionToContentIndent = 46
-            Me.recentStackPanel1.ImageOptions.SvgImage = Global.DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.Electronics_DesktopMac
+            Me.recentStackPanel1.ImageOptions.ImageUri.Uri = "icon%20builder/electronics_desktopmac"
             Me.recentStackPanel1.Name = "recentStackPanel1"
             ' 
             ' recentStackPanel2
@@ -1765,7 +1712,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             ' recentTabItem1
             ' 
             Me.recentTabItem1.Caption = "Recent Documents"
-            Me.recentTabItem1.ImageOptions.ItemNormal.SvgImage = Global.DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.Recent_Documents
+            Me.recentTabItem1.ImageOptions.ItemNormal.ImageUri.Uri = "windemoicons/ribbonsimplepad/ribbonsimplepad_recent%20documents"
             Me.recentTabItem1.Name = "recentTabItem1"
             Me.recentTabItem1.TabPanel = Me.recentStackPanel3
             ' 
@@ -1773,13 +1720,13 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             ' 
             Me.recentStackPanel3.Caption = "Recent Documents"
             Me.recentStackPanel3.CaptionToContentIndent = 46
-            Me.recentStackPanel3.ImageOptions.SvgImage = Global.DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.Recent_Documents
+            Me.recentStackPanel3.ImageOptions.ImageUri.Uri = "windemoicons/ribbonsimplepad/ribbonsimplepad_recent%20documents"
             Me.recentStackPanel3.Name = "recentStackPanel3"
             ' 
             ' recentTabItem2
             ' 
             Me.recentTabItem2.Caption = "Computer"
-            Me.recentTabItem2.ImageOptions.ItemNormal.SvgImage = Global.DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.Electronics_DesktopMac
+            Me.recentTabItem2.ImageOptions.ItemNormal.ImageUri.Uri = "icon%20builder/electronics_desktopmac"
             Me.recentTabItem2.Name = "recentTabItem2"
             Me.recentTabItem2.TabPanel = Me.recentStackPanel4
             ' 
@@ -1787,7 +1734,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             ' 
             Me.recentStackPanel4.Caption = "Computer"
             Me.recentStackPanel4.CaptionToContentIndent = 46
-            Me.recentStackPanel4.ImageOptions.SvgImage = Global.DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.Electronics_DesktopMac
+            Me.recentStackPanel4.ImageOptions.ImageUri.Uri = "icon%20builder/electronics_desktopmac"
             Me.recentStackPanel4.Name = "recentStackPanel4"
             ' 
             ' backstageViewClientControl8
@@ -1820,7 +1767,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             ' 
             Me.recentStackPanel5.Caption = "Computer"
             Me.recentStackPanel5.CaptionToContentIndent = 46
-            Me.recentStackPanel5.ImageOptions.SvgImage = Global.DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.Electronics_DesktopMac
+            Me.recentStackPanel5.ImageOptions.ImageUri.Uri = "icon%20builder/electronics_desktopmac"
             Me.recentStackPanel5.Name = "recentStackPanel5"
             ' 
             ' recentStackPanel6
@@ -1834,7 +1781,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             ' recentTabItem3
             ' 
             Me.recentTabItem3.Caption = "Computer"
-            Me.recentTabItem3.ImageOptions.ItemNormal.SvgImage = Global.DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.Electronics_DesktopMac
+            Me.recentTabItem3.ImageOptions.ItemNormal.ImageUri.Uri = "icon%20builder/electronics_desktopmac"
             Me.recentTabItem3.Name = "recentTabItem3"
             Me.recentTabItem3.TabPanel = Me.recentStackPanel7
             ' 
@@ -1842,7 +1789,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             ' 
             Me.recentStackPanel7.Caption = "Computer"
             Me.recentStackPanel7.CaptionToContentIndent = 46
-            Me.recentStackPanel7.ImageOptions.SvgImage = Global.DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.Electronics_DesktopMac
+            Me.recentStackPanel7.ImageOptions.ImageUri.Uri = "icon%20builder/electronics_desktopmac"
             Me.recentStackPanel7.Name = "recentStackPanel7"
             ' 
             ' backstageViewClientControl11
@@ -2002,7 +1949,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             ' printButton
             ' 
             Me.printButton.ImageOptions.Location = DevExpress.XtraEditors.ImageLocation.TopCenter
-            Me.printButton.ImageOptions.SvgImage = Global.DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.Print
+            Me.printButton.ImageOptions.ImageUri.Uri = "print/print"
             Me.printButton.Location = New System.Drawing.Point(3, 3)
             Me.printButton.Name = "printButton"
             Me.printButton.Size = New System.Drawing.Size(78, 74)
@@ -2327,7 +2274,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             ' recentTabItem4
             ' 
             Me.recentTabItem4.Caption = "Export To"
-            Me.recentTabItem4.ImageOptions.ItemNormal.SvgImage = Global.DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.ExportTo
+            Me.recentTabItem4.ImageOptions.ItemNormal.ImageUri.Uri = "export/export"
             Me.recentTabItem4.Name = "recentTabItem4"
             Me.recentTabItem4.TabPanel = Me.recentStackPanel11
             ' 
@@ -2335,7 +2282,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             ' 
             Me.recentStackPanel11.Caption = "Export To"
             Me.recentStackPanel11.CaptionToContentIndent = 46
-            Me.recentStackPanel11.ImageOptions.SvgImage = Global.DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.ExportTo
+            Me.recentStackPanel11.ImageOptions.ImageUri.Uri = "export/export"
             Me.recentStackPanel11.Items.AddRange(New DevExpress.XtraBars.Ribbon.RecentItemBase() {Me.recentControlRecentItem1, Me.recentControlRecentItem2, Me.recentControlRecentItem4, Me.recentControlRecentItem5, Me.recentControlRecentItem6, Me.recentControlRecentItem7, Me.recentControlRecentItem8, Me.recentControlRecentItem9})
             Me.recentStackPanel11.Name = "recentStackPanel11"
             ' 
@@ -2344,7 +2291,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             Me.recentControlRecentItem1.Caption = "PDF  File"
             Me.recentControlRecentItem1.Description = "Adobe Portable Document Format"
             Me.recentControlRecentItem1.GlyphAlignment = DevExpress.XtraBars.Ribbon.RecentPinItemGlyphAlignment.Center
-            Me.recentControlRecentItem1.ImageOptions.ItemNormal.SvgImage = Global.DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.ExportToPDF
+            Me.recentControlRecentItem1.ImageOptions.ItemNormal.ImageUri.Uri = "xaf/action_export_topdf"
             Me.recentControlRecentItem1.Name = "recentControlRecentItem1"
             Me.recentControlRecentItem1.PinButtonVisibility = DevExpress.XtraBars.Ribbon.RecentPinButtonVisibility.Never
             ' 
@@ -2353,7 +2300,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             Me.recentControlRecentItem2.Caption = "HTML File"
             Me.recentControlRecentItem2.Description = "Web Page"
             Me.recentControlRecentItem2.GlyphAlignment = DevExpress.XtraBars.Ribbon.RecentPinItemGlyphAlignment.Center
-            Me.recentControlRecentItem2.ImageOptions.ItemNormal.SvgImage = Global.DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.Action_Export_ToHTML
+            Me.recentControlRecentItem2.ImageOptions.ItemNormal.ImageUri.Uri = "xaf/action_export_tohtml"
             Me.recentControlRecentItem2.Name = "recentControlRecentItem2"
             Me.recentControlRecentItem2.PinButtonVisibility = DevExpress.XtraBars.Ribbon.RecentPinButtonVisibility.Never
             ' 
@@ -2362,7 +2309,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             Me.recentControlRecentItem4.Caption = "MHT File"
             Me.recentControlRecentItem4.Description = "Single File Web Page"
             Me.recentControlRecentItem4.GlyphAlignment = DevExpress.XtraBars.Ribbon.RecentPinItemGlyphAlignment.Center
-            Me.recentControlRecentItem4.ImageOptions.ItemNormal.SvgImage = Global.DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.ExportToMHT
+            Me.recentControlRecentItem4.ImageOptions.ItemNormal.ImageUri.Uri = "export/exporttomht"
             Me.recentControlRecentItem4.Name = "recentControlRecentItem4"
             Me.recentControlRecentItem4.PinButtonVisibility = DevExpress.XtraBars.Ribbon.RecentPinButtonVisibility.Never
             ' 
@@ -2371,7 +2318,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             Me.recentControlRecentItem5.Caption = "RTF File"
             Me.recentControlRecentItem5.Description = "Rich Text Format"
             Me.recentControlRecentItem5.GlyphAlignment = DevExpress.XtraBars.Ribbon.RecentPinItemGlyphAlignment.Center
-            Me.recentControlRecentItem5.ImageOptions.ItemNormal.SvgImage = Global.DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.ExportToRTF
+            Me.recentControlRecentItem5.ImageOptions.ItemNormal.ImageUri.Uri = "export/exporttortf"
             Me.recentControlRecentItem5.Name = "recentControlRecentItem5"
             Me.recentControlRecentItem5.PinButtonVisibility = DevExpress.XtraBars.Ribbon.RecentPinButtonVisibility.Never
             ' 
@@ -2380,7 +2327,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             Me.recentControlRecentItem6.Caption = "XLS File"
             Me.recentControlRecentItem6.Description = "Microsoft Excel 2000-2003 Workbook"
             Me.recentControlRecentItem6.GlyphAlignment = DevExpress.XtraBars.Ribbon.RecentPinItemGlyphAlignment.Center
-            Me.recentControlRecentItem6.ImageOptions.ItemNormal.SvgImage = Global.DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.Action_Export_ToXls
+            Me.recentControlRecentItem6.ImageOptions.ItemNormal.ImageUri.Uri = "xaf/action_export_toxls"
             Me.recentControlRecentItem6.Name = "recentControlRecentItem6"
             Me.recentControlRecentItem6.PinButtonVisibility = DevExpress.XtraBars.Ribbon.RecentPinButtonVisibility.Never
             ' 
@@ -2389,7 +2336,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             Me.recentControlRecentItem7.Caption = "XLSX File"
             Me.recentControlRecentItem7.Description = "Microsoft Excel 2007-2016 Workbook"
             Me.recentControlRecentItem7.GlyphAlignment = DevExpress.XtraBars.Ribbon.RecentPinItemGlyphAlignment.Center
-            Me.recentControlRecentItem7.ImageOptions.ItemNormal.SvgImage = Global.DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.Action_Export_ToXLSX
+            Me.recentControlRecentItem7.ImageOptions.ItemNormal.ImageUri.Uri = "xaf/action_export_toxlsx"
             Me.recentControlRecentItem7.Name = "recentControlRecentItem7"
             Me.recentControlRecentItem7.PinButtonVisibility = DevExpress.XtraBars.Ribbon.RecentPinButtonVisibility.Never
             ' 
@@ -2398,7 +2345,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             Me.recentControlRecentItem8.Caption = "CSV File"
             Me.recentControlRecentItem8.Description = "Comma-Separated Values Text"
             Me.recentControlRecentItem8.GlyphAlignment = DevExpress.XtraBars.Ribbon.RecentPinItemGlyphAlignment.Center
-            Me.recentControlRecentItem8.ImageOptions.ItemNormal.SvgImage = Global.DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.Action_Export_ToCSV
+            Me.recentControlRecentItem8.ImageOptions.ItemNormal.ImageUri.Uri = "xaf/action_export_tocsv"
             Me.recentControlRecentItem8.Name = "recentControlRecentItem8"
             Me.recentControlRecentItem8.PinButtonVisibility = DevExpress.XtraBars.Ribbon.RecentPinButtonVisibility.Never
             ' 
@@ -2407,7 +2354,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             Me.recentControlRecentItem9.Caption = "Text File"
             Me.recentControlRecentItem9.Description = "Plain Text"
             Me.recentControlRecentItem9.GlyphAlignment = DevExpress.XtraBars.Ribbon.RecentPinItemGlyphAlignment.Center
-            Me.recentControlRecentItem9.ImageOptions.ItemNormal.SvgImage = Global.DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.Action_Export_ToText
+            Me.recentControlRecentItem9.ImageOptions.ItemNormal.ImageUri.Uri = "xaf/action_export_totext"
             Me.recentControlRecentItem9.Name = "recentControlRecentItem9"
             Me.recentControlRecentItem9.PinButtonVisibility = DevExpress.XtraBars.Ribbon.RecentPinButtonVisibility.Never
             ' 
@@ -2418,7 +2365,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             Me.backstageViewTabItem3.ContentControl = Me.backstageViewClientControl9
             Me.backstageViewTabItem3.GlyphHorizontalAlignment = DevExpress.Utils.Drawing.ItemHorizontalAlignment.Center
             Me.backstageViewTabItem3.GlyphLocation = DevExpress.Utils.Drawing.ItemLocation.Top
-            Me.backstageViewTabItem3.ImageOptions.ItemNormal.SvgImage = Global.DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.open
+            Me.backstageViewTabItem3.ImageOptions.ItemNormal.ImageUri.Uri = "diagramicons/open"
             Me.backstageViewTabItem3.Name = "backstageViewTabItem3"
             ' 
             ' bvItemSave
@@ -2427,7 +2374,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             Me.bvItemSave.CaptionHorizontalAlignment = DevExpress.Utils.Drawing.ItemHorizontalAlignment.Center
             Me.bvItemSave.GlyphHorizontalAlignment = DevExpress.Utils.Drawing.ItemHorizontalAlignment.Center
             Me.bvItemSave.GlyphLocation = DevExpress.Utils.Drawing.ItemLocation.Top
-            Me.bvItemSave.ImageOptions.ItemNormal.SvgImage = Global.DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.save
+            Me.bvItemSave.ImageOptions.ItemNormal.ImageUri.Uri = "diagramicons/save"
             Me.bvItemSave.Name = "bvItemSave"
             AddHandler Me.bvItemSave.ItemClick, New DevExpress.XtraBars.Ribbon.BackstageViewItemEventHandler(AddressOf Me.bvItemSave_ItemClick)
             ' 
@@ -2438,7 +2385,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             Me.backstageViewTabItem1.ContentControl = Me.backstageViewClientControl8
             Me.backstageViewTabItem1.GlyphHorizontalAlignment = DevExpress.Utils.Drawing.ItemHorizontalAlignment.Center
             Me.backstageViewTabItem1.GlyphLocation = DevExpress.Utils.Drawing.ItemLocation.Top
-            Me.backstageViewTabItem1.ImageOptions.ItemNormal.SvgImage = Global.DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.saveas
+            Me.backstageViewTabItem1.ImageOptions.ItemNormal.ImageUri.Uri = "save/saveas"
             Me.backstageViewTabItem1.Name = "backstageViewTabItem1"
             ' 
             ' printTabItem
@@ -2448,7 +2395,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             Me.printTabItem.ContentControl = Me.backstageViewClientControl11
             Me.printTabItem.GlyphHorizontalAlignment = DevExpress.Utils.Drawing.ItemHorizontalAlignment.Center
             Me.printTabItem.GlyphLocation = DevExpress.Utils.Drawing.ItemLocation.Top
-            Me.printTabItem.ImageOptions.ItemNormal.SvgImage = Global.DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.Print
+            Me.printTabItem.ImageOptions.ItemNormal.ImageUri.Uri = "print/print"
             Me.printTabItem.Name = "printTabItem"
             AddHandler Me.printTabItem.SelectedChanged, New DevExpress.XtraBars.Ribbon.BackstageViewItemEventHandler(AddressOf Me.onTabPrint_SelectedChanged)
             ' 
@@ -2459,8 +2406,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             Me.backstageViewTabItem4.ContentControl = Me.backstageViewClientControl10
             Me.backstageViewTabItem4.GlyphHorizontalAlignment = DevExpress.Utils.Drawing.ItemHorizontalAlignment.Center
             Me.backstageViewTabItem4.GlyphLocation = DevExpress.Utils.Drawing.ItemLocation.Top
-            Me.backstageViewTabItem4.ImageOptions.ItemNormal.SvgImage = Global.DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.ExportTo
-            Me.backstageViewTabItem4.ImageOptions.ItemNormal.SvgImageSize = New System.Drawing.Size(32, 32)
+            Me.backstageViewTabItem4.ImageOptions.ItemNormal.ImageUri.Uri = "export/export"
             Me.backstageViewTabItem4.Name = "backstageViewTabItem4"
             ' 
             ' backstageViewTabItem6
@@ -2470,7 +2416,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             Me.backstageViewTabItem6.ContentControl = Me.backstageViewClientControl2
             Me.backstageViewTabItem6.GlyphHorizontalAlignment = DevExpress.Utils.Drawing.ItemHorizontalAlignment.Center
             Me.backstageViewTabItem6.GlyphLocation = DevExpress.Utils.Drawing.ItemLocation.Top
-            Me.backstageViewTabItem6.ImageOptions.ItemNormal.SvgImage = Global.DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.actions_question
+            Me.backstageViewTabItem6.ImageOptions.ItemNormal.ImageUri.Uri = "icon%20builder/actions_question"
             Me.backstageViewTabItem6.Name = "backstageViewTabItem6"
             Me.backstageViewTabItem6.Selected = True
             ' 

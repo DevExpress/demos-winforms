@@ -167,8 +167,8 @@ Namespace DevExpress.XtraTreeList.Demos
             ' 
             ' svgImageCollection1
             ' 
-            Me.svgImageCollection1.Add("Beverages", CType((resources.GetObject("svgImageCollection1.Beverages")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("confections", CType((resources.GetObject("svgImageCollection1.confections")), DevExpress.Utils.Svg.SvgImage))
+            Me.svgImageCollection1.Add("Beverages", "windemoicons/windemo_beverages")
+            Me.svgImageCollection1.Add("confections", "windemoicons/windemo_confections")
             ' 
             ' repositoryItemProgressBar1
             ' 

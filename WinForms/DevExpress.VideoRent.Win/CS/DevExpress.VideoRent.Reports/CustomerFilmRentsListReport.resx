@@ -118,12 +118,12 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a"></assembly>
-  <assembly alias="DevExpress.Drawing.v26.1" name="DevExpress.Drawing.v26.1, Culture=neutral"></assembly>
-  <data name="xrLabelCustomerFullName.Font" type="DevExpress.Drawing.DXFont, DevExpress.Drawing.v26.1">
+  <assembly alias="DevExpress.Drawing.v26.2" name="DevExpress.Drawing.v26.2, Culture=neutral"></assembly>
+  <data name="xrLabelCustomerFullName.Font" type="DevExpress.Drawing.DXFont, DevExpress.Drawing.v26.2">
     <value>Segoe UI, 11</value>
   </data>
-  <assembly alias="DevExpress.Data.v26.1" name="DevExpress.Data.v26.1, Culture=neutral"></assembly>
-  <data name="xrLabelCustomerFullName.LocationFloat" type="DevExpress.Utils.PointFloat, DevExpress.Data.v26.1">
+  <assembly alias="DevExpress.Data.v26.2" name="DevExpress.Data.v26.2, Culture=neutral"></assembly>
+  <data name="xrLabelCustomerFullName.LocationFloat" type="DevExpress.Utils.PointFloat, DevExpress.Data.v26.2">
     <value>87.5, 140</value>
   </data>
   <data name="xrLabelCustomerFullName.SizeF" type="System.Drawing.SizeF, System.Drawing">
@@ -132,10 +132,10 @@
   <data name="xrLabelCustomerFullName.Text" xml:space="preserve">
     <value>xrLabelCustomerFullName</value>
   </data>
-  <data name="xrLabelCustomerFullName.TextAlignment" type="DevExpress.XtraPrinting.TextAlignment, DevExpress.Data.v26.1">
+  <data name="xrLabelCustomerFullName.TextAlignment" type="DevExpress.XtraPrinting.TextAlignment, DevExpress.Data.v26.2">
     <value>MiddleCenter</value>
   </data>
-  <data name="xrPictureBoxCustomerPhoto.LocationFloat" type="DevExpress.Utils.PointFloat, DevExpress.Data.v26.1">
+  <data name="xrPictureBoxCustomerPhoto.LocationFloat" type="DevExpress.Utils.PointFloat, DevExpress.Data.v26.2">
     <value>300, 12.5</value>
   </data>
   <data name="xrPictureBoxCustomerPhoto.SizeF" type="System.Drawing.SizeF, System.Drawing">
@@ -147,68 +147,68 @@
   <data name="xrTableFilmsColumnHeaders.BorderColor" type="System.Drawing.Color, System.Drawing">
     <value>160, 172, 182</value>
   </data>
-  <data name="xrTableFilmsColumnHeaders.Font" type="DevExpress.Drawing.DXFont, DevExpress.Drawing.v26.1">
+  <data name="xrTableFilmsColumnHeaders.Font" type="DevExpress.Drawing.DXFont, DevExpress.Drawing.v26.2">
     <value>Times New Roman, 9.75</value>
   </data>
-  <data name="xrTableFilmsColumnHeaders.LocationFloat" type="DevExpress.Utils.PointFloat, DevExpress.Data.v26.1">
+  <data name="xrTableFilmsColumnHeaders.LocationFloat" type="DevExpress.Utils.PointFloat, DevExpress.Data.v26.2">
     <value>0, 174.9999</value>
   </data>
-  <data name="xrTableCellPhotoColumnHeader.Font" type="DevExpress.Drawing.DXFont, DevExpress.Drawing.v26.1">
+  <data name="xrTableCellPhotoColumnHeader.Font" type="DevExpress.Drawing.DXFont, DevExpress.Drawing.v26.2">
     <value>Segoe UI, 11.25</value>
   </data>
   <data name="xrTableCellPhotoColumnHeader.Text" xml:space="preserve">
     <value>Cover</value>
   </data>
-  <data name="xrTableCellPhotoColumnHeader.TextAlignment" type="DevExpress.XtraPrinting.TextAlignment, DevExpress.Data.v26.1">
+  <data name="xrTableCellPhotoColumnHeader.TextAlignment" type="DevExpress.XtraPrinting.TextAlignment, DevExpress.Data.v26.2">
     <value>MiddleCenter</value>
   </data>
   <assembly alias="mscorlib" name="mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"></assembly>
   <data name="xrTableCellPhotoColumnHeader.Weight" type="System.Double, mscorlib">
     <value>0.52294987794682846</value>
   </data>
-  <data name="xrTableCellFilmInfoColumnHeader.Font" type="DevExpress.Drawing.DXFont, DevExpress.Drawing.v26.1">
+  <data name="xrTableCellFilmInfoColumnHeader.Font" type="DevExpress.Drawing.DXFont, DevExpress.Drawing.v26.2">
     <value>Segoe UI, 11.25</value>
   </data>
   <data name="xrTableCellFilmInfoColumnHeader.Text" xml:space="preserve">
     <value>Film Info</value>
   </data>
-  <data name="xrTableCellFilmInfoColumnHeader.TextAlignment" type="DevExpress.XtraPrinting.TextAlignment, DevExpress.Data.v26.1">
+  <data name="xrTableCellFilmInfoColumnHeader.TextAlignment" type="DevExpress.XtraPrinting.TextAlignment, DevExpress.Data.v26.2">
     <value>MiddleCenter</value>
   </data>
   <data name="xrTableCellFilmInfoColumnHeader.Weight" type="System.Double, mscorlib">
     <value>1.5688500924089377</value>
   </data>
-  <data name="xrTableCellRentStartDateColumnHeader.Font" type="DevExpress.Drawing.DXFont, DevExpress.Drawing.v26.1">
+  <data name="xrTableCellRentStartDateColumnHeader.Font" type="DevExpress.Drawing.DXFont, DevExpress.Drawing.v26.2">
     <value>Segoe UI, 11.25</value>
   </data>
   <data name="xrTableCellRentStartDateColumnHeader.Text" xml:space="preserve">
     <value>Rented on</value>
   </data>
-  <data name="xrTableCellRentStartDateColumnHeader.TextAlignment" type="DevExpress.XtraPrinting.TextAlignment, DevExpress.Data.v26.1">
+  <data name="xrTableCellRentStartDateColumnHeader.TextAlignment" type="DevExpress.XtraPrinting.TextAlignment, DevExpress.Data.v26.2">
     <value>MiddleCenter</value>
   </data>
   <data name="xrTableCellRentStartDateColumnHeader.Weight" type="System.Double, mscorlib">
     <value>0.52294970561954968</value>
   </data>
-  <data name="xrTableCellExpectedOnColumnHeader.Font" type="DevExpress.Drawing.DXFont, DevExpress.Drawing.v26.1">
+  <data name="xrTableCellExpectedOnColumnHeader.Font" type="DevExpress.Drawing.DXFont, DevExpress.Drawing.v26.2">
     <value>Segoe UI, 11.25</value>
   </data>
   <data name="xrTableCellExpectedOnColumnHeader.Text" xml:space="preserve">
     <value>Expected on</value>
   </data>
-  <data name="xrTableCellExpectedOnColumnHeader.TextAlignment" type="DevExpress.XtraPrinting.TextAlignment, DevExpress.Data.v26.1">
+  <data name="xrTableCellExpectedOnColumnHeader.TextAlignment" type="DevExpress.XtraPrinting.TextAlignment, DevExpress.Data.v26.2">
     <value>MiddleCenter</value>
   </data>
   <data name="xrTableCellExpectedOnColumnHeader.Weight" type="System.Double, mscorlib">
     <value>0.52294986247842823</value>
   </data>
-  <data name="xrTableCellRentEndDateColumnHeader.Font" type="DevExpress.Drawing.DXFont, DevExpress.Drawing.v26.1">
+  <data name="xrTableCellRentEndDateColumnHeader.Font" type="DevExpress.Drawing.DXFont, DevExpress.Drawing.v26.2">
     <value>Segoe UI, 11.25</value>
   </data>
   <data name="xrTableCellRentEndDateColumnHeader.Text" xml:space="preserve">
     <value>Returned on</value>
   </data>
-  <data name="xrTableCellRentEndDateColumnHeader.TextAlignment" type="DevExpress.XtraPrinting.TextAlignment, DevExpress.Data.v26.1">
+  <data name="xrTableCellRentEndDateColumnHeader.TextAlignment" type="DevExpress.XtraPrinting.TextAlignment, DevExpress.Data.v26.2">
     <value>MiddleCenter</value>
   </data>
   <data name="xrTableCellRentEndDateColumnHeader.Weight" type="System.Double, mscorlib">
@@ -223,22 +223,22 @@
   <data name="Detail.HeightF" type="System.Single, mscorlib">
     <value>204.9999</value>
   </data>
-  <data name="Detail.TextAlignment" type="DevExpress.XtraPrinting.TextAlignment, DevExpress.Data.v26.1">
+  <data name="Detail.TextAlignment" type="DevExpress.XtraPrinting.TextAlignment, DevExpress.Data.v26.2">
     <value>TopLeft</value>
   </data>
   <data name="topMarginBand.HeightF" type="System.Single, mscorlib">
     <value>50</value>
   </data>
-  <data name="xrPageInfoPageCount.Font" type="DevExpress.Drawing.DXFont, DevExpress.Drawing.v26.1">
+  <data name="xrPageInfoPageCount.Font" type="DevExpress.Drawing.DXFont, DevExpress.Drawing.v26.2">
     <value>Segoe UI, 11.25</value>
   </data>
-  <data name="xrPageInfoPageCount.LocationFloat" type="DevExpress.Utils.PointFloat, DevExpress.Data.v26.1">
+  <data name="xrPageInfoPageCount.LocationFloat" type="DevExpress.Utils.PointFloat, DevExpress.Data.v26.2">
     <value>600.0001, 0</value>
   </data>
   <data name="xrPageInfoPageCount.SizeF" type="System.Drawing.SizeF, System.Drawing">
     <value>99.99994, 23.00002</value>
   </data>
-  <data name="xrPageInfoPageCount.TextAlignment" type="DevExpress.XtraPrinting.TextAlignment, DevExpress.Data.v26.1">
+  <data name="xrPageInfoPageCount.TextAlignment" type="DevExpress.XtraPrinting.TextAlignment, DevExpress.Data.v26.2">
     <value>MiddleRight</value>
   </data>
   <data name="bottomMarginBand.HeightF" type="System.Single, mscorlib">
@@ -247,7 +247,7 @@
   <data name="DetailFilmInfo.HeightF" type="System.Single, mscorlib">
     <value>0</value>
   </data>
-  <data name="xrTableFilms.LocationFloat" type="DevExpress.Utils.PointFloat, DevExpress.Data.v26.1">
+  <data name="xrTableFilms.LocationFloat" type="DevExpress.Utils.PointFloat, DevExpress.Data.v26.2">
     <value>0, 0</value>
   </data>
   <data name="xrPictureBoxPhoto.BackColor" type="System.Drawing.Color, System.Drawing">
@@ -256,25 +256,25 @@
   <data name="xrPictureBoxPhoto.BorderColor" type="System.Drawing.Color, System.Drawing">
     <value>207, 217, 219</value>
   </data>
-  <data name="xrPictureBoxPhoto.LocationFloat" type="DevExpress.Utils.PointFloat, DevExpress.Data.v26.1">
+  <data name="xrPictureBoxPhoto.LocationFloat" type="DevExpress.Utils.PointFloat, DevExpress.Data.v26.2">
     <value>1.589457E-05, 0</value>
   </data>
   <data name="xrPictureBoxPhoto.SizeF" type="System.Drawing.SizeF, System.Drawing">
     <value>100, 140</value>
   </data>
-  <data name="xrTableCellPhoto.Font" type="DevExpress.Drawing.DXFont, DevExpress.Drawing.v26.1">
+  <data name="xrTableCellPhoto.Font" type="DevExpress.Drawing.DXFont, DevExpress.Drawing.v26.2">
     <value>Calibri, 12</value>
   </data>
   <data name="xrTableCellPhoto.Text" xml:space="preserve">
     <value>xrTableCellPhoto</value>
   </data>
-  <data name="xrTableCellPhoto.TextAlignment" type="DevExpress.XtraPrinting.TextAlignment, DevExpress.Data.v26.1">
+  <data name="xrTableCellPhoto.TextAlignment" type="DevExpress.XtraPrinting.TextAlignment, DevExpress.Data.v26.2">
     <value>MiddleCenter</value>
   </data>
   <data name="xrTableCellPhoto.Weight" type="System.Double, mscorlib">
     <value>0.42895799503931054</value>
   </data>
-  <data name="xrTableMovieInfo.LocationFloat" type="DevExpress.Utils.PointFloat, DevExpress.Data.v26.1">
+  <data name="xrTableMovieInfo.LocationFloat" type="DevExpress.Utils.PointFloat, DevExpress.Data.v26.2">
     <value>0, 0</value>
   </data>
   <data name="xrTableCellMovieTitle.BackColor" type="System.Drawing.Color, System.Drawing">
@@ -283,7 +283,7 @@
   <data name="xrTableCellMovieTitle.BorderColor" type="System.Drawing.Color, System.Drawing">
     <value>207, 217, 219</value>
   </data>
-  <data name="xrTableCellMovieTitle.Font" type="DevExpress.Drawing.DXFont, DevExpress.Drawing.v26.1">
+  <data name="xrTableCellMovieTitle.Font" type="DevExpress.Drawing.DXFont, DevExpress.Drawing.v26.2">
     <value>Segoe UI, 9.75</value>
   </data>
   <data name="xrTableCellMovieTitle.Text" xml:space="preserve">
@@ -301,7 +301,7 @@
   <data name="xrTableCellMovieFormat.BorderColor" type="System.Drawing.Color, System.Drawing">
     <value>207, 217, 219</value>
   </data>
-  <data name="xrTableCellMovieFormat.Font" type="DevExpress.Drawing.DXFont, DevExpress.Drawing.v26.1">
+  <data name="xrTableCellMovieFormat.Font" type="DevExpress.Drawing.DXFont, DevExpress.Drawing.v26.2">
     <value>Segoe UI, 9.75</value>
   </data>
   <data name="xrTableCellMovieFormat.ForeColor" type="System.Drawing.Color, System.Drawing">
@@ -322,7 +322,7 @@
   <data name="xrTableCellPlot.BorderColor" type="System.Drawing.Color, System.Drawing">
     <value>207, 217, 219</value>
   </data>
-  <data name="xrTableCellPlot.Font" type="DevExpress.Drawing.DXFont, DevExpress.Drawing.v26.1">
+  <data name="xrTableCellPlot.Font" type="DevExpress.Drawing.DXFont, DevExpress.Drawing.v26.2">
     <value>Segoe UI, 8.25</value>
   </data>
   <data name="xrTableCellPlot.ForeColor" type="System.Drawing.Color, System.Drawing">
@@ -331,7 +331,7 @@
   <data name="xrTableCellPlot.Text" xml:space="preserve">
     <value>xrTableCellPlot</value>
   </data>
-  <data name="xrTableCellPlot.TextAlignment" type="DevExpress.XtraPrinting.TextAlignment, DevExpress.Data.v26.1">
+  <data name="xrTableCellPlot.TextAlignment" type="DevExpress.XtraPrinting.TextAlignment, DevExpress.Data.v26.2">
     <value>TopJustify</value>
   </data>
   <data name="xrTableCellPlot.Weight" type="System.Double, mscorlib">
@@ -343,13 +343,13 @@
   <data name="xrTableMovieInfo.SizeF" type="System.Drawing.SizeF, System.Drawing">
     <value>300.0001, 140</value>
   </data>
-  <data name="xrTableCellTitle.Font" type="DevExpress.Drawing.DXFont, DevExpress.Drawing.v26.1">
+  <data name="xrTableCellTitle.Font" type="DevExpress.Drawing.DXFont, DevExpress.Drawing.v26.2">
     <value>Verdana, 9.75</value>
   </data>
   <data name="xrTableCellTitle.Text" xml:space="preserve">
     <value>xrTableCellTitle</value>
   </data>
-  <data name="xrTableCellTitle.TextAlignment" type="DevExpress.XtraPrinting.TextAlignment, DevExpress.Data.v26.1">
+  <data name="xrTableCellTitle.TextAlignment" type="DevExpress.XtraPrinting.TextAlignment, DevExpress.Data.v26.2">
     <value>MiddleCenter</value>
   </data>
   <data name="xrTableCellTitle.Weight" type="System.Double, mscorlib">
@@ -361,7 +361,7 @@
   <data name="xrTableCellRentedOn.BorderColor" type="System.Drawing.Color, System.Drawing">
     <value>207, 217, 219</value>
   </data>
-  <data name="xrTableCellRentedOn.Font" type="DevExpress.Drawing.DXFont, DevExpress.Drawing.v26.1">
+  <data name="xrTableCellRentedOn.Font" type="DevExpress.Drawing.DXFont, DevExpress.Drawing.v26.2">
     <value>Segoe UI, 8.25</value>
   </data>
   <data name="xrTableCellRentedOn.ForeColor" type="System.Drawing.Color, System.Drawing">
@@ -370,7 +370,7 @@
   <data name="xrTableCellRentedOn.Text" xml:space="preserve">
     <value>xrTableCellRentedOn</value>
   </data>
-  <data name="xrTableCellRentedOn.TextAlignment" type="DevExpress.XtraPrinting.TextAlignment, DevExpress.Data.v26.1">
+  <data name="xrTableCellRentedOn.TextAlignment" type="DevExpress.XtraPrinting.TextAlignment, DevExpress.Data.v26.2">
     <value>MiddleCenter</value>
   </data>
   <data name="xrTableCellRentedOn.TextFormatString" xml:space="preserve">
@@ -385,7 +385,7 @@
   <data name="xrTableCellExpectedOn.BorderColor" type="System.Drawing.Color, System.Drawing">
     <value>207, 217, 219</value>
   </data>
-  <data name="xrTableCellExpectedOn.Font" type="DevExpress.Drawing.DXFont, DevExpress.Drawing.v26.1">
+  <data name="xrTableCellExpectedOn.Font" type="DevExpress.Drawing.DXFont, DevExpress.Drawing.v26.2">
     <value>Segoe UI, 8.25</value>
   </data>
   <data name="xrTableCellExpectedOn.ForeColor" type="System.Drawing.Color, System.Drawing">
@@ -394,7 +394,7 @@
   <data name="xrTableCellExpectedOn.Text" xml:space="preserve">
     <value>[Rents.ClearedReturnedOnDate]</value>
   </data>
-  <data name="xrTableCellExpectedOn.TextAlignment" type="DevExpress.XtraPrinting.TextAlignment, DevExpress.Data.v26.1">
+  <data name="xrTableCellExpectedOn.TextAlignment" type="DevExpress.XtraPrinting.TextAlignment, DevExpress.Data.v26.2">
     <value>MiddleCenter</value>
   </data>
   <data name="xrTableCellExpectedOn.TextFormatString" xml:space="preserve">
@@ -409,7 +409,7 @@
   <data name="xrTableCellReturnedOn.BorderColor" type="System.Drawing.Color, System.Drawing">
     <value>207, 217, 219</value>
   </data>
-  <data name="xrTableCellReturnedOn.Font" type="DevExpress.Drawing.DXFont, DevExpress.Drawing.v26.1">
+  <data name="xrTableCellReturnedOn.Font" type="DevExpress.Drawing.DXFont, DevExpress.Drawing.v26.2">
     <value>Segoe UI, 8.25</value>
   </data>
   <data name="xrTableCellReturnedOn.ForeColor" type="System.Drawing.Color, System.Drawing">
@@ -418,7 +418,7 @@
   <data name="xrTableCellReturnedOn.Text" xml:space="preserve">
     <value>xrTableCellRentEndDate</value>
   </data>
-  <data name="xrTableCellReturnedOn.TextAlignment" type="DevExpress.XtraPrinting.TextAlignment, DevExpress.Data.v26.1">
+  <data name="xrTableCellReturnedOn.TextAlignment" type="DevExpress.XtraPrinting.TextAlignment, DevExpress.Data.v26.2">
     <value>MiddleCenter</value>
   </data>
   <data name="xrTableCellReturnedOn.TextFormatString" xml:space="preserve">
@@ -439,10 +439,10 @@
   <metadata name="xpCollectionCustomers.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
     <value>17, 17</value>
   </metadata>
-  <data name="xrLabelHeader.Font" type="DevExpress.Drawing.DXFont, DevExpress.Drawing.v26.1">
+  <data name="xrLabelHeader.Font" type="DevExpress.Drawing.DXFont, DevExpress.Drawing.v26.2">
     <value>Segoe UI, 16</value>
   </data>
-  <data name="xrLabelHeader.LocationFloat" type="DevExpress.Utils.PointFloat, DevExpress.Data.v26.1">
+  <data name="xrLabelHeader.LocationFloat" type="DevExpress.Utils.PointFloat, DevExpress.Data.v26.2">
     <value>100, 0</value>
   </data>
   <data name="xrLabelHeader.SizeF" type="System.Drawing.SizeF, System.Drawing">
@@ -451,7 +451,7 @@
   <data name="xrLabelHeader.Text" xml:space="preserve">
     <value>Movie Rentals by Customer</value>
   </data>
-  <data name="xrLabelHeader.TextAlignment" type="DevExpress.XtraPrinting.TextAlignment, DevExpress.Data.v26.1">
+  <data name="xrLabelHeader.TextAlignment" type="DevExpress.XtraPrinting.TextAlignment, DevExpress.Data.v26.2">
     <value>MiddleCenter</value>
   </data>
   <data name="ReportHeader.HeightF" type="System.Single, mscorlib">
@@ -463,10 +463,10 @@
   <metadata name="$this.Localizable" type="System.Boolean, mscorlib, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089">
     <value>True</value>
   </metadata>
-  <data name="$this.Margins" type="DevExpress.Drawing.DXMargins, DevExpress.Drawing.v26.1">
+  <data name="$this.Margins" type="DevExpress.Drawing.DXMargins, DevExpress.Drawing.v26.2">
     <value>75, 75, 50, 50</value>
   </data>
-  <data name="$this.TextAlignment" type="DevExpress.XtraPrinting.TextAlignment, DevExpress.Data.v26.1">
+  <data name="$this.TextAlignment" type="DevExpress.XtraPrinting.TextAlignment, DevExpress.Data.v26.2">
     <value>MiddleCenter</value>
   </data>
 </root>

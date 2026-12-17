@@ -32,12 +32,12 @@ Namespace DevExpress.ApplicationUI.Demos
         Private Sub sbStart_Click(ByVal sender As Object, ByVal e As EventArgs)
             Sample = CreateSample()
             If Sample Is Nothing Then Return
-            AddHandler Sample.Closed, New EventHandler(AddressOf Sample_Close)
+            AddHandler Sample.FormClosed, AddressOf Sample_Close
             Sample.Show()
         End Sub
 
-        Private Sub Sample_Close(ByVal sender As Object, ByVal e As EventArgs)
-            RemoveHandler Sample.Closed, New EventHandler(AddressOf Sample_Close)
+        Private Sub Sample_Close(ByVal sender As Object, ByVal e As FormClosedEventArgs)
+            RemoveHandler Sample.FormClosed, AddressOf Sample_Close
             Sample.Dispose()
             Sample = Nothing
         End Sub

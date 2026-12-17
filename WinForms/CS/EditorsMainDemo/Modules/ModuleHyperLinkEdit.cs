@@ -18,14 +18,14 @@ namespace DevExpress.XtraEditors.Demos {
     public partial class ModuleHyperLinkEdit : TutorialControl  {
         public ModuleHyperLinkEdit() {
             InitializeComponent();
-            hyperLinkImage = hyperLinkEditSample.Properties.ContextImageOptions.SvgImage;
+            hyperLinkImageUri = hyperLinkEditSample.Properties.ContextImageOptions.ImageUri.Uri;
             if(tabPane1 != null)
                 tabPane1.SelectedPageChanged += OnSelectedPageChanged;
         }
         protected override string[] WhatsThisCodeFileNames { get { return new string[] { "ModuleHyperLinkEdit" }; } }
         protected override string WhatsThisXMLFileName { get { return "hyperlinkedit"; } }
 
-        Utils.Svg.SvgImage hyperLinkImage = null;
+        string hyperLinkImageUri = null;
         bool updateValues = false;
 
         private void ModuleHyperLinkEdit_Load(object sender, System.EventArgs e) {
@@ -97,13 +97,13 @@ namespace DevExpress.XtraEditors.Demos {
 
         // <sbImageSet>
         private void sbImageSet_Click(object sender, System.EventArgs e) {
-            hyperLinkEditSample.Properties.ContextImageOptions.SvgImage = hyperLinkImage;
+            hyperLinkEditSample.Properties.ContextImageOptions.ImageUri.Uri = hyperLinkImageUri;
         }
         // </sbImageSet>
 
         // <sbImageClear>
         private void sbImageClear_Click(object sender, System.EventArgs e) {
-            hyperLinkEditSample.Properties.ContextImageOptions.SvgImage = null;
+            hyperLinkEditSample.Properties.ContextImageOptions.ImageUri.Uri = null;
         }
         // </sbImageClear>
 

@@ -164,6 +164,11 @@ Namespace DevExpress.XtraGrid.Demos
             End If
         End Sub
 
+        Protected Overrides Sub OnLookAndFeelChanged()
+            MyBase.OnLookAndFeelChanged()
+            If searchLookUpEdit1 IsNot Nothing AndAlso searchLookUpEdit1.Image IsNot Nothing Then searchLookUpEdit1_EditValueChanged(searchLookUpEdit1, EventArgs.Empty)
+        End Sub
+
         Private Sub searchLookUpEdit1_AddNewValue(ByVal sender As Object, ByVal e As AddNewValueEventArgs)
             Dim edit As SearchLookUpEditWithGlyph = TryCast(sender, SearchLookUpEditWithGlyph)
             Dim dt As DataTable = TryCast(edit.Properties.DataSource, DataTable)

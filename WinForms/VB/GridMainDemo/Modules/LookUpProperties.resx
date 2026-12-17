@@ -144,7 +144,7 @@
     <value>ceEnableAppearanceOddRow</value>
   </data>
   <data name="&gt;&gt;ceEnableAppearanceOddRow.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.CheckEdit, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.CheckEdit, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;ceEnableAppearanceOddRow.Parent" xml:space="preserve">
     <value>layoutControl1</value>
@@ -168,7 +168,7 @@
     <value>ceEnableAppearanceEvenRow</value>
   </data>
   <data name="&gt;&gt;ceEnableAppearanceEvenRow.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.CheckEdit, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.CheckEdit, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;ceEnableAppearanceEvenRow.Parent" xml:space="preserve">
     <value>layoutControl1</value>
@@ -192,7 +192,7 @@
     <value>ceShowVerticalLines</value>
   </data>
   <data name="&gt;&gt;ceShowVerticalLines.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.CheckEdit, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.CheckEdit, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;ceShowVerticalLines.Parent" xml:space="preserve">
     <value>layoutControl1</value>
@@ -216,7 +216,7 @@
     <value>ceListLayout</value>
   </data>
   <data name="&gt;&gt;ceListLayout.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.CheckEdit, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.CheckEdit, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;ceListLayout.Parent" xml:space="preserve">
     <value>layoutControl1</value>
@@ -240,7 +240,7 @@
     <value>ceShowHorzLines</value>
   </data>
   <data name="&gt;&gt;ceShowHorzLines.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.CheckEdit, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.CheckEdit, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;ceShowHorzLines.Parent" xml:space="preserve">
     <value>layoutControl1</value>
@@ -264,7 +264,7 @@
     <value>ceHighlightFocused</value>
   </data>
   <data name="&gt;&gt;ceHighlightFocused.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.CheckEdit, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.CheckEdit, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;ceHighlightFocused.Parent" xml:space="preserve">
     <value>layoutControl1</value>
@@ -288,7 +288,7 @@
     <value>ceShowIndicator</value>
   </data>
   <data name="&gt;&gt;ceShowIndicator.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.CheckEdit, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.CheckEdit, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;ceShowIndicator.Parent" xml:space="preserve">
     <value>layoutControl1</value>
@@ -312,7 +312,7 @@
     <value>ceShowContextButton</value>
   </data>
   <data name="&gt;&gt;ceShowContextButton.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.CheckEdit, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.CheckEdit, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;ceShowContextButton.Parent" xml:space="preserve">
     <value>layoutControl1</value>
@@ -336,7 +336,7 @@
     <value>ceShowColumnHeaders</value>
   </data>
   <data name="&gt;&gt;ceShowColumnHeaders.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.CheckEdit, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.CheckEdit, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;ceShowColumnHeaders.Parent" xml:space="preserve">
     <value>layoutControl1</value>
@@ -360,7 +360,7 @@
     <value>ceShowPopupFooter</value>
   </data>
   <data name="&gt;&gt;ceShowPopupFooter.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.CheckEdit, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.CheckEdit, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;ceShowPopupFooter.Parent" xml:space="preserve">
     <value>layoutControl1</value>
@@ -384,7 +384,7 @@
     <value>ceShowAutoFilterRow</value>
   </data>
   <data name="&gt;&gt;ceShowAutoFilterRow.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.CheckEdit, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.CheckEdit, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;ceShowAutoFilterRow.Parent" xml:space="preserve">
     <value>layoutControl1</value>
@@ -408,7 +408,7 @@
     <value>ceAutoComplete</value>
   </data>
   <data name="&gt;&gt;ceAutoComplete.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.CheckEdit, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.CheckEdit, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;ceAutoComplete.Parent" xml:space="preserve">
     <value>layoutControl1</value>
@@ -432,7 +432,7 @@
     <value>cePopupSizeable</value>
   </data>
   <data name="&gt;&gt;cePopupSizeable.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.CheckEdit, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.CheckEdit, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;cePopupSizeable.Parent" xml:space="preserve">
     <value>layoutControl1</value>
@@ -456,7 +456,7 @@
     <value>ceShowSeparators</value>
   </data>
   <data name="&gt;&gt;ceShowSeparators.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.CheckEdit, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.CheckEdit, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;ceShowSeparators.Parent" xml:space="preserve">
     <value>layoutControl1</value>
@@ -480,7 +480,7 @@
     <value>ceImmediatePopup</value>
   </data>
   <data name="&gt;&gt;ceImmediatePopup.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.CheckEdit, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.CheckEdit, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;ceImmediatePopup.Parent" xml:space="preserve">
     <value>layoutControl1</value>
@@ -494,8 +494,8 @@
   <data name="icbTextEditStyle.Location" type="System.Drawing.Point, System.Drawing">
     <value>102, 79</value>
   </data>
-  <assembly alias="DevExpress.Utils.v26.1" name="DevExpress.Utils.v26.1, Culture=neutral"></assembly>
-  <data name="icbTextEditStyle.Properties.Buttons" type="DevExpress.XtraEditors.Controls.ButtonPredefines, DevExpress.Utils.v26.1">
+  <assembly alias="DevExpress.Utils.v26.2" name="DevExpress.Utils.v26.2, Culture=neutral"></assembly>
+  <data name="icbTextEditStyle.Properties.Buttons" type="DevExpress.XtraEditors.Controls.ButtonPredefines, DevExpress.Utils.v26.2">
     <value>Combo</value>
   </data>
   <data name="icbTextEditStyle.Size" type="System.Drawing.Size, System.Drawing">
@@ -508,7 +508,7 @@
     <value>icbTextEditStyle</value>
   </data>
   <data name="&gt;&gt;icbTextEditStyle.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.ImageComboBoxEdit, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.ImageComboBoxEdit, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;icbTextEditStyle.Parent" xml:space="preserve">
     <value>layoutControl1</value>
@@ -535,7 +535,7 @@
     <value>lbValue</value>
   </data>
   <data name="&gt;&gt;lbValue.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.LabelControl, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.LabelControl, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;lbValue.Parent" xml:space="preserve">
     <value>layoutControl1</value>
@@ -559,7 +559,7 @@
     <value>label2</value>
   </data>
   <data name="&gt;&gt;label2.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.LabelControl, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.LabelControl, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;label2.Parent" xml:space="preserve">
     <value>layoutControl1</value>
@@ -602,7 +602,7 @@
     <value>layoutControl1</value>
   </data>
   <data name="&gt;&gt;layoutControl1.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControl, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControl, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControl1.Parent" xml:space="preserve">
     <value>$this</value>
@@ -620,7 +620,7 @@
     <value>lbDisplay</value>
   </data>
   <data name="&gt;&gt;lbDisplay.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.LabelControl, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.LabelControl, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;lbDisplay.Parent" xml:space="preserve">
     <value>layoutControl1</value>
@@ -641,150 +641,150 @@
     <value>Root</value>
   </data>
   <data name="&gt;&gt;Root.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlGroup, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlGroup, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;lciLbDisplay.Name" xml:space="preserve">
     <value>lciLbDisplay</value>
   </data>
   <data name="&gt;&gt;lciLbDisplay.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;lciLbValue.Name" xml:space="preserve">
     <value>lciLbValue</value>
   </data>
   <data name="&gt;&gt;lciLbValue.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControlGroup1.Name" xml:space="preserve">
     <value>layoutControlGroup1</value>
   </data>
   <data name="&gt;&gt;layoutControlGroup1.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlGroup, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlGroup, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;lciLabel2.Name" xml:space="preserve">
     <value>lciLabel2</value>
   </data>
   <data name="&gt;&gt;lciLabel2.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;lciIcbTextEditStyle.Name" xml:space="preserve">
     <value>lciIcbTextEditStyle</value>
   </data>
   <data name="&gt;&gt;lciIcbTextEditStyle.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;lciCeAutoComplete.Name" xml:space="preserve">
     <value>lciCeAutoComplete</value>
   </data>
   <data name="&gt;&gt;lciCeAutoComplete.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;lciCeImmediatePopup.Name" xml:space="preserve">
     <value>lciCeImmediatePopup</value>
   </data>
   <data name="&gt;&gt;lciCeImmediatePopup.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;lciCePopupSizeable.Name" xml:space="preserve">
     <value>lciCePopupSizeable</value>
   </data>
   <data name="&gt;&gt;lciCePopupSizeable.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;lciCeShowPopupFooter.Name" xml:space="preserve">
     <value>lciCeShowPopupFooter</value>
   </data>
   <data name="&gt;&gt;lciCeShowPopupFooter.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;groupControlTiles.Name" xml:space="preserve">
     <value>groupControlTiles</value>
   </data>
   <data name="&gt;&gt;groupControlTiles.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlGroup, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlGroup, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;lciCeShowSeparators.Name" xml:space="preserve">
     <value>lciCeShowSeparators</value>
   </data>
   <data name="&gt;&gt;lciCeShowSeparators.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;lciCeShowContextButton.Name" xml:space="preserve">
     <value>lciCeShowContextButton</value>
   </data>
   <data name="&gt;&gt;lciCeShowContextButton.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;lciCeHighlightFocused.Name" xml:space="preserve">
     <value>lciCeHighlightFocused</value>
   </data>
   <data name="&gt;&gt;lciCeHighlightFocused.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;lciCeListLayout.Name" xml:space="preserve">
     <value>lciCeListLayout</value>
   </data>
   <data name="&gt;&gt;lciCeListLayout.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;emptySpaceItem1.Name" xml:space="preserve">
     <value>emptySpaceItem1</value>
   </data>
   <data name="&gt;&gt;emptySpaceItem1.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.EmptySpaceItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.EmptySpaceItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;groupControlGridView.Name" xml:space="preserve">
     <value>groupControlGridView</value>
   </data>
   <data name="&gt;&gt;groupControlGridView.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlGroup, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlGroup, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;lciCeShowAutoFilterRow.Name" xml:space="preserve">
     <value>lciCeShowAutoFilterRow</value>
   </data>
   <data name="&gt;&gt;lciCeShowAutoFilterRow.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;lciCeShowColumnHeaders.Name" xml:space="preserve">
     <value>lciCeShowColumnHeaders</value>
   </data>
   <data name="&gt;&gt;lciCeShowColumnHeaders.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;lciCeShowIndicator.Name" xml:space="preserve">
     <value>lciCeShowIndicator</value>
   </data>
   <data name="&gt;&gt;lciCeShowIndicator.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;lciCeShowHorzLines.Name" xml:space="preserve">
     <value>lciCeShowHorzLines</value>
   </data>
   <data name="&gt;&gt;lciCeShowHorzLines.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;lciCeShowVerticalLines.Name" xml:space="preserve">
     <value>lciCeShowVerticalLines</value>
   </data>
   <data name="&gt;&gt;lciCeShowVerticalLines.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;lciCeEnableAppearanceEvenRow.Name" xml:space="preserve">
     <value>lciCeEnableAppearanceEvenRow</value>
   </data>
   <data name="&gt;&gt;lciCeEnableAppearanceEvenRow.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;lciCeEnableAppearanceOddRow.Name" xml:space="preserve">
     <value>lciCeEnableAppearanceOddRow</value>
   </data>
   <data name="&gt;&gt;lciCeEnableAppearanceOddRow.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;$this.Name" xml:space="preserve">
     <value>LookUpProperties</value>
   </data>
   <data name="&gt;&gt;$this.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.XtraUserControl, DevExpress.Utils.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.XtraUserControl, DevExpress.Utils.v26.2, Culture=neutral</value>
   </data>
 </root>

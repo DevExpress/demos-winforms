@@ -31,32 +31,35 @@ namespace DevExpress.XtraMap.Demos {
             DisableZoomOptions();
             ChkShowMinimap.Enabled = false;
         }
+        protected override void OnLookAndFeelChanged() {
+            base.OnLookAndFeelChanged();
+            ItemsDataAdapter?.Load();
+        }
     }
-
     public class ClusterFactory : DefaultClusterItemFactory {
-        readonly SvgImage image;
+        readonly Utils.SvgImageCollection images;
 
         public ClusterFactory(Utils.SvgImageCollection svgImageCollection1) {
-            image = svgImageCollection1[0];
+            images = svgImageCollection1;
         }
         protected override MapItem CreateItemInstance(IList<MapItem> objects) {
             int dX = DemoUtils.DipToPixels(15);
             int dY = DemoUtils.DipToPixels(20);
-            return new MapPushpin() { SvgImage = image, SvgImageSize = new Size(32, 32), TextOrigin = (new Point(dX, dY)) };
+            return new MapPushpin() { SvgImage = images[0], SvgImageSize = new Size(32, 32), TextOrigin = (new Point(dX, dY)) };
         }
     }
 
     public class ItemFactory : DefaultMapItemFactory {
-        readonly SvgImage image;
+        readonly Utils.SvgImageCollection images;
 
         public ItemFactory(Utils.SvgImageCollection svgImageCollection1) {
-            image = svgImageCollection1[0];
+            images = svgImageCollection1;
         }
         protected override void InitializeItem(MapItem item, object obj) {
             base.InitializeItem(item, obj);
             MapPushpin pin = item as MapPushpin;
             if(pin != null) {
-                pin.SvgImage = image;
+                pin.SvgImage = images[0];
                 pin.SvgImageSize = new Size(20, 20);
             }
             item.ToolTipPattern = "{Name}" + Environment.NewLine + Environment.NewLine + "State: {State}" + Environment.NewLine + "City: {City}" + Environment.NewLine + "Web site: {Site}";

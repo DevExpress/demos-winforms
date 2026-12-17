@@ -50,7 +50,6 @@ Namespace DevExpress.XtraLayout.Demos
             Dim timeFormatOptions1 As DevExpress.Utils.Behaviors.Common.TimeFormatOptions = New DevExpress.Utils.Behaviors.Common.TimeFormatOptions()
             Dim dateFormatOptions1 As DevExpress.Utils.Behaviors.Common.DateFormatOptions = New DevExpress.Utils.Behaviors.Common.DateFormatOptions()
             Dim windowsUIButtonImageOptions1 As DevExpress.XtraBars.Docking2010.WindowsUIButtonImageOptions = New DevExpress.XtraBars.Docking2010.WindowsUIButtonImageOptions()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.XtraLayout.Demos.GroupStyle))
             Dim windowsUIButtonImageOptions2 As DevExpress.XtraBars.Docking2010.WindowsUIButtonImageOptions = New DevExpress.XtraBars.Docking2010.WindowsUIButtonImageOptions()
             Dim windowsUIButtonImageOptions3 As DevExpress.XtraBars.Docking2010.WindowsUIButtonImageOptions = New DevExpress.XtraBars.Docking2010.WindowsUIButtonImageOptions()
             Dim columnDefinition1 As DevExpress.XtraLayout.ColumnDefinition = New DevExpress.XtraLayout.ColumnDefinition()
@@ -700,7 +699,7 @@ Namespace DevExpress.XtraLayout.Demos
             ' 
             ' windowsUIButtonPanelLondon
             ' 
-            windowsUIButtonImageOptions1.SvgImage = CType((resources.GetObject("windowsUIButtonImageOptions1.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            windowsUIButtonImageOptions1.ImageUri.Uri = "windemoicons/layoutmaindemo/layoutmaindemo_windowsuibuttonimageoptions1"
             Me.windowsUIButtonPanelLondon.Buttons.AddRange(New DevExpress.XtraEditors.ButtonPanel.IBaseButton() {New DevExpress.XtraBars.Docking2010.WindowsUIButton("", True, windowsUIButtonImageOptions1, DevExpress.XtraBars.Docking2010.ButtonStyle.PushButton, "", -1, True, Nothing, True, False, True, Nothing, -1, False)})
             Me.windowsUIButtonPanelLondon.Location = New System.Drawing.Point(58, 371)
             Me.windowsUIButtonPanelLondon.Name = "windowsUIButtonPanelLondon"
@@ -722,7 +721,7 @@ Namespace DevExpress.XtraLayout.Demos
             ' 
             ' windowsUIButtonPanelMoscow
             ' 
-            windowsUIButtonImageOptions2.SvgImage = CType((resources.GetObject("windowsUIButtonImageOptions2.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            windowsUIButtonImageOptions2.ImageUri.Uri = "windemoicons/layoutmaindemo/layoutmaindemo_windowsuibuttonimageoptions2"
             Me.windowsUIButtonPanelMoscow.Buttons.AddRange(New DevExpress.XtraEditors.ButtonPanel.IBaseButton() {New DevExpress.XtraBars.Docking2010.WindowsUIButton("", True, windowsUIButtonImageOptions2, DevExpress.XtraBars.Docking2010.ButtonStyle.PushButton, "", -1, True, Nothing, True, False, True, Nothing, -1, False)})
             Me.windowsUIButtonPanelMoscow.Location = New System.Drawing.Point(158, 371)
             Me.windowsUIButtonPanelMoscow.Name = "windowsUIButtonPanelMoscow"
@@ -777,7 +776,7 @@ Namespace DevExpress.XtraLayout.Demos
             ' 
             ' windowsUIButtonPanelNewYork
             ' 
-            windowsUIButtonImageOptions3.SvgImage = CType((resources.GetObject("windowsUIButtonImageOptions3.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            windowsUIButtonImageOptions3.ImageUri.Uri = "windemoicons/layoutmaindemo/layoutmaindemo_windowsuibuttonimageoptions3"
             Me.windowsUIButtonPanelNewYork.Buttons.AddRange(New DevExpress.XtraEditors.ButtonPanel.IBaseButton() {New DevExpress.XtraBars.Docking2010.WindowsUIButton("", True, windowsUIButtonImageOptions3, DevExpress.XtraBars.Docking2010.ButtonStyle.PushButton, "", -1, True, Nothing, True, False, True, Nothing, -1, False)})
             Me.windowsUIButtonPanelNewYork.Location = New System.Drawing.Point(258, 371)
             Me.windowsUIButtonPanelNewYork.Name = "windowsUIButtonPanelNewYork"

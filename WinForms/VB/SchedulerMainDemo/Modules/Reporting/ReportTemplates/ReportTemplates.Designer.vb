@@ -27,7 +27,6 @@ Namespace DevExpress.XtraScheduler.Demos.Reporting.ReportTemplates
             Me.components = New System.ComponentModel.Container()
             Dim timeRuler1 As DevExpress.XtraScheduler.TimeRuler = New DevExpress.XtraScheduler.TimeRuler()
             Dim timeRuler2 As DevExpress.XtraScheduler.TimeRuler = New DevExpress.XtraScheduler.TimeRuler()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.XtraScheduler.Demos.Reporting.ReportTemplates.ReportTemplatesModule))
             Me.schedulerControl = New DevExpress.XtraScheduler.SchedulerControl()
             Me.schedulerStorage = New DevExpress.XtraScheduler.SchedulerStorage(Me.components)
             Me.panelControl = New DevExpress.XtraEditors.PanelControl()

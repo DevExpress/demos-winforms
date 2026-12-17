@@ -159,7 +159,7 @@ namespace DevExpress.XtraGrid.Demos {
             // 
             resources.ApplyResources(this.gridColumn1, "gridColumn1");
             this.gridColumn1.FieldName = "OrderID";
-            this.gridColumn1.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("gridColumn1.ImageOptions.SvgImage")));
+            this.gridColumn1.ImageOptions.ImageUri.Uri = "windemoicons/windemo_order_id";
             this.gridColumn1.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.gridColumn1.Name = "gridColumn1";
             // 
@@ -168,7 +168,7 @@ namespace DevExpress.XtraGrid.Demos {
             resources.ApplyResources(this.gridColumn2, "gridColumn2");
             this.gridColumn2.ColumnEdit = this.repositoryItemLookUpEdit1;
             this.gridColumn2.FieldName = "ProductID";
-            this.gridColumn2.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("gridColumn2.ImageOptions.SvgImage")));
+            this.gridColumn2.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_product";
             this.gridColumn2.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.gridColumn2.Name = "gridColumn2";
             // 
@@ -192,7 +192,7 @@ namespace DevExpress.XtraGrid.Demos {
             this.gridColumn3.DisplayFormat.FormatString = "c";
             this.gridColumn3.DisplayFormat.FormatType = DevExpress.Utils.FormatType.Numeric;
             this.gridColumn3.FieldName = "UnitPrice";
-            this.gridColumn3.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("gridColumn3.ImageOptions.SvgImage")));
+            this.gridColumn3.ImageOptions.ImageUri.Uri = "dashboards/currency";
             this.gridColumn3.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.gridColumn3.Name = "gridColumn3";
             // 
@@ -209,7 +209,7 @@ namespace DevExpress.XtraGrid.Demos {
             resources.ApplyResources(this.gridColumn4, "gridColumn4");
             this.gridColumn4.ColumnEdit = this.repositoryItemSpinEdit1;
             this.gridColumn4.FieldName = "Quantity";
-            this.gridColumn4.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("gridColumn4.ImageOptions.SvgImage")));
+            this.gridColumn4.ImageOptions.ImageUri.Uri = "icon%20builder/shopping_shoppingbasket";
             this.gridColumn4.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.gridColumn4.Name = "gridColumn4";
             // 
@@ -229,7 +229,7 @@ namespace DevExpress.XtraGrid.Demos {
             this.gridColumn5.DisplayFormat.FormatString = "p";
             this.gridColumn5.DisplayFormat.FormatType = DevExpress.Utils.FormatType.Numeric;
             this.gridColumn5.FieldName = "Discount";
-            this.gridColumn5.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("gridColumn5.ImageOptions.SvgImage")));
+            this.gridColumn5.ImageOptions.ImageUri.Uri = "icon%20builder/shopping_percent";
             this.gridColumn5.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.gridColumn5.Name = "gridColumn5";
             // 

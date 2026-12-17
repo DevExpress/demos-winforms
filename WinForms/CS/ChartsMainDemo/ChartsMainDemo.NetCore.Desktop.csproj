@@ -3,7 +3,7 @@
   <PropertyGroup>
     <ProjectGuid>{3E61BFB9-B53B-0AFA-1E6E-9535592100EA}</ProjectGuid>
     <EnableDefaultItems>False</EnableDefaultItems>
-    <TargetFramework>net8.0-windows</TargetFramework>
+    <TargetFramework>net10.0-windows</TargetFramework>
     <UseWPF>True</UseWPF>
     <UseWindowsForms>True</UseWindowsForms>
     <EnableWindowsTargeting>True</EnableWindowsTargeting>
@@ -45,9 +45,9 @@
     <DefineConstants>TRACE;</DefineConstants>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="DevExpress.Win.BonusSkins" VersionOverride="26.1.7" />
-    <PackageReference Include="DevExpress.Win.Demos" VersionOverride="26.1.7" />
-    <PackageReference Include="DevExpress.Win.Design" VersionOverride="26.1.7" />
+    <PackageReference Include="DevExpress.Win.BonusSkins" VersionOverride="26.2.3" />
+    <PackageReference Include="DevExpress.Win.Demos" VersionOverride="26.2.3" />
+    <PackageReference Include="DevExpress.Win.Design" VersionOverride="26.2.3" />
     
     
     
@@ -503,8 +503,6 @@
     <EmbeddedResource Include="Modules\Highlighted\BoxPlot.resx">
       <DependentUpon>BoxPlot.cs</DependentUpon>
     </EmbeddedResource>
-    <EmbeddedResource Include="Resources\Palette.svg" />
-    <EmbeddedResource Include="Resources\Designer.svg" />
     <EmbeddedResource Include="Data\Top10LargestCountriesInfo.xml" />
     <EmbeddedResource Include="Data\HeadphoneComparison.dat" />
     <EmbeddedResource Include="Data\nsidc_global_nt_final_and_nrt.dat" />

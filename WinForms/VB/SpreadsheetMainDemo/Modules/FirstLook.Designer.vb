@@ -26,7 +26,6 @@ Namespace DevExpress.XtraSpreadsheet.Demos
         ''' </summary>
         Private Overloads Sub InitializeComponent()
             Me.components = New System.ComponentModel.Container()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.XtraSpreadsheet.Demos.FirstLookModule))
             Me.SuspendLayout()
             ' 
             ' spreadsheetControl1

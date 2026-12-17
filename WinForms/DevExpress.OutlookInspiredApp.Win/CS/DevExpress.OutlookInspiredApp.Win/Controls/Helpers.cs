@@ -1,4 +1,5 @@
 using System;
+using DevExpress.IconLibrary;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Drawing;
@@ -10,6 +11,7 @@ using DevExpress.Skins;
 using DevExpress.Utils;
 using DevExpress.Utils.Svg;
 using DevExpress.XtraBars;
+using DevExpress.XtraBars.Ribbon;
 using DevExpress.XtraEditors;
 using DevExpress.XtraEditors.Controls;
 using DevExpress.XtraEditors.Filtering;
@@ -137,6 +139,7 @@ namespace DevExpress.DevAV {
     }
     static class GalleryItemAppearances {
         public static void Apply(RibbonGalleryBarItem galleryItem) {
+            galleryItem.Gallery.ImageSize = new Size(16, 16);
             galleryItem.Gallery.Appearance.ItemCaptionAppearance.Normal.Font = AppearanceObject.DefaultFont;
             galleryItem.Gallery.Appearance.ItemCaptionAppearance.Normal.Options.UseFont = true;
             galleryItem.Gallery.Appearance.ItemCaptionAppearance.Normal.TextOptions.HAlignment = HorzAlignment.Near;
@@ -408,8 +411,11 @@ namespace DevExpress.DevAV {
         }
         public static RepositoryItemImageComboBox CreateTaskPriorityImageComboBox(RepositoryItemImageComboBox edit = null, RepositoryItemCollection collection = null) {
             RepositoryItemImageComboBox ret = CreateEnumImageComboBox<EmployeeTaskPriority>(edit, collection);
-            
-            ret.SmallImages = CreateTaskPrioritySvgImageCollection();
+            SvgImageCollection images = new SvgImageCollection();
+            images.ImageSize = new Size(16, 16);
+            foreach(EmployeeTaskPriority priority in Enum.GetValues(typeof(EmployeeTaskPriority)))
+                images.Add("signal_bar_" + ((int)priority + 1), (string)GetTaskPriorityIcon(priority));
+            ret.SmallImages = images;
             if(edit == null)
                 ret.GlyphAlignment = HorzAlignment.Center;
             return ret;
@@ -417,44 +423,51 @@ namespace DevExpress.DevAV {
         static SvgImageCollection CreatePersonPrefixImageCollection() {
             SvgImageCollection svgImageCollection = new SvgImageCollection();
             svgImageCollection.ImageSize = new Size(16, 16);
-            svgImageCollection.Add(SvgImage.FromResources(FluentIconHelper.GetFluentIconName("DevExpress.DevAV.Resources.PersonPrefix." + "Doctor.svg"), typeof(EditorHelpers).Assembly));
-            svgImageCollection.Add(SvgImage.FromResources(FluentIconHelper.GetFluentIconName("DevExpress.DevAV.Resources.PersonPrefix." + "Mr.svg"), typeof(EditorHelpers).Assembly));
-            svgImageCollection.Add(SvgImage.FromResources(FluentIconHelper.GetFluentIconName("DevExpress.DevAV.Resources.PersonPrefix." + "Ms.svg"), typeof(EditorHelpers).Assembly));
-            svgImageCollection.Add(SvgImage.FromResources(FluentIconHelper.GetFluentIconName("DevExpress.DevAV.Resources.PersonPrefix." + "Miss.svg"), typeof(EditorHelpers).Assembly));
-            svgImageCollection.Add(SvgImage.FromResources(FluentIconHelper.GetFluentIconName("DevExpress.DevAV.Resources.PersonPrefix." + "Mrs.svg"), typeof(EditorHelpers).Assembly));
+            svgImageCollection.Add("doctor", (string)Icons.GraduationCap);
+            svgImageCollection.Add("mr", (string)Icons.UserMale);
+            svgImageCollection.Add("ms", (string)Icons.UserFemaleRed);
+            svgImageCollection.Add("miss", (string)Icons.UserFemaleGreen);
+            svgImageCollection.Add("mrs", (string)Icons.UserFemale);
             return svgImageCollection;
         }
-        static SvgImageCollection CreateTaskPrioritySvgImageCollection() {
-            SvgImageCollection ret = new SvgImageCollection();
-            ret.ImageSize = new Size(16, 16);
-            ret.Add(SvgImage.FromResources(FluentIconHelper.GetFluentIconName("DevExpress.DevAV.Resources.signal-bar-1-dx_desktop-regular-blue-16.svg"), typeof(MainForm).Assembly));
-            ret.Add(SvgImage.FromResources(FluentIconHelper.GetFluentIconName("DevExpress.DevAV.Resources.signal-bar-2-dx_desktop-regular-blue-16.svg"), typeof(MainForm).Assembly));
-            ret.Add(SvgImage.FromResources(FluentIconHelper.GetFluentIconName("DevExpress.DevAV.Resources.signal-bar-3-dx_desktop-regular-blue-16.svg"), typeof(MainForm).Assembly));
-            ret.Add(SvgImage.FromResources(FluentIconHelper.GetFluentIconName("DevExpress.DevAV.Resources.signal-bar-dx_desktop-regular-blue-16.svg"), typeof(MainForm).Assembly));
-            return ret;
-        }
-        static ImageCollection CreateTaskPriorityImageCollection() {
-            ImageCollection ret = new ImageCollection();
-            ret.ImageSize = new Size(16, 16);
-            ret.AddImage(Properties.Resources.LowPriority);
-            ret.AddImage(Properties.Resources.NormalPriority);
-            ret.AddImage(Properties.Resources.MediumPriority);
-            ret.AddImage(Properties.Resources.HighPriority); 
-            return ret;
+        public static IconLibrary.Icon GetTaskPriorityIcon(EmployeeTaskPriority priority, IconSize? preferredSize = null) {
+            IconLibrary.Icon icon;
+            switch(priority) {
+                case EmployeeTaskPriority.Low:
+                    icon = Icons.BarRating1;
+                    break;
+                case EmployeeTaskPriority.Normal:
+                    icon = Icons.BarRating2;
+                    break;
+                case EmployeeTaskPriority.High:
+                    icon = Icons.BarRating3;
+                    break;
+                case EmployeeTaskPriority.Urgent:
+                    icon = Icons.BarRating4;
+                    break;
+                default:
+                    icon = Icons.BarRating0;
+                    break;
+            }
+            if(preferredSize.HasValue)
+                icon.Size = preferredSize.Value;
+            return icon;
         }
         internal static object CreatePaymentStatusImageCollection(ISkinProvider provider) {
-            SvgImageCollection ret = new SvgImageCollection();
-            ret.Add(SvgImage.FromResources(FluentIconHelper.GetFluentIconName("DevExpress.DevAV.Resources.Orders.Payment" + "Unpaid.svg"), typeof(EditorHelpers).Assembly));
-            ret.Add(SvgImage.FromResources(FluentIconHelper.GetFluentIconName("DevExpress.DevAV.Resources.Orders.Payment" + "Paid.svg"), typeof(EditorHelpers).Assembly));
-            ret.Add(SvgImage.FromResources(FluentIconHelper.GetFluentIconName("DevExpress.DevAV.Resources.Orders.Payment" + "Refund.svg"), typeof(EditorHelpers).Assembly));
-            ret.Add(SvgImage.FromResources(FluentIconHelper.GetFluentIconName("DevExpress.DevAV.Resources.Orders.Payment" + "Other.svg"), typeof(EditorHelpers).Assembly));
+            SvgImageCollection ret = new SvgImageCollection {
+                { "payment_unpaid", (string)Icons.Forbidden },
+                { "payment_paid", (string)Icons.Checkmark },
+                { "payment_refund", (string)Icons.ArrowCounterclockwiseBlue },
+                { "payment_other", (string)Icons.MoneyCoins }
+            };
             return ret;
         }
         internal static object CreateShipmentStatusImageCollection(ISkinProvider provider) { 
-            SvgImageCollection ret = new SvgImageCollection();
-            ret.Add(SvgImage.FromResources(FluentIconHelper.GetFluentIconName("DevExpress.DevAV.Resources.Orders.Shipment" + "Awaiting.svg"), typeof(EditorHelpers).Assembly));
-            ret.Add(SvgImage.FromResources(FluentIconHelper.GetFluentIconName("DevExpress.DevAV.Resources.Orders.Shipment" + "Transit.svg"), typeof(EditorHelpers).Assembly));
-            ret.Add(SvgImage.FromResources(FluentIconHelper.GetFluentIconName("DevExpress.DevAV.Resources.Orders.Shipment" + "Received.svg"), typeof(EditorHelpers).Assembly));
+            SvgImageCollection ret = new SvgImageCollection {
+                { "shipment_awaiting", (string)Icons.ClockAllDay },
+                { "shipment_transit", (string)Icons.DeliveryTruck },
+                { "shipment_received", (string)Icons.BoxIsometric }
+            };
             return ret;
         }
         public static RepositoryItemImageComboBox CreateManeuverImageComboBox(RepositoryItemImageComboBox edit = null, RepositoryItemCollection collection = null) {
@@ -487,7 +500,6 @@ namespace DevExpress.DevAV {
                 }
                 item.Description = string.Empty;
             }
-            
             ret.SmallImages = CreateAzureManeuverTypeSvgImageCollection();
             ret.GlyphAlignment = HorzAlignment.Center;
             return ret;
@@ -495,41 +507,28 @@ namespace DevExpress.DevAV {
         static SvgImageCollection CreateAzureManeuverTypeSvgImageCollection() {
             SvgImageCollection ret = new SvgImageCollection();
             ret.ImageSize = new Size(32, 32);
-            ret.Add(SvgImage.FromResources(FluentIconHelper.GetFluentIconName("icon_A_32"), typeof(MainForm).Assembly));
-            ret.Add(SvgImage.FromResources(FluentIconHelper.GetFluentIconName("icon_arrow_left_32"), typeof(MainForm).Assembly));
-            ret.Add(SvgImage.FromResources(FluentIconHelper.GetFluentIconName("icon_arrow_right_32"), typeof(MainForm).Assembly));
-            ret.Add(SvgImage.FromResources(FluentIconHelper.GetFluentIconName("icon_B_32"), typeof(MainForm).Assembly));
-            ret.Add(SvgImage.FromResources(FluentIconHelper.GetFluentIconName("icon_arrow_uturn_32"), typeof(MainForm).Assembly));
-            ret.Add(SvgImage.FromResources(FluentIconHelper.GetFluentIconName("icon_arrow_bear_left_32"), typeof(MainForm).Assembly));
-            ret.Add(SvgImage.FromResources(FluentIconHelper.GetFluentIconName("icon_arrow_bear_right_32"), typeof(MainForm).Assembly));
-            ret.Add(SvgImage.FromResources(FluentIconHelper.GetFluentIconName("icon_arrow_forward_32"), typeof(MainForm).Assembly));
-            return ret;
-        }
-        static ImageCollection CreateAzureManeuverTypeImageCollection() {
-            ImageCollection ret = new ImageCollection();
-            ret.ImageSize = new Size(32, 32);
-            ret.AddImage(Properties.Resources.icon_A_32);
-            ret.AddImage(Properties.Resources.icon_arrow_left_32);
-            ret.AddImage(Properties.Resources.icon_arrow_right_32);
-            ret.AddImage(Properties.Resources.icon_B_32);
-            ret.AddImage(Properties.Resources.icon_arrow_uturn_32);
-            ret.AddImage(Properties.Resources.icon_arrow_bear_left_32);
-            ret.AddImage(Properties.Resources.icon_arrow_bear_right_32);
-            ret.AddImage(Properties.Resources.icon_arrow_forward_32);
+            ret.Add("icon_A_32", (string)Icons.RouteStart);
+            ret.Add("icon_arrow_left_32", (string)Icons.ArrowTurnLeft);
+            ret.Add("icon_arrow_right_32", (string)Icons.ArrowTurnRight);
+            ret.Add("icon_B_32", (string)Icons.RouteEnd);
+            ret.Add("icon_arrow_uturn_32", (string)Icons.ArrowTurnLeftDown);
+            ret.Add("icon_arrow_bear_left_32", (string)Icons.ArrowTurnUpLeft);
+            ret.Add("icon_arrow_bear_right_32", (string)Icons.ArrowTurnUpRight);
+            ret.Add("icon_arrow_forward_32", (string)Icons.ArrowForward);
             return ret;
         }
         public static RepositoryItemImageComboBox CreateEnumImageComboBox<TEnum>(DevExpress.XtraEditors.Container.EditorContainer container,
             Converter<TEnum, string> displayTextConverter = null) {
-            return CreatEdit<RepositoryItemImageComboBox>(null, (container != null) ? container.RepositoryItems : null, (e) => e.Items.AddEnum<TEnum>(displayTextConverter));
+            return CreateEdit<RepositoryItemImageComboBox>(null, (container != null) ? container.RepositoryItems : null, (e) => e.Items.AddEnum<TEnum>(displayTextConverter));
         }
         public static RepositoryItemImageComboBox CreateEnumImageComboBox<TEnum>(RepositoryItemImageComboBox edit = null, RepositoryItemCollection collection = null,
             Converter<TEnum, string> displayTextConverter = null) {
-            return CreatEdit<RepositoryItemImageComboBox>(edit, collection, (e) => e.Items.AddEnum<TEnum>(displayTextConverter));
+            return CreateEdit<RepositoryItemImageComboBox>(edit, collection, (e) => e.Items.AddEnum<TEnum>(displayTextConverter));
         }
         public static RepositoryItemDateEdit CreatDateEdit(RepositoryItemDateEdit edit = null, RepositoryItemCollection collection = null) {
-            return CreatEdit<RepositoryItemDateEdit>(edit, collection);
+            return CreateEdit<RepositoryItemDateEdit>(edit, collection);
         }
-        public static TEdit CreatEdit<TEdit>(TEdit edit = null, RepositoryItemCollection collection = null, Action<TEdit> initialize = null)
+        public static TEdit CreateEdit<TEdit>(TEdit edit = null, RepositoryItemCollection collection = null, Action<TEdit> initialize = null)
             where TEdit : RepositoryItem, new() {
             edit = edit ?? new TEdit();
             if(collection != null) collection.Add(edit);
@@ -576,15 +575,15 @@ namespace DevExpress.DevAV {
             FilterColumnClauseClass clauseClass = FilterColumnClauseClass.String, string caption = null) {
             if(repositoryItem == null) {
                 if(typeof(T) == typeof(bool) || (typeof(T) == typeof(bool?))) {
-                    repositoryItem = EditorHelpers.CreatEdit<RepositoryItemCheckEdit>();
+                    repositoryItem = EditorHelpers.CreateEdit<RepositoryItemCheckEdit>();
                     clauseClass = FilterColumnClauseClass.Generic;
                 }
                 if((typeof(T) == typeof(double)) || (typeof(T) == typeof(double?)) || (typeof(T) == typeof(decimal)) || (typeof(T) == typeof(decimal?))) {
-                    repositoryItem = EditorHelpers.CreatEdit<RepositoryItemSpinEdit>();
+                    repositoryItem = EditorHelpers.CreateEdit<RepositoryItemSpinEdit>();
                     clauseClass = FilterColumnClauseClass.Generic;
                 }
                 if(typeof(T) == typeof(int) || (typeof(T) == typeof(int?))) {
-                    var spinEdit = EditorHelpers.CreatEdit<RepositoryItemSpinEdit>();
+                    var spinEdit = EditorHelpers.CreateEdit<RepositoryItemSpinEdit>();
                     spinEdit.IsFloatValue = false;
                     repositoryItem = spinEdit;
                     clauseClass = FilterColumnClauseClass.Generic;
@@ -727,14 +726,11 @@ namespace DevExpress.DevAV {
             var pallete = SvgPaletteHelper.GetSvgPalette(skinProvider, DevExpress.Utils.Drawing.ObjectState.Normal);
             return svgBitmap.Render(imageSize, pallete);
         }
-        public static Dictionary<EmployeeTaskPriority, SvgImage> CreateTaskPriorityImages(ISkinProvider skinProvider, string rootPath) {
-            var result = new Dictionary<EmployeeTaskPriority, SvgImage>();
-            var asm = typeof(MainForm).Assembly;
-            result.Add(EmployeeTaskPriority.Low, SvgImage.FromResources(FluentIconHelper.GetFluentIconName(String.Concat(rootPath, "PriorityLow.svg")), asm));
-            result.Add(EmployeeTaskPriority.Normal, SvgImage.FromResources(FluentIconHelper.GetFluentIconName(String.Concat(rootPath, "PriorityNormal.svg")), asm));
-            result.Add(EmployeeTaskPriority.High, SvgImage.FromResources(FluentIconHelper.GetFluentIconName(String.Concat(rootPath, "PriorityHigh.svg")), asm));
-            result.Add(EmployeeTaskPriority.Urgent, SvgImage.FromResources(FluentIconHelper.GetFluentIconName(String.Concat(rootPath, "PriorityUrgent.svg")), asm));
-            return result;
+        public static SvgImage FromIconUri(string iconUri) {
+            using(var dxImageUri = new DevExpress.Utils.DxImageUri(iconUri)) {
+                return dxImageUri.GetSvgImage();
+
+            }
         }
     }
 }

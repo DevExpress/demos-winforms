@@ -98,13 +98,13 @@ Namespace DevExpress.XtraGrid.Demos
             ' 
             ' svgImageCollection1
             ' 
-            Me.svgImageCollection1.Add("system.Drawing.Bitmap", CType((resources.GetObject("svgImageCollection1.system.Drawing.Bitmap")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("system.Drawing.Bitmap_1", CType((resources.GetObject("svgImageCollection1.system.Drawing.Bitmap_1")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("system.Drawing.Bitmap_2", CType((resources.GetObject("svgImageCollection1.system.Drawing.Bitmap_2")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("system.Drawing.Bitmap_3", CType((resources.GetObject("svgImageCollection1.system.Drawing.Bitmap_3")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("system.Drawing.Bitmap_4", CType((resources.GetObject("svgImageCollection1.system.Drawing.Bitmap_4")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("system.Drawing.Bitmap_5", CType((resources.GetObject("svgImageCollection1.system.Drawing.Bitmap_5")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("system.Drawing.Bitmap_7", CType((resources.GetObject("svgImageCollection1.system.Drawing.Bitmap_7")), DevExpress.Utils.Svg.SvgImage))
+            Me.svgImageCollection1.Add("system.Drawing.Bitmap", "icon%20builder/actions_arrow1down")
+            Me.svgImageCollection1.Add("system.Drawing.Bitmap_1", "windemoicons/gridmaindemo/gridmaindemo_system_drawing_bitmap_1")
+            Me.svgImageCollection1.Add("system.Drawing.Bitmap_2", "icon%20builder/actions_envelopeopen")
+            Me.svgImageCollection1.Add("system.Drawing.Bitmap_3", "icon%20builder/actions_envelopeclose")
+            Me.svgImageCollection1.Add("system.Drawing.Bitmap_4", "outlook%20inspired/attachfile")
+            Me.svgImageCollection1.Add("system.Drawing.Bitmap_5", "windemoicons/gridmaindemo/gridmaindemo_system_drawing_bitmap_5")
+            Me.svgImageCollection1.Add("system.Drawing.Bitmap_7", "windemoicons/gridmaindemo/gridmaindemo_system_drawing_bitmap_7")
             ' 
             ' alertControl1
             ' 
@@ -114,11 +114,11 @@ Namespace DevExpress.XtraGrid.Demos
             alertButton1.Name = "Read"
             alertButton1.Style = DevExpress.XtraBars.Alerter.AlertButtonStyle.CheckButton
             alertButton2.Hint = "Open Attachment"
-            alertButton2.ImageOptions.SvgImage = CType((resources.GetObject("resource.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            alertButton2.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_mailwithattach"
             alertButton2.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             alertButton2.Name = "Attachment"
             alertButton3.Hint = "Delete Item"
-            alertButton3.ImageOptions.SvgImage = CType((resources.GetObject("resource.SvgImage1")), DevExpress.Utils.Svg.SvgImage)
+            alertButton3.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_bidelete"
             alertButton3.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             alertButton3.Name = "Delete"
             Me.alertControl1.Buttons.Add(alertButton1)
@@ -132,10 +132,10 @@ Namespace DevExpress.XtraGrid.Demos
             ' 
             ' svgImageCollection2
             ' 
-            Me.svgImageCollection2.Add("Icon", CType((resources.GetObject("svgImageCollection2.Icon")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection2.Add("system.Drawing.Bitmap_2", CType((resources.GetObject("svgImageCollection2.system.Drawing.Bitmap_2")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection2.Add("system.Drawing.Bitmap_3", CType((resources.GetObject("svgImageCollection2.system.Drawing.Bitmap_3")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection2.Add("system.Drawing.Bitmap_4", CType((resources.GetObject("svgImageCollection2.system.Drawing.Bitmap_4")), DevExpress.Utils.Svg.SvgImage))
+            Me.svgImageCollection2.Add("Icon", "icon%20builder/actions_flag")
+            Me.svgImageCollection2.Add("system.Drawing.Bitmap_2", "icon%20builder/actions_envelopeopen")
+            Me.svgImageCollection2.Add("system.Drawing.Bitmap_3", "icon%20builder/actions_envelopeclose")
+            Me.svgImageCollection2.Add("system.Drawing.Bitmap_4", "outlook%20inspired/attachfile")
             ' 
             ' popupMenu1
             ' 
@@ -155,7 +155,7 @@ Namespace DevExpress.XtraGrid.Demos
             ' 
             resources.ApplyResources(Me.biDelete, "biDelete")
             Me.biDelete.Id = 1
-            Me.biDelete.ImageOptions.SvgImage = CType((resources.GetObject("biDelete.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.biDelete.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_bidelete"
             Me.biDelete.Name = "biDelete"
             AddHandler Me.biDelete.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.biDelete_ItemClick)
             ' 
@@ -377,10 +377,10 @@ Namespace DevExpress.XtraGrid.Demos
             ' 
             ' svgImageColumns
             ' 
-            Me.svgImageColumns.Add("system.Drawing.Bitmap_1", CType((resources.GetObject("svgImageColumns.system.Drawing.Bitmap_1")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageColumns.Add("new1", CType((resources.GetObject("svgImageColumns.new1")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageColumns.Add("system.Drawing.Bitmap_4", CType((resources.GetObject("svgImageColumns.system.Drawing.Bitmap_4")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageColumns.Add("show", "image://devav/actions/show.svg")
+            Me.svgImageColumns.Add("system.Drawing.Bitmap_1", "windemoicons/gridmaindemo/gridmaindemo_system_drawing_bitmap_1")
+            Me.svgImageColumns.Add("new1", "windemoicons/windemo_new")
+            Me.svgImageColumns.Add("system.Drawing.Bitmap_4", "outlook%20inspired/attachfile")
+            Me.svgImageColumns.Add("show", "windemoicons/windemo_descriptioncolumn")
             ' 
             ' sidePanel1
             ' 

@@ -36,6 +36,13 @@ namespace DevExpress.XtraLayout.Demos {
             palette.Colors.Add(new SvgColor("Red", Color.Red));
             LicenseInfo.SetToolTipController(this, layoutGridControl);
         }
+        protected override void OnLookAndFeelChanged() {
+            base.OnLookAndFeelChanged();
+            if(svgBitmap != null) {
+                svgBitmap = SvgBitmap.Create(svgImageCollection1["Warning"]);
+                emptySpaceItem8.Invalidate();
+            }
+        }
         void InitAllColorPickEdits(bool subscribe) {
             InitColorPickEdit(DXSkinColors.FillColors.Danger, 0, colorPickEdit1, subscribe);
             InitColorPickEdit(DXSkinColors.FillColors.Primary, 1, colorPickEdit2, subscribe);

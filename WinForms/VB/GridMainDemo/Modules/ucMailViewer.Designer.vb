@@ -114,7 +114,7 @@ Namespace DevExpress.XtraGrid.Demos
             resources.ApplyResources(Me.bbiReply, "bbiReply")
             Me.bbiReply.Enabled = False
             Me.bbiReply.Id = 0
-            Me.bbiReply.ImageOptions.SvgImage = CType((resources.GetObject("bbiReply.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.bbiReply.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_bbireply"
             Me.bbiReply.Name = "bbiReply"
             Me.bbiReply.PaintStyle = DevExpress.XtraBars.BarItemPaintStyle.CaptionGlyph
             AddHandler Me.bbiReply.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.bbiReply_ItemClick)
@@ -124,7 +124,7 @@ Namespace DevExpress.XtraGrid.Demos
             resources.ApplyResources(Me.bbiReplyAll, "bbiReplyAll")
             Me.bbiReplyAll.Enabled = False
             Me.bbiReplyAll.Id = 1
-            Me.bbiReplyAll.ImageOptions.SvgImage = CType((resources.GetObject("bbiReplyAll.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.bbiReplyAll.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_bbireplyall"
             Me.bbiReplyAll.Name = "bbiReplyAll"
             Me.bbiReplyAll.PaintStyle = DevExpress.XtraBars.BarItemPaintStyle.CaptionGlyph
             AddHandler Me.bbiReplyAll.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.bbiReplyAll_ItemClick)
@@ -134,7 +134,7 @@ Namespace DevExpress.XtraGrid.Demos
             resources.ApplyResources(Me.bbiForward, "bbiForward")
             Me.bbiForward.Enabled = False
             Me.bbiForward.Id = 2
-            Me.bbiForward.ImageOptions.SvgImage = CType((resources.GetObject("bbiForward.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.bbiForward.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_bbiforward"
             Me.bbiForward.Name = "bbiForward"
             Me.bbiForward.PaintStyle = DevExpress.XtraBars.BarItemPaintStyle.CaptionGlyph
             AddHandler Me.bbiForward.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.bbiForward_ItemClick)

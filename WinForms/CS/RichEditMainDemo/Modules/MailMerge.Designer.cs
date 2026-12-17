@@ -24,7 +24,6 @@
 		/// </summary>
 		private void InitializeComponent() {
             this.components = new System.ComponentModel.Container();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(MailMergeModule));
             DevExpress.XtraBars.Ribbon.GalleryItemGroup galleryItemGroup1 = new DevExpress.XtraBars.Ribbon.GalleryItemGroup();
             DevExpress.Utils.SuperToolTip superToolTip1 = new DevExpress.Utils.SuperToolTip();
             DevExpress.Utils.ToolTipTitleItem toolTipTitleItem1 = new DevExpress.Utils.ToolTipTitleItem();
@@ -151,7 +150,6 @@
             // stylesRibbonPageGroup1
             // 
             this.stylesRibbonPageGroup1.CaptionButtonVisible = DevExpress.Utils.DefaultBoolean.True;
-            this.stylesRibbonPageGroup1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("stylesRibbonPageGroup1.ImageOptions.Image")));
             this.stylesRibbonPageGroup1.ItemLinks.Add(this.galleryChangeStyleItem1);
             this.stylesRibbonPageGroup1.Name = "stylesRibbonPageGroup1";
             // 
@@ -736,9 +734,7 @@
             // 
             this.mergeToNewDocumentItem.Caption = "Merge to New Document";
             this.mergeToNewDocumentItem.Id = 68;
-            this.mergeToNewDocumentItem.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("mergeToNewDocumentItem.ImageOptions.Image")));
-            this.mergeToNewDocumentItem.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("mergeToNewDocumentItem.ImageOptions.LargeImage")));
-            this.mergeToNewDocumentItem.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("mergeToNewDocumentItem.ImageOptions.SvgImage")));
+            this.mergeToNewDocumentItem.ImageOptions.ImageUri.Uri = "richedit/mailmerge";
             this.mergeToNewDocumentItem.Name = "mergeToNewDocumentItem";
             toolTipTitleItem1.Text = "Merge to New Document";
             superToolTip1.Items.Add(toolTipTitleItem1);

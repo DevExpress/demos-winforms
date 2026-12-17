@@ -31,7 +31,6 @@ Namespace DevExpress.XtraGantt.Demos
         ''' </summary>
         Private Sub InitializeComponent()
             Me.components = New System.ComponentModel.Container()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.XtraGantt.Demos.SoftwareDevelopment))
             Me.ganttControl1 = New DevExpress.XtraGantt.GanttControl()
             Me.taskNameColumn = New DevExpress.XtraTreeList.Columns.TreeListColumn()
             Me.startDateColumn = New DevExpress.XtraTreeList.Columns.TreeListColumn()
@@ -179,7 +178,7 @@ Namespace DevExpress.XtraGantt.Demos
             Me.constraintTypeColumn.ColumnEdit = Me.repositoryItemImageComboBox1
             Me.constraintTypeColumn.FieldName = "ConstraintType"
             Me.constraintTypeColumn.ImageOptions.Alignment = System.Drawing.StringAlignment.Center
-            Me.constraintTypeColumn.ImageOptions.SvgImage = Global.DevExpress.XtraGantt.Demos.Properties.Resources.Constraints
+            Me.constraintTypeColumn.ImageOptions.ImageUri.Uri = "windemoicons/ganttmaindemo/ganttmaindemo_constraints"
             Me.constraintTypeColumn.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.constraintTypeColumn.MaxWidth = 35
             Me.constraintTypeColumn.Name = "constraintTypeColumn"
@@ -206,14 +205,14 @@ Namespace DevExpress.XtraGantt.Demos
             ' 
             ' svgImageCollection1
             ' 
-            Me.svgImageCollection1.Add("As Soon As Possible", CType((resources.GetObject("svgImageCollection1.As Soon As Possible")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("As Late As Possible", CType((resources.GetObject("svgImageCollection1.As Late As Possible")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Start No Earlier", CType((resources.GetObject("svgImageCollection1.Start No Earlier")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Start No Later", CType((resources.GetObject("svgImageCollection1.Start No Later")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Finish No Earlier", CType((resources.GetObject("svgImageCollection1.Finish No Earlier")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Finish No Later", CType((resources.GetObject("svgImageCollection1.Finish No Later")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Must Start On", CType((resources.GetObject("svgImageCollection1.Must Start On")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Must Finish On", CType((resources.GetObject("svgImageCollection1.Must Finish On")), DevExpress.Utils.Svg.SvgImage))
+            Me.svgImageCollection1.Add("As Soon As Possible", "windemoicons/ganttmaindemo/ganttmaindemo_as%20soon%20as%20possible")
+            Me.svgImageCollection1.Add("As Late As Possible", "windemoicons/ganttmaindemo/ganttmaindemo_as%20late%20as%20possible")
+            Me.svgImageCollection1.Add("Start No Earlier", "windemoicons/ganttmaindemo/ganttmaindemo_start%20no%20earlier")
+            Me.svgImageCollection1.Add("Start No Later", "windemoicons/ganttmaindemo/ganttmaindemo_start%20no%20later")
+            Me.svgImageCollection1.Add("Finish No Earlier", "windemoicons/ganttmaindemo/ganttmaindemo_finish%20no%20earlier")
+            Me.svgImageCollection1.Add("Finish No Later", "windemoicons/ganttmaindemo/ganttmaindemo_finish%20no%20later")
+            Me.svgImageCollection1.Add("Must Start On", "windemoicons/ganttmaindemo/ganttmaindemo_must%20start%20on")
+            Me.svgImageCollection1.Add("Must Finish On", "windemoicons/ganttmaindemo/ganttmaindemo_must%20finish%20on")
             ' 
             ' constraintDateColumn
             ' 

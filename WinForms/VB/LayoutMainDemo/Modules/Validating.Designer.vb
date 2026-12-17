@@ -22,7 +22,6 @@ Namespace DevExpress.XtraLayout.Demos
         ''' </summary>                                                                                       
         Private Sub InitializeComponent()
             Me.components = New System.ComponentModel.Container()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.XtraLayout.Demos.Validating))
             Me.dsCategories1 = New DevExpress.XtraLayout.Demos.dsCategories()
             Me.layoutControl1 = New DevExpress.XtraLayout.LayoutControl()
             Me.subTotalTextEdit = New DevExpress.XtraEditors.TextEdit()
@@ -380,7 +379,7 @@ Namespace DevExpress.XtraLayout.Demos
             ' 
             ' layoutControlGroup3
             ' 
-            Me.layoutControlGroup3.CaptionImageOptions.SvgImage = CType((resources.GetObject("layoutControlGroup3.CaptionImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.layoutControlGroup3.CaptionImageOptions.ImageUri.Uri = "windemoicons/layoutmaindemo/layoutmaindemo_product"
             Me.layoutControlGroup3.CaptionImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.layoutControlGroup3.CustomizationFormText = "Products"
             Me.layoutControlGroup3.ExpandButtonVisible = True
@@ -491,9 +490,7 @@ Namespace DevExpress.XtraLayout.Demos
             ' 
             ' layoutControlGroup4
             ' 
-            Me.layoutControlGroup4.CaptionImageOptions.Image = CType((resources.GetObject("layoutControlGroup4.CaptionImageOptions.Image")), System.Drawing.Image)
-            Me.layoutControlGroup4.CaptionImageOptions.ImageIndex = 7
-            Me.layoutControlGroup4.CaptionImageOptions.SvgImage = CType((resources.GetObject("layoutControlGroup4.CaptionImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.layoutControlGroup4.CaptionImageOptions.ImageUri.Uri = "windemoicons/layoutmaindemo/layoutmaindemo_orderdetails"
             Me.layoutControlGroup4.CaptionImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.layoutControlGroup4.CustomizationFormText = "Order Details"
             Me.layoutControlGroup4.ExpandButtonVisible = True

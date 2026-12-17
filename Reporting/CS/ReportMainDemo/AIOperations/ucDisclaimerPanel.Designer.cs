@@ -48,7 +48,7 @@
             this.noteLabelControl.AutoSizeMode = DevExpress.XtraEditors.LabelAutoSizeMode.Vertical;
             this.noteLabelControl.ImageAlignToText = DevExpress.XtraEditors.ImageAlignToText.LeftCenter;
             this.noteLabelControl.ImageOptions.Alignment = System.Drawing.ContentAlignment.MiddleLeft;
-            this.noteLabelControl.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("noteLabelControl.ImageOptions.SvgImage")));
+            this.noteLabelControl.ImageOptions.ImageUri.Uri = "icon%20builder/actions_info";
             this.noteLabelControl.IndentBetweenImageAndText = 12;
             this.noteLabelControl.Location = new System.Drawing.Point(16, 16);
             this.noteLabelControl.Name = "noteLabelControl";

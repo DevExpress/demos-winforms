@@ -17,7 +17,6 @@
         /// </summary>
         private void InitializeComponent() {
             this.components = new System.ComponentModel.Container();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(PointViewsDemo));
             DevExpress.XtraEditors.Repository.TrackBarLabel trackBarLabel1 = new DevExpress.XtraEditors.Repository.TrackBarLabel();
             DevExpress.XtraEditors.Repository.TrackBarLabel trackBarLabel2 = new DevExpress.XtraEditors.Repository.TrackBarLabel();
             DevExpress.XtraEditors.Repository.TrackBarLabel trackBarLabel3 = new DevExpress.XtraEditors.Repository.TrackBarLabel();
@@ -156,8 +155,7 @@
             this.documentPoint.ControlName = "dockPanelPoint";
             this.documentPoint.FloatLocation = new System.Drawing.Point(0, 0);
             this.documentPoint.FloatSize = new System.Drawing.Size(200, 200);
-            this.documentPoint.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("documentPoint.ImageOptions.SvgImage")));
-            this.documentPoint.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
+            this.documentPoint.ImageOptions.ImageUri.Uri = "chart/charttype_point";
             this.documentPoint.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.False;
             this.documentPoint.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.True;
             this.documentPoint.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.False;
@@ -168,8 +166,7 @@
             this.documentBubble.ControlName = "dockPanelBubble";
             this.documentBubble.FloatLocation = new System.Drawing.Point(0, 0);
             this.documentBubble.FloatSize = new System.Drawing.Size(200, 200);
-            this.documentBubble.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("documentBubble.ImageOptions.SvgImage")));
-            this.documentBubble.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
+            this.documentBubble.ImageOptions.ImageUri.Uri = "chart/charttype_bubble";
             this.documentBubble.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.False;
             this.documentBubble.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.True;
             this.documentBubble.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.False;
@@ -703,11 +700,11 @@
             xyDiagram2.AxisY.Title.Visibility = DevExpress.Utils.DefaultBoolean.True;
             xyDiagram2.AxisY.VisibleInPanesSerializable = "-1";
             xyDiagram2.AxisY.VisualRange.Auto = false;
-            xyDiagram2.AxisY.VisualRange.MaxValueSerializable = "9.6";
-            xyDiagram2.AxisY.VisualRange.MinValueSerializable = "0.6";
+            xyDiagram2.AxisY.VisualRange.MaxValueSerializable = "310";
+            xyDiagram2.AxisY.VisualRange.MinValueSerializable = "130";
             xyDiagram2.AxisY.WholeRange.Auto = false;
-            xyDiagram2.AxisY.WholeRange.MaxValueSerializable = "9.6";
-            xyDiagram2.AxisY.WholeRange.MinValueSerializable = "0.6";
+            xyDiagram2.AxisY.WholeRange.MaxValueSerializable = "370";
+            xyDiagram2.AxisY.WholeRange.MinValueSerializable = "0";
             this.chartBubble.Diagram = xyDiagram2;
             this.chartBubble.Dock = System.Windows.Forms.DockStyle.Fill;
             this.chartBubble.Legend.AlignmentHorizontal = DevExpress.XtraCharts.LegendAlignmentHorizontal.Center;

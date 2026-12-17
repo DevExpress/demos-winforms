@@ -154,11 +154,11 @@ namespace DevExpress.XtraGrid.Demos {
             // 
             // svgImageCollection1
             // 
-            this.svgImageCollection1.Add("Doctor1", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Doctor1"))));
-            this.svgImageCollection1.Add("Miss1", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Miss1"))));
-            this.svgImageCollection1.Add("Mr1", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Mr1"))));
-            this.svgImageCollection1.Add("Mrs1", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Mrs1"))));
-            this.svgImageCollection1.Add("Ms1", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Ms1"))));
+            this.svgImageCollection1.Add("Doctor1", "business%20objects/bo_lead");
+            this.svgImageCollection1.Add("Miss1", "windemoicons/windemo_miss");
+            this.svgImageCollection1.Add("Mr1", "windemoicons/windemo_mr");
+            this.svgImageCollection1.Add("Mrs1", "windemoicons/windemo_mrs");
+            this.svgImageCollection1.Add("Ms1", "windemoicons/windemo_ms");
             // 
             // colBirthDate1
             // 

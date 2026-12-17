@@ -25,9 +25,9 @@ Namespace DevExpress.XtraScheduler.Demos
         ''' </summary>
         Private Sub InitializeComponent()
             Me.components = New System.ComponentModel.Container()
+            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.XtraScheduler.Demos.MonthViewModule))
             Dim timeRuler1 As DevExpress.XtraScheduler.TimeRuler = New DevExpress.XtraScheduler.TimeRuler()
             Dim timeRuler2 As DevExpress.XtraScheduler.TimeRuler = New DevExpress.XtraScheduler.TimeRuler()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.XtraScheduler.Demos.MonthViewModule))
             Me.schedulerControl = New DevExpress.XtraScheduler.SchedulerControl()
             Me.schedulerDataStorage = New DevExpress.XtraScheduler.SchedulerDataStorage(Me.components)
             Me.svgImageCollection1 = New DevExpress.Utils.SvgImageCollection(Me.components)
@@ -167,11 +167,11 @@ Namespace DevExpress.XtraScheduler.Demos
             ' 
             ' svgImageCollection1
             ' 
-            Me.svgImageCollection1.Add("Busy", CType((resources.GetObject("svgImageCollection1.Busy")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Free", CType((resources.GetObject("svgImageCollection1.Free")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("OutOfOffice", CType((resources.GetObject("svgImageCollection1.OutOfOffice")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Tentative", CType((resources.GetObject("svgImageCollection1.Tentative")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("WorkingElsewhere", CType((resources.GetObject("svgImageCollection1.WorkingElsewhere")), DevExpress.Utils.Svg.SvgImage))
+            Me.svgImageCollection1.Add("Busy", "windemoicons/scheduleroutlookdemo/scheduleroutlookdemo_busy")
+            Me.svgImageCollection1.Add("Free", "windemoicons/scheduleroutlookdemo/scheduleroutlookdemo_free")
+            Me.svgImageCollection1.Add("OutOfOffice", "windemoicons/scheduleroutlookdemo/scheduleroutlookdemo_outofoffice")
+            Me.svgImageCollection1.Add("Tentative", "windemoicons/scheduleroutlookdemo/scheduleroutlookdemo_tentative")
+            Me.svgImageCollection1.Add("WorkingElsewhere", "windemoicons/scheduleroutlookdemo/scheduleroutlookdemo_workingelsewhere")
             ' 
             ' schedulerBarController1
             ' 

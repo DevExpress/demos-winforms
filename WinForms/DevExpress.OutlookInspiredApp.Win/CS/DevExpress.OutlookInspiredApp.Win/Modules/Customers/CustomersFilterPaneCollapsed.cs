@@ -11,7 +11,6 @@ namespace DevExpress.DevAV.Modules {
             InitializeComponent();
             presenterCore = CreatePresenter();
             BindCommands();
-            FluentIconHelper.SwapFluentIcons(this);
         }
         protected override void OnDisposing() {
             Presenter.Dispose();

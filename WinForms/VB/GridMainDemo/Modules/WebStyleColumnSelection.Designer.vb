@@ -26,7 +26,6 @@ Namespace DevExpress.XtraGrid.Demos
         ''' </summary>
         Private Sub InitializeComponent()
             Me.components = New System.ComponentModel.Container()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.XtraGrid.Demos.WebStyleColumnSelection))
             Me.repositoryItemTextEdit1 = New DevExpress.XtraEditors.Repository.RepositoryItemTextEdit()
             Me.gridControl1 = New DevExpress.XtraGrid.GridControl()
             Me.gridView1 = New DevExpress.XtraGrid.Views.Grid.GridView()
@@ -141,7 +140,7 @@ Namespace DevExpress.XtraGrid.Demos
             ' 
             Me.colOrder.Caption = "Order #"
             Me.colOrder.FieldName = "OrderID"
-            Me.colOrder.ImageOptions.SvgImage = CType((resources.GetObject("colOrder.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.colOrder.ImageOptions.ImageUri.Uri = "windemoicons/windemo_order_id"
             Me.colOrder.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.colOrder.Name = "colOrder"
             Me.colOrder.Width = 86
@@ -241,11 +240,11 @@ Namespace DevExpress.XtraGrid.Demos
             ' 
             ' svgImageCollection1
             ' 
-            Me.svgImageCollection1.Add("Discount", CType((resources.GetObject("svgImageCollection1.Discount")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Sales", CType((resources.GetObject("svgImageCollection1.Sales")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("UnitPrice", CType((resources.GetObject("svgImageCollection1.UnitPrice")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Product", CType((resources.GetObject("svgImageCollection1.Product")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Quantity", CType((resources.GetObject("svgImageCollection1.Quantity")), DevExpress.Utils.Svg.SvgImage))
+            Me.svgImageCollection1.Add("Discount", "icon%20builder/shopping_percent")
+            Me.svgImageCollection1.Add("Sales", "icon%20builder/shopping_shoppingcart")
+            Me.svgImageCollection1.Add("UnitPrice", "dashboards/currency")
+            Me.svgImageCollection1.Add("Product", "windemoicons/gridmaindemo/gridmaindemo_product")
+            Me.svgImageCollection1.Add("Quantity", "icon%20builder/shopping_shoppingbasket")
             ' 
             ' cePrintSelectedRowsOnly
             ' 

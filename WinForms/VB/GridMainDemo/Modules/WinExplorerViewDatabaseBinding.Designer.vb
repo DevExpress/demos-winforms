@@ -27,7 +27,6 @@ Namespace DevExpress.XtraGrid.Demos
         Private Sub InitializeComponent()
             Dim galleryItemGroup1 As DevExpress.XtraBars.Ribbon.GalleryItemGroup = New DevExpress.XtraBars.Ribbon.GalleryItemGroup()
             Dim galleryItem1 As DevExpress.XtraBars.Ribbon.GalleryItem = New DevExpress.XtraBars.Ribbon.GalleryItem()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.XtraGrid.Demos.WinExplorerViewDatabaseBinding))
             Dim galleryItem2 As DevExpress.XtraBars.Ribbon.GalleryItem = New DevExpress.XtraBars.Ribbon.GalleryItem()
             Dim galleryItem3 As DevExpress.XtraBars.Ribbon.GalleryItem = New DevExpress.XtraBars.Ribbon.GalleryItem()
             Dim galleryItem4 As DevExpress.XtraBars.Ribbon.GalleryItem = New DevExpress.XtraBars.Ribbon.GalleryItem()
@@ -151,20 +150,20 @@ Namespace DevExpress.XtraGrid.Demos
             Me.rgbiViewStyles.Gallery.DrawImageBackground = False
             galleryItemGroup1.Caption = "Group1"
             galleryItem1.Caption = "Extra large icons"
-            galleryItem1.ImageOptions.SvgImage = CType((resources.GetObject("resource.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            galleryItem1.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_galleryitem1"
             galleryItem2.Caption = "Large icons"
-            galleryItem2.ImageOptions.SvgImage = CType((resources.GetObject("resource.SvgImage1")), DevExpress.Utils.Svg.SvgImage)
+            galleryItem2.ImageOptions.ImageUri.Uri = "windemoicons/windemo_document4"
             galleryItem3.Caption = "Medium icons"
-            galleryItem3.ImageOptions.SvgImage = CType((resources.GetObject("resource.SvgImage2")), DevExpress.Utils.Svg.SvgImage)
+            galleryItem3.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_galleryitem3"
             galleryItem4.Caption = "Small icons"
-            galleryItem4.ImageOptions.SvgImage = CType((resources.GetObject("resource.SvgImage3")), DevExpress.Utils.Svg.SvgImage)
+            galleryItem4.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_galleryitem4"
             galleryItem5.Caption = "List"
-            galleryItem5.ImageOptions.SvgImage = CType((resources.GetObject("resource.SvgImage4")), DevExpress.Utils.Svg.SvgImage)
+            galleryItem5.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_galleryitem5"
             galleryItem6.Caption = "Tiles"
-            galleryItem6.ImageOptions.SvgImage = CType((resources.GetObject("resource.SvgImage5")), DevExpress.Utils.Svg.SvgImage)
+            galleryItem6.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_galleryitem6"
             galleryItem7.Caption = "Content"
             galleryItem7.Checked = True
-            galleryItem7.ImageOptions.SvgImage = CType((resources.GetObject("resource.SvgImage6")), DevExpress.Utils.Svg.SvgImage)
+            galleryItem7.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_galleryitem7"
             galleryItemGroup1.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {galleryItem1, galleryItem2, galleryItem3, galleryItem4, galleryItem5, galleryItem6, galleryItem7})
             Me.rgbiViewStyles.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {galleryItemGroup1})
             Me.rgbiViewStyles.Gallery.ImageSize = New System.Drawing.Size(18, 18)
@@ -185,7 +184,7 @@ Namespace DevExpress.XtraGrid.Demos
             ' 
             Me.bsSortBy.Caption = "Sort"
             Me.bsSortBy.Id = 2
-            Me.bsSortBy.ImageOptions.SvgImage = CType((resources.GetObject("bsSortBy.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.bsSortBy.ImageOptions.ImageUri.Uri = "data/sortasc"
             Me.bsSortBy.LinksPersistInfo.AddRange(New DevExpress.XtraBars.LinkPersistInfo() {New DevExpress.XtraBars.LinkPersistInfo(Me.bcAscending), New DevExpress.XtraBars.LinkPersistInfo(Me.bcDescending), New DevExpress.XtraBars.LinkPersistInfo(Me.bcSortNone)})
             Me.bsSortBy.Name = "bsSortBy"
             ' 
@@ -217,7 +216,7 @@ Namespace DevExpress.XtraGrid.Demos
             ' 
             Me.bsGroupBy.Caption = "Group by"
             Me.bsGroupBy.Id = 6
-            Me.bsGroupBy.ImageOptions.SvgImage = CType((resources.GetObject("bsGroupBy.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.bsGroupBy.ImageOptions.ImageUri.Uri = "snap/groupby"
             Me.bsGroupBy.LinksPersistInfo.AddRange(New DevExpress.XtraBars.LinkPersistInfo() {New DevExpress.XtraBars.LinkPersistInfo(Me.bcTrademark), New DevExpress.XtraBars.LinkPersistInfo(Me.bcCategory), New DevExpress.XtraBars.LinkPersistInfo(Me.bcTransmissionType), New DevExpress.XtraBars.LinkPersistInfo(Me.bcGroupNone)})
             Me.bsGroupBy.Name = "bsGroupBy"
             ' 

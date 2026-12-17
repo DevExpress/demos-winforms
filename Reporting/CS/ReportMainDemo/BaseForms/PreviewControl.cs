@@ -416,7 +416,6 @@ namespace XtraReportsDemos {
             DevExpress.Utils.SuperToolTip superToolTip46 = new DevExpress.Utils.SuperToolTip();
             DevExpress.Utils.ToolTipTitleItem toolTipTitleItem46 = new DevExpress.Utils.ToolTipTitleItem();
             DevExpress.Utils.ToolTipItem toolTipItem46 = new DevExpress.Utils.ToolTipItem();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(PreviewControl));
             DevExpress.Utils.SuperToolTip superToolTip47 = new DevExpress.Utils.SuperToolTip();
             DevExpress.Utils.ToolTipTitleItem toolTipTitleItem47 = new DevExpress.Utils.ToolTipTitleItem();
             DevExpress.Utils.ToolTipItem toolTipItem47 = new DevExpress.Utils.ToolTipItem();
@@ -1566,7 +1565,7 @@ namespace XtraReportsDemos {
             // 
             this.barButtonItem2.Caption = "Designer";
             this.barButtonItem2.Id = 57;
-            this.barButtonItem2.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("barButtonItem2.ImageOptions.SvgImage")));
+            this.barButtonItem2.ImageOptions.ImageUri.Uri = "windemoicons/reportmaindemo/reportmaindemo_barbuttonitem2";
             this.barButtonItem2.Name = "barButtonItem2";
             toolTipTitleItem47.Text = "Designer";
             toolTipItem47.LeftIndent = 6;

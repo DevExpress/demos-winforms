@@ -18,7 +18,6 @@ Namespace DevExpress.ApplicationUI.Demos
 #Region "Windows Form Designer generated code"
         Private Sub InitializeComponent()
             Me.components = New System.ComponentModel.Container()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.ApplicationUI.Demos.DocumentManagerTabbedDocuments))
             Me.documentManager = New DevExpress.XtraBars.Docking2010.DocumentManager(Me.components)
             Me.barAndDockingController1 = New DevExpress.XtraBars.BarAndDockingController(Me.components)
             Me.ribbonControl1 = New DevExpress.XtraBars.Ribbon.RibbonControl()
@@ -50,7 +49,6 @@ Namespace DevExpress.ApplicationUI.Demos
             Me.repositoryItemSpinEdit2 = New DevExpress.XtraEditors.Repository.RepositoryItemSpinEdit()
             Me.repositoryItemTextEdit3 = New DevExpress.XtraEditors.Repository.RepositoryItemTextEdit()
             Me.tabbedView = New DevExpress.XtraBars.Docking2010.Views.Tabbed.TabbedView(Me.components)
-            Me.svgImageCollection1 = New DevExpress.Utils.SvgImageCollection(Me.components)
             CType((Me.documentManager), System.ComponentModel.ISupportInitialize).BeginInit()
             CType((Me.barAndDockingController1), System.ComponentModel.ISupportInitialize).BeginInit()
             CType((Me.ribbonControl1), System.ComponentModel.ISupportInitialize).BeginInit()
@@ -67,7 +65,6 @@ Namespace DevExpress.ApplicationUI.Demos
             CType((Me.repositoryItemSpinEdit2), System.ComponentModel.ISupportInitialize).BeginInit()
             CType((Me.repositoryItemTextEdit3), System.ComponentModel.ISupportInitialize).BeginInit()
             CType((Me.tabbedView), System.ComponentModel.ISupportInitialize).BeginInit()
-            CType((Me.svgImageCollection1), System.ComponentModel.ISupportInitialize).BeginInit()
             Me.SuspendLayout()
             ' 
             ' documentManager
@@ -295,14 +292,6 @@ Namespace DevExpress.ApplicationUI.Demos
             ' 
             Me.tabbedView.DocumentProperties.AllowPin = True
             ' 
-            ' svgImageCollection1
-            ' 
-            Me.svgImageCollection1.Add("Document4", CType((resources.GetObject("svgImageCollection1.Document4")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Document", CType((resources.GetObject("svgImageCollection1.Document")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Document1", CType((resources.GetObject("svgImageCollection1.Document1")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Document2", CType((resources.GetObject("svgImageCollection1.Document2")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Document5", CType((resources.GetObject("svgImageCollection1.Document5")), DevExpress.Utils.Svg.SvgImage))
-            ' 
             ' DocumentManagerTabbedDocuments
             ' 
             Me.AutoScaleDimensions = New System.Drawing.SizeF(6F, 13F)
@@ -328,7 +317,6 @@ Namespace DevExpress.ApplicationUI.Demos
             CType((Me.repositoryItemSpinEdit2), System.ComponentModel.ISupportInitialize).EndInit()
             CType((Me.repositoryItemTextEdit3), System.ComponentModel.ISupportInitialize).EndInit()
             CType((Me.tabbedView), System.ComponentModel.ISupportInitialize).EndInit()
-            CType((Me.svgImageCollection1), System.ComponentModel.ISupportInitialize).EndInit()
             Me.ResumeLayout(False)
             Me.PerformLayout()
         End Sub
@@ -397,7 +385,5 @@ Namespace DevExpress.ApplicationUI.Demos
         Private bciDockGuides As DevExpress.XtraBars.BarCheckItem
 
         Private barDockingMenuItem1 As DevExpress.XtraBars.BarDockingMenuItem
-
-        Private svgImageCollection1 As DevExpress.Utils.SvgImageCollection
     End Class
 End Namespace

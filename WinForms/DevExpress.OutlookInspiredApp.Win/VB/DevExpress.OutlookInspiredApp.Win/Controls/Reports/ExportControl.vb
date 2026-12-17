@@ -1,7 +1,6 @@
 Imports System
 Imports System.ComponentModel
 Imports System.Windows.Forms
-Imports DevExpress.DevAV.Common.Utils
 Imports DevExpress.Utils.Menu
 Imports DevExpress.XtraEditors
 Imports DevExpress.XtraPrinting
@@ -30,7 +29,6 @@ Namespace DevExpress.DevAV
             AddHandler menuExport.BeforePopup, AddressOf menuExport_BeforePopup
             moduleLayout.BackColor = GetControlColor(LookAndFeel)
             AddHandler LookAndFeel.StyleChanged, AddressOf LookAndFeel_StyleChanged
-            SwapFluentIcons(btnExport)
         End Sub
 
         Private Sub LookAndFeel_StyleChanged(ByVal sender As Object, ByVal e As EventArgs)

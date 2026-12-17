@@ -10,6 +10,8 @@ Namespace DevExpress.XtraSpreadsheet.Demos
     Public Class RangeAsDataSourceModule
         Inherits SpreadSheetTutorialControlBase
 
+        Private Const dataSheetName As String = "Normal distribution"
+
         Private timer1 As Timer
 
         Private components As IContainer
@@ -46,9 +48,14 @@ Namespace DevExpress.XtraSpreadsheet.Demos
 
         Private standardDeviation As Double
 
+        Private dataSheet As Worksheet
+
         Public Sub New()
             InitializeComponent()
             spreadsheet.LoadDocument(DemoUtils.GetRelativePath("RangeAsDataSource_template.xlsx"))
+            spreadsheet.Options.Behavior.CreateNew = DocumentCapability.Disabled
+            spreadsheet.Options.Behavior.Open = DocumentCapability.Disabled
+            AddHandler spreadsheet.PopupMenuShowing, AddressOf Spreadsheet_PopupMenuShowing
         End Sub
 
         Protected Overrides Sub DoShow()
@@ -64,8 +71,8 @@ Namespace DevExpress.XtraSpreadsheet.Demos
 
         Private Sub Spreadsheet_DocumentLoaded(ByVal sender As Object, ByVal e As EventArgs)
             Dim workbook As IWorkbook = spreadsheet.Document
-            Dim sheet As Worksheet = workbook.Worksheets(0)
-            chartControl1.DataSource = sheet("B3:D103").GetDataSource()
+            dataSheet = workbook.Worksheets(dataSheetName)
+            chartControl1.DataSource = dataSheet("B3:D103").GetDataSource()
             Dim series As Series = chartControl1.Series(0)
             series.ArgumentDataMember = "Column 0"
             series.ValueDataMembers.AddRange(New String() {"Column 1"})
@@ -88,7 +95,12 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             standardDeviation = trbStdDev.Value / 100.0
         End Sub
 
+        Private Sub Spreadsheet_PopupMenuShowing(ByVal sender As Object, ByVal e As PopupMenuShowingEventArgs)
+            If e.MenuType = SpreadsheetMenuType.SheetTab AndAlso dataSheet?.ActiveView.IsSelected = True Then e.Menu.DisableMenuItem(Commands.SpreadsheetCommandId.RemoveSheetContextMenuItem)
+        End Sub
+
         Private Sub Spreadsheet_CellValueChanged(ByVal sender As Object, ByVal e As SpreadsheetCellEventArgs)
+            If e.Worksheet IsNot dataSheet Then Return
             If Equals(e.Cell.GetReferenceA1(), "F3") Then
                 trbMean.Value = CInt(e.Cell.Value.NumericValue * 10)
             ElseIf Equals(e.Cell.GetReferenceA1(), "F6") Then
@@ -99,9 +111,8 @@ Namespace DevExpress.XtraSpreadsheet.Demos
         Private Sub Timer_Tick(ByVal sender As Object, ByVal e As EventArgs)
             spreadsheet.BeginUpdate()
             Try
-                Dim sheet As Worksheet = spreadsheet.Document.Worksheets(0)
-                If sheet("F3").Value.NumericValue <> mean Then sheet("F3").Value = mean
-                If sheet("F6").Value.NumericValue <> standardDeviation Then sheet("F6").Value = standardDeviation
+                If dataSheet("F3").Value.NumericValue <> mean Then dataSheet("F3").Value = mean
+                If dataSheet("F6").Value.NumericValue <> standardDeviation Then dataSheet("F6").Value = standardDeviation
             Finally
                 spreadsheet.EndUpdate()
             End Try

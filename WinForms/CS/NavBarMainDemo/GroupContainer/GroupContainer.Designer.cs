@@ -18,7 +18,6 @@ namespace DevExpress.XtraNavBar.Demos {
         /// the contents of this method with the code editor.
         /// </summary>
         private void InitializeComponent() {
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(GroupContainer));
             this.navBarControl1 = new DevExpress.XtraNavBar.NavBarControl();
             this.navBarGroup1 = new DevExpress.XtraNavBar.NavBarGroup();
             this.navBarGroupControlContainer1 = new DevExpress.XtraNavBar.NavBarGroupControlContainer();
@@ -110,8 +109,8 @@ namespace DevExpress.XtraNavBar.Demos {
             this.navBarGroup1.ControlContainer = this.navBarGroupControlContainer1;
             this.navBarGroup1.Expanded = true;
             this.navBarGroup1.GroupStyle = DevExpress.XtraNavBar.NavBarGroupStyle.ControlContainer;
+            this.navBarGroup1.ImageOptions.ImageUri.Uri = "dashboards/zoom";
             this.navBarGroup1.ImageOptions.SmallImageSize = new System.Drawing.Size(16, 16);
-            this.navBarGroup1.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("navBarGroup1.ImageOptions.SvgImage")));
             this.navBarGroup1.Name = "navBarGroup1";
             // 
             // navBarGroupControlContainer1
@@ -399,8 +398,8 @@ namespace DevExpress.XtraNavBar.Demos {
             this.navBarGroup2.ControlContainer = this.navBarGroupControlContainer3;
             this.navBarGroup2.Expanded = true;
             this.navBarGroup2.GroupStyle = DevExpress.XtraNavBar.NavBarGroupStyle.ControlContainer;
+            this.navBarGroup2.ImageOptions.ImageUri.Uri = "windemoicons/navbarmaindemo/navbarmaindemo_navbargroup2";
             this.navBarGroup2.ImageOptions.SmallImageSize = new System.Drawing.Size(16, 16);
-            this.navBarGroup2.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("navBarGroup2.ImageOptions.SvgImage")));
             this.navBarGroup2.Name = "navBarGroup2";
             // 
             // navBarGroup3
@@ -408,8 +407,8 @@ namespace DevExpress.XtraNavBar.Demos {
             this.navBarGroup3.Caption = "More advanced options";
             this.navBarGroup3.ControlContainer = this.navBarGroupControlContainer4;
             this.navBarGroup3.GroupStyle = DevExpress.XtraNavBar.NavBarGroupStyle.ControlContainer;
+            this.navBarGroup3.ImageOptions.ImageUri.Uri = "dashboards/scatterchartlabeloptions";
             this.navBarGroup3.ImageOptions.SmallImageSize = new System.Drawing.Size(16, 16);
-            this.navBarGroup3.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("navBarGroup3.ImageOptions.SvgImage")));
             this.navBarGroup3.Name = "navBarGroup3";
             // 
             // panelControl1

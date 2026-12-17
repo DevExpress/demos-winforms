@@ -25,7 +25,6 @@
         private void InitializeComponent() {
             this.components = new System.ComponentModel.Container();
             DevExpress.Utils.ContextButton contextButton1 = new DevExpress.Utils.ContextButton();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(HamburgerModule));
             DevExpress.Utils.ContextButton contextButton2 = new DevExpress.Utils.ContextButton();
             DevExpress.Utils.ContextButton contextButton3 = new DevExpress.Utils.ContextButton();
             DevExpress.Utils.ContextButton contextButton4 = new DevExpress.Utils.ContextButton();
@@ -386,23 +385,23 @@
             this.tileViewMail.ContextButtonOptions.TopPanelPadding = new System.Windows.Forms.Padding(5, 6, 20, 5);
             contextButton1.AlignmentOptions.Position = DevExpress.Utils.ContextItemPosition.Far;
             contextButton1.Id = new System.Guid("46c5197d-a771-45bb-9de8-afed5491a3c5");
-            contextButton1.ImageOptionsCollection.ItemNormal.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("resource.SvgImage")));
+            contextButton1.ImageOptionsCollection.ItemNormal.ImageUri.Uri = "windemoicons/navbarmaindemo/navbarmaindemo_contextbutton1";
             contextButton1.ImageOptionsCollection.ItemNormal.SvgImageSize = new System.Drawing.Size(16, 16);
             contextButton1.Name = "cbExclamation";
             contextButton1.Visibility = DevExpress.Utils.ContextItemVisibility.Visible;
             contextButton2.AlignmentOptions.Position = DevExpress.Utils.ContextItemPosition.Far;
             contextButton2.Id = new System.Guid("07c1aaac-55bd-4ebc-b850-93a79dede0db");
-            contextButton2.ImageOptionsCollection.ItemNormal.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("resource.SvgImage1")));
+            contextButton2.ImageOptionsCollection.ItemNormal.ImageUri.Uri = "windemoicons/navbarmaindemo/navbarmaindemo_contextbutton2";
             contextButton2.ImageOptionsCollection.ItemNormal.SvgImageSize = new System.Drawing.Size(16, 16);
             contextButton2.Name = "cbRemove";
             contextButton3.AlignmentOptions.Position = DevExpress.Utils.ContextItemPosition.Far;
             contextButton3.Id = new System.Guid("b5ddbc13-0cf7-4468-afe5-8d6d6df06d77");
-            contextButton3.ImageOptionsCollection.ItemNormal.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("resource.SvgImage2")));
+            contextButton3.ImageOptionsCollection.ItemNormal.ImageUri.Uri = "windemoicons/navbarmaindemo/navbarmaindemo_contextbutton3";
             contextButton3.ImageOptionsCollection.ItemNormal.SvgImageSize = new System.Drawing.Size(16, 16);
             contextButton3.Name = "cbEdit";
             contextButton4.AlignmentOptions.Position = DevExpress.Utils.ContextItemPosition.Far;
             contextButton4.Id = new System.Guid("83ef3e55-2c44-470e-acca-c4d796b1ecbd");
-            contextButton4.ImageOptionsCollection.ItemNormal.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("resource.SvgImage3")));
+            contextButton4.ImageOptionsCollection.ItemNormal.ImageUri.Uri = "windemoicons/navbarmaindemo/navbarmaindemo_contextbutton4";
             contextButton4.ImageOptionsCollection.ItemNormal.SvgImageSize = new System.Drawing.Size(16, 16);
             contextButton4.Name = "cbShow";
             this.tileViewMail.ContextButtons.Add(contextButton1);
@@ -604,7 +603,7 @@
             this.accordionControlElement10,
             this.accordionControlElement12});
             this.employeeElement.Expanded = true;
-            this.employeeElement.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("employeeElement.ImageOptions.SvgImage")));
+            this.employeeElement.ImageOptions.ImageUri.Uri = "windemoicons/navbarmaindemo/navbarmaindemo_accordioncontrolelement2";
             this.employeeElement.Name = "employeeElement";
             toolTipItem1.Text = "Switch to people";
             superToolTip1.Items.Add(toolTipItem1);
@@ -614,7 +613,7 @@
             // 
             // accordionControlElement11
             // 
-            this.accordionControlElement11.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("accordionControlElement11.ImageOptions.SvgImage")));
+            this.accordionControlElement11.ImageOptions.ImageUri.Uri = "windemoicons/navbarmaindemo/navbarmaindemo_accordioncontrolelement1";
             this.accordionControlElement11.Name = "accordionControlElement11";
             this.accordionControlElement11.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
             this.accordionControlElement11.Text = "New contact";
@@ -626,7 +625,7 @@
             this.accordionControlElement6,
             this.accordionControlElement18});
             this.accordionControlElement10.Expanded = true;
-            this.accordionControlElement10.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("accordionControlElement10.ImageOptions.SvgImage")));
+            this.accordionControlElement10.ImageOptions.ImageUri.Uri = "windemoicons/navbarmaindemo/navbarmaindemo_accordioncontrolelement10";
             this.accordionControlElement10.Name = "accordionControlElement10";
             this.accordionControlElement10.Text = "Contacts";
             // 
@@ -634,8 +633,8 @@
             // 
             accordionCheckContextButton1.Checked = true;
             accordionCheckContextButton1.Id = new System.Guid("4db7b54e-5e42-42ec-aa17-978ab95b406a");
-            accordionCheckContextButton1.ImageOptionsCollection.ItemChecked.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("resource.SvgImage4")));
-            accordionCheckContextButton1.ImageOptionsCollection.ItemNormal.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("resource.SvgImage5")));
+            accordionCheckContextButton1.ImageOptionsCollection.ItemChecked.ImageUri.Uri = "windemoicons/navbarmaindemo/navbarmaindemo_accordioncheckcontextbutton1";
+            accordionCheckContextButton1.ImageOptionsCollection.ItemNormal.ImageUri.Uri = "windemoicons/navbarmaindemo/navbarmaindemo_accordioncheckcontextbutton1_2";
             accordionCheckContextButton1.Name = "accordionCheckContextButton1";
             accordionCheckContextButton1.Visibility = DevExpress.Utils.ContextItemVisibility.Visible;
             this.accordionControlElement17.ContextButtons.Add(accordionCheckContextButton1);
@@ -648,8 +647,8 @@
             // 
             accordionCheckContextButton2.Checked = true;
             accordionCheckContextButton2.Id = new System.Guid("d5d312f5-05ca-4ba2-b72d-6d50242816e1");
-            accordionCheckContextButton2.ImageOptionsCollection.ItemChecked.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("resource.SvgImage6")));
-            accordionCheckContextButton2.ImageOptionsCollection.ItemNormal.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("resource.SvgImage7")));
+            accordionCheckContextButton2.ImageOptionsCollection.ItemChecked.ImageUri.Uri = "windemoicons/navbarmaindemo/navbarmaindemo_accordioncheckcontextbutton1";
+            accordionCheckContextButton2.ImageOptionsCollection.ItemNormal.ImageUri.Uri = "windemoicons/navbarmaindemo/navbarmaindemo_accordioncheckcontextbutton1_2";
             accordionCheckContextButton2.Name = "accordionCheckContextButton1";
             accordionCheckContextButton2.Visibility = DevExpress.Utils.ContextItemVisibility.Visible;
             this.accordionControlElement6.ContextButtons.Add(accordionCheckContextButton2);
@@ -662,8 +661,8 @@
             // 
             accordionCheckContextButton3.Checked = true;
             accordionCheckContextButton3.Id = new System.Guid("8beba270-f313-46ff-8042-3edab6791028");
-            accordionCheckContextButton3.ImageOptionsCollection.ItemChecked.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("resource.SvgImage8")));
-            accordionCheckContextButton3.ImageOptionsCollection.ItemNormal.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("resource.SvgImage9")));
+            accordionCheckContextButton3.ImageOptionsCollection.ItemChecked.ImageUri.Uri = "windemoicons/navbarmaindemo/navbarmaindemo_accordioncheckcontextbutton1";
+            accordionCheckContextButton3.ImageOptionsCollection.ItemNormal.ImageUri.Uri = "windemoicons/navbarmaindemo/navbarmaindemo_accordioncheckcontextbutton1_2";
             accordionCheckContextButton3.Name = "accordionCheckContextButton1";
             accordionCheckContextButton3.Visibility = DevExpress.Utils.ContextItemVisibility.Visible;
             this.accordionControlElement18.ContextButtons.Add(accordionCheckContextButton3);
@@ -684,7 +683,7 @@
             this.aceManagementFilterContact,
             this.aceITFilterContact});
             this.accordionControlElement12.Expanded = true;
-            this.accordionControlElement12.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("accordionControlElement12.ImageOptions.SvgImage")));
+            this.accordionControlElement12.ImageOptions.ImageUri.Uri = "windemoicons/navbarmaindemo/navbarmaindemo_accordioncontrolelement12";
             this.accordionControlElement12.Name = "accordionControlElement12";
             this.accordionControlElement12.Text = "Filter Contact list";
             // 
@@ -751,7 +750,7 @@
             this.accordionControlElement7,
             this.accordionControlElement8});
             this.calendarElement.Expanded = true;
-            this.calendarElement.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("calendarElement.ImageOptions.SvgImage")));
+            this.calendarElement.ImageOptions.ImageUri.Uri = "windemoicons/navbarmaindemo/navbarmaindemo_calendarelement";
             this.calendarElement.Name = "calendarElement";
             toolTipItem2.Text = "Switch to calendar";
             superToolTip2.Items.Add(toolTipItem2);
@@ -761,7 +760,7 @@
             // 
             // accordionControlElement5
             // 
-            this.accordionControlElement5.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("accordionControlElement5.ImageOptions.SvgImage")));
+            this.accordionControlElement5.ImageOptions.ImageUri.Uri = "windemoicons/navbarmaindemo/navbarmaindemo_accordioncontrolelement1";
             this.accordionControlElement5.Name = "accordionControlElement5";
             this.accordionControlElement5.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
             this.accordionControlElement5.Text = "New event";
@@ -772,7 +771,7 @@
             this.accordionControlElement16,
             this.accordionControlElement15});
             this.accordionControlElement7.Expanded = true;
-            this.accordionControlElement7.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("accordionControlElement7.ImageOptions.SvgImage")));
+            this.accordionControlElement7.ImageOptions.ImageUri.Uri = "windemoicons/navbarmaindemo/navbarmaindemo_accordioncontrolelement7";
             this.accordionControlElement7.Name = "accordionControlElement7";
             this.accordionControlElement7.Text = "Devexpress";
             // 
@@ -793,7 +792,7 @@
             this.accordionControlElement8.Elements.AddRange(new DevExpress.XtraBars.Navigation.AccordionControlElement[] {
             this.accordionControlElement9});
             this.accordionControlElement8.Expanded = true;
-            this.accordionControlElement8.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("accordionControlElement8.ImageOptions.SvgImage")));
+            this.accordionControlElement8.ImageOptions.ImageUri.Uri = "windemoicons/navbarmaindemo/navbarmaindemo_accordioncontrolelement8";
             this.accordionControlElement8.Name = "accordionControlElement8";
             this.accordionControlElement8.Text = "Microsoft account";
             // 
@@ -810,7 +809,7 @@
             this.accordionControlElement2,
             this.accordionControlElement3});
             this.mailElement.Expanded = true;
-            this.mailElement.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("mailElement.ImageOptions.SvgImage")));
+            this.mailElement.ImageOptions.ImageUri.Uri = "windemoicons/navbarmaindemo/navbarmaindemo_mailelement";
             this.mailElement.Name = "mailElement";
             toolTipItem3.Text = "Switch to mail";
             superToolTip3.Items.Add(toolTipItem3);
@@ -821,7 +820,7 @@
             // accordionControlElement1
             // 
             this.accordionControlElement1.Expanded = true;
-            this.accordionControlElement1.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("accordionControlElement1.ImageOptions.SvgImage")));
+            this.accordionControlElement1.ImageOptions.ImageUri.Uri = "windemoicons/navbarmaindemo/navbarmaindemo_accordioncontrolelement1";
             this.accordionControlElement1.Name = "accordionControlElement1";
             this.accordionControlElement1.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
             this.accordionControlElement1.Text = "New mail";
@@ -833,7 +832,7 @@
             this.accordionControlElement13,
             this.accordionControlElement14});
             this.accordionControlElement2.Expanded = true;
-            this.accordionControlElement2.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("accordionControlElement2.ImageOptions.SvgImage")));
+            this.accordionControlElement2.ImageOptions.ImageUri.Uri = "windemoicons/navbarmaindemo/navbarmaindemo_accordioncontrolelement2";
             this.accordionControlElement2.Name = "accordionControlElement2";
             this.accordionControlElement2.Text = "Account";
             // 
@@ -864,7 +863,7 @@
             this.yesterdayElement,
             this.importanceElement});
             this.accordionControlElement3.Expanded = true;
-            this.accordionControlElement3.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("accordionControlElement3.ImageOptions.SvgImage")));
+            this.accordionControlElement3.ImageOptions.ImageUri.Uri = "windemoicons/navbarmaindemo/navbarmaindemo_accordioncontrolelement3";
             this.accordionControlElement3.Name = "accordionControlElement3";
             this.accordionControlElement3.Text = "Filter Mail list";
             // 
@@ -906,7 +905,7 @@
             // accordionControlElementSetting
             // 
             this.accordionControlElementSetting.ControlFooterAlignment = DevExpress.XtraBars.Navigation.AccordionItemFooterAlignment.Far;
-            this.accordionControlElementSetting.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("accordionControlElementSetting.ImageOptions.SvgImage")));
+            this.accordionControlElementSetting.ImageOptions.ImageUri.Uri = "windemoicons/navbarmaindemo/navbarmaindemo_accordioncontrolelementsetting";
             this.accordionControlElementSetting.Name = "accordionControlElementSetting";
             this.accordionControlElementSetting.Style = DevExpress.XtraBars.Navigation.ElementStyle.Item;
             toolTipItem4.Text = "Settings";
@@ -1241,10 +1240,10 @@
             // 
             // svgImageCollection1
             // 
-            this.svgImageCollection1.Add("phone", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.phone"))));
-            this.svgImageCollection1.Add("mobile", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.mobile"))));
-            this.svgImageCollection1.Add("messages16x16(1)", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.messages16x16(1)"))));
-            this.svgImageCollection1.Add("skype1", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.skype1"))));
+            this.svgImageCollection1.Add("phone", "windemoicons/navbarmaindemo/navbarmaindemo_phone");
+            this.svgImageCollection1.Add("mobile", "windemoicons/navbarmaindemo/navbarmaindemo_mobile");
+            this.svgImageCollection1.Add("messages16x16(1)", "windemoicons/navbarmaindemo/navbarmaindemo_contextbutton4");
+            this.svgImageCollection1.Add("skype1", "windemoicons/navbarmaindemo/navbarmaindemo_skype1");
             // 
             // hyperlinkLabelControl1
             // 

@@ -1,4 +1,5 @@
 using DevExpress.DevAV.Common.Utils;
+using DevExpress.IconLibrary;
 
 namespace DevExpress.DevAV.Services {
     public interface IModuleResourceProvider {
@@ -34,42 +35,41 @@ namespace DevExpress.DevAV.Services {
             }
         }
         public virtual string GetModuleImageUri(ModuleType moduleType, bool smallImage = false) {
+            Icon icon;
             switch(moduleType) {
                 case ModuleType.Employees:
                 case ModuleType.EmployeesFilterPane:
-                    return smallImage ?
-                        FluentIconHelper.GetFluentIconName("business%20objects/bo_position;Size16x16") :
-                        FluentIconHelper.GetFluentIconName("business%20objects/bo_position");
+                    icon = Icons.User;
+                    break;
                 case ModuleType.Customers:
                 case ModuleType.CustomersFilterPane:
-                    return smallImage ?
-                       FluentIconHelper.GetFluentIconName("business%20objects/bo_customer;Size16x16") :
-                       FluentIconHelper.GetFluentIconName("business%20objects/bo_customer");
+                    icon = Icons.UserCase;
+                    break;
                 case ModuleType.Products:
                 case ModuleType.ProductsFilterPane:
-                    return smallImage ?
-                        FluentIconHelper.GetFluentIconName("business%20objects/bo_product;Size16x16") :
-                        FluentIconHelper.GetFluentIconName("business%20objects/bo_product");
+                    icon = Icons.BoxIsometric;
+                    break;
                 case ModuleType.Orders:
                 case ModuleType.OrdersFilterPane:
-                    return smallImage ?
-                        FluentIconHelper.GetFluentIconName("business%20objects/bo_sale;Size16x16") :
-                       FluentIconHelper.GetFluentIconName("business%20objects/bo_sale");
+                    icon = Icons.CartCoins;
+                    break;
                 case ModuleType.Quotes:
                 case ModuleType.QuotesFilterPane:
-                    return smallImage ?
-                       FluentIconHelper.GetFluentIconName("business%20objects/bo_opportunity;Size16x16") :
-                        FluentIconHelper.GetFluentIconName("business%20objects/bo_opportunity");
+                    icon = Icons.ArrowTrendingUpGreen;
+                    break;
                 case ModuleType.Tasks:
                 case ModuleType.TasksFilterPane:
                     return smallImage ?
-                        FluentIconHelper.GetFluentIconName("resource://DevExpress.DevAV.Resources.Modules.Tasks.svg?Size=16x16") :
-                        FluentIconHelper.GetFluentIconName("resource://DevExpress.DevAV.Resources.Modules.Tasks.svg");
+                        "resource://DevExpress.DevAV.Resources.Modules.Tasks.svg?Size=16x16" :
+                        "resource://DevExpress.DevAV.Resources.Modules.Tasks.svg";
                 case ModuleType.Unknown:
                     return null;
                 default:
                     return null;
             }
+            if(smallImage)
+                icon.Size = IconSize.Size16;
+            return icon;
         }
     }
 }

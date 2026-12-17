@@ -1,7 +1,6 @@
 Imports System
 Imports System.Drawing
 Imports System.Windows.Forms
-Imports DevExpress.DevAV.Common.Utils
 Imports DevExpress.DevAV.Modules.Helpers
 Imports DevExpress.DevAV.Presenters
 Imports DevExpress.DevAV.ViewModels
@@ -37,7 +36,6 @@ Namespace DevExpress.DevAV.Modules
             InitViewKind()
             InitViewLayout()
             InitEditors()
-            SwapFluentIcons(Me)
         End Sub
 
         Protected Overrides Sub OnDisposing()

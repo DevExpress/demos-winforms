@@ -121,7 +121,7 @@ Namespace DevExpress.XtraDialogs.Demos
             ' 
             Me.btnBack.AutoSize = True
             Me.toolbarPanel.SetColumn(Me.btnBack, 0)
-            Me.btnBack.ImageOptions.SvgImage = Global.DevExpress.XtraDialogs.Demos.Properties.Resources.navigateBack
+            Me.btnBack.ImageOptions.ImageUri.Uri = "icon%20builder/actions_arrow4left"
             Me.btnBack.ImageOptions.SvgImageSize = New System.Drawing.Size(24, 24)
             Me.btnBack.Location = New System.Drawing.Point(0, 1)
             Me.btnBack.Margin = New System.Windows.Forms.Padding(0)
@@ -148,7 +148,7 @@ Namespace DevExpress.XtraDialogs.Demos
             ' 
             Me.btnForward.AutoSize = True
             Me.toolbarPanel.SetColumn(Me.btnForward, 1)
-            Me.btnForward.ImageOptions.SvgImage = Global.DevExpress.XtraDialogs.Demos.Properties.Resources.navigateForward
+            Me.btnForward.ImageOptions.ImageUri.Uri = "icon%20builder/actions_arrow4right"
             Me.btnForward.ImageOptions.SvgImageSize = New System.Drawing.Size(24, 24)
             Me.btnForward.Location = New System.Drawing.Point(30, 1)
             Me.btnForward.Margin = New System.Windows.Forms.Padding(0)
@@ -164,7 +164,7 @@ Namespace DevExpress.XtraDialogs.Demos
             ' 
             Me.btnUp.AutoSize = True
             Me.toolbarPanel.SetColumn(Me.btnUp, 2)
-            Me.btnUp.ImageOptions.SvgImage = Global.DevExpress.XtraDialogs.Demos.Properties.Resources.navigateUp
+            Me.btnUp.ImageOptions.ImageUri.Uri = "icon%20builder/actions_arrow4up"
             Me.btnUp.ImageOptions.SvgImageSize = New System.Drawing.Size(24, 24)
             Me.btnUp.Location = New System.Drawing.Point(60, 1)
             Me.btnUp.Margin = New System.Windows.Forms.Padding(0)

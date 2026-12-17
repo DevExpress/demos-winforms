@@ -119,8 +119,7 @@ namespace DevExpress.XtraEditors.Demos {
             var button = new PeekFormButton();
             button.ToolTip = "Custom Button";
             button.UseCaption = false;
-            button.ImageOptions.SvgImage = svgImageCollection1[0];
-            button.ImageOptions.SvgImageSize = svgImageCollection1.ImageSize;
+            button.ImageOptions.ImageUri.Uri = "setup/properties";
             return button;
         }
         // </btnAddButton>

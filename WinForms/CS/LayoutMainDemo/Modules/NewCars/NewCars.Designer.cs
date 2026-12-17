@@ -25,7 +25,6 @@
         private void InitializeComponent() {
             this.components = new System.ComponentModel.Container();
             DevExpress.XtraEditors.ButtonsPanelControl.ButtonImageOptions buttonImageOptions1 = new DevExpress.XtraEditors.ButtonsPanelControl.ButtonImageOptions();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(NewCars));
             DevExpress.XtraEditors.TableLayout.TableRowDefinition tableRowDefinition1 = new DevExpress.XtraEditors.TableLayout.TableRowDefinition();
             DevExpress.XtraGrid.Views.Tile.TileViewItemElement tileViewItemElement1 = new DevExpress.XtraGrid.Views.Tile.TileViewItemElement();
             DevExpress.XtraEditors.TableLayout.TableRowDefinition tableRowDefinition2 = new DevExpress.XtraEditors.TableLayout.TableRowDefinition();
@@ -564,7 +563,7 @@
             // 
             // layoutControlGroup2
             // 
-            buttonImageOptions1.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("buttonImageOptions1.SvgImage")));
+            buttonImageOptions1.ImageUri.Uri = "dashboards/gridresetcolumnwidths";
             buttonImageOptions1.SvgImageSize = new System.Drawing.Size(16, 16);
             this.layoutControlGroup2.CustomHeaderButtons.AddRange(new DevExpress.XtraEditors.ButtonPanel.IBaseButton[] {
             new DevExpress.XtraEditors.ButtonsPanelControl.GroupBoxButton("Reset", false, buttonImageOptions1, DevExpress.XtraBars.Docking2010.ButtonStyle.PushButton, "Reset", -1, true, null, true, false, true, null, -1)});
@@ -1051,15 +1050,15 @@
             // 
             // svgImageCollection1
             // 
-            this.svgImageCollection1.Add("Person", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Person"))));
-            this.svgImageCollection1.Add("House", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.House"))));
-            this.svgImageCollection1.Add("Notes", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Notes"))));
-            this.svgImageCollection1.Add("OrderDetails", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.OrderDetails"))));
-            this.svgImageCollection1.Add("Settings", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Settings"))));
-            this.svgImageCollection1.Add("Categories", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Categories"))));
-            this.svgImageCollection1.Add("Product", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Product"))));
-            this.svgImageCollection1.Add("OrderDetails", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.OrderDetails1"))));
-            this.svgImageCollection1.Add("Warning", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Warning"))));
+            this.svgImageCollection1.Add("Person", "windemoicons/layoutmaindemo/layoutmaindemo_person");
+            this.svgImageCollection1.Add("House", "windemoicons/layoutmaindemo/layoutmaindemo_house");
+            this.svgImageCollection1.Add("Notes", "windemoicons/layoutmaindemo/layoutmaindemo_notes");
+            this.svgImageCollection1.Add("OrderDetails", "windemoicons/layoutmaindemo/layoutmaindemo_orderdetails");
+            this.svgImageCollection1.Add("Settings", "windemoicons/layoutmaindemo/layoutmaindemo_settings");
+            this.svgImageCollection1.Add("Categories", "icon%20builder/shopping_store");
+            this.svgImageCollection1.Add("Product", "windemoicons/layoutmaindemo/layoutmaindemo_product");
+            this.svgImageCollection1.Add("OrderDetails", "windemoicons/layoutmaindemo/layoutmaindemo_orderdetails");
+            this.svgImageCollection1.Add("Warning", "icon%20builder/security_warningcircled2");
             // 
             // Root
             // 

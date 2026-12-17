@@ -25,8 +25,6 @@
         private void InitializeComponent() {
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(SplitPresentation));
             this.layoutControl1 = new DevExpress.XtraLayout.LayoutControl();
-            this.sbRemoveSplit = new DevExpress.XtraEditors.SimpleButton();
-            this.sbSplit = new DevExpress.XtraEditors.SimpleButton();
             this.gridSplitContainer2 = new DevExpress.XtraGrid.GridSplitContainer();
             this.gridControl2 = new DevExpress.XtraGrid.GridControl();
             this.gridView2 = new DevExpress.XtraGrid.Views.Grid.GridView();
@@ -45,6 +43,8 @@
             this.colStatus = new DevExpress.XtraGrid.Columns.GridColumn();
             this.colPhoto = new DevExpress.XtraGrid.Columns.GridColumn();
             this.repositoryItemPictureEdit1 = new DevExpress.XtraEditors.Repository.RepositoryItemPictureEdit();
+            this.sbRemoveSplit = new DevExpress.XtraEditors.SimpleButton();
+            this.sbSplit = new DevExpress.XtraEditors.SimpleButton();
             this.lcInfo = new DevExpress.XtraEditors.LabelControl();
             this.editInterestRate = new DevExpress.XtraEditors.ImageComboBoxEdit();
             this.editTermOfLoan = new DevExpress.XtraEditors.ImageComboBoxEdit();
@@ -117,9 +117,9 @@
             // layoutControl1
             // 
             this.layoutControl1.AllowCustomization = false;
+            this.layoutControl1.Controls.Add(this.gridSplitContainer2);
             this.layoutControl1.Controls.Add(this.sbRemoveSplit);
             this.layoutControl1.Controls.Add(this.sbSplit);
-            this.layoutControl1.Controls.Add(this.gridSplitContainer2);
             this.layoutControl1.Controls.Add(this.lcInfo);
             this.layoutControl1.Controls.Add(this.editInterestRate);
             this.layoutControl1.Controls.Add(this.editTermOfLoan);
@@ -132,20 +132,6 @@
             this.layoutControl1.OptionsCustomizationForm.DesignTimeCustomizationFormPositionAndSize = new System.Drawing.Rectangle(695, 284, 450, 350);
             this.layoutControl1.OptionsView.UseParentAutoScaleFactor = true;
             this.layoutControl1.Root = this.layoutControlGroup1;
-            // 
-            // sbRemoveSplit
-            // 
-            resources.ApplyResources(this.sbRemoveSplit, "sbRemoveSplit");
-            this.sbRemoveSplit.Name = "sbRemoveSplit";
-            this.sbRemoveSplit.StyleController = this.layoutControl1;
-            this.sbRemoveSplit.Click += new System.EventHandler(this.sbRemoveSplit_Click);
-            // 
-            // sbSplit
-            // 
-            resources.ApplyResources(this.sbSplit, "sbSplit");
-            this.sbSplit.Name = "sbSplit";
-            this.sbSplit.StyleController = this.layoutControl1;
-            this.sbSplit.Click += new System.EventHandler(this.sbSplit_Click);
             // 
             // gridSplitContainer2
             // 
@@ -305,6 +291,20 @@
             // 
             this.repositoryItemPictureEdit1.Name = "repositoryItemPictureEdit1";
             this.repositoryItemPictureEdit1.SizeMode = DevExpress.XtraEditors.Controls.PictureSizeMode.Squeeze;
+            // 
+            // sbRemoveSplit
+            // 
+            resources.ApplyResources(this.sbRemoveSplit, "sbRemoveSplit");
+            this.sbRemoveSplit.Name = "sbRemoveSplit";
+            this.sbRemoveSplit.StyleController = this.layoutControl1;
+            this.sbRemoveSplit.Click += new System.EventHandler(this.sbRemoveSplit_Click);
+            // 
+            // sbSplit
+            // 
+            resources.ApplyResources(this.sbSplit, "sbSplit");
+            this.sbSplit.Name = "sbSplit";
+            this.sbSplit.StyleController = this.layoutControl1;
+            this.sbSplit.Click += new System.EventHandler(this.sbSplit_Click);
             // 
             // lcInfo
             // 

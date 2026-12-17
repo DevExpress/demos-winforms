@@ -8,7 +8,6 @@ namespace DevExpress.DevAV {
         bool defaultValue;
         public ContactsControl() {
             InitializeComponent();
-            FluentIconHelper.SwapFluentIcons(this);
         }
         public ContactsControl(Action<bool> callback, bool defaultValue)
             : this() {

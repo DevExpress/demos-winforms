@@ -6,7 +6,6 @@ Imports DevExpress.XtraEditors.Preview
 Imports DevExpress.XtraLayout.Utils
 Imports System.Windows.Forms
 Imports DevExpress.Printing
-Imports DevExpress.DevAV.Common.Utils
 
 Namespace DevExpress.DevAV
 
@@ -23,7 +22,6 @@ Namespace DevExpress.DevAV
             CreatePrinterItemContainer()
             moduleLayout.BackColor = GetControlColor(LookAndFeel)
             AddHandler LookAndFeel.StyleChanged, AddressOf LookAndFeel_StyleChanged
-            SwapFluentIcons(btnPrint)
         End Sub
 
         Private Sub CreatePrinterItemContainer()

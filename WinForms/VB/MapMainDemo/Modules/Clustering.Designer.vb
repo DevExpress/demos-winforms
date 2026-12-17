@@ -37,7 +37,6 @@ Namespace DevExpress.XtraMap.Demos
             Dim trackBarLabel10 As DevExpress.XtraEditors.Repository.TrackBarLabel = New DevExpress.XtraEditors.Repository.TrackBarLabel()
             Dim trackBarLabel11 As DevExpress.XtraEditors.Repository.TrackBarLabel = New DevExpress.XtraEditors.Repository.TrackBarLabel()
             Dim trackBarLabel12 As DevExpress.XtraEditors.Repository.TrackBarLabel = New DevExpress.XtraEditors.Repository.TrackBarLabel()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.XtraMap.Demos.Clustering))
             Me.ItemsLayer = New DevExpress.XtraMap.VectorItemsLayer()
             Me.ListSourceDataAdapter = New DevExpress.XtraMap.ListSourceDataAdapter()
             Me.TilesLayer = New DevExpress.XtraMap.ImageLayer()
@@ -161,7 +160,7 @@ Namespace DevExpress.XtraMap.Demos
             Me.chkClusteringByAttr.CheckStyle = DevExpress.XtraBars.BarCheckStyles.Radio
             Me.chkClusteringByAttr.GroupIndex = 4
             Me.chkClusteringByAttr.Id = 7
-            Me.chkClusteringByAttr.ImageOptions.SvgImage = Global.DevExpress.XtraMap.Demos.Properties.Resources.Attribute
+            Me.chkClusteringByAttr.ImageOptions.ImageUri.Uri = "windemoicons/mapmaindemo/mapmaindemo_attribute"
             Me.chkClusteringByAttr.Name = "chkClusteringByAttr"
             Me.chkClusteringByAttr.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.Large
             AddHandler Me.chkClusteringByAttr.CheckedChanged, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.OnRibbonItemClick)
@@ -174,7 +173,7 @@ Namespace DevExpress.XtraMap.Demos
             Me.chkMarkerClustering.CheckStyle = DevExpress.XtraBars.BarCheckStyles.Radio
             Me.chkMarkerClustering.GroupIndex = 2
             Me.chkMarkerClustering.Id = 8
-            Me.chkMarkerClustering.ImageOptions.SvgImage = Global.DevExpress.XtraMap.Demos.Properties.Resources.Marker
+            Me.chkMarkerClustering.ImageOptions.ImageUri.Uri = "windemoicons/mapmaindemo/mapmaindemo_marker"
             Me.chkMarkerClustering.Name = "chkMarkerClustering"
             Me.chkMarkerClustering.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.Large
             AddHandler Me.chkMarkerClustering.CheckedChanged, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.OnRibbonItemClick)
@@ -185,7 +184,7 @@ Namespace DevExpress.XtraMap.Demos
             Me.chkDistanceBasedClustering.CheckStyle = DevExpress.XtraBars.BarCheckStyles.Radio
             Me.chkDistanceBasedClustering.GroupIndex = 2
             Me.chkDistanceBasedClustering.Id = 9
-            Me.chkDistanceBasedClustering.ImageOptions.SvgImage = Global.DevExpress.XtraMap.Demos.Properties.Resources.Distance_based
+            Me.chkDistanceBasedClustering.ImageOptions.ImageUri.Uri = "windemoicons/mapmaindemo/mapmaindemo_distance-based"
             Me.chkDistanceBasedClustering.Name = "chkDistanceBasedClustering"
             Me.chkDistanceBasedClustering.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.Large
             AddHandler Me.chkDistanceBasedClustering.CheckedChanged, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.OnRibbonItemClick)
@@ -196,7 +195,7 @@ Namespace DevExpress.XtraMap.Demos
             Me.chkWithoutClustering.CheckStyle = DevExpress.XtraBars.BarCheckStyles.Radio
             Me.chkWithoutClustering.GroupIndex = 2
             Me.chkWithoutClustering.Id = 10
-            Me.chkWithoutClustering.ImageOptions.SvgImage = Global.DevExpress.XtraMap.Demos.Properties.Resources.None
+            Me.chkWithoutClustering.ImageOptions.ImageUri.Uri = "windemoicons/mapmaindemo/mapmaindemo_none"
             Me.chkWithoutClustering.Name = "chkWithoutClustering"
             Me.chkWithoutClustering.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.Large
             AddHandler Me.chkWithoutClustering.CheckedChanged, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.OnRibbonItemClick)
@@ -209,7 +208,7 @@ Namespace DevExpress.XtraMap.Demos
             Me.chkCustomFactory.CheckStyle = DevExpress.XtraBars.BarCheckStyles.Radio
             Me.chkCustomFactory.GroupIndex = 3
             Me.chkCustomFactory.Id = 12
-            Me.chkCustomFactory.ImageOptions.SvgImage = Global.DevExpress.XtraMap.Demos.Properties.Resources.Custom_callout
+            Me.chkCustomFactory.ImageOptions.ImageUri.Uri = "windemoicons/mapmaindemo/mapmaindemo_custom%20callout"
             Me.chkCustomFactory.Name = "chkCustomFactory"
             Me.chkCustomFactory.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.Large
             AddHandler Me.chkCustomFactory.CheckedChanged, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.OnRibbonItemClick)
@@ -220,7 +219,7 @@ Namespace DevExpress.XtraMap.Demos
             Me.chkWitoutFactory.CheckStyle = DevExpress.XtraBars.BarCheckStyles.Radio
             Me.chkWitoutFactory.GroupIndex = 3
             Me.chkWitoutFactory.Id = 19
-            Me.chkWitoutFactory.ImageOptions.SvgImage = Global.DevExpress.XtraMap.Demos.Properties.Resources.[Default]
+            Me.chkWitoutFactory.ImageOptions.ImageUri.Uri = "windemoicons/mapmaindemo/mapmaindemo_default"
             Me.chkWitoutFactory.Name = "chkWitoutFactory"
             Me.chkWitoutFactory.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.Large
             AddHandler Me.chkWitoutFactory.CheckedChanged, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.OnRibbonItemClick)
@@ -233,7 +232,7 @@ Namespace DevExpress.XtraMap.Demos
             Me.chkClusteringWitoutAttribute.CheckStyle = DevExpress.XtraBars.BarCheckStyles.Radio
             Me.chkClusteringWitoutAttribute.GroupIndex = 4
             Me.chkClusteringWitoutAttribute.Id = 20
-            Me.chkClusteringWitoutAttribute.ImageOptions.SvgImage = Global.DevExpress.XtraMap.Demos.Properties.Resources.None
+            Me.chkClusteringWitoutAttribute.ImageOptions.ImageUri.Uri = "windemoicons/mapmaindemo/mapmaindemo_none"
             Me.chkClusteringWitoutAttribute.Name = "chkClusteringWitoutAttribute"
             Me.chkClusteringWitoutAttribute.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.Large
             AddHandler Me.chkClusteringWitoutAttribute.CheckedChanged, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.OnRibbonItemClick)

@@ -27,7 +27,6 @@ Namespace DevExpress.XtraMap.Demos
             Dim mapItemAttributeMapping1 As DevExpress.XtraMap.MapItemAttributeMapping = New DevExpress.XtraMap.MapItemAttributeMapping()
             Dim mapItemAttributeMapping2 As DevExpress.XtraMap.MapItemAttributeMapping = New DevExpress.XtraMap.MapItemAttributeMapping()
             Dim mapItemAttributeMapping3 As DevExpress.XtraMap.MapItemAttributeMapping = New DevExpress.XtraMap.MapItemAttributeMapping()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.XtraMap.Demos.MapElements))
             Me.TilesLayer = New DevExpress.XtraMap.ImageLayer()
             Me.AzureMapDataProvider = New DevExpress.XtraMap.AzureMapDataProvider()
             Me.PathsLayer = New DevExpress.XtraMap.VectorItemsLayer()
@@ -147,7 +146,7 @@ Namespace DevExpress.XtraMap.Demos
             Me.ShowPlanesCheckItem.Caption = "Show Planes"
             Me.ShowPlanesCheckItem.Checked = True
             Me.ShowPlanesCheckItem.Id = 9
-            Me.ShowPlanesCheckItem.ImageOptions.SvgImage = CType((resources.GetObject("ShowPlanesCheckItem.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.ShowPlanesCheckItem.ImageOptions.ImageUri.Uri = "icon%20builder/travel_plane"
             Me.ShowPlanesCheckItem.Name = "ShowPlanesCheckItem"
             AddHandler Me.ShowPlanesCheckItem.CheckedChanged, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.OnPlanesVisibilityCheckedChanged)
             ' 

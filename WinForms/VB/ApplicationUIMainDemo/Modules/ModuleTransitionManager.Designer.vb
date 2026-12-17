@@ -180,7 +180,7 @@ Namespace DevExpress.ApplicationUI.Demos
             ' 
             Me.tabNavigationPage1.Caption = "tabNavigationPage1"
             Me.tabNavigationPage1.Controls.Add(Me.galleryControl1)
-            Me.tabNavigationPage1.ImageOptions.SvgImage = Global.DevExpress.ApplicationUI.Demos.Properties.Resources.Document4
+            Me.tabNavigationPage1.ImageOptions.ImageUri.Uri = "windemoicons/windemo_document4"
             Me.tabNavigationPage1.Name = "tabNavigationPage1"
             Me.tabNavigationPage1.Size = New System.Drawing.Size(262, 498)
             ' 
@@ -217,7 +217,7 @@ Namespace DevExpress.ApplicationUI.Demos
             Me.tabNavigationPage2.BackgroundPadding = New System.Windows.Forms.Padding(0)
             Me.tabNavigationPage2.Caption = "tabNavigationPage2"
             Me.tabNavigationPage2.Controls.Add(Me.layoutControl1)
-            Me.tabNavigationPage2.ImageOptions.SvgImage = Global.DevExpress.ApplicationUI.Demos.Properties.Resources.Settings
+            Me.tabNavigationPage2.ImageOptions.ImageUri.Uri = "dashboards/scatterchartlabeloptions"
             Me.tabNavigationPage2.Name = "tabNavigationPage2"
             Me.tabNavigationPage2.Size = New System.Drawing.Size(274, 510)
             ' 

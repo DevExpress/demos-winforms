@@ -125,7 +125,7 @@ Namespace DevExpress.XtraGrid.Demos
             Me.completedColumn.FieldName = "IsCompleted"
             Me.completedColumn.Fixed = DevExpress.XtraGrid.Columns.FixedStyle.Left
             Me.completedColumn.ImageOptions.Alignment = System.Drawing.StringAlignment.Center
-            Me.completedColumn.ImageOptions.SvgImage = CType((resources.GetObject("completedColumn.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.completedColumn.ImageOptions.ImageUri.Uri = "windemoicons/windemo_completedcolumn"
             Me.completedColumn.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.completedColumn.MaxWidth = 33
             Me.completedColumn.MinWidth = 33
@@ -151,11 +151,11 @@ Namespace DevExpress.XtraGrid.Demos
             ' 
             ' svgImageCollection
             ' 
-            Me.svgImageCollection.Add("YellowFlag", CType((resources.GetObject("svgImageCollection.YellowFlag")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection.Add("RedFlag", CType((resources.GetObject("svgImageCollection.RedFlag")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection.Add("apply", "image://devav/actions/apply.svg")
-            Me.svgImageCollection.Add("show", "image://devav/actions/show.svg")
-            Me.svgImageCollection.Add("bookmark", CType((resources.GetObject("svgImageCollection.bookmark")), DevExpress.Utils.Svg.SvgImage))
+            Me.svgImageCollection.Add("YellowFlag", "windemoicons/windemo_yellowflag")
+            Me.svgImageCollection.Add("RedFlag", "windemoicons/windemo_redflag")
+            Me.svgImageCollection.Add("apply", "windemoicons/windemo_completedcolumn")
+            Me.svgImageCollection.Add("show", "windemoicons/windemo_descriptioncolumn")
+            Me.svgImageCollection.Add("bookmark", "windemoicons/windemo_bookmark")
             ' 
             ' priorityColumn
             ' 
@@ -163,7 +163,7 @@ Namespace DevExpress.XtraGrid.Demos
             Me.priorityColumn.FieldName = "Priority"
             Me.priorityColumn.Fixed = DevExpress.XtraGrid.Columns.FixedStyle.Left
             Me.priorityColumn.ImageOptions.Alignment = System.Drawing.StringAlignment.Center
-            Me.priorityColumn.ImageOptions.SvgImage = CType((resources.GetObject("priorityColumn.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.priorityColumn.ImageOptions.ImageUri.Uri = "windemoicons/windemo_prioritycolumn"
             Me.priorityColumn.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.priorityColumn.MaxWidth = 33
             Me.priorityColumn.MinWidth = 33
@@ -285,7 +285,7 @@ Namespace DevExpress.XtraGrid.Demos
             Me.descriptionColumn.FieldName = "HasDescription"
             Me.descriptionColumn.Fixed = DevExpress.XtraGrid.Columns.FixedStyle.Left
             Me.descriptionColumn.ImageOptions.Alignment = System.Drawing.StringAlignment.Center
-            Me.descriptionColumn.ImageOptions.SvgImage = CType((resources.GetObject("descriptionColumn.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.descriptionColumn.ImageOptions.ImageUri.Uri = "windemoicons/windemo_descriptioncolumn"
             Me.descriptionColumn.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.descriptionColumn.MaxWidth = 33
             Me.descriptionColumn.MinWidth = 33

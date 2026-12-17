@@ -45,9 +45,9 @@ namespace DevExpress.XtraCharts.Demos {
                     break;
                 case TopNMode.ThresholdPercent:
                     spinEditCount.Properties.IsFloatValue = true;
-                    spinEditCount.Properties.MinValue = new decimal(1.5);
+                    spinEditCount.Properties.MinValue = 1.5m;
                     spinEditCount.Properties.MaxValue = 100;
-                    spinEditCount.Properties.Increment = new decimal(0.1);
+                    spinEditCount.Properties.Increment = 0.1m;
                     spinEditCount.Properties.Mask.EditMask = "f1";
                     spinEditCount.EditValue = Options.ThresholdPercent;
                     break;

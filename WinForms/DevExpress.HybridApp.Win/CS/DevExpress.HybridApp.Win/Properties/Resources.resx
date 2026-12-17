@@ -119,6 +119,6 @@
   </resheader>
   <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"></assembly>
   <data name="DevExpress-Logo" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\DevExpress-Logo.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\DevExpress-Logo.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
 </root>

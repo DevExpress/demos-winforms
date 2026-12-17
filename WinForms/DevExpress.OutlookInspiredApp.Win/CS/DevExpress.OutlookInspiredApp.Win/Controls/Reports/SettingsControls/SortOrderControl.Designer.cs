@@ -52,8 +52,7 @@ namespace DevExpress.DevAV {
             
             this.btnAscendingOrder.Checked = true;
             this.btnAscendingOrder.GroupIndex = 1;
-            this.btnAscendingOrder.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.btnAscendingOrder.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.SortDesc.svg";
+            this.btnAscendingOrder.ImageUri.Uri = "icon/content_sort_descending;Neutral";
             this.btnAscendingOrder.Location = new System.Drawing.Point(0, 0);
             this.btnAscendingOrder.MaximumSize = new System.Drawing.Size(0, 40);
             this.btnAscendingOrder.MinimumSize = new System.Drawing.Size(0, 40);
@@ -68,8 +67,7 @@ namespace DevExpress.DevAV {
             
             
             this.btnDescendingOrder.GroupIndex = 1;
-            this.btnDescendingOrder.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.btnDescendingOrder.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.SortAsc.svg";
+            this.btnDescendingOrder.ImageUri.Uri = "icon/content_sort_ascending;Neutral";
             this.btnDescendingOrder.Location = new System.Drawing.Point(0, 40);
             this.btnDescendingOrder.MaximumSize = new System.Drawing.Size(0, 40);
             this.btnDescendingOrder.MinimumSize = new System.Drawing.Size(0, 40);

@@ -1,5 +1,6 @@
 namespace DevExpress.DevAV.Modules {
     using System;
+    using DevExpress.IconLibrary;
     using System.Drawing;
     using System.Windows.Forms;
     using DevExpress.DevAV;
@@ -29,7 +30,6 @@ namespace DevExpress.DevAV.Modules {
             InitViewKind();
             InitViewLayout();
             InitEditors();
-            FluentIconHelper.SwapFluentIcons(this);
         }
         protected override void OnDisposing() {
             CollectionPresenter.Dispose();
@@ -156,8 +156,9 @@ namespace DevExpress.DevAV.Modules {
         }
 #endif
         void InitEditors() {
-            colPrefix.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            colPrefix.ImageOptions.ImageUri.Uri = FluentIconHelper.GetFluentIconName("resource://DevExpress.DevAV.Resources.icon-prefix-16.png");
+            var icon = Icons.UserDetails;
+            icon.Size = IconSize.Size16;
+            colPrefix.ImageOptions.ImageUri.Uri = icon;
             colPrefix.ColumnEdit = EditorHelpers.CreatePersonPrefixImageComboBox(null, gridControl.RepositoryItems);
         }
         #region ViewKind

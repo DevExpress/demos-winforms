@@ -406,7 +406,7 @@ Namespace DevExpress.XtraGrid.Demos
             Me.bcSalesID.Caption = "<b>Sales ID</b>"
             Me.bcSalesID.ColumnEdit = Me.repositoryItemHypertextLabel1
             Me.bcSalesID.FieldName = "SalesID"
-            Me.bcSalesID.ImageOptions.SvgImage = CType((resources.GetObject("bcSalesID.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.bcSalesID.ImageOptions.ImageUri.Uri = "business%20objects/bo_price"
             Me.bcSalesID.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.bcSalesID.Name = "bcSalesID"
             Me.bcSalesID.OptionsColumn.AllowEdit = False

@@ -1097,7 +1097,7 @@ Namespace DevExpress.DevAV.Modules
             Me.repositoryItemZoomTrackBar1.Name = "repositoryItemZoomTrackBar1"
             Me.showDesignerBarItem.Caption = "Designer"
             Me.showDesignerBarItem.Id = 58
-            Me.showDesignerBarItem.ImageOptions.SvgImage = CType((resources.GetObject("showDesignerBarItem.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.showDesignerBarItem.ImageOptions.ImageUri.Uri = "icon/designer"
             Me.showDesignerBarItem.Name = "showDesignerBarItem"
             AddHandler Me.showDesignerBarItem.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.showDesignerBarItem_ItemClick)
             Me.ribbonPage1.ContextSpecifier = Me.documentViewerRibbonController1

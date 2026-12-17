@@ -4,6 +4,9 @@ Imports System.Drawing
 ' <icbShowDropDown>
 ' <popupContainerEditSample>
 Imports DevExpress.XtraEditors.Controls
+' </popupContainerEditSample>
+' </icbShowDropDown>
+Imports DevExpress.Data.Helpers
 Imports System.Windows.Forms
 Imports System.Globalization
 Imports DevExpress.Tutorials
@@ -97,7 +100,7 @@ Namespace DevExpress.XtraEditors.Demos
         ' <popupContainerEditSample>
         Private Sub popupContainerEditSample_QueryPopUp(ByVal sender As Object, ByVal e As System.ComponentModel.CancelEventArgs)
             ilbFont.SelectedValue = CurrentFont.Name
-            seSize.Value = Convert.ToDecimal(CurrentFont.Size)
+            seSize.Value = DecimalConverterWithRounding.FromSingle(CurrentFont.Size)
             For Each item As CheckedListBoxItem In clbStyle.Items
                 item.CheckState = If((CurrentFontStyle.IndexOf(item.Value.ToString()) > -1), CheckState.Checked, CheckState.Unchecked)
             Next

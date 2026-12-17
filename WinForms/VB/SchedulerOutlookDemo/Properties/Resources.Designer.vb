@@ -62,76 +62,6 @@ Namespace DevExpress.XtraScheduler.Demos.Properties
         End Property
 
         ''' <summary>
-        '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        ''' </summary>
-        Friend Shared ReadOnly Property Calendar As DevExpress.Utils.Svg.SvgImage
-            Get
-                Dim obj As Object = DevExpress.XtraScheduler.Demos.Properties.Resources.ResourceManager.GetObject("Calendar", DevExpress.XtraScheduler.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), DevExpress.Utils.Svg.SvgImage)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        ''' </summary>
-        Friend Shared ReadOnly Property Delete As DevExpress.Utils.Svg.SvgImage
-            Get
-                Dim obj As Object = DevExpress.XtraScheduler.Demos.Properties.Resources.ResourceManager.GetObject("Delete", DevExpress.XtraScheduler.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), DevExpress.Utils.Svg.SvgImage)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        ''' </summary>
-        Friend Shared ReadOnly Property Delete1 As DevExpress.Utils.Svg.SvgImage
-            Get
-                Dim obj As Object = DevExpress.XtraScheduler.Demos.Properties.Resources.ResourceManager.GetObject("Delete1", DevExpress.XtraScheduler.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), DevExpress.Utils.Svg.SvgImage)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        ''' </summary>
-        Friend Shared ReadOnly Property Down As DevExpress.Utils.Svg.SvgImage
-            Get
-                Dim obj As Object = DevExpress.XtraScheduler.Demos.Properties.Resources.ResourceManager.GetObject("Down", DevExpress.XtraScheduler.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), DevExpress.Utils.Svg.SvgImage)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        ''' </summary>
-        Friend Shared ReadOnly Property Export As DevExpress.Utils.Svg.SvgImage
-            Get
-                Dim obj As Object = DevExpress.XtraScheduler.Demos.Properties.Resources.ResourceManager.GetObject("Export", DevExpress.XtraScheduler.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), DevExpress.Utils.Svg.SvgImage)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        ''' </summary>
-        Friend Shared ReadOnly Property Export1 As DevExpress.Utils.Svg.SvgImage
-            Get
-                Dim obj As Object = DevExpress.XtraScheduler.Demos.Properties.Resources.ResourceManager.GetObject("Export1", DevExpress.XtraScheduler.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), DevExpress.Utils.Svg.SvgImage)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        ''' </summary>
-        Friend Shared ReadOnly Property HighImportance As DevExpress.Utils.Svg.SvgImage
-            Get
-                Dim obj As Object = DevExpress.XtraScheduler.Demos.Properties.Resources.ResourceManager.GetObject("HighImportance", DevExpress.XtraScheduler.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), DevExpress.Utils.Svg.SvgImage)
-            End Get
-        End Property
-
-        ''' <summary>
         '''   Looks up a localized resource of type System.Drawing.Bitmap.
         ''' </summary>
         Friend Shared ReadOnly Property icon_fittopage_16 As System.Drawing.Bitmap
@@ -182,16 +112,6 @@ Namespace DevExpress.XtraScheduler.Demos.Properties
         End Property
 
         ''' <summary>
-        '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        ''' </summary>
-        Friend Shared ReadOnly Property LowImportance As DevExpress.Utils.Svg.SvgImage
-            Get
-                Dim obj As Object = DevExpress.XtraScheduler.Demos.Properties.Resources.ResourceManager.GetObject("LowImportance", DevExpress.XtraScheduler.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), DevExpress.Utils.Svg.SvgImage)
-            End Get
-        End Property
-
-        ''' <summary>
         '''   Looks up a localized resource of type System.Drawing.Bitmap.
         ''' </summary>
         Friend Shared ReadOnly Property Overview_Buy_Normal As System.Drawing.Bitmap
@@ -234,156 +154,6 @@ Namespace DevExpress.XtraScheduler.Demos.Properties
         ''' <summary>
         '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
         ''' </summary>
-        Friend Shared ReadOnly Property [Private] As DevExpress.Utils.Svg.SvgImage
-            Get
-                Dim obj As Object = DevExpress.XtraScheduler.Demos.Properties.Resources.ResourceManager.GetObject("Private", DevExpress.XtraScheduler.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), DevExpress.Utils.Svg.SvgImage)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        ''' </summary>
-        Friend Shared ReadOnly Property Recurrence As DevExpress.Utils.Svg.SvgImage
-            Get
-                Dim obj As Object = DevExpress.XtraScheduler.Demos.Properties.Resources.ResourceManager.GetObject("Recurrence", DevExpress.XtraScheduler.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), DevExpress.Utils.Svg.SvgImage)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        ''' </summary>
-        Friend Shared ReadOnly Property ResetChanges As DevExpress.Utils.Svg.SvgImage
-            Get
-                Dim obj As Object = DevExpress.XtraScheduler.Demos.Properties.Resources.ResourceManager.GetObject("ResetChanges", DevExpress.XtraScheduler.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), DevExpress.Utils.Svg.SvgImage)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        ''' </summary>
-        Friend Shared ReadOnly Property Save As DevExpress.Utils.Svg.SvgImage
-            Get
-                Dim obj As Object = DevExpress.XtraScheduler.Demos.Properties.Resources.ResourceManager.GetObject("Save", DevExpress.XtraScheduler.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), DevExpress.Utils.Svg.SvgImage)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        ''' </summary>
-        Friend Shared ReadOnly Property SaveAndClose2 As DevExpress.Utils.Svg.SvgImage
-            Get
-                Dim obj As Object = DevExpress.XtraScheduler.Demos.Properties.Resources.ResourceManager.GetObject("SaveAndClose2", DevExpress.XtraScheduler.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), DevExpress.Utils.Svg.SvgImage)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        ''' </summary>
-        Friend Shared ReadOnly Property Scheduler_Categorize As DevExpress.Utils.Svg.SvgImage
-            Get
-                Dim obj As Object = DevExpress.XtraScheduler.Demos.Properties.Resources.ResourceManager.GetObject("Scheduler_Categorize", DevExpress.XtraScheduler.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), DevExpress.Utils.Svg.SvgImage)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        ''' </summary>
-        Friend Shared ReadOnly Property Scheduler_Forward As DevExpress.Utils.Svg.SvgImage
-            Get
-                Dim obj As Object = DevExpress.XtraScheduler.Demos.Properties.Resources.ResourceManager.GetObject("Scheduler_Forward", DevExpress.XtraScheduler.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), DevExpress.Utils.Svg.SvgImage)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        ''' </summary>
-        Friend Shared ReadOnly Property Scheduler_Import As DevExpress.Utils.Svg.SvgImage
-            Get
-                Dim obj As Object = DevExpress.XtraScheduler.Demos.Properties.Resources.ResourceManager.GetObject("Scheduler_Import", DevExpress.XtraScheduler.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), DevExpress.Utils.Svg.SvgImage)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        ''' </summary>
-        Friend Shared ReadOnly Property Scheduler_Next7Days As DevExpress.Utils.Svg.SvgImage
-            Get
-                Dim obj As Object = DevExpress.XtraScheduler.Demos.Properties.Resources.ResourceManager.GetObject("Scheduler_Next7Days", DevExpress.XtraScheduler.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), DevExpress.Utils.Svg.SvgImage)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        ''' </summary>
-        Friend Shared ReadOnly Property Scheduler_OutlookImport As DevExpress.Utils.Svg.SvgImage
-            Get
-                Dim obj As Object = DevExpress.XtraScheduler.Demos.Properties.Resources.ResourceManager.GetObject("Scheduler_OutlookImport", DevExpress.XtraScheduler.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), DevExpress.Utils.Svg.SvgImage)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        ''' </summary>
-        Friend Shared ReadOnly Property Scheduler_Print As DevExpress.Utils.Svg.SvgImage
-            Get
-                Dim obj As Object = DevExpress.XtraScheduler.Demos.Properties.Resources.ResourceManager.GetObject("Scheduler_Print", DevExpress.XtraScheduler.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), DevExpress.Utils.Svg.SvgImage)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        ''' </summary>
-        Friend Shared ReadOnly Property Scheduler_Properties As DevExpress.Utils.Svg.SvgImage
-            Get
-                Dim obj As Object = DevExpress.XtraScheduler.Demos.Properties.Resources.ResourceManager.GetObject("Scheduler_Properties", DevExpress.XtraScheduler.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), DevExpress.Utils.Svg.SvgImage)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        ''' </summary>
-        Friend Shared ReadOnly Property Scheduler_ResetView As DevExpress.Utils.Svg.SvgImage
-            Get
-                Dim obj As Object = DevExpress.XtraScheduler.Demos.Properties.Resources.ResourceManager.GetObject("Scheduler_ResetView", DevExpress.XtraScheduler.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), DevExpress.Utils.Svg.SvgImage)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        ''' </summary>
-        Friend Shared ReadOnly Property Scheduler_TimeZones As DevExpress.Utils.Svg.SvgImage
-            Get
-                Dim obj As Object = DevExpress.XtraScheduler.Demos.Properties.Resources.ResourceManager.GetObject("Scheduler_TimeZones", DevExpress.XtraScheduler.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), DevExpress.Utils.Svg.SvgImage)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        ''' </summary>
-        Friend Shared ReadOnly Property Scheduler_ViewSettings As DevExpress.Utils.Svg.SvgImage
-            Get
-                Dim obj As Object = DevExpress.XtraScheduler.Demos.Properties.Resources.ResourceManager.GetObject("Scheduler_ViewSettings", DevExpress.XtraScheduler.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), DevExpress.Utils.Svg.SvgImage)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        ''' </summary>
         Friend Shared ReadOnly Property small_calendar As DevExpress.Utils.Svg.SvgImage
             Get
                 Dim obj As Object = DevExpress.XtraScheduler.Demos.Properties.Resources.ResourceManager.GetObject("small_calendar", DevExpress.XtraScheduler.Demos.Properties.Resources.resourceCulture)
@@ -404,29 +174,9 @@ Namespace DevExpress.XtraScheduler.Demos.Properties
         ''' <summary>
         '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
         ''' </summary>
-        Friend Shared ReadOnly Property small_memo As DevExpress.Utils.Svg.SvgImage
-            Get
-                Dim obj As Object = DevExpress.XtraScheduler.Demos.Properties.Resources.ResourceManager.GetObject("small_memo", DevExpress.XtraScheduler.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), DevExpress.Utils.Svg.SvgImage)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        ''' </summary>
         Friend Shared ReadOnly Property small_monthonepage As DevExpress.Utils.Svg.SvgImage
             Get
                 Dim obj As Object = DevExpress.XtraScheduler.Demos.Properties.Resources.ResourceManager.GetObject("small_monthonepage", DevExpress.XtraScheduler.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), DevExpress.Utils.Svg.SvgImage)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        ''' </summary>
-        Friend Shared ReadOnly Property small_monthtwopage As DevExpress.Utils.Svg.SvgImage
-            Get
-                Dim obj As Object = DevExpress.XtraScheduler.Demos.Properties.Resources.ResourceManager.GetObject("small_monthtwopage", DevExpress.XtraScheduler.Demos.Properties.Resources.resourceCulture)
                 Return CType((obj), DevExpress.Utils.Svg.SvgImage)
             End Get
         End Property
@@ -444,39 +194,9 @@ Namespace DevExpress.XtraScheduler.Demos.Properties
         ''' <summary>
         '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
         ''' </summary>
-        Friend Shared ReadOnly Property small_weeklefttorightonepage As DevExpress.Utils.Svg.SvgImage
-            Get
-                Dim obj As Object = DevExpress.XtraScheduler.Demos.Properties.Resources.ResourceManager.GetObject("small_weeklefttorightonepage", DevExpress.XtraScheduler.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), DevExpress.Utils.Svg.SvgImage)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        ''' </summary>
-        Friend Shared ReadOnly Property small_weeklefttorightwopage As DevExpress.Utils.Svg.SvgImage
-            Get
-                Dim obj As Object = DevExpress.XtraScheduler.Demos.Properties.Resources.ResourceManager.GetObject("small_weeklefttorightwopage", DevExpress.XtraScheduler.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), DevExpress.Utils.Svg.SvgImage)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        ''' </summary>
         Friend Shared ReadOnly Property small_weekonepage As DevExpress.Utils.Svg.SvgImage
             Get
                 Dim obj As Object = DevExpress.XtraScheduler.Demos.Properties.Resources.ResourceManager.GetObject("small_weekonepage", DevExpress.XtraScheduler.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), DevExpress.Utils.Svg.SvgImage)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        ''' </summary>
-        Friend Shared ReadOnly Property small_weektwopage As DevExpress.Utils.Svg.SvgImage
-            Get
-                Dim obj As Object = DevExpress.XtraScheduler.Demos.Properties.Resources.ResourceManager.GetObject("small_weektwopage", DevExpress.XtraScheduler.Demos.Properties.Resources.resourceCulture)
                 Return CType((obj), DevExpress.Utils.Svg.SvgImage)
             End Get
         End Property
@@ -488,26 +208,6 @@ Namespace DevExpress.XtraScheduler.Demos.Properties
             Get
                 Dim obj As Object = DevExpress.XtraScheduler.Demos.Properties.Resources.ResourceManager.GetObject("UISuperHero", DevExpress.XtraScheduler.Demos.Properties.Resources.resourceCulture)
                 Return CType((obj), System.Drawing.Bitmap)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        ''' </summary>
-        Friend Shared ReadOnly Property Up As DevExpress.Utils.Svg.SvgImage
-            Get
-                Dim obj As Object = DevExpress.XtraScheduler.Demos.Properties.Resources.ResourceManager.GetObject("Up", DevExpress.XtraScheduler.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), DevExpress.Utils.Svg.SvgImage)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        ''' </summary>
-        Friend Shared ReadOnly Property ViewSetting As DevExpress.Utils.Svg.SvgImage
-            Get
-                Dim obj As Object = DevExpress.XtraScheduler.Demos.Properties.Resources.ResourceManager.GetObject("ViewSetting", DevExpress.XtraScheduler.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), DevExpress.Utils.Svg.SvgImage)
             End Get
         End Property
     End Class

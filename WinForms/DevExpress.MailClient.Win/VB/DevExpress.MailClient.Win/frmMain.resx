@@ -157,7 +157,7 @@
     <value>backstageViewClientControl1</value>
   </data>
   <data name="&gt;&gt;backstageViewClientControl1.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.Ribbon.BackstageViewClientControl, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.Ribbon.BackstageViewClientControl, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;backstageViewClientControl1.Parent" xml:space="preserve">
     <value>backstageViewControl1</value>
@@ -175,7 +175,7 @@
     <value>galleryControlClient1</value>
   </data>
   <data name="&gt;&gt;galleryControlClient1.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.Ribbon.GalleryControlClient, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.Ribbon.GalleryControlClient, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;galleryControlClient1.Parent" xml:space="preserve">
     <value>galleryControl1</value>
@@ -202,7 +202,7 @@
     <value>galleryControl1</value>
   </data>
   <data name="&gt;&gt;galleryControl1.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.Ribbon.GalleryControl, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.Ribbon.GalleryControl, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;galleryControl1.Parent" xml:space="preserve">
     <value>backstageViewClientControl2</value>
@@ -226,7 +226,7 @@
     <value>backstageViewClientControl2</value>
   </data>
   <data name="&gt;&gt;backstageViewClientControl2.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.Ribbon.BackstageViewClientControl, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.Ribbon.BackstageViewClientControl, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;backstageViewClientControl2.Parent" xml:space="preserve">
     <value>backstageViewControl1</value>
@@ -271,7 +271,7 @@
     <value>backstageViewClientControl3</value>
   </data>
   <data name="&gt;&gt;backstageViewClientControl3.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.Ribbon.BackstageViewClientControl, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.Ribbon.BackstageViewClientControl, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;backstageViewClientControl3.Parent" xml:space="preserve">
     <value>backstageViewControl1</value>
@@ -316,7 +316,7 @@
     <value>backstageViewClientControl4</value>
   </data>
   <data name="&gt;&gt;backstageViewClientControl4.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.Ribbon.BackstageViewClientControl, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.Ribbon.BackstageViewClientControl, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;backstageViewClientControl4.Parent" xml:space="preserve">
     <value>backstageViewControl1</value>
@@ -364,7 +364,7 @@
     <value>backstageViewControl1</value>
   </data>
   <data name="&gt;&gt;backstageViewControl1.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.Ribbon.BackstageViewControl, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.Ribbon.BackstageViewControl, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;backstageViewControl1.Parent" xml:space="preserve">
     <value>pcMain</value>
@@ -372,8 +372,8 @@
   <data name="&gt;&gt;backstageViewControl1.ZOrder" xml:space="preserve">
     <value>0</value>
   </data>
-  <assembly alias="DevExpress.XtraBars.v26.1" name="DevExpress.XtraBars.v26.1, Culture=neutral"></assembly>
-  <data name="ribbonControl1.Categories" type="DevExpress.XtraBars.BarManagerCategory, DevExpress.XtraBars.v26.1" mimetype="application/x-microsoft.net.object.bytearray.base64">
+  <assembly alias="DevExpress.XtraBars.v26.2" name="DevExpress.XtraBars.v26.2, Culture=neutral"></assembly>
+  <data name="ribbonControl1.Categories" type="DevExpress.XtraBars.BarManagerCategory, DevExpress.XtraBars.v26.2" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         AAEAAAD/////AQAAAAAAAAAMAgAAAF1EZXZFeHByZXNzLlh0cmFCYXJzLnYxNy4yLCBWZXJzaW9uPTE3
         LjIuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPTc5ODY4YjgxNDdiNWVhZTQFAQAA
@@ -383,7 +383,7 @@
         ABnJ9QEL
 </value>
   </data>
-  <data name="ribbonControl1.Categories1" type="DevExpress.XtraBars.BarManagerCategory, DevExpress.XtraBars.v26.1" mimetype="application/x-microsoft.net.object.bytearray.base64">
+  <data name="ribbonControl1.Categories1" type="DevExpress.XtraBars.BarManagerCategory, DevExpress.XtraBars.v26.2" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         AAEAAAD/////AQAAAAAAAAAMAgAAAF1EZXZFeHByZXNzLlh0cmFCYXJzLnYxNy4yLCBWZXJzaW9uPTE3
         LjIuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPTc5ODY4YjgxNDdiNWVhZTQFAQAA
@@ -393,7 +393,7 @@
         oYHqWPPMCZsBCw==
 </value>
   </data>
-  <data name="ribbonControl1.Categories2" type="DevExpress.XtraBars.BarManagerCategory, DevExpress.XtraBars.v26.1" mimetype="application/x-microsoft.net.object.bytearray.base64">
+  <data name="ribbonControl1.Categories2" type="DevExpress.XtraBars.BarManagerCategory, DevExpress.XtraBars.v26.2" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         AAEAAAD/////AQAAAAAAAAAMAgAAAF1EZXZFeHByZXNzLlh0cmFCYXJzLnYxNy4yLCBWZXJzaW9uPTE3
         LjIuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPTc5ODY4YjgxNDdiNWVhZTQFAQAA
@@ -403,7 +403,7 @@
         kC71Tp6Rd1UBCw==
 </value>
   </data>
-  <data name="ribbonControl1.Categories3" type="DevExpress.XtraBars.BarManagerCategory, DevExpress.XtraBars.v26.1" mimetype="application/x-microsoft.net.object.bytearray.base64">
+  <data name="ribbonControl1.Categories3" type="DevExpress.XtraBars.BarManagerCategory, DevExpress.XtraBars.v26.2" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         AAEAAAD/////AQAAAAAAAAAMAgAAAF1EZXZFeHByZXNzLlh0cmFCYXJzLnYxNy4yLCBWZXJzaW9uPTE3
         LjIuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPTc5ODY4YjgxNDdiNWVhZTQFAQAA
@@ -413,7 +413,7 @@
         PisEmOMBCw==
 </value>
   </data>
-  <data name="ribbonControl1.Categories4" type="DevExpress.XtraBars.BarManagerCategory, DevExpress.XtraBars.v26.1" mimetype="application/x-microsoft.net.object.bytearray.base64">
+  <data name="ribbonControl1.Categories4" type="DevExpress.XtraBars.BarManagerCategory, DevExpress.XtraBars.v26.2" mimetype="application/x-microsoft.net.object.bytearray.base64">
     <value>
         AAEAAAD/////AQAAAAAAAAAMAgAAAF1EZXZFeHByZXNzLlh0cmFCYXJzLnYxNy4yLCBWZXJzaW9uPTE3
         LjIuMC4wLCBDdWx0dXJlPW5ldXRyYWwsIFB1YmxpY0tleVRva2VuPTc5ODY4YjgxNDdiNWVhZTQFAQAA
@@ -573,8 +573,8 @@
   <data name="repositoryItemDuration1.AutoHeight" type="System.Boolean, mscorlib">
     <value>False</value>
   </data>
-  <assembly alias="DevExpress.Utils.v26.1" name="DevExpress.Utils.v26.1, Culture=neutral"></assembly>
-  <data name="repositoryItemDuration1.Buttons" type="DevExpress.XtraEditors.Controls.ButtonPredefines, DevExpress.Utils.v26.1">
+  <assembly alias="DevExpress.Utils.v26.2" name="DevExpress.Utils.v26.2, Culture=neutral"></assembly>
+  <data name="repositoryItemDuration1.Buttons" type="DevExpress.XtraEditors.Controls.ButtonPredefines, DevExpress.Utils.v26.2">
     <value>Combo</value>
   </data>
   <data name="repositoryItemDuration1.NullValuePromptShowForEmptyValue" type="System.Boolean, mscorlib">
@@ -748,7 +748,7 @@
     <value>ribbonStatusBar1</value>
   </data>
   <data name="&gt;&gt;ribbonStatusBar1.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.Ribbon.RibbonStatusBar, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.Ribbon.RibbonStatusBar, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;ribbonStatusBar1.Parent" xml:space="preserve">
     <value>$this</value>
@@ -760,7 +760,7 @@
     <value>ribbonControl1</value>
   </data>
   <data name="&gt;&gt;ribbonControl1.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.Ribbon.RibbonControl, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.Ribbon.RibbonControl, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;ribbonControl1.Parent" xml:space="preserve">
     <value>$this</value>
@@ -805,7 +805,7 @@
     <value>navBarGroupControlContainer1</value>
   </data>
   <data name="&gt;&gt;navBarGroupControlContainer1.Type" xml:space="preserve">
-    <value>DevExpress.XtraNavBar.NavBarGroupControlContainer, DevExpress.XtraNavBar.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraNavBar.NavBarGroupControlContainer, DevExpress.XtraNavBar.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;navBarGroupControlContainer1.Parent" xml:space="preserve">
     <value>navBarControl1</value>
@@ -853,7 +853,7 @@
     <value>navBarGroupControlContainer2</value>
   </data>
   <data name="&gt;&gt;navBarGroupControlContainer2.Type" xml:space="preserve">
-    <value>DevExpress.XtraNavBar.NavBarGroupControlContainer, DevExpress.XtraNavBar.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraNavBar.NavBarGroupControlContainer, DevExpress.XtraNavBar.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;navBarGroupControlContainer2.Parent" xml:space="preserve">
     <value>navBarControl1</value>
@@ -895,7 +895,7 @@
     <value>navBarGroupControlContainer3</value>
   </data>
   <data name="&gt;&gt;navBarGroupControlContainer3.Type" xml:space="preserve">
-    <value>DevExpress.XtraNavBar.NavBarGroupControlContainer, DevExpress.XtraNavBar.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraNavBar.NavBarGroupControlContainer, DevExpress.XtraNavBar.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;navBarGroupControlContainer3.Parent" xml:space="preserve">
     <value>navBarControl1</value>
@@ -925,7 +925,7 @@
     <value>navBarControl2</value>
   </data>
   <data name="&gt;&gt;navBarControl2.Type" xml:space="preserve">
-    <value>DevExpress.XtraNavBar.NavBarControl, DevExpress.XtraNavBar.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraNavBar.NavBarControl, DevExpress.XtraNavBar.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;navBarControl2.Parent" xml:space="preserve">
     <value>navBarGroupControlContainer4</value>
@@ -943,7 +943,7 @@
     <value>navBarGroupControlContainer4</value>
   </data>
   <data name="&gt;&gt;navBarGroupControlContainer4.Type" xml:space="preserve">
-    <value>DevExpress.XtraNavBar.NavBarGroupControlContainer, DevExpress.XtraNavBar.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraNavBar.NavBarGroupControlContainer, DevExpress.XtraNavBar.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;navBarGroupControlContainer4.Parent" xml:space="preserve">
     <value>navBarControl1</value>
@@ -985,7 +985,7 @@
     <value>navBarControl1</value>
   </data>
   <data name="&gt;&gt;navBarControl1.Type" xml:space="preserve">
-    <value>DevExpress.XtraNavBar.NavBarControl, DevExpress.XtraNavBar.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraNavBar.NavBarControl, DevExpress.XtraNavBar.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;navBarControl1.Parent" xml:space="preserve">
     <value>$this</value>
@@ -1009,7 +1009,7 @@
     <value>pcMain</value>
   </data>
   <data name="&gt;&gt;pcMain.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.PanelControl, DevExpress.Utils.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.PanelControl, DevExpress.Utils.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;pcMain.Parent" xml:space="preserve">
     <value>$this</value>
@@ -1310,846 +1310,846 @@
     <value>bvbiSaveAs</value>
   </data>
   <data name="&gt;&gt;bvbiSaveAs.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.Ribbon.BackstageViewButtonItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.Ribbon.BackstageViewButtonItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;bvbiSaveAttachment.Name" xml:space="preserve">
     <value>bvbiSaveAttachment</value>
   </data>
   <data name="&gt;&gt;bvbiSaveAttachment.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.Ribbon.BackstageViewButtonItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.Ribbon.BackstageViewButtonItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;bvbiSaveCalendar.Name" xml:space="preserve">
     <value>bvbiSaveCalendar</value>
   </data>
   <data name="&gt;&gt;bvbiSaveCalendar.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.Ribbon.BackstageViewButtonItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.Ribbon.BackstageViewButtonItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;bvtiInfo.Name" xml:space="preserve">
     <value>bvtiInfo</value>
   </data>
   <data name="&gt;&gt;bvtiInfo.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.Ribbon.BackstageViewTabItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.Ribbon.BackstageViewTabItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;bvtiOpen.Name" xml:space="preserve">
     <value>bvtiOpen</value>
   </data>
   <data name="&gt;&gt;bvtiOpen.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.Ribbon.BackstageViewTabItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.Ribbon.BackstageViewTabItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;bvtiPrint.Name" xml:space="preserve">
     <value>bvtiPrint</value>
   </data>
   <data name="&gt;&gt;bvtiPrint.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.Ribbon.BackstageViewTabItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.Ribbon.BackstageViewTabItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;bvtiExport.Name" xml:space="preserve">
     <value>bvtiExport</value>
   </data>
   <data name="&gt;&gt;bvtiExport.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.Ribbon.BackstageViewTabItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.Ribbon.BackstageViewTabItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;bvbiExit.Name" xml:space="preserve">
     <value>bvbiExit</value>
   </data>
   <data name="&gt;&gt;bvbiExit.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.Ribbon.BackstageViewButtonItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.Ribbon.BackstageViewButtonItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;rgbiSkins.Name" xml:space="preserve">
     <value>rgbiSkins</value>
   </data>
   <data name="&gt;&gt;rgbiSkins.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.RibbonGalleryBarItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.RibbonGalleryBarItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;bbiRotateLayout.Name" xml:space="preserve">
     <value>bbiRotateLayout</value>
   </data>
   <data name="&gt;&gt;bbiRotateLayout.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;bbiFlipLayout.Name" xml:space="preserve">
     <value>bbiFlipLayout</value>
   </data>
   <data name="&gt;&gt;bbiFlipLayout.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;bciShowUnreadMessageCount.Name" xml:space="preserve">
     <value>bciShowUnreadMessageCount</value>
   </data>
   <data name="&gt;&gt;bciShowUnreadMessageCount.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.BarCheckItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.BarCheckItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;bciShowAllMessageCount.Name" xml:space="preserve">
     <value>bciShowAllMessageCount</value>
   </data>
   <data name="&gt;&gt;bciShowAllMessageCount.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.BarCheckItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.BarCheckItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;bbiDelete.Name" xml:space="preserve">
     <value>bbiDelete</value>
   </data>
   <data name="&gt;&gt;bbiDelete.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;bbiNew.Name" xml:space="preserve">
     <value>bbiNew</value>
   </data>
   <data name="&gt;&gt;bbiNew.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;bbiReply.Name" xml:space="preserve">
     <value>bbiReply</value>
   </data>
   <data name="&gt;&gt;bbiReply.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;bbiForward.Name" xml:space="preserve">
     <value>bbiForward</value>
   </data>
   <data name="&gt;&gt;bbiForward.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;bbiReplyAll.Name" xml:space="preserve">
     <value>bbiReplyAll</value>
   </data>
   <data name="&gt;&gt;bbiReplyAll.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;bbiUnreadRead.Name" xml:space="preserve">
     <value>bbiUnreadRead</value>
   </data>
   <data name="&gt;&gt;bbiUnreadRead.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;bbiPriority.Name" xml:space="preserve">
     <value>bbiPriority</value>
   </data>
   <data name="&gt;&gt;bbiPriority.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;bsiNavigation.Name" xml:space="preserve">
     <value>bsiNavigation</value>
   </data>
   <data name="&gt;&gt;bsiNavigation.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.BarSubItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.BarSubItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;bbiCloseSearch.Name" xml:space="preserve">
     <value>bbiCloseSearch</value>
   </data>
   <data name="&gt;&gt;bbiCloseSearch.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;bbiShowUnread.Name" xml:space="preserve">
     <value>bbiShowUnread</value>
   </data>
   <data name="&gt;&gt;bbiShowUnread.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;bbiImportant.Name" xml:space="preserve">
     <value>bbiImportant</value>
   </data>
   <data name="&gt;&gt;bbiImportant.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;bbiHasAttachment.Name" xml:space="preserve">
     <value>bbiHasAttachment</value>
   </data>
   <data name="&gt;&gt;bbiHasAttachment.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;bbiResetColumnsToDefault.Name" xml:space="preserve">
     <value>bbiResetColumnsToDefault</value>
   </data>
   <data name="&gt;&gt;bbiResetColumnsToDefault.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;bsiColumns.Name" xml:space="preserve">
     <value>bsiColumns</value>
   </data>
   <data name="&gt;&gt;bsiColumns.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.BarSubItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.BarSubItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;bbiSubjectColumn.Name" xml:space="preserve">
     <value>bbiSubjectColumn</value>
   </data>
   <data name="&gt;&gt;bbiSubjectColumn.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;bbiFromColumn.Name" xml:space="preserve">
     <value>bbiFromColumn</value>
   </data>
   <data name="&gt;&gt;bbiFromColumn.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;bbiDateColumn.Name" xml:space="preserve">
     <value>bbiDateColumn</value>
   </data>
   <data name="&gt;&gt;bbiDateColumn.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;bbiPriorityColumn.Name" xml:space="preserve">
     <value>bbiPriorityColumn</value>
   </data>
   <data name="&gt;&gt;bbiPriorityColumn.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;bbiAttachmentColumn.Name" xml:space="preserve">
     <value>bbiAttachmentColumn</value>
   </data>
   <data name="&gt;&gt;bbiAttachmentColumn.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;bbiDate.Name" xml:space="preserve">
     <value>bbiDate</value>
   </data>
   <data name="&gt;&gt;bbiDate.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;bbiClearFilter.Name" xml:space="preserve">
     <value>bbiClearFilter</value>
   </data>
   <data name="&gt;&gt;bbiClearFilter.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;bbiNewFeed.Name" xml:space="preserve">
     <value>bbiNewFeed</value>
   </data>
   <data name="&gt;&gt;bbiNewFeed.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;bbiEditFeed.Name" xml:space="preserve">
     <value>bbiEditFeed</value>
   </data>
   <data name="&gt;&gt;bbiEditFeed.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;bbiDeleteFeed.Name" xml:space="preserve">
     <value>bbiDeleteFeed</value>
   </data>
   <data name="&gt;&gt;bbiDeleteFeed.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;bbiRefreshFeed.Name" xml:space="preserve">
     <value>bbiRefreshFeed</value>
   </data>
   <data name="&gt;&gt;bbiRefreshFeed.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;rgbiCurrentView.Name" xml:space="preserve">
     <value>rgbiCurrentView</value>
   </data>
   <data name="&gt;&gt;rgbiCurrentView.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.RibbonGalleryBarItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.RibbonGalleryBarItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;bsiInfo.Name" xml:space="preserve">
     <value>bsiInfo</value>
   </data>
   <data name="&gt;&gt;bsiInfo.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.BarStaticItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.BarStaticItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;beiZoom.Name" xml:space="preserve">
     <value>beiZoom</value>
   </data>
   <data name="&gt;&gt;beiZoom.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.BarEditItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.BarEditItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;repositoryItemZoomTrackBar1.Name" xml:space="preserve">
     <value>repositoryItemZoomTrackBar1</value>
   </data>
   <data name="&gt;&gt;repositoryItemZoomTrackBar1.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.Repository.RepositoryItemZoomTrackBar, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.Repository.RepositoryItemZoomTrackBar, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;bbiNormal.Name" xml:space="preserve">
     <value>bbiNormal</value>
   </data>
   <data name="&gt;&gt;bbiNormal.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;bbiReading.Name" xml:space="preserve">
     <value>bbiReading</value>
   </data>
   <data name="&gt;&gt;bbiReading.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;bsiTemp.Name" xml:space="preserve">
     <value>bsiTemp</value>
   </data>
   <data name="&gt;&gt;bsiTemp.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.BarStaticItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.BarStaticItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;bbiManageView.Name" xml:space="preserve">
     <value>bbiManageView</value>
   </data>
   <data name="&gt;&gt;bbiManageView.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;bbiSaveCurrentView.Name" xml:space="preserve">
     <value>bbiSaveCurrentView</value>
   </data>
   <data name="&gt;&gt;bbiSaveCurrentView.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;rgbiCurrentViewTasks.Name" xml:space="preserve">
     <value>rgbiCurrentViewTasks</value>
   </data>
   <data name="&gt;&gt;rgbiCurrentViewTasks.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.RibbonGalleryBarItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.RibbonGalleryBarItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;bbiTodayFlag.Name" xml:space="preserve">
     <value>bbiTodayFlag</value>
   </data>
   <data name="&gt;&gt;bbiTodayFlag.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;bbiTomorrowFlag.Name" xml:space="preserve">
     <value>bbiTomorrowFlag</value>
   </data>
   <data name="&gt;&gt;bbiTomorrowFlag.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;bbiThisWeekFlag.Name" xml:space="preserve">
     <value>bbiThisWeekFlag</value>
   </data>
   <data name="&gt;&gt;bbiThisWeekFlag.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;bbiNextWeekFlag.Name" xml:space="preserve">
     <value>bbiNextWeekFlag</value>
   </data>
   <data name="&gt;&gt;bbiNextWeekFlag.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;bbiNoDateFlag.Name" xml:space="preserve">
     <value>bbiNoDateFlag</value>
   </data>
   <data name="&gt;&gt;bbiNoDateFlag.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;bbiCustomFlag.Name" xml:space="preserve">
     <value>bbiCustomFlag</value>
   </data>
   <data name="&gt;&gt;bbiCustomFlag.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;bbiNewContact.Name" xml:space="preserve">
     <value>bbiNewContact</value>
   </data>
   <data name="&gt;&gt;bbiNewContact.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;bbiEditContact.Name" xml:space="preserve">
     <value>bbiEditContact</value>
   </data>
   <data name="&gt;&gt;bbiEditContact.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;bbiDeleteContact.Name" xml:space="preserve">
     <value>bbiDeleteContact</value>
   </data>
   <data name="&gt;&gt;bbiDeleteContact.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;bbiNewTask.Name" xml:space="preserve">
     <value>bbiNewTask</value>
   </data>
   <data name="&gt;&gt;bbiNewTask.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;bbiEditTask.Name" xml:space="preserve">
     <value>bbiEditTask</value>
   </data>
   <data name="&gt;&gt;bbiEditTask.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;bbiDeleteTask.Name" xml:space="preserve">
     <value>bbiDeleteTask</value>
   </data>
   <data name="&gt;&gt;bbiDeleteTask.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;newAppointmentItem1.Name" xml:space="preserve">
     <value>newAppointmentItem1</value>
   </data>
   <data name="&gt;&gt;newAppointmentItem1.Type" xml:space="preserve">
-    <value>DevExpress.XtraScheduler.UI.NewAppointmentItem, DevExpress.XtraScheduler.v26.1.Extensions, Culture=neutral</value>
+    <value>DevExpress.XtraScheduler.UI.NewAppointmentItem, DevExpress.XtraScheduler.v26.2.Extensions, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;newRecurringAppointmentItem1.Name" xml:space="preserve">
     <value>newRecurringAppointmentItem1</value>
   </data>
   <data name="&gt;&gt;newRecurringAppointmentItem1.Type" xml:space="preserve">
-    <value>DevExpress.XtraScheduler.UI.NewRecurringAppointmentItem, DevExpress.XtraScheduler.v26.1.Extensions, Culture=neutral</value>
+    <value>DevExpress.XtraScheduler.UI.NewRecurringAppointmentItem, DevExpress.XtraScheduler.v26.2.Extensions, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;navigateViewBackwardItem1.Name" xml:space="preserve">
     <value>navigateViewBackwardItem1</value>
   </data>
   <data name="&gt;&gt;navigateViewBackwardItem1.Type" xml:space="preserve">
-    <value>DevExpress.XtraScheduler.UI.NavigateViewBackwardItem, DevExpress.XtraScheduler.v26.1.Extensions, Culture=neutral</value>
+    <value>DevExpress.XtraScheduler.UI.NavigateViewBackwardItem, DevExpress.XtraScheduler.v26.2.Extensions, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;navigateViewForwardItem1.Name" xml:space="preserve">
     <value>navigateViewForwardItem1</value>
   </data>
   <data name="&gt;&gt;navigateViewForwardItem1.Type" xml:space="preserve">
-    <value>DevExpress.XtraScheduler.UI.NavigateViewForwardItem, DevExpress.XtraScheduler.v26.1.Extensions, Culture=neutral</value>
+    <value>DevExpress.XtraScheduler.UI.NavigateViewForwardItem, DevExpress.XtraScheduler.v26.2.Extensions, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;gotoTodayItem1.Name" xml:space="preserve">
     <value>gotoTodayItem1</value>
   </data>
   <data name="&gt;&gt;gotoTodayItem1.Type" xml:space="preserve">
-    <value>DevExpress.XtraScheduler.UI.GotoTodayItem, DevExpress.XtraScheduler.v26.1.Extensions, Culture=neutral</value>
+    <value>DevExpress.XtraScheduler.UI.GotoTodayItem, DevExpress.XtraScheduler.v26.2.Extensions, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;viewZoomInItem1.Name" xml:space="preserve">
     <value>viewZoomInItem1</value>
   </data>
   <data name="&gt;&gt;viewZoomInItem1.Type" xml:space="preserve">
-    <value>DevExpress.XtraScheduler.UI.ViewZoomInItem, DevExpress.XtraScheduler.v26.1.Extensions, Culture=neutral</value>
+    <value>DevExpress.XtraScheduler.UI.ViewZoomInItem, DevExpress.XtraScheduler.v26.2.Extensions, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;viewZoomOutItem1.Name" xml:space="preserve">
     <value>viewZoomOutItem1</value>
   </data>
   <data name="&gt;&gt;viewZoomOutItem1.Type" xml:space="preserve">
-    <value>DevExpress.XtraScheduler.UI.ViewZoomOutItem, DevExpress.XtraScheduler.v26.1.Extensions, Culture=neutral</value>
+    <value>DevExpress.XtraScheduler.UI.ViewZoomOutItem, DevExpress.XtraScheduler.v26.2.Extensions, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;switchToDayViewItem1.Name" xml:space="preserve">
     <value>switchToDayViewItem1</value>
   </data>
   <data name="&gt;&gt;switchToDayViewItem1.Type" xml:space="preserve">
-    <value>DevExpress.XtraScheduler.UI.SwitchToDayViewItem, DevExpress.XtraScheduler.v26.1.Extensions, Culture=neutral</value>
+    <value>DevExpress.XtraScheduler.UI.SwitchToDayViewItem, DevExpress.XtraScheduler.v26.2.Extensions, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;switchToWorkWeekViewItem1.Name" xml:space="preserve">
     <value>switchToWorkWeekViewItem1</value>
   </data>
   <data name="&gt;&gt;switchToWorkWeekViewItem1.Type" xml:space="preserve">
-    <value>DevExpress.XtraScheduler.UI.SwitchToWorkWeekViewItem, DevExpress.XtraScheduler.v26.1.Extensions, Culture=neutral</value>
+    <value>DevExpress.XtraScheduler.UI.SwitchToWorkWeekViewItem, DevExpress.XtraScheduler.v26.2.Extensions, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;switchToWeekViewItem1.Name" xml:space="preserve">
     <value>switchToWeekViewItem1</value>
   </data>
   <data name="&gt;&gt;switchToWeekViewItem1.Type" xml:space="preserve">
-    <value>DevExpress.XtraScheduler.UI.SwitchToWeekViewItem, DevExpress.XtraScheduler.v26.1.Extensions, Culture=neutral</value>
+    <value>DevExpress.XtraScheduler.UI.SwitchToWeekViewItem, DevExpress.XtraScheduler.v26.2.Extensions, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;switchToMonthViewItem1.Name" xml:space="preserve">
     <value>switchToMonthViewItem1</value>
   </data>
   <data name="&gt;&gt;switchToMonthViewItem1.Type" xml:space="preserve">
-    <value>DevExpress.XtraScheduler.UI.SwitchToMonthViewItem, DevExpress.XtraScheduler.v26.1.Extensions, Culture=neutral</value>
+    <value>DevExpress.XtraScheduler.UI.SwitchToMonthViewItem, DevExpress.XtraScheduler.v26.2.Extensions, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;switchToTimelineViewItem1.Name" xml:space="preserve">
     <value>switchToTimelineViewItem1</value>
   </data>
   <data name="&gt;&gt;switchToTimelineViewItem1.Type" xml:space="preserve">
-    <value>DevExpress.XtraScheduler.UI.SwitchToTimelineViewItem, DevExpress.XtraScheduler.v26.1.Extensions, Culture=neutral</value>
+    <value>DevExpress.XtraScheduler.UI.SwitchToTimelineViewItem, DevExpress.XtraScheduler.v26.2.Extensions, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;groupByNoneItem1.Name" xml:space="preserve">
     <value>groupByNoneItem1</value>
   </data>
   <data name="&gt;&gt;groupByNoneItem1.Type" xml:space="preserve">
-    <value>DevExpress.XtraScheduler.UI.GroupByNoneItem, DevExpress.XtraScheduler.v26.1.Extensions, Culture=neutral</value>
+    <value>DevExpress.XtraScheduler.UI.GroupByNoneItem, DevExpress.XtraScheduler.v26.2.Extensions, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;groupByDateItem1.Name" xml:space="preserve">
     <value>groupByDateItem1</value>
   </data>
   <data name="&gt;&gt;groupByDateItem1.Type" xml:space="preserve">
-    <value>DevExpress.XtraScheduler.UI.GroupByDateItem, DevExpress.XtraScheduler.v26.1.Extensions, Culture=neutral</value>
+    <value>DevExpress.XtraScheduler.UI.GroupByDateItem, DevExpress.XtraScheduler.v26.2.Extensions, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;groupByResourceItem1.Name" xml:space="preserve">
     <value>groupByResourceItem1</value>
   </data>
   <data name="&gt;&gt;groupByResourceItem1.Type" xml:space="preserve">
-    <value>DevExpress.XtraScheduler.UI.GroupByResourceItem, DevExpress.XtraScheduler.v26.1.Extensions, Culture=neutral</value>
+    <value>DevExpress.XtraScheduler.UI.GroupByResourceItem, DevExpress.XtraScheduler.v26.2.Extensions, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;switchTimeScalesItem1.Name" xml:space="preserve">
     <value>switchTimeScalesItem1</value>
   </data>
   <data name="&gt;&gt;switchTimeScalesItem1.Type" xml:space="preserve">
-    <value>DevExpress.XtraScheduler.UI.SwitchTimeScalesItem, DevExpress.XtraScheduler.v26.1.Extensions, Culture=neutral</value>
+    <value>DevExpress.XtraScheduler.UI.SwitchTimeScalesItem, DevExpress.XtraScheduler.v26.2.Extensions, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;switchCompressWeekendItem1.Name" xml:space="preserve">
     <value>switchCompressWeekendItem1</value>
   </data>
   <data name="&gt;&gt;switchCompressWeekendItem1.Type" xml:space="preserve">
-    <value>DevExpress.XtraScheduler.UI.SwitchCompressWeekendItem, DevExpress.XtraScheduler.v26.1.Extensions, Culture=neutral</value>
+    <value>DevExpress.XtraScheduler.UI.SwitchCompressWeekendItem, DevExpress.XtraScheduler.v26.2.Extensions, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;switchShowWorkTimeOnlyItem1.Name" xml:space="preserve">
     <value>switchShowWorkTimeOnlyItem1</value>
   </data>
   <data name="&gt;&gt;switchShowWorkTimeOnlyItem1.Type" xml:space="preserve">
-    <value>DevExpress.XtraScheduler.UI.SwitchShowWorkTimeOnlyItem, DevExpress.XtraScheduler.v26.1.Extensions, Culture=neutral</value>
+    <value>DevExpress.XtraScheduler.UI.SwitchShowWorkTimeOnlyItem, DevExpress.XtraScheduler.v26.2.Extensions, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;editAppointmentQueryItem1.Name" xml:space="preserve">
     <value>editAppointmentQueryItem1</value>
   </data>
   <data name="&gt;&gt;editAppointmentQueryItem1.Type" xml:space="preserve">
-    <value>DevExpress.XtraScheduler.UI.EditAppointmentQueryItem, DevExpress.XtraScheduler.v26.1.Extensions, Culture=neutral</value>
+    <value>DevExpress.XtraScheduler.UI.EditAppointmentQueryItem, DevExpress.XtraScheduler.v26.2.Extensions, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;editOccurrenceUICommandItem1.Name" xml:space="preserve">
     <value>editOccurrenceUICommandItem1</value>
   </data>
   <data name="&gt;&gt;editOccurrenceUICommandItem1.Type" xml:space="preserve">
-    <value>DevExpress.XtraScheduler.UI.EditOccurrenceUICommandItem, DevExpress.XtraScheduler.v26.1.Extensions, Culture=neutral</value>
+    <value>DevExpress.XtraScheduler.UI.EditOccurrenceUICommandItem, DevExpress.XtraScheduler.v26.2.Extensions, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;editSeriesUICommandItem1.Name" xml:space="preserve">
     <value>editSeriesUICommandItem1</value>
   </data>
   <data name="&gt;&gt;editSeriesUICommandItem1.Type" xml:space="preserve">
-    <value>DevExpress.XtraScheduler.UI.EditSeriesUICommandItem, DevExpress.XtraScheduler.v26.1.Extensions, Culture=neutral</value>
+    <value>DevExpress.XtraScheduler.UI.EditSeriesUICommandItem, DevExpress.XtraScheduler.v26.2.Extensions, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;deleteAppointmentsItem1.Name" xml:space="preserve">
     <value>deleteAppointmentsItem1</value>
   </data>
   <data name="&gt;&gt;deleteAppointmentsItem1.Type" xml:space="preserve">
-    <value>DevExpress.XtraScheduler.UI.DeleteAppointmentsItem, DevExpress.XtraScheduler.v26.1.Extensions, Culture=neutral</value>
+    <value>DevExpress.XtraScheduler.UI.DeleteAppointmentsItem, DevExpress.XtraScheduler.v26.2.Extensions, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;deleteOccurrenceItem1.Name" xml:space="preserve">
     <value>deleteOccurrenceItem1</value>
   </data>
   <data name="&gt;&gt;deleteOccurrenceItem1.Type" xml:space="preserve">
-    <value>DevExpress.XtraScheduler.UI.DeleteOccurrenceItem, DevExpress.XtraScheduler.v26.1.Extensions, Culture=neutral</value>
+    <value>DevExpress.XtraScheduler.UI.DeleteOccurrenceItem, DevExpress.XtraScheduler.v26.2.Extensions, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;deleteSeriesItem1.Name" xml:space="preserve">
     <value>deleteSeriesItem1</value>
   </data>
   <data name="&gt;&gt;deleteSeriesItem1.Type" xml:space="preserve">
-    <value>DevExpress.XtraScheduler.UI.DeleteSeriesItem, DevExpress.XtraScheduler.v26.1.Extensions, Culture=neutral</value>
+    <value>DevExpress.XtraScheduler.UI.DeleteSeriesItem, DevExpress.XtraScheduler.v26.2.Extensions, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;splitAppointmentItem1.Name" xml:space="preserve">
     <value>splitAppointmentItem1</value>
   </data>
   <data name="&gt;&gt;splitAppointmentItem1.Type" xml:space="preserve">
-    <value>DevExpress.XtraScheduler.UI.SplitAppointmentItem, DevExpress.XtraScheduler.v26.1.Extensions, Culture=neutral</value>
+    <value>DevExpress.XtraScheduler.UI.SplitAppointmentItem, DevExpress.XtraScheduler.v26.2.Extensions, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;changeAppointmentStatusItem1.Name" xml:space="preserve">
     <value>changeAppointmentStatusItem1</value>
   </data>
   <data name="&gt;&gt;changeAppointmentStatusItem1.Type" xml:space="preserve">
-    <value>DevExpress.XtraScheduler.UI.ChangeAppointmentStatusItem, DevExpress.XtraScheduler.v26.1.Extensions, Culture=neutral</value>
+    <value>DevExpress.XtraScheduler.UI.ChangeAppointmentStatusItem, DevExpress.XtraScheduler.v26.2.Extensions, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;changeAppointmentLabelItem1.Name" xml:space="preserve">
     <value>changeAppointmentLabelItem1</value>
   </data>
   <data name="&gt;&gt;changeAppointmentLabelItem1.Type" xml:space="preserve">
-    <value>DevExpress.XtraScheduler.UI.ChangeAppointmentLabelItem, DevExpress.XtraScheduler.v26.1.Extensions, Culture=neutral</value>
+    <value>DevExpress.XtraScheduler.UI.ChangeAppointmentLabelItem, DevExpress.XtraScheduler.v26.2.Extensions, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;toggleRecurrenceItem1.Name" xml:space="preserve">
     <value>toggleRecurrenceItem1</value>
   </data>
   <data name="&gt;&gt;toggleRecurrenceItem1.Type" xml:space="preserve">
-    <value>DevExpress.XtraScheduler.UI.ToggleRecurrenceItem, DevExpress.XtraScheduler.v26.1.Extensions, Culture=neutral</value>
+    <value>DevExpress.XtraScheduler.UI.ToggleRecurrenceItem, DevExpress.XtraScheduler.v26.2.Extensions, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;changeAppointmentReminderItem1.Name" xml:space="preserve">
     <value>changeAppointmentReminderItem1</value>
   </data>
   <data name="&gt;&gt;changeAppointmentReminderItem1.Type" xml:space="preserve">
-    <value>DevExpress.XtraScheduler.UI.ChangeAppointmentReminderItem, DevExpress.XtraScheduler.v26.1.Extensions, Culture=neutral</value>
+    <value>DevExpress.XtraScheduler.UI.ChangeAppointmentReminderItem, DevExpress.XtraScheduler.v26.2.Extensions, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;repositoryItemDuration1.Name" xml:space="preserve">
     <value>repositoryItemDuration1</value>
   </data>
   <data name="&gt;&gt;repositoryItemDuration1.Type" xml:space="preserve">
-    <value>DevExpress.XtraScheduler.UI.RepositoryItemDuration, DevExpress.XtraScheduler.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraScheduler.UI.RepositoryItemDuration, DevExpress.XtraScheduler.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;bbiShowPreview.Name" xml:space="preserve">
     <value>bbiShowPreview</value>
   </data>
   <data name="&gt;&gt;bbiShowPreview.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;bsiConnected.Name" xml:space="preserve">
     <value>bsiConnected</value>
   </data>
   <data name="&gt;&gt;bsiConnected.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.BarStaticItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.BarStaticItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;biRename.Name" xml:space="preserve">
     <value>biRename</value>
   </data>
   <data name="&gt;&gt;biRename.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;biCreateFolder.Name" xml:space="preserve">
     <value>biCreateFolder</value>
   </data>
   <data name="&gt;&gt;biCreateFolder.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;bbiReminder.Name" xml:space="preserve">
     <value>bbiReminder</value>
   </data>
   <data name="&gt;&gt;bbiReminder.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.BarButtonItem, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;rpcSearch.Name" xml:space="preserve">
     <value>rpcSearch</value>
   </data>
   <data name="&gt;&gt;rpcSearch.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.Ribbon.RibbonPageCategory, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.Ribbon.RibbonPageCategory, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;rpSearch.Name" xml:space="preserve">
     <value>rpSearch</value>
   </data>
   <data name="&gt;&gt;rpSearch.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.Ribbon.RibbonPage, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.Ribbon.RibbonPage, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;rpgFind.Name" xml:space="preserve">
     <value>rpgFind</value>
   </data>
   <data name="&gt;&gt;rpgFind.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.Ribbon.RibbonPageGroup, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.Ribbon.RibbonPageGroup, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;rpgFilterColumns.Name" xml:space="preserve">
     <value>rpgFilterColumns</value>
   </data>
   <data name="&gt;&gt;rpgFilterColumns.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.Ribbon.RibbonPageGroup, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.Ribbon.RibbonPageGroup, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;rbgClose.Name" xml:space="preserve">
     <value>rbgClose</value>
   </data>
   <data name="&gt;&gt;rbgClose.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.Ribbon.RibbonPageGroup, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.Ribbon.RibbonPageGroup, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;calendarToolsRibbonPageCategory1.Name" xml:space="preserve">
     <value>calendarToolsRibbonPageCategory1</value>
   </data>
   <data name="&gt;&gt;calendarToolsRibbonPageCategory1.Type" xml:space="preserve">
-    <value>DevExpress.XtraScheduler.UI.CalendarToolsRibbonPageCategory, DevExpress.XtraScheduler.v26.1.Extensions, Culture=neutral</value>
+    <value>DevExpress.XtraScheduler.UI.CalendarToolsRibbonPageCategory, DevExpress.XtraScheduler.v26.2.Extensions, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;appointmentRibbonPage1.Name" xml:space="preserve">
     <value>appointmentRibbonPage1</value>
   </data>
   <data name="&gt;&gt;appointmentRibbonPage1.Type" xml:space="preserve">
-    <value>DevExpress.XtraScheduler.UI.AppointmentRibbonPage, DevExpress.XtraScheduler.v26.1.Extensions, Culture=neutral</value>
+    <value>DevExpress.XtraScheduler.UI.AppointmentRibbonPage, DevExpress.XtraScheduler.v26.2.Extensions, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;actionsRibbonPageGroup1.Name" xml:space="preserve">
     <value>actionsRibbonPageGroup1</value>
   </data>
   <data name="&gt;&gt;actionsRibbonPageGroup1.Type" xml:space="preserve">
-    <value>DevExpress.XtraScheduler.UI.ActionsRibbonPageGroup, DevExpress.XtraScheduler.v26.1.Extensions, Culture=neutral</value>
+    <value>DevExpress.XtraScheduler.UI.ActionsRibbonPageGroup, DevExpress.XtraScheduler.v26.2.Extensions, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;optionsRibbonPageGroup1.Name" xml:space="preserve">
     <value>optionsRibbonPageGroup1</value>
   </data>
   <data name="&gt;&gt;optionsRibbonPageGroup1.Type" xml:space="preserve">
-    <value>DevExpress.XtraScheduler.UI.OptionsRibbonPageGroup, DevExpress.XtraScheduler.v26.1.Extensions, Culture=neutral</value>
+    <value>DevExpress.XtraScheduler.UI.OptionsRibbonPageGroup, DevExpress.XtraScheduler.v26.2.Extensions, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;rpMail.Name" xml:space="preserve">
     <value>rpMail</value>
   </data>
   <data name="&gt;&gt;rpMail.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.Ribbon.RibbonPage, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.Ribbon.RibbonPage, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;rpgNew.Name" xml:space="preserve">
     <value>rpgNew</value>
   </data>
   <data name="&gt;&gt;rpgNew.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.Ribbon.RibbonPageGroup, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.Ribbon.RibbonPageGroup, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;rpgDelete.Name" xml:space="preserve">
     <value>rpgDelete</value>
   </data>
   <data name="&gt;&gt;rpgDelete.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.Ribbon.RibbonPageGroup, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.Ribbon.RibbonPageGroup, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;rpgTags.Name" xml:space="preserve">
     <value>rpgTags</value>
   </data>
   <data name="&gt;&gt;rpgTags.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.Ribbon.RibbonPageGroup, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.Ribbon.RibbonPageGroup, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;rpgLayoutMail.Name" xml:space="preserve">
     <value>rpgLayoutMail</value>
   </data>
   <data name="&gt;&gt;rpgLayoutMail.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.Ribbon.RibbonPageGroup, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.Ribbon.RibbonPageGroup, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;rpCalendar.Name" xml:space="preserve">
     <value>rpCalendar</value>
   </data>
   <data name="&gt;&gt;rpCalendar.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.Ribbon.RibbonPage, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.Ribbon.RibbonPage, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;appointmentRibbonPageGroup1.Name" xml:space="preserve">
     <value>appointmentRibbonPageGroup1</value>
   </data>
   <data name="&gt;&gt;appointmentRibbonPageGroup1.Type" xml:space="preserve">
-    <value>DevExpress.XtraScheduler.UI.AppointmentRibbonPageGroup, DevExpress.XtraScheduler.v26.1.Extensions, Culture=neutral</value>
+    <value>DevExpress.XtraScheduler.UI.AppointmentRibbonPageGroup, DevExpress.XtraScheduler.v26.2.Extensions, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;navigatorRibbonPageGroup1.Name" xml:space="preserve">
     <value>navigatorRibbonPageGroup1</value>
   </data>
   <data name="&gt;&gt;navigatorRibbonPageGroup1.Type" xml:space="preserve">
-    <value>DevExpress.XtraScheduler.UI.NavigatorRibbonPageGroup, DevExpress.XtraScheduler.v26.1.Extensions, Culture=neutral</value>
+    <value>DevExpress.XtraScheduler.UI.NavigatorRibbonPageGroup, DevExpress.XtraScheduler.v26.2.Extensions, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;arrangeRibbonPageGroup1.Name" xml:space="preserve">
     <value>arrangeRibbonPageGroup1</value>
   </data>
   <data name="&gt;&gt;arrangeRibbonPageGroup1.Type" xml:space="preserve">
-    <value>DevExpress.XtraScheduler.UI.ArrangeRibbonPageGroup, DevExpress.XtraScheduler.v26.1.Extensions, Culture=neutral</value>
+    <value>DevExpress.XtraScheduler.UI.ArrangeRibbonPageGroup, DevExpress.XtraScheduler.v26.2.Extensions, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;groupByRibbonPageGroup1.Name" xml:space="preserve">
     <value>groupByRibbonPageGroup1</value>
   </data>
   <data name="&gt;&gt;groupByRibbonPageGroup1.Type" xml:space="preserve">
-    <value>DevExpress.XtraScheduler.UI.GroupByRibbonPageGroup, DevExpress.XtraScheduler.v26.1.Extensions, Culture=neutral</value>
+    <value>DevExpress.XtraScheduler.UI.GroupByRibbonPageGroup, DevExpress.XtraScheduler.v26.2.Extensions, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutRibbonPageGroup1.Name" xml:space="preserve">
     <value>layoutRibbonPageGroup1</value>
   </data>
   <data name="&gt;&gt;layoutRibbonPageGroup1.Type" xml:space="preserve">
-    <value>DevExpress.XtraScheduler.UI.LayoutRibbonPageGroup, DevExpress.XtraScheduler.v26.1.Extensions, Culture=neutral</value>
+    <value>DevExpress.XtraScheduler.UI.LayoutRibbonPageGroup, DevExpress.XtraScheduler.v26.2.Extensions, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;rpContacts.Name" xml:space="preserve">
     <value>rpContacts</value>
   </data>
   <data name="&gt;&gt;rpContacts.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.Ribbon.RibbonPage, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.Ribbon.RibbonPage, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;rpgContacts.Name" xml:space="preserve">
     <value>rpgContacts</value>
   </data>
   <data name="&gt;&gt;rpgContacts.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.Ribbon.RibbonPageGroup, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.Ribbon.RibbonPageGroup, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;rpgCurrentView.Name" xml:space="preserve">
     <value>rpgCurrentView</value>
   </data>
   <data name="&gt;&gt;rpgCurrentView.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.Ribbon.RibbonPageGroup, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.Ribbon.RibbonPageGroup, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;rpgLayoutContacts.Name" xml:space="preserve">
     <value>rpgLayoutContacts</value>
   </data>
   <data name="&gt;&gt;rpgLayoutContacts.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.Ribbon.RibbonPageGroup, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.Ribbon.RibbonPageGroup, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;rpFeeds.Name" xml:space="preserve">
     <value>rpFeeds</value>
   </data>
   <data name="&gt;&gt;rpFeeds.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.Ribbon.RibbonPage, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.Ribbon.RibbonPage, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;rpgFeeds.Name" xml:space="preserve">
     <value>rpgFeeds</value>
   </data>
   <data name="&gt;&gt;rpgFeeds.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.Ribbon.RibbonPageGroup, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.Ribbon.RibbonPageGroup, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;rpgActionsFeeds.Name" xml:space="preserve">
     <value>rpgActionsFeeds</value>
   </data>
   <data name="&gt;&gt;rpgActionsFeeds.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.Ribbon.RibbonPageGroup, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.Ribbon.RibbonPageGroup, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;rpgLayoutFeeds.Name" xml:space="preserve">
     <value>rpgLayoutFeeds</value>
   </data>
   <data name="&gt;&gt;rpgLayoutFeeds.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.Ribbon.RibbonPageGroup, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.Ribbon.RibbonPageGroup, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;rpTasks.Name" xml:space="preserve">
     <value>rpTasks</value>
   </data>
   <data name="&gt;&gt;rpTasks.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.Ribbon.RibbonPage, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.Ribbon.RibbonPage, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;rpgTasks.Name" xml:space="preserve">
     <value>rpgTasks</value>
   </data>
   <data name="&gt;&gt;rpgTasks.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.Ribbon.RibbonPageGroup, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.Ribbon.RibbonPageGroup, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;rpgFollowUp.Name" xml:space="preserve">
     <value>rpgFollowUp</value>
   </data>
   <data name="&gt;&gt;rpgFollowUp.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.Ribbon.RibbonPageGroup, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.Ribbon.RibbonPageGroup, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;rpdCurrentViewTasks.Name" xml:space="preserve">
     <value>rpdCurrentViewTasks</value>
   </data>
   <data name="&gt;&gt;rpdCurrentViewTasks.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.Ribbon.RibbonPageGroup, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.Ribbon.RibbonPageGroup, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;rpView.Name" xml:space="preserve">
     <value>rpView</value>
   </data>
   <data name="&gt;&gt;rpView.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.Ribbon.RibbonPage, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.Ribbon.RibbonPage, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;rpgNavigation.Name" xml:space="preserve">
     <value>rpgNavigation</value>
   </data>
   <data name="&gt;&gt;rpgNavigation.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.Ribbon.RibbonPageGroup, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.Ribbon.RibbonPageGroup, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;prgAppearance.Name" xml:space="preserve">
     <value>prgAppearance</value>
   </data>
   <data name="&gt;&gt;prgAppearance.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.Ribbon.RibbonPageGroup, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.Ribbon.RibbonPageGroup, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;repositoryItemSpinEdit1.Name" xml:space="preserve">
     <value>repositoryItemSpinEdit1</value>
   </data>
   <data name="&gt;&gt;repositoryItemSpinEdit1.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.Repository.RepositoryItemSpinEdit, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.Repository.RepositoryItemSpinEdit, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;nbgMail.Name" xml:space="preserve">
     <value>nbgMail</value>
   </data>
   <data name="&gt;&gt;nbgMail.Type" xml:space="preserve">
-    <value>DevExpress.XtraNavBar.NavBarGroup, DevExpress.XtraNavBar.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraNavBar.NavBarGroup, DevExpress.XtraNavBar.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;nbgTasks.Name" xml:space="preserve">
     <value>nbgTasks</value>
   </data>
   <data name="&gt;&gt;nbgTasks.Type" xml:space="preserve">
-    <value>DevExpress.XtraNavBar.NavBarGroup, DevExpress.XtraNavBar.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraNavBar.NavBarGroup, DevExpress.XtraNavBar.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;nbgCalendar.Name" xml:space="preserve">
     <value>nbgCalendar</value>
   </data>
   <data name="&gt;&gt;nbgCalendar.Type" xml:space="preserve">
-    <value>DevExpress.XtraNavBar.NavBarGroup, DevExpress.XtraNavBar.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraNavBar.NavBarGroup, DevExpress.XtraNavBar.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;nbgContacts.Name" xml:space="preserve">
     <value>nbgContacts</value>
   </data>
   <data name="&gt;&gt;nbgContacts.Type" xml:space="preserve">
-    <value>DevExpress.XtraNavBar.NavBarGroup, DevExpress.XtraNavBar.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraNavBar.NavBarGroup, DevExpress.XtraNavBar.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;nbgFeeds.Name" xml:space="preserve">
     <value>nbgFeeds</value>
   </data>
   <data name="&gt;&gt;nbgFeeds.Type" xml:space="preserve">
-    <value>DevExpress.XtraNavBar.NavBarGroup, DevExpress.XtraNavBar.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraNavBar.NavBarGroup, DevExpress.XtraNavBar.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;pmTreeView.Name" xml:space="preserve">
     <value>pmTreeView</value>
   </data>
   <data name="&gt;&gt;pmTreeView.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.PopupMenu, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.PopupMenu, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;pmMessage.Name" xml:space="preserve">
     <value>pmMessage</value>
   </data>
   <data name="&gt;&gt;pmMessage.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.PopupMenu, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.PopupMenu, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;pmFlagStatus.Name" xml:space="preserve">
     <value>pmFlagStatus</value>
   </data>
   <data name="&gt;&gt;pmFlagStatus.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.PopupMenu, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.PopupMenu, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;schedulerBarController1.Name" xml:space="preserve">
     <value>schedulerBarController1</value>
   </data>
   <data name="&gt;&gt;schedulerBarController1.Type" xml:space="preserve">
-    <value>DevExpress.XtraScheduler.UI.SchedulerBarController, DevExpress.XtraScheduler.v26.1.Extensions, Culture=neutral</value>
+    <value>DevExpress.XtraScheduler.UI.SchedulerBarController, DevExpress.XtraScheduler.v26.2.Extensions, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;$this.Name" xml:space="preserve">
     <value>frmMain</value>
   </data>
   <data name="&gt;&gt;$this.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.Ribbon.RibbonForm, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.Ribbon.RibbonForm, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
 </root>

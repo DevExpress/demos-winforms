@@ -18,6 +18,6 @@ namespace DevExpress.XtraScheduler.Demos {
         public string RecurrenceInfo { get; set; }
         public string ReminderInfo { get; set; }
         public Int32? CarId { get; set; }
-        public double Price { get; set; }
+        public decimal Price { get; set; }
     }
 }

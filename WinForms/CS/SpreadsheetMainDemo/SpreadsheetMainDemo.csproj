@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" DefaultTargets="Build" ToolsVersion="16.0">
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" DefaultTargets="Build" ToolsVersion="18.0">
   <PropertyGroup>
     <ProjectGuid>{259CA668-4E7F-44D6-BD86-B77CC8EBB08E}</ProjectGuid>
     <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
@@ -12,7 +12,7 @@
     <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
     <BaseIntermediateOutputPath>obj_netFW</BaseIntermediateOutputPath>
     <DoNotCopyLocalIfInGac>true</DoNotCopyLocalIfInGac>
-    <ConvertToNet8Windows />
+    <ConvertToNet10Windows />
     <PlatformTarget>AnyCPU</PlatformTarget>
     <Prefer32Bit>true</Prefer32Bit>
   <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
@@ -55,107 +55,107 @@
     <ErrorReport>prompt</ErrorReport>
   </PropertyGroup>
   <ItemGroup>
-    <Reference Include="DevExpress.CodeParser.v26.1">
+    <Reference Include="DevExpress.CodeParser.v26.2">
       <SpecificVersion>False</SpecificVersion>
     <HintPath></HintPath><Private>False</Private></Reference>
-    <Reference Include="DevExpress.BonusSkins.v26.1">
-      <Name>DevExpress.BonusSkins.v26.1</Name>
+    <Reference Include="DevExpress.BonusSkins.v26.2">
+      <Name>DevExpress.BonusSkins.v26.2</Name>
     <HintPath></HintPath><Private>False</Private></Reference>
-    <Reference Include="DevExpress.Data.Desktop.v26.1"><HintPath></HintPath><Private>False</Private></Reference>
-    <Reference Include="DevExpress.Data.v26.1">
-      <Name>DevExpress.Data.v26.1</Name>
+    <Reference Include="DevExpress.Data.Desktop.v26.2"><HintPath></HintPath><Private>False</Private></Reference>
+    <Reference Include="DevExpress.Data.v26.2">
+      <Name>DevExpress.Data.v26.2</Name>
     <HintPath></HintPath><Private>False</Private></Reference>
-    <Reference Include="DevExpress.Drawing.v26.1"><HintPath></HintPath><Private>False</Private></Reference>
-    <Reference Include="DevExpress.DataAccess.v26.1">
+    <Reference Include="DevExpress.Drawing.v26.2"><HintPath></HintPath><Private>False</Private></Reference>
+    <Reference Include="DevExpress.DataAccess.v26.2">
       <SpecificVersion>False</SpecificVersion>
       <HintPath></HintPath>
     <Private>False</Private></Reference>
-    <Reference Include="DevExpress.DataAccess.v26.1.UI">
+    <Reference Include="DevExpress.DataAccess.v26.2.UI">
       <SpecificVersion>False</SpecificVersion>
       <HintPath></HintPath>
     <Private>False</Private></Reference>
-    <Reference Include="DevExpress.DemoData.v26.1">
+    <Reference Include="DevExpress.DemoData.v26.2">
       <SpecificVersion>False</SpecificVersion>
       <HintPath></HintPath>
     <Private>False</Private></Reference>
-    <Reference Include="DevExpress.Printing.v26.1.Core">
+    <Reference Include="DevExpress.Printing.v26.2.Core">
       <SpecificVersion>False</SpecificVersion>
       <HintPath></HintPath>
     <Private>False</Private></Reference>
-    <Reference Include="DevExpress.RichEdit.v26.1.Core">
+    <Reference Include="DevExpress.RichEdit.v26.2.Core">
       <SpecificVersion>False</SpecificVersion>
     <HintPath></HintPath><Private>False</Private></Reference>
-    <Reference Include="DevExpress.Spreadsheet.v26.1.Core">
+    <Reference Include="DevExpress.Spreadsheet.v26.2.Core">
       <SpecificVersion>False</SpecificVersion>
       <HintPath></HintPath>
     <Private>False</Private></Reference>
-    <Reference Include="DevExpress.Docs.v26.1">
+    <Reference Include="DevExpress.Docs.v26.2">
       <SpecificVersion>False</SpecificVersion>
       <HintPath></HintPath>
     <Private>False</Private></Reference>
-    <Reference Include="DevExpress.XtraGrid.v26.1">
+    <Reference Include="DevExpress.XtraGrid.v26.2">
       <SpecificVersion>False</SpecificVersion>
       <HintPath></HintPath>
     <Private>False</Private></Reference>
-    <Reference Include="DevExpress.XtraLayout.v26.1">
+    <Reference Include="DevExpress.XtraLayout.v26.2">
       <SpecificVersion>False</SpecificVersion>
       <HintPath></HintPath>
     <Private>False</Private></Reference>
-    <Reference Include="DevExpress.XtraPrinting.v26.1">
+    <Reference Include="DevExpress.XtraPrinting.v26.2">
       <SpecificVersion>False</SpecificVersion>
       <HintPath></HintPath>
     <Private>False</Private></Reference>
-    <Reference Include="DevExpress.XtraRichEdit.v26.1">
+    <Reference Include="DevExpress.XtraRichEdit.v26.2">
       <SpecificVersion>False</SpecificVersion>
     <HintPath></HintPath><Private>False</Private></Reference>
-    <Reference Include="DevExpress.Charts.v26.1.Core">
-      <SpecificVersion>False</SpecificVersion>
-      <HintPath></HintPath>
-    <Private>False</Private></Reference>
-    <Reference Include="DevExpress.XtraCharts.v26.1">
+    <Reference Include="DevExpress.Charts.v26.2.Core">
       <SpecificVersion>False</SpecificVersion>
       <HintPath></HintPath>
     <Private>False</Private></Reference>
-    <Reference Include="DevExpress.XtraCharts.v26.1.UI">
+    <Reference Include="DevExpress.XtraCharts.v26.2">
       <SpecificVersion>False</SpecificVersion>
       <HintPath></HintPath>
     <Private>False</Private></Reference>
-    <Reference Include="DevExpress.Tutorials.v26.1">
-      <Name>DevExpress.Tutorials.v26.1</Name>
-    <HintPath></HintPath><Private>False</Private></Reference>
-    <Reference Include="DevExpress.Utils.v26.1">
-      <Name>DevExpress.Utils.v26.1</Name>
-    <HintPath></HintPath><Private>False</Private></Reference>
-    <Reference Include="DevExpress.XtraBars.v26.1">
-      <Name>DevExpress.XtraBars.v26.1</Name>
-    <HintPath></HintPath><Private>False</Private></Reference>
-    <Reference Include="DevExpress.XtraEditors.v26.1">
-      <Name>DevExpress.XtraEditors.v26.1</Name>
-    <HintPath></HintPath><Private>False</Private></Reference>
-    <Reference Include="DevExpress.Office.v26.1.Core">
-      <SpecificVersion>False</SpecificVersion>
-    <HintPath></HintPath><Private>False</Private></Reference>
-    <Reference Include="DevExpress.XtraSpreadsheet.v26.1">
-      <SpecificVersion>False</SpecificVersion>
-    <HintPath></HintPath><Private>False</Private></Reference>
-    <Reference Include="DevExpress.XtraTreeList.v26.1"><HintPath></HintPath><Private>False</Private></Reference>
-    <Reference Include="DevExpress.XtraNavBar.v26.1">
-      <Name>DevExpress.XtraNavBar.v26.1</Name>
-    <HintPath></HintPath><Private>False</Private></Reference>
-    <Reference Include="DevExpress.XtraVerticalGrid.v26.1">
+    <Reference Include="DevExpress.XtraCharts.v26.2.UI">
       <SpecificVersion>False</SpecificVersion>
       <HintPath></HintPath>
     <Private>False</Private></Reference>
-    <Reference Include="DevExpress.DataVisualization.v26.1.Core">
+    <Reference Include="DevExpress.Tutorials.v26.2">
+      <Name>DevExpress.Tutorials.v26.2</Name>
+    <HintPath></HintPath><Private>False</Private></Reference>
+    <Reference Include="DevExpress.Utils.v26.2">
+      <Name>DevExpress.Utils.v26.2</Name>
+    <HintPath></HintPath><Private>False</Private></Reference>
+    <Reference Include="DevExpress.XtraBars.v26.2">
+      <Name>DevExpress.XtraBars.v26.2</Name>
+    <HintPath></HintPath><Private>False</Private></Reference>
+    <Reference Include="DevExpress.XtraEditors.v26.2">
+      <Name>DevExpress.XtraEditors.v26.2</Name>
+    <HintPath></HintPath><Private>False</Private></Reference>
+    <Reference Include="DevExpress.Office.v26.2.Core">
       <SpecificVersion>False</SpecificVersion>
     <HintPath></HintPath><Private>False</Private></Reference>
-    <Reference Include="DevExpress.TreeMap.v26.1.Core">
+    <Reference Include="DevExpress.XtraSpreadsheet.v26.2">
       <SpecificVersion>False</SpecificVersion>
     <HintPath></HintPath><Private>False</Private></Reference>
-    <Reference Include="DevExpress.XtraTreeMap.v26.1">
+    <Reference Include="DevExpress.XtraTreeList.v26.2"><HintPath></HintPath><Private>False</Private></Reference>
+    <Reference Include="DevExpress.XtraNavBar.v26.2">
+      <Name>DevExpress.XtraNavBar.v26.2</Name>
+    <HintPath></HintPath><Private>False</Private></Reference>
+    <Reference Include="DevExpress.XtraVerticalGrid.v26.2">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath></HintPath>
+    <Private>False</Private></Reference>
+    <Reference Include="DevExpress.DataVisualization.v26.2.Core">
       <SpecificVersion>False</SpecificVersion>
     <HintPath></HintPath><Private>False</Private></Reference>
-    <Reference Include="DevExpress.XtraDialogs.v26.1">
+    <Reference Include="DevExpress.TreeMap.v26.2.Core">
+      <SpecificVersion>False</SpecificVersion>
+    <HintPath></HintPath><Private>False</Private></Reference>
+    <Reference Include="DevExpress.XtraTreeMap.v26.2">
+      <SpecificVersion>False</SpecificVersion>
+    <HintPath></HintPath><Private>False</Private></Reference>
+    <Reference Include="DevExpress.XtraDialogs.v26.2">
       <SpecificVersion>False</SpecificVersion>
       <HintPath></HintPath>
     <Private>False</Private></Reference>
@@ -517,11 +517,6 @@
   <ItemGroup>
     <EmbeddedResource Include="Resources\Flag.png" />
     <EmbeddedResource Include="Resources\Mine.png" />
-    <EmbeddedResource Include="Resources\Save.svg" />
-    <EmbeddedResource Include="Resources\ManyPages.svg" />
-    <EmbeddedResource Include="Resources\WholePage.svg" />
-    <EmbeddedResource Include="Resources\SaveXLSX.svg" />
-    <EmbeddedResource Include="Resources\SaveXLS.svg" />
     <None Include="app.config" />
     <None Include="connectionStrings.config">
       <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>

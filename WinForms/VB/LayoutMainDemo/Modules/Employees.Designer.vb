@@ -22,7 +22,6 @@ Namespace DevExpress.XtraLayout.Demos
         ''' </summary>
         Private Overloads Sub InitializeComponent()
             Me.components = New System.ComponentModel.Container()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.XtraLayout.Demos.Employees))
             Me.layoutControl1 = New DevExpress.XtraDataLayout.DataLayoutControl()
             Me.lookUpEdit1 = New DevExpress.XtraEditors.LookUpEdit()
             Me.dsEmployees1 = New DevExpress.XtraLayout.Demos.dsEmployees()
@@ -361,14 +360,14 @@ Namespace DevExpress.XtraLayout.Demos
             ' 
             ' svgImageCollection1
             ' 
-            Me.svgImageCollection1.Add("Person", CType((resources.GetObject("svgImageCollection1.Person")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("House", CType((resources.GetObject("svgImageCollection1.House")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Notes", CType((resources.GetObject("svgImageCollection1.Notes")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("OrderDetails", CType((resources.GetObject("svgImageCollection1.OrderDetails")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Settings", CType((resources.GetObject("svgImageCollection1.Settings")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Categories", CType((resources.GetObject("svgImageCollection1.Categories")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Product", CType((resources.GetObject("svgImageCollection1.Product")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("OrderDetails", CType((resources.GetObject("svgImageCollection1.OrderDetails1")), DevExpress.Utils.Svg.SvgImage))
+            Me.svgImageCollection1.Add("Person", "windemoicons/layoutmaindemo/layoutmaindemo_person")
+            Me.svgImageCollection1.Add("House", "windemoicons/layoutmaindemo/layoutmaindemo_house")
+            Me.svgImageCollection1.Add("Notes", "windemoicons/layoutmaindemo/layoutmaindemo_notes")
+            Me.svgImageCollection1.Add("OrderDetails", "windemoicons/layoutmaindemo/layoutmaindemo_orderdetails")
+            Me.svgImageCollection1.Add("Settings", "windemoicons/layoutmaindemo/layoutmaindemo_settings")
+            Me.svgImageCollection1.Add("Categories", "icon%20builder/shopping_store")
+            Me.svgImageCollection1.Add("Product", "windemoicons/layoutmaindemo/layoutmaindemo_product")
+            Me.svgImageCollection1.Add("OrderDetails", "windemoicons/layoutmaindemo/layoutmaindemo_orderdetails")
             ' 
             ' layoutControlGroup1
             ' 

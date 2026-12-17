@@ -25,7 +25,6 @@
         private void InitializeComponent() {
             DevExpress.Utils.ContextButton contextButton1 = new DevExpress.Utils.ContextButton();
             DevExpress.Utils.ContextButton contextButton2 = new DevExpress.Utils.ContextButton();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ContextButtons));
             DevExpress.Utils.ContextButton contextButton3 = new DevExpress.Utils.ContextButton();
             DevExpress.Utils.ContextButton contextButton4 = new DevExpress.Utils.ContextButton();
             DevExpress.Utils.CheckContextButton checkContextButton1 = new DevExpress.Utils.CheckContextButton();
@@ -94,8 +93,7 @@
             contextButton2.AppearanceNormal.ForeColor = System.Drawing.Color.White;
             contextButton2.AppearanceNormal.Options.UseForeColor = true;
             contextButton2.Id = new System.Guid("aff114b4-1a64-4e9b-ae04-098d9ddc4ec4");
-            contextButton2.ImageOptionsCollection.ItemNormal.Image = ((System.Drawing.Image)(resources.GetObject("resource.Image")));
-            contextButton2.ImageOptionsCollection.ItemNormal.SvgImage = global::DevExpress.XtraGrid.Demos.Properties.Resources.close;
+            contextButton2.ImageOptionsCollection.ItemNormal.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_close";
             contextButton2.ImageOptionsCollection.ItemNormal.SvgImageSize = new System.Drawing.Size(16, 16);
             contextButton2.Name = "itemRemove";
             contextButton3.AppearanceHover.ForeColor = System.Drawing.Color.White;
@@ -103,8 +101,7 @@
             contextButton3.AppearanceNormal.ForeColor = System.Drawing.Color.White;
             contextButton3.AppearanceNormal.Options.UseForeColor = true;
             contextButton3.Id = new System.Guid("8919a814-c5ac-42a5-96fe-71a6f31d1f7e");
-            contextButton3.ImageOptionsCollection.ItemNormal.Image = ((System.Drawing.Image)(resources.GetObject("resource.Image1")));
-            contextButton3.ImageOptionsCollection.ItemNormal.SvgImage = global::DevExpress.XtraGrid.Demos.Properties.Resources.download;
+            contextButton3.ImageOptionsCollection.ItemNormal.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_download";
             contextButton3.ImageOptionsCollection.ItemNormal.SvgImageSize = new System.Drawing.Size(16, 16);
             contextButton3.Name = "itemDownload";
             contextButton4.AppearanceHover.ForeColor = System.Drawing.Color.White;
@@ -112,21 +109,20 @@
             contextButton4.AppearanceNormal.ForeColor = System.Drawing.Color.White;
             contextButton4.AppearanceNormal.Options.UseForeColor = true;
             contextButton4.Id = new System.Guid("52064e3b-1c98-4a1f-9296-07465624a0d5");
-            contextButton4.ImageOptionsCollection.ItemNormal.Image = ((System.Drawing.Image)(resources.GetObject("resource.Image2")));
-            contextButton4.ImageOptionsCollection.ItemNormal.SvgImage = global::DevExpress.XtraGrid.Demos.Properties.Resources.about;
+            contextButton4.ImageOptionsCollection.ItemNormal.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_about";
             contextButton4.ImageOptionsCollection.ItemNormal.SvgImageSize = new System.Drawing.Size(16, 16);
             contextButton4.Name = "itemInfo";
             checkContextButton1.AlignmentOptions.Panel = DevExpress.Utils.ContextItemPanel.Bottom;
             checkContextButton1.Id = new System.Guid("d5e27663-722f-40c8-8363-cc4eded0e782");
-            checkContextButton1.ImageOptionsCollection.ItemChecked.SvgImage = global::DevExpress.XtraGrid.Demos.Properties.Resources.check;
-            checkContextButton1.ImageOptionsCollection.ItemNormal.SvgImage = global::DevExpress.XtraGrid.Demos.Properties.Resources.uncheck;
+            checkContextButton1.ImageOptionsCollection.ItemChecked.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_check";
+            checkContextButton1.ImageOptionsCollection.ItemNormal.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_uncheck";
             checkContextButton1.Name = "itemCheck";
             ratingContextButton1.AlignmentOptions.Panel = DevExpress.Utils.ContextItemPanel.Bottom;
             ratingContextButton1.AlignmentOptions.Position = DevExpress.Utils.ContextItemPosition.Center;
             ratingContextButton1.Id = new System.Guid("93da3997-ef55-4c87-8eef-d2881dc0e6dd");
-            ratingContextButton1.ImageOptionsCollection.ItemChecked.SvgImage = global::DevExpress.XtraGrid.Demos.Properties.Resources.starCheck;
-            ratingContextButton1.ImageOptionsCollection.ItemHovered.SvgImage = global::DevExpress.XtraGrid.Demos.Properties.Resources.starCheck;
-            ratingContextButton1.ImageOptionsCollection.ItemNormal.SvgImage = global::DevExpress.XtraGrid.Demos.Properties.Resources.starUncheck;
+            ratingContextButton1.ImageOptionsCollection.ItemChecked.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_starcheck";
+            ratingContextButton1.ImageOptionsCollection.ItemHovered.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_starcheck";
+            ratingContextButton1.ImageOptionsCollection.ItemNormal.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_staruncheck";
             ratingContextButton1.Name = "itemRating";
             ratingContextButton1.Rating = new decimal(new int[] {
             0,

@@ -300,11 +300,11 @@ namespace DevExpress.XtraEditors.Demos.Modules.Overview {
         static SvgImageCollection CreatePersonPrefixImageCollection() {
             SvgImageCollection ret = new SvgImageCollection();
             ret.ImageSize = new Size(16, 16);
-            ret.Add(Properties.Resources.Doctor);
-            ret.Add(Properties.Resources.Mr);
-            ret.Add(Properties.Resources.Ms);
-            ret.Add(Properties.Resources.Miss);
-            ret.Add(Properties.Resources.Mrs);
+            ret.Add("Doctor", "business%20objects/bo_lead");
+            ret.Add("Mr", "windemoicons/windemo_mr");
+            ret.Add("Ms", "windemoicons/windemo_ms");
+            ret.Add("Miss", "windemoicons/windemo_miss");
+            ret.Add("Mrs", "windemoicons/windemo_mrs");
             return ret;
         }
         static SvgImageCollection CreateTaskPriorityImageCollection() {

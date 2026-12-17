@@ -24,7 +24,6 @@ namespace DevExpress.DevAV.Modules {
         /// </summary>
         private void InitializeComponent() {
             this.components = new System.ComponentModel.Container();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(OrderView));
             this.bindingSource = new System.Windows.Forms.BindingSource(this.components);
             this.modueLayout = new DevExpress.XtraDataLayout.DataLayoutControl();
             this.roundedSkinPanel1 = new DevExpress.XtraEditors.RoundedSkinPanel();
@@ -181,64 +180,56 @@ namespace DevExpress.DevAV.Modules {
             
             this.editBBI.Caption = "Edit Invoice";
             this.editBBI.Id = 0;
-            this.editBBI.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("editBBI.ImageOptions.SvgImage")));
-            this.editBBI.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
+            this.editBBI.ImageOptions.ImageUri.Uri = "icon/edit_pen";
             this.editBBI.Name = "editBBI";
             
             
             
             this.deleteBBI.Caption = "Delete Sale Record";
             this.deleteBBI.Id = 1;
-            this.deleteBBI.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("deleteBBI.ImageOptions.SvgImage")));
-            this.deleteBBI.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
+            this.deleteBBI.ImageOptions.ImageUri.Uri = "icon/delete";
             this.deleteBBI.Name = "deleteBBI";
             
             
             
             this.emailBBI.Caption = "Send Invoice via Email";
             this.emailBBI.Id = 2;
-            this.emailBBI.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("emailBBI.ImageOptions.SvgImage")));
-            this.emailBBI.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
+            this.emailBBI.ImageOptions.ImageUri.Uri = "icon/mail";
             this.emailBBI.Name = "emailBBI";
             
             
             
             this.printBBI.Caption = "Print Invoice";
             this.printBBI.Id = 3;
-            this.printBBI.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("printBBI.ImageOptions.SvgImage")));
-            this.printBBI.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
+            this.printBBI.ImageOptions.ImageUri.Uri = "icon/printer";
             this.printBBI.Name = "printBBI";
             
             
             
             this.paidBBI.Caption = "Mark as Paid";
             this.paidBBI.Id = 4;
-            this.paidBBI.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("paidBBI.ImageOptions.SvgImage")));
-            this.paidBBI.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
+            this.paidBBI.ImageOptions.ImageUri.Uri = "icon/checkmark_circle";
             this.paidBBI.Name = "paidBBI";
             
             
             
             this.refundBBI.Caption = "Issue Full Refund";
             this.refundBBI.Id = 5;
-            this.refundBBI.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("refundBBI.ImageOptions.SvgImage")));
-            this.refundBBI.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
+            this.refundBBI.ImageOptions.ImageUri.Uri = "icon/wallet_refund";
             this.refundBBI.Name = "refundBBI";
             
             
             
             this.previousBBI.Caption = "Previous Record";
             this.previousBBI.Id = 6;
-            this.previousBBI.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("previousBBI.ImageOptions.SvgImage")));
-            this.previousBBI.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
+            this.previousBBI.ImageOptions.ImageUri.Uri = "icon/arrow_left";
             this.previousBBI.Name = "previousBBI";
             
             
             
             this.nextBBI.Caption = "Next Record";
             this.nextBBI.Id = 7;
-            this.nextBBI.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("nextBBI.ImageOptions.SvgImage")));
-            this.nextBBI.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
+            this.nextBBI.ImageOptions.ImageUri.Uri = "icon/arrow_right";
             this.nextBBI.Name = "nextBBI";
             
             

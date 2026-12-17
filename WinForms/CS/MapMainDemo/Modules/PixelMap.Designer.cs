@@ -131,7 +131,7 @@ namespace DevExpress.XtraMap.Demos {
             this.barCheckItem1.Caption = "3";
             this.barCheckItem1.GroupIndex = 1;
             this.barCheckItem1.Id = 7;
-            this.barCheckItem1.ImageOptions.SvgImage = global::DevExpress.XtraMap.Demos.Properties.Resources.f3;
+            this.barCheckItem1.ImageOptions.ImageUri.Uri = "windemoicons/mapmaindemo/mapmaindemo_f3";
             this.barCheckItem1.Name = "barCheckItem1";
             this.barCheckItem1.Tag = 3;
             this.barCheckItem1.CheckedChanged += new DevExpress.XtraBars.ItemClickEventHandler(this.OnPointsComplexityChanged);
@@ -143,7 +143,7 @@ namespace DevExpress.XtraMap.Demos {
             this.barCheckItem2.Checked = true;
             this.barCheckItem2.GroupIndex = 1;
             this.barCheckItem2.Id = 8;
-            this.barCheckItem2.ImageOptions.SvgImage = global::DevExpress.XtraMap.Demos.Properties.Resources.f4;
+            this.barCheckItem2.ImageOptions.ImageUri.Uri = "windemoicons/mapmaindemo/mapmaindemo_f4";
             this.barCheckItem2.Name = "barCheckItem2";
             this.barCheckItem2.Tag = 4;
             this.barCheckItem2.CheckedChanged += new DevExpress.XtraBars.ItemClickEventHandler(this.OnPointsComplexityChanged);
@@ -153,7 +153,7 @@ namespace DevExpress.XtraMap.Demos {
             this.barCheckItem3.Caption = "6";
             this.barCheckItem3.GroupIndex = 1;
             this.barCheckItem3.Id = 9;
-            this.barCheckItem3.ImageOptions.SvgImage = global::DevExpress.XtraMap.Demos.Properties.Resources.f6;
+            this.barCheckItem3.ImageOptions.ImageUri.Uri = "windemoicons/mapmaindemo/mapmaindemo_f6";
             this.barCheckItem3.Name = "barCheckItem3";
             this.barCheckItem3.Tag = 6;
             this.barCheckItem3.CheckedChanged += new DevExpress.XtraBars.ItemClickEventHandler(this.OnPointsComplexityChanged);
@@ -163,7 +163,7 @@ namespace DevExpress.XtraMap.Demos {
             this.barCheckItem4.Caption = "8";
             this.barCheckItem4.GroupIndex = 1;
             this.barCheckItem4.Id = 10;
-            this.barCheckItem4.ImageOptions.SvgImage = global::DevExpress.XtraMap.Demos.Properties.Resources.f8;
+            this.barCheckItem4.ImageOptions.ImageUri.Uri = "windemoicons/mapmaindemo/mapmaindemo_f8";
             this.barCheckItem4.Name = "barCheckItem4";
             this.barCheckItem4.Tag = 8;
             this.barCheckItem4.CheckedChanged += new DevExpress.XtraBars.ItemClickEventHandler(this.OnPointsComplexityChanged);
@@ -254,7 +254,7 @@ namespace DevExpress.XtraMap.Demos {
             // barButtonItem2
             // 
             this.barButtonItem2.Id = 7;
-            this.barButtonItem2.ImageOptions.SvgImage = global::DevExpress.XtraMap.Demos.Properties.Resources.Color;
+            this.barButtonItem2.ImageOptions.ImageUri.Uri = "xaf/action_chooseskin";
             this.barButtonItem2.Name = "barButtonItem2";
             this.barButtonItem2.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.OnShapesColorItemClick);
             // 

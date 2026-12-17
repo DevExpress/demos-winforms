@@ -1,0 +1,67 @@
+﻿@namespace DevExpress.AI.Demos
+@using System.Collections.Generic
+@using System.Threading.Tasks
+@using DevExpress.AI.Demos.Agents.WorkflowVisualization
+@using DevExpress.AIIntegration.Agents.Workflows
+@using DevExpress.AIIntegration.Blazor.Chat
+@using DevExpress.Blazor
+@using Microsoft.AspNetCore.Components
+@using Microsoft.AspNetCore.Components.Web
+@using Microsoft.Extensions.AI
+
+@* AI recommends an offer; the employee makes the choice. *@
+<div class="wfv-card">
+    <div class="wfv-card-title">Choose a supplier</div>
+    <div class="wfv-card-note">AI agent recommends the lowest price and arrival date before @PurchaseFormat.Date(Choice.Purchase.Request.NeededBy).</div>
+    <div role="radiogroup" aria-label="Supplier offers">
+        @foreach(SupplierOffer offer in Choice.Purchase.Offers) {
+            bool isSelected = offer.SupplierId == selectedId;
+            <button type="button" class="wfv-offer @(isSelected ? "selected" : null)" role="radio" aria-checked="@(isSelected ? "true" : "false")"
+                    disabled="@(!IsEnabled)" @onclick="() => selectedId = offer.SupplierId">
+                <span class="wfv-radio"></span>
+                <span class="wfv-offer-body">
+                    <span class="wfv-offer-name">
+                        @offer.Name
+                        @if(offer.SupplierId == Choice.RecommendedSupplierId) {
+                            <span class="wfv-badge success">Recommended</span>
+                        }
+                    </span>
+                    <span class="wfv-offer-detail">@PurchaseFormat.Money(offer.UnitPrice) per unit · Delivery in @offer.DeliveryDays days · Rating @offer.Rating</span>
+                    @if(offer.IsLate) {
+                        <span class="wfv-offer-late">Arrives after @PurchaseFormat.Date(Choice.Purchase.Request.NeededBy)</span>
+                    }
+                </span>
+                <span class="wfv-offer-price">@PurchaseFormat.Money(offer.Total)</span>
+            </button>
+        }
+    </div>
+    <div class="wfv-actions">
+        <DxButton Text="Use this supplier" RenderStyle="ButtonRenderStyle.Primary" Enabled="@IsEnabled" Click="RespondAsync" />
+    </div>
+</div>
+
+@code {
+    string selectedId = string.Empty;
+    bool submitting;
+
+    [CascadingParameter] public IAIChat Chat { get; set; } = default!;
+    [Parameter, EditorRequired] public WorkflowRequest Request { get; set; } = default!;
+    [Parameter, EditorRequired] public SupplierChoiceRequest Choice { get; set; } = default!;
+    [Parameter] public bool CanAnswer { get; set; }
+
+    bool IsEnabled => CanAnswer && !submitting;
+
+    protected override void OnInitialized() {
+        selectedId = Choice.RecommendedSupplierId;
+    }
+
+    async Task RespondAsync() {
+        submitting = true;
+        try {
+            await Chat.SendMessageAsync(new List<AIContent> { new WorkflowExternalResponseContent(Request.Id, new SupplierChoiceAnswer { SupplierId = selectedId }) });
+        }
+        finally {
+            submitting = false;
+        }
+    }
+}

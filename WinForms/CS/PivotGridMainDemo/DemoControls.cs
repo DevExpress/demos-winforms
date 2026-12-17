@@ -98,15 +98,15 @@ namespace DevExpress.XtraPivotGrid.Demos {
                 if(imlCategory == null) {
                     DevExpress.Utils.SvgImageCollection _svgImageCollection = new DevExpress.Utils.SvgImageCollection();
                     var @assembly = typeof(TutorialControl).Assembly;
-                    _svgImageCollection.Add(SvgImage.FromStream(ResourceImageHelper.FindStream("DevExpress.XtraPivotGrid.Demos.Resources.beverages.svg", @assembly)));
-                    _svgImageCollection.Add(SvgImage.FromStream(ResourceImageHelper.FindStream("DevExpress.XtraPivotGrid.Demos.Resources.condiments.svg", @assembly)));
-                    _svgImageCollection.Add(SvgImage.FromStream(ResourceImageHelper.FindStream("DevExpress.XtraPivotGrid.Demos.Resources.confections.svg", @assembly)));
-                    _svgImageCollection.Add(SvgImage.FromStream(ResourceImageHelper.FindStream("DevExpress.XtraPivotGrid.Demos.Resources.dairyProduct.svg", @assembly)));
-                    _svgImageCollection.Add(SvgImage.FromStream(ResourceImageHelper.FindStream("DevExpress.XtraPivotGrid.Demos.Resources.grainsCereals.svg", @assembly)));
-                    _svgImageCollection.Add(SvgImage.FromStream(ResourceImageHelper.FindStream("DevExpress.XtraPivotGrid.Demos.Resources.meatPoultry.svg", @assembly)));
-                    _svgImageCollection.Add(SvgImage.FromStream(ResourceImageHelper.FindStream("DevExpress.XtraPivotGrid.Demos.Resources.produce.svg", @assembly)));
-                    _svgImageCollection.Add(SvgImage.FromStream(ResourceImageHelper.FindStream("DevExpress.XtraPivotGrid.Demos.Resources.seafood.svg", @assembly)));
-                    _svgImageCollection.Add(SvgImage.FromStream(ResourceImageHelper.FindStream("DevExpress.XtraPivotGrid.Demos.Resources.sum.svg", @assembly)));
+                    _svgImageCollection.Add("beverages", "windemoicons/windemo_beverages");
+                    _svgImageCollection.Add("condiments", "windemoicons/windemo_condiments");
+                    _svgImageCollection.Add("confections", "windemoicons/windemo_confections");
+                    _svgImageCollection.Add("dairyProduct", "windemoicons/windemo_dairyproduct");
+                    _svgImageCollection.Add("grainsCereals", "windemoicons/windemo_grains_cereals");
+                    _svgImageCollection.Add("meatPoultry", "windemoicons/windemo_meatpoultry");
+                    _svgImageCollection.Add("produce", "windemoicons/windemo_produce");
+                    _svgImageCollection.Add("seafood", "windemoicons/windemo_seafood");
+                    _svgImageCollection.Add("sum", "data/summary");
                     imlCategory = _svgImageCollection;
                 }
                 return imlCategory;
@@ -117,11 +117,11 @@ namespace DevExpress.XtraPivotGrid.Demos {
                 if(imlHeaders == null) {
                     var @assembly = typeof(TutorialControl).Assembly;
                     DevExpress.Utils.SvgImageCollection _svgImageCollection = new DevExpress.Utils.SvgImageCollection();
-                    _svgImageCollection.Add(SvgImage.FromStream(ResourceImageHelper.FindStream("DevExpress.XtraPivotGrid.Demos.Resources.user.svg", @assembly)));
-                    _svgImageCollection.Add(SvgImage.FromStream(ResourceImageHelper.FindStream("DevExpress.XtraPivotGrid.Demos.Resources.order_id.svg", @assembly)));
-                    _svgImageCollection.Add(SvgImage.FromStream(ResourceImageHelper.FindStream("DevExpress.XtraPivotGrid.Demos.Resources.personalID.svg", @assembly)));
-                    _svgImageCollection.Add(SvgImage.FromStream(ResourceImageHelper.FindStream("DevExpress.XtraPivotGrid.Demos.Resources.productSales.svg", @assembly)));
-                    _svgImageCollection.Add(SvgImage.FromStream(ResourceImageHelper.FindStream("DevExpress.XtraPivotGrid.Demos.Resources.sum.svg", @assembly)));
+                    _svgImageCollection.Add("user", "icon%20builder/actions_user");
+                    _svgImageCollection.Add("order_id", "windemoicons/windemo_order_id");
+                    _svgImageCollection.Add("personalID", "icon%20builder/security_personalid");
+                    _svgImageCollection.Add("productSales", "windemoicons/pivotgridmaindemo/pivotgridmaindemo_productsales");
+                    _svgImageCollection.Add("sum", "data/summary");
                     imlHeaders = _svgImageCollection;
                 }
                 return imlHeaders;
@@ -231,7 +231,13 @@ namespace DevExpress.XtraPivotGrid.Demos {
                 if(!string.IsNullOrEmpty(dbFileName)) {
                     SetWaitDialogCaption(string.Format("Loading {0}...", tableName));
                     nwindDS = new DataSet();
-                    nwindDS.ReadXml(dbFileName);
+                    // The file declares Discount as float. Load it as decimal to keep money calculations exact.
+                    nwindDS.ReadXmlSchema(dbFileName);
+                    foreach(DataTable table in nwindDS.Tables) {
+                        if(table.Columns.Contains("Discount"))
+                            table.Columns["Discount"].DataType = typeof(decimal);
+                    }
+                    nwindDS.ReadXml(dbFileName, XmlReadMode.IgnoreSchema);
                 }
                 else return null;
             }

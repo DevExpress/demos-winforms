@@ -1,10 +1,11 @@
-using System;
+﻿using System;
 using System.Drawing;
 using System.Windows.Forms;
 using DevExpress.Utils.Menu;
 using DevExpress.DXperience.Demos;
 using DevExpress.XtraPrinting;
 using DevExpress.XtraBars.Ribbon;
+using System.ComponentModel;
 
 namespace DevExpress.XtraScheduler.Demos {
     public class TutorialControl : TutorialControlBase, IDXMenuManager {
@@ -15,7 +16,7 @@ namespace DevExpress.XtraScheduler.Demos {
 
         public virtual SchedulerControl PrintingSchedulerControl { get { return null; } }
         public override bool AutoMergeRibbon { get { return true; } set { } }
-
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public LookAndFeelMenu DemoMainMenu {
             get { return menu; }
             set {
@@ -29,7 +30,7 @@ namespace DevExpress.XtraScheduler.Demos {
         }
         IDXMenuManager IDXMenuManager.Clone(Form newForm) { return this; }
         void IDXMenuManager.DisposeManager() { }
-
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public IDXMenuManager MenuManager {
             get { return fMenuManager; }
             set { fMenuManager = value; }

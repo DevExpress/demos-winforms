@@ -128,7 +128,7 @@ namespace DevExpress.XtraMap.Demos {
             // 
             this.barButtonItem1.Caption = ".shp-file";
             this.barButtonItem1.CategoryGuid = new System.Guid("f62a8a6f-3d2e-45c0-9eed-3470637db758");
-            this.barButtonItem1.ImageOptions.SvgImage = global::DevExpress.XtraMap.Demos.Properties.Resources.FormatSHP;
+            this.barButtonItem1.ImageOptions.ImageUri.Uri = "windemoicons/mapmaindemo/mapmaindemo_formatshp";
             this.barButtonItem1.Id = 0;
             this.barButtonItem1.Name = "barButtonItem1";
             this.barButtonItem1.Tag = "shp";
@@ -138,7 +138,7 @@ namespace DevExpress.XtraMap.Demos {
             // 
             this.barButtonItem2.Caption = ".kml-file";
             this.barButtonItem2.CategoryGuid = new System.Guid("f62a8a6f-3d2e-45c0-9eed-3470637db758");
-            this.barButtonItem2.ImageOptions.SvgImage = global::DevExpress.XtraMap.Demos.Properties.Resources.FormatKML;
+            this.barButtonItem2.ImageOptions.ImageUri.Uri = "windemoicons/mapmaindemo/mapmaindemo_formatkml";
             this.barButtonItem2.Id = 1;
             this.barButtonItem2.Name = "barButtonItem2";
             this.barButtonItem2.Tag = "kml";
@@ -148,7 +148,7 @@ namespace DevExpress.XtraMap.Demos {
             // 
             this.barButtonItem3.Caption = ".svg-file";
             this.barButtonItem3.CategoryGuid = new System.Guid("f62a8a6f-3d2e-45c0-9eed-3470637db758");
-            this.barButtonItem3.ImageOptions.SvgImage = global::DevExpress.XtraMap.Demos.Properties.Resources.FormatSVG;
+            this.barButtonItem3.ImageOptions.ImageUri.Uri = "windemoicons/mapmaindemo/mapmaindemo_formatsvg";
             this.barButtonItem3.Id = 2;
             this.barButtonItem3.Name = "barButtonItem3";
             this.barButtonItem3.Tag = "svg";
@@ -178,7 +178,7 @@ namespace DevExpress.XtraMap.Demos {
             this.bbLegendAlignment.Caption = "Legend Alignment";
             this.bbLegendAlignment.DropDownControl = this.ddLegendAligment;
             this.bbLegendAlignment.Id = 20;
-            this.bbLegendAlignment.ImageOptions.SvgImage = global::DevExpress.XtraMap.Demos.Properties.Resources.LegendAlignment;
+            this.bbLegendAlignment.ImageOptions.ImageUri.Uri = "windemoicons/mapmaindemo/mapmaindemo_legendalignment";
             this.bbLegendAlignment.Name = "bbLegendAlignment";
             // 
             // ddLegendAligment
@@ -189,22 +189,22 @@ namespace DevExpress.XtraMap.Demos {
             this.ddLegendAligment.Gallery.ColumnCount = 3;
             galleryItemGroup1.CaptionAlignment = DevExpress.XtraBars.Ribbon.GalleryItemGroupCaptionAlignment.Stretch;
             galleryItem1.Caption = "TopLeft";
-            galleryItem1.ImageOptions.SvgImage = global::DevExpress.XtraMap.Demos.Properties.Resources.Alignment1;
+            galleryItem1.ImageOptions.ImageUri.Uri = "windemoicons/mapmaindemo/mapmaindemo_alignment1";
             galleryItem2.Caption = "TopCenter";
-            galleryItem2.ImageOptions.SvgImage = global::DevExpress.XtraMap.Demos.Properties.Resources.Alignment2;
+            galleryItem2.ImageOptions.ImageUri.Uri = "windemoicons/mapmaindemo/mapmaindemo_alignment2";
             galleryItem3.Caption = "TopRight";
-            galleryItem3.ImageOptions.SvgImage = global::DevExpress.XtraMap.Demos.Properties.Resources.Alignment3;
+            galleryItem3.ImageOptions.ImageUri.Uri = "windemoicons/mapmaindemo/mapmaindemo_alignment3";
             galleryItem4.Caption = "MiddleLeft";
-            galleryItem4.ImageOptions.SvgImage = global::DevExpress.XtraMap.Demos.Properties.Resources.Alignment4;
+            galleryItem4.ImageOptions.ImageUri.Uri = "windemoicons/mapmaindemo/mapmaindemo_alignment4";
             galleryItem5.Enabled = false;
             galleryItem6.Caption = "MiddleRight";
-            galleryItem6.ImageOptions.SvgImage = global::DevExpress.XtraMap.Demos.Properties.Resources.Alignment5;
+            galleryItem6.ImageOptions.ImageUri.Uri = "windemoicons/mapmaindemo/mapmaindemo_alignment5";
             galleryItem7.Caption = "BottomLeft";
-            galleryItem7.ImageOptions.SvgImage = global::DevExpress.XtraMap.Demos.Properties.Resources.Alignment8;
+            galleryItem7.ImageOptions.ImageUri.Uri = "windemoicons/mapmaindemo/mapmaindemo_alignment8";
             galleryItem8.Caption = "BottomCenter";
-            galleryItem8.ImageOptions.SvgImage = global::DevExpress.XtraMap.Demos.Properties.Resources.Alignment7;
+            galleryItem8.ImageOptions.ImageUri.Uri = "windemoicons/mapmaindemo/mapmaindemo_alignment7";
             galleryItem9.Caption = "BottomRight";
-            galleryItem9.ImageOptions.SvgImage = global::DevExpress.XtraMap.Demos.Properties.Resources.Alignment6;
+            galleryItem9.ImageOptions.ImageUri.Uri = "windemoicons/mapmaindemo/mapmaindemo_alignment6";
             galleryItemGroup1.Items.AddRange(new DevExpress.XtraBars.Ribbon.GalleryItem[] {
             galleryItem1,
             galleryItem2,
@@ -230,14 +230,14 @@ namespace DevExpress.XtraMap.Demos {
             this.chkPolitical.Id = 1;
             this.chkPolitical.Name = "chkPolitical";
             this.chkPolitical.CheckedChanged += new DevExpress.XtraBars.ItemClickEventHandler(this.MapMode_CheckedChanged);
-            this.chkPolitical.ImageOptions.SvgImage = global::DevExpress.XtraMap.Demos.Properties.Resources.Political;
+            this.chkPolitical.ImageOptions.ImageUri.Uri = "windemoicons/mapmaindemo/mapmaindemo_political";
             // 
             // chkGDP
             // 
             this.chkGDP.Caption = "GDP";
             this.chkGDP.GroupIndex = 1;
             this.chkGDP.Id = 2;
-            this.chkGDP.ImageOptions.SvgImage = global::DevExpress.XtraMap.Demos.Properties.Resources.GDP;
+            this.chkGDP.ImageOptions.ImageUri.Uri = "spreadsheet/financial";
             this.chkGDP.Name = "chkGDP";
             this.chkGDP.CheckedChanged += new DevExpress.XtraBars.ItemClickEventHandler(this.MapMode_CheckedChanged);
             // 
@@ -246,7 +246,7 @@ namespace DevExpress.XtraMap.Demos {
             this.chkPopulation.Caption = "Population";
             this.chkPopulation.GroupIndex = 1;
             this.chkPopulation.Id = 3;
-            this.chkPopulation.ImageOptions.SvgImage = global::DevExpress.XtraMap.Demos.Properties.Resources.Population;
+            this.chkPopulation.ImageOptions.ImageUri.Uri = "richedit/reviewers";
             this.chkPopulation.Name = "chkPopulation";
             this.chkPopulation.CheckedChanged += new DevExpress.XtraBars.ItemClickEventHandler(this.MapMode_CheckedChanged);
             // 
@@ -291,7 +291,7 @@ namespace DevExpress.XtraMap.Demos {
             this.btnExportShape.Caption = "Export Shapes To .shp file";
             this.btnExportShape.DropDownControl = this.popupMenu1;
             this.btnExportShape.Id = 18;
-            this.btnExportShape.ImageOptions.SvgImage = global::DevExpress.XtraMap.Demos.Properties.Resources.Export;
+            this.btnExportShape.ImageOptions.ImageUri.Uri = "export/export";
             this.btnExportShape.Name = "btnExportShape";
             this.btnExportShape.Tag = "shp";
             this.btnExportShape.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.btnExportShape_ItemClick);

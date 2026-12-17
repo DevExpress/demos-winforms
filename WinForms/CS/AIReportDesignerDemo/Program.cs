@@ -6,7 +6,8 @@ using System.Linq;
 using System.Net.Http;
 using System.Threading;
 using System.Windows.Forms;
-using Azure.AI.OpenAI;
+using OpenAI;
+using DevExpress.AI.Demos;
 using DevExpress.AIIntegration;
 using DevExpress.AIIntegration.Internal;
 using DevExpress.Data.Utils;
@@ -42,17 +43,19 @@ namespace DevExpress.AI.ReportDesigner.Demo {
             Application.EnableVisualStyles();
             Application.SetCompatibleTextRenderingDefault(false);
             UserLookAndFeel.Default.SetSkinStyle(SkinStyle.WXI);
+            if(!ReportDesignerForm.ShowStartScreen())
+                return;
+
             string path = DevAVDataDirectoryHelper.GetFile("NWind.db");
             string directory = Path.GetDirectoryName(path);
             ConnectionHelper.SetDataDirectory(directory);
             DevExpress.XtraReports.Configuration.Settings.Default.UserDesignerOptions.ConvertBindingsToExpressions = DevExpress.XtraReports.UI.PromptBoolean.False;
 
-            AzureOpenAIClient azureOpenAIClient = new AzureOpenAIClient(AzureOpenAIEndpointUri, AzureOpenAIKeyCredentials, new AzureOpenAIClientOptions() {
-                Transport = new PromoteHttpStatusErrorsPipelineTransport()
-            });
-            #pragma warning disable OPENAI001
+            AzureOpenAIConnectionInput.AskIfMissing();
+            OpenAIClient azureOpenAIClient = AzureOpenAIConnection.CreateClient(new PromoteHttpStatusErrorsPipelineTransport());
+#pragma warning disable OPENAI001 // Responses API is experimental
             IChatClient chatClient = azureOpenAIClient.GetResponsesClient().AsIChatClient("demo");
-            #pragma warning restore OPENAI001
+#pragma warning restore OPENAI001
             //
             var container = AIExtensionsContainerDesktop.Default;
             container.RegisterChatClient(chatClient);
@@ -68,46 +71,6 @@ namespace DevExpress.AI.ReportDesigner.Demo {
             Application.Run(new ReportDesignerForm());
         }
         //
-        static string AzureOpenAIEndpoint {
-            get {
-                string azureOpenAIEndpoint = GetEnvironmentVariable("AZURE_OPENAI_ENDPOINT", IsDeveloperMode);
-                if(string.IsNullOrEmpty(azureOpenAIEndpoint))
-                    azureOpenAIEndpoint = "https://api.devexpress.com/demo-openai";//DevExpress proxy-server
-                return azureOpenAIEndpoint;
-            }
-        }
-        static Uri AzureOpenAIEndpointUri {
-            get {
-
-                return new Uri(AzureOpenAIEndpoint);
-            }
-        }
-        static string AzureOpenAIKey {
-            get {
-                string azureOpenAIKey = GetEnvironmentVariable("AZURE_OPENAI_API_KEY", IsDeveloperMode);
-                if(string.IsNullOrEmpty(azureOpenAIKey))
-                    azureOpenAIKey = "DEMO";//Demo key
-                return azureOpenAIKey;
-            }
-        }
-        static System.ClientModel.ApiKeyCredential AzureOpenAIKeyCredentials {
-            get { return new System.ClientModel.ApiKeyCredential(AzureOpenAIKey); }
-        }
-        static bool IsDeveloperMode {
-            get {
-                return string.Equals(AssemblyInfo.Version, $"{AssemblyInfo.VersionShort}.0.0", StringComparison.InvariantCultureIgnoreCase);
-            }
-        }
-        static string GetEnvironmentVariable(string variableName, bool allowSetNewEnvironmentVariable = false) {
-            string environmentVariable = SafeEnvironment.GetEnvironmentVariable(variableName, EnvironmentVariableTarget.User);
-            if(string.IsNullOrEmpty(environmentVariable) && allowSetNewEnvironmentVariable) {
-                environmentVariable = XtraInputBox.Show($"Please enter {variableName} variable.", variableName, string.Empty);
-                if(string.IsNullOrEmpty(environmentVariable))
-                    Application.Exit();
-                SafeEnvironment.SetEnvironmentVariable(variableName, environmentVariable, EnvironmentVariableTarget.User);
-            }
-            return environmentVariable;
-        }
 
         #region inner classes
         class PromoteHttpStatusErrorsPipelineTransport : HttpClientPipelineTransport {

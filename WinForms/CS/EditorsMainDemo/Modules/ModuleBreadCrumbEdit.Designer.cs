@@ -24,7 +24,6 @@
         /// </summary>
         private void InitializeComponent() {
             this.components = new System.ComponentModel.Container();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ModuleBreadCrumbEdit));
             DevExpress.XtraEditors.BreadCrumbNode breadCrumbNode1 = new DevExpress.XtraEditors.BreadCrumbNode();
             DevExpress.XtraEditors.BreadCrumbNode breadCrumbNode2 = new DevExpress.XtraEditors.BreadCrumbNode();
             DevExpress.XtraLayout.ColumnDefinition columnDefinition1 = new DevExpress.XtraLayout.ColumnDefinition();
@@ -188,11 +187,11 @@
             // 
             // svgImageCollection1
             // 
-            this.svgImageCollection1.Add("Folder", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Folder"))));
-            this.svgImageCollection1.Add("GrayFolder", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.GrayFolder"))));
-            this.svgImageCollection1.Add("CheckBox", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.CheckBox"))));
-            this.svgImageCollection1.Add("Action_Delete", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Action_Delete"))));
-            this.svgImageCollection1.Add("Settings", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Settings"))));
+            this.svgImageCollection1.Add("Folder", "windemoicons/editorsmaindemo/editorsmaindemo_folder");
+            this.svgImageCollection1.Add("GrayFolder", "windemoicons/editorsmaindemo/editorsmaindemo_grayfolder");
+            this.svgImageCollection1.Add("CheckBox", "content/checkbox");
+            this.svgImageCollection1.Add("Action_Delete", "outlook%20inspired/delete");
+            this.svgImageCollection1.Add("Settings", "dashboards/scatterchartlabeloptions");
             // 
             // ceShowRootGlyph
             // 
@@ -348,7 +347,7 @@
             // 
             // layoutControlGroup3
             // 
-            this.layoutControlGroup3.CaptionImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("layoutControlGroup3.CaptionImageOptions.SvgImage")));
+            this.layoutControlGroup3.CaptionImageOptions.ImageUri.Uri = "windemoicons/windemo_order_id";
             this.layoutControlGroup3.CaptionImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.layoutControlGroup3.Items.AddRange(new DevExpress.XtraLayout.BaseLayoutItem[] {
             this.layoutControlItem3,

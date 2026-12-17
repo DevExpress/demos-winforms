@@ -21,7 +21,6 @@ Namespace DevExpress.XtraSpreadsheet.Demos
 
         Private Overloads Sub InitializeComponent()
             Me.components = New System.ComponentModel.Container()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.XtraSpreadsheet.Demos.CustomTooltipModule))
             Me.toolTipController1 = New DevExpress.Utils.ToolTipController(Me.components)
             Me.nwindDataSet = New DevExpress.XtraSpreadsheet.Demos.nwindDataSet()
             Me.employeesTableAdapter = New DevExpress.XtraSpreadsheet.Demos.nwindDataSetTableAdapters.EmployeesTableAdapter()

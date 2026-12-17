@@ -211,16 +211,16 @@ Namespace DevExpress.XtraGrid.Demos
             ' 
             ' svgImageCollection1
             ' 
-            Me.svgImageCollection1.Add("shorttime", CType((resources.GetObject("svgImageCollection1.shorttime")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Design", CType((resources.GetObject("svgImageCollection1.Design")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Mail", CType((resources.GetObject("svgImageCollection1.Mail")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Pie", CType((resources.GetObject("svgImageCollection1.Pie")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Actions_32x32_Home", CType((resources.GetObject("svgImageCollection1.Actions_32x32_Home")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Tag", CType((resources.GetObject("svgImageCollection1.Tag")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("PersonalID", CType((resources.GetObject("svgImageCollection1.PersonalID")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Database", CType((resources.GetObject("svgImageCollection1.Database")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("task", CType((resources.GetObject("svgImageCollection1.task")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Video", CType((resources.GetObject("svgImageCollection1.Video")), DevExpress.Utils.Svg.SvgImage))
+            Me.svgImageCollection1.Add("shorttime", "windemoicons/windemo_shorttime")
+            Me.svgImageCollection1.Add("Design", "windemoicons/windemo_design")
+            Me.svgImageCollection1.Add("Mail", "windemoicons/windemo_contactus")
+            Me.svgImageCollection1.Add("Pie", "business%20objects/bo_dashboard")
+            Me.svgImageCollection1.Add("Actions_32x32_Home", "business%20objects/bo_address")
+            Me.svgImageCollection1.Add("Tag", "windemoicons/windemo_tag")
+            Me.svgImageCollection1.Add("PersonalID", "icon%20builder/security_personalid")
+            Me.svgImageCollection1.Add("Database", "icon%20builder/actions_database")
+            Me.svgImageCollection1.Add("task", "windemoicons/windemo_task")
+            Me.svgImageCollection1.Add("Video", "windemoicons/windemo_video")
             ' 
             ' repositoryItemMRUEdit
             ' 
@@ -240,7 +240,7 @@ Namespace DevExpress.XtraGrid.Demos
             ' repositoryItemPictureEdit
             ' 
             Me.repositoryItemPictureEdit.BorderStyle = DevExpress.XtraEditors.Controls.BorderStyles.NoBorder
-            Me.repositoryItemPictureEdit.ErrorImageOptions.SvgImage = CType((resources.GetObject("repositoryItemPictureEdit.ErrorImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.repositoryItemPictureEdit.ErrorImageOptions.ImageUri.Uri = "icon%20builder/actions_deletecircled"
             Me.repositoryItemPictureEdit.Name = "repositoryItemPictureEdit"
             ' 
             ' repositoryItemMemoEdit

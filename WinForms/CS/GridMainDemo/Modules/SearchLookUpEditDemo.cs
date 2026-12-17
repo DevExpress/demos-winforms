@@ -152,6 +152,11 @@ namespace DevExpress.XtraGrid.Demos {
                 edit.Image = DemoHelper.CategorySvgImages.GetImage(Convert.ToInt32(row["CategoryID"]) - 1, DemoHelper.CategorySvgImages.ScaledImageSize);
             }
         }
+        protected override void OnLookAndFeelChanged() {
+            base.OnLookAndFeelChanged();
+            if(searchLookUpEdit1 != null && searchLookUpEdit1.Image != null)
+                searchLookUpEdit1_EditValueChanged(searchLookUpEdit1, EventArgs.Empty);
+        }
         void searchLookUpEdit1_AddNewValue(object sender, AddNewValueEventArgs e) {
             SearchLookUpEditWithGlyph edit = sender as SearchLookUpEditWithGlyph;
             DataTable dt = edit.Properties.DataSource as DataTable;

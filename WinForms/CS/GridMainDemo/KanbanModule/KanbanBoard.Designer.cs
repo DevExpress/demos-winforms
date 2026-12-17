@@ -24,7 +24,6 @@
         /// </summary>
         private void InitializeComponent() {
             DevExpress.Utils.SimpleContextButton simpleContextButton1 = new DevExpress.Utils.SimpleContextButton();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(KanbanBoard));
             DevExpress.XtraEditors.TableLayout.TableRowDefinition tableRowDefinition1 = new DevExpress.XtraEditors.TableLayout.TableRowDefinition();
             DevExpress.XtraEditors.TableLayout.TableRowDefinition tableRowDefinition2 = new DevExpress.XtraEditors.TableLayout.TableRowDefinition();
             DevExpress.XtraEditors.TableLayout.TableRowDefinition tableRowDefinition3 = new DevExpress.XtraEditors.TableLayout.TableRowDefinition();
@@ -128,7 +127,7 @@
             simpleContextButton1.AlignmentOptions.Panel = DevExpress.Utils.ContextItemPanel.Center;
             simpleContextButton1.AlignmentOptions.Position = DevExpress.Utils.ContextItemPosition.Far;
             simpleContextButton1.Id = new System.Guid("cb2e2e03-435e-4146-921e-8679c0fc7372");
-            simpleContextButton1.ImageOptionsCollection.ItemNormal.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("resource.SvgImage")));
+            simpleContextButton1.ImageOptionsCollection.ItemNormal.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_simplecontextbutton1";
             simpleContextButton1.ImageOptionsCollection.ItemNormal.SvgImageSize = new System.Drawing.Size(16, 16);
             simpleContextButton1.Name = "btnAdd";
             simpleContextButton1.ToolTip = "Add a new card";
@@ -182,7 +181,7 @@
             tileViewItemElement3.TextAlignment = DevExpress.XtraEditors.TileItemContentAlignment.MiddleCenter;
             tileViewItemElement3.TextVisible = false;
             tileViewItemElement4.ImageOptions.ImageAlignment = DevExpress.XtraEditors.TileItemContentAlignment.MiddleLeft;
-            tileViewItemElement4.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("resource.SvgImage1")));
+            tileViewItemElement4.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_tileviewitemelement4";
             tileViewItemElement4.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             tileViewItemElement4.Name = "Attachment";
             tileViewItemElement4.RowIndex = 3;
@@ -193,7 +192,7 @@
             tileViewItemElement5.AnchorElementIndex = 3;
             tileViewItemElement5.AnchorIndent = 0;
             tileViewItemElement5.ImageOptions.ImageAlignment = DevExpress.XtraEditors.TileItemContentAlignment.MiddleLeft;
-            tileViewItemElement5.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("resource.SvgImage2")));
+            tileViewItemElement5.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_tileviewitemelement5";
             tileViewItemElement5.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             tileViewItemElement5.Name = "Description";
             tileViewItemElement5.RowIndex = 3;
@@ -206,7 +205,7 @@
             tileViewItemElement6.Appearance.Normal.Options.UseFont = true;
             tileViewItemElement6.ImageOptions.ImageAlignment = DevExpress.XtraEditors.TileItemContentAlignment.MiddleLeft;
             tileViewItemElement6.ImageOptions.ImageToTextAlignment = DevExpress.XtraEditors.TileControlImageToTextAlignment.Left;
-            tileViewItemElement6.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("resource.SvgImage3")));
+            tileViewItemElement6.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_tileviewitemelement6";
             tileViewItemElement6.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             tileViewItemElement6.Name = "Progress";
             tileViewItemElement6.RowIndex = 3;

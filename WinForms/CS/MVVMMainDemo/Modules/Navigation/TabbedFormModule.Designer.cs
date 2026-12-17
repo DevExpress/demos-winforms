@@ -24,7 +24,6 @@
         /// </summary>
         private void InitializeComponent() {
             this.components = new System.ComponentModel.Container();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(TabbedFormModule));
             this.mvvmContext = new DevExpress.Utils.MVVM.MVVMContext(this.components);
             this.tabFormControl = new DevExpress.XtraBars.TabFormControl();
             this.biAccounts = new DevExpress.XtraBars.BarButtonItem();
@@ -70,21 +69,21 @@
             this.biAccounts.Caption = "Accounts";
             this.biAccounts.Id = 0;
             this.biAccounts.Name = "biAccounts";
-            this.biAccounts.ImageOptions.SvgImage = global::DevExpress.MVVM.Demos.Properties.Resources.currency;
+            this.biAccounts.ImageOptions.ImageUri.Uri = "dashboards/currency";
             // 
             // biCategories
             // 
             this.biCategories.Caption = "Categories";
             this.biCategories.Id = 1;
             this.biCategories.Name = "biCategories";
-            this.biCategories.ImageOptions.SvgImage = global::DevExpress.MVVM.Demos.Properties.Resources.pieseries;
+            this.biCategories.ImageOptions.ImageUri.Uri = "dashboards/pieseries";
             // 
             // biTransactions
             // 
             this.biTransactions.Caption = "Transactions";
             this.biTransactions.Id = 2;
             this.biTransactions.Name = "biTransactions";
-            this.biTransactions.ImageOptions.SvgImage = global::DevExpress.MVVM.Demos.Properties.Resources.Transactions;
+            this.biTransactions.ImageOptions.ImageUri.Uri = "windemoicons/mvvmmaindemo/mvvmmaindemo_transactions";
             // 
             // tabFormDefaultManager1
             // 

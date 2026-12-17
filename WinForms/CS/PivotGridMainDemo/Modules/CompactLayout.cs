@@ -11,6 +11,7 @@ namespace DevExpress.XtraPivotGrid.Demos.Modules {
         protected override bool HideCustFormWhenSwitchDemo {
             get { return true; }
         }
+        protected override int TakeScreenDelay => 2000;
         public CompactLayout() {
             CreateWaitDialog();
             InitializeComponent();

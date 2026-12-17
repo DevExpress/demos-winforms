@@ -22,7 +22,6 @@ Namespace DevExpress.XtraNavBar.Demos
         ''' </summary>
         Private Sub InitializeComponent()
             Me.components = New System.ComponentModel.Container()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.XtraNavBar.Demos.frmNavBarNavigationPane))
             Dim styleFormatCondition1 As DevExpress.XtraGrid.StyleFormatCondition = New DevExpress.XtraGrid.StyleFormatCondition()
             Me.gridColumn2 = New DevExpress.XtraGrid.Columns.GridColumn()
             Me.navBarItem5 = New DevExpress.XtraNavBar.NavBarItem()
@@ -165,7 +164,7 @@ Namespace DevExpress.XtraNavBar.Demos
             ' gridColumn2
             ' 
             Me.gridColumn2.FieldName = "Check"
-            Me.gridColumn2.ImageOptions.SvgImage = CType((resources.GetObject("gridColumn2.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.gridColumn2.ImageOptions.ImageUri.Uri = "icon%20builder/actions_check"
             Me.gridColumn2.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.gridColumn2.Name = "gridColumn2"
             Me.gridColumn2.OptionsColumn.AllowMove = False
@@ -301,25 +300,25 @@ Namespace DevExpress.XtraNavBar.Demos
             ' 
             ' svgImageCollection1
             ' 
-            Me.svgImageCollection1.Add("Mail", CType((resources.GetObject("svgImageCollection1.Mail")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Calendar", CType((resources.GetObject("svgImageCollection1.Calendar")), DevExpress.Utils.Svg.SvgImage))
+            Me.svgImageCollection1.Add("Mail", "windemoicons/windemo_contactus")
+            Me.svgImageCollection1.Add("Calendar", "windemoicons/navbarmaindemo/navbarmaindemo_calendar")
             Me.svgImageCollection1.Add("bo_contact", "image://svgimages/business objects/bo_contact.svg")
-            Me.svgImageCollection1.Add("task", CType((resources.GetObject("svgImageCollection1.task")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Notes", CType((resources.GetObject("svgImageCollection1.Notes")), DevExpress.Utils.Svg.SvgImage))
+            Me.svgImageCollection1.Add("task", "windemoicons/windemo_task")
+            Me.svgImageCollection1.Add("Notes", "windemoicons/windemo_notes")
             Me.svgImageCollection1.Add("bo_address", "image://svgimages/business objects/bo_address.svg")
-            Me.svgImageCollection1.Add("Delete", CType((resources.GetObject("svgImageCollection1.Delete")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Document Properties", CType((resources.GetObject("svgImageCollection1.Document Properties")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Draft", CType((resources.GetObject("svgImageCollection1.Draft")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("EnvelopeClose", CType((resources.GetObject("svgImageCollection1.EnvelopeClose")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("EnvelopeOpen", CType((resources.GetObject("svgImageCollection1.EnvelopeOpen")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Inbox", CType((resources.GetObject("svgImageCollection1.Inbox")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Outbox", CType((resources.GetObject("svgImageCollection1.Outbox")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Sent", CType((resources.GetObject("svgImageCollection1.Sent")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Action_New", CType((resources.GetObject("svgImageCollection1.Action_New")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Action_Open", CType((resources.GetObject("svgImageCollection1.Action_Open")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Actions_32x32_Arrow2Up", CType((resources.GetObject("svgImageCollection1.Actions_32x32_Arrow2Up")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Arrow2Down", CType((resources.GetObject("svgImageCollection1.Arrow2Down")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("journal", CType((resources.GetObject("svgImageCollection1.journal")), DevExpress.Utils.Svg.SvgImage))
+            Me.svgImageCollection1.Add("Delete", "windemoicons/navbarmaindemo/navbarmaindemo_delete")
+            Me.svgImageCollection1.Add("Document Properties", "richedit/documentproperties")
+            Me.svgImageCollection1.Add("Draft", "windemoicons/navbarmaindemo/navbarmaindemo_draft")
+            Me.svgImageCollection1.Add("EnvelopeClose", "windemoicons/windemo_contactus")
+            Me.svgImageCollection1.Add("EnvelopeOpen", "windemoicons/navbarmaindemo/navbarmaindemo_envelopeopen")
+            Me.svgImageCollection1.Add("Inbox", "windemoicons/navbarmaindemo/navbarmaindemo_navbaritem1")
+            Me.svgImageCollection1.Add("Outbox", "windemoicons/navbarmaindemo/navbarmaindemo_navbaritem2")
+            Me.svgImageCollection1.Add("Sent", "windemoicons/navbarmaindemo/navbarmaindemo_sent")
+            Me.svgImageCollection1.Add("Action_New", "dashboards/new")
+            Me.svgImageCollection1.Add("Action_Open", "xaf/action_open")
+            Me.svgImageCollection1.Add("Actions_32x32_Arrow2Up", "windemoicons/windemo_btnupto")
+            Me.svgImageCollection1.Add("Arrow2Down", "windemoicons/windemo_arrow2down")
+            Me.svgImageCollection1.Add("journal", "windemoicons/navbarmaindemo/navbarmaindemo_journal")
             ' 
             ' navBarGroup2
             ' 
@@ -449,24 +448,24 @@ Namespace DevExpress.XtraNavBar.Demos
             ' svgImageCollection2
             ' 
             Me.svgImageCollection2.ImageSize = New System.Drawing.Size(32, 32)
-            Me.svgImageCollection2.Add("Mail", CType((resources.GetObject("svgImageCollection2.Mail")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection2.Add("Calendar", CType((resources.GetObject("svgImageCollection2.Calendar")), DevExpress.Utils.Svg.SvgImage))
+            Me.svgImageCollection2.Add("Mail", "windemoicons/windemo_contactus")
+            Me.svgImageCollection2.Add("Calendar", "windemoicons/navbarmaindemo/navbarmaindemo_calendar")
             Me.svgImageCollection2.Add("bo_contact", "image://svgimages/business objects/bo_contact.svg")
-            Me.svgImageCollection2.Add("task", CType((resources.GetObject("svgImageCollection2.task")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection2.Add("Notes", CType((resources.GetObject("svgImageCollection2.Notes")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection2.Add("Delete", CType((resources.GetObject("svgImageCollection2.Delete")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection2.Add("Document Properties", CType((resources.GetObject("svgImageCollection2.Document Properties")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection2.Add("Draft", CType((resources.GetObject("svgImageCollection2.Draft")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection2.Add("EnvelopeClose", CType((resources.GetObject("svgImageCollection2.EnvelopeClose")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection2.Add("EnvelopeOpen", CType((resources.GetObject("svgImageCollection2.EnvelopeOpen")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection2.Add("Inbox", CType((resources.GetObject("svgImageCollection2.Inbox")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection2.Add("Outbox", CType((resources.GetObject("svgImageCollection2.Outbox")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection2.Add("Sent", CType((resources.GetObject("svgImageCollection2.Sent")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection2.Add("Action_New", CType((resources.GetObject("svgImageCollection2.Action_New")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection2.Add("Action_Open", CType((resources.GetObject("svgImageCollection2.Action_Open")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection2.Add("Actions_32x32_Arrow2Up", CType((resources.GetObject("svgImageCollection2.Actions_32x32_Arrow2Up")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection2.Add("Arrow2Down", CType((resources.GetObject("svgImageCollection2.Arrow2Down")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection2.Add("journal", CType((resources.GetObject("svgImageCollection2.journal")), DevExpress.Utils.Svg.SvgImage))
+            Me.svgImageCollection2.Add("task", "windemoicons/windemo_task")
+            Me.svgImageCollection2.Add("Notes", "windemoicons/windemo_notes")
+            Me.svgImageCollection2.Add("Delete", "windemoicons/navbarmaindemo/navbarmaindemo_delete")
+            Me.svgImageCollection2.Add("Document Properties", "richedit/documentproperties")
+            Me.svgImageCollection2.Add("Draft", "windemoicons/navbarmaindemo/navbarmaindemo_draft")
+            Me.svgImageCollection2.Add("EnvelopeClose", "windemoicons/windemo_contactus")
+            Me.svgImageCollection2.Add("EnvelopeOpen", "windemoicons/navbarmaindemo/navbarmaindemo_envelopeopen")
+            Me.svgImageCollection2.Add("Inbox", "windemoicons/navbarmaindemo/navbarmaindemo_navbaritem1")
+            Me.svgImageCollection2.Add("Outbox", "windemoicons/navbarmaindemo/navbarmaindemo_navbaritem2")
+            Me.svgImageCollection2.Add("Sent", "windemoicons/navbarmaindemo/navbarmaindemo_sent")
+            Me.svgImageCollection2.Add("Action_New", "dashboards/new")
+            Me.svgImageCollection2.Add("Action_Open", "xaf/action_open")
+            Me.svgImageCollection2.Add("Actions_32x32_Arrow2Up", "windemoicons/windemo_btnupto")
+            Me.svgImageCollection2.Add("Arrow2Down", "windemoicons/windemo_arrow2down")
+            Me.svgImageCollection2.Add("journal", "windemoicons/navbarmaindemo/navbarmaindemo_journal")
             ' 
             ' pnlJournal
             ' 
@@ -783,7 +782,7 @@ Namespace DevExpress.XtraNavBar.Demos
             ' 
             Me.gridColumn1.ColumnEdit = Me.repositoryItemImageComboBox1
             Me.gridColumn1.FieldName = "Image"
-            Me.gridColumn1.ImageOptions.SvgImage = CType((resources.GetObject("gridColumn1.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.gridColumn1.ImageOptions.ImageUri.Uri = "actions/new"
             Me.gridColumn1.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.gridColumn1.Name = "gridColumn1"
             Me.gridColumn1.OptionsColumn.AllowEdit = False

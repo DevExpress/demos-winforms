@@ -1,4 +1,5 @@
 using System;
+using System.ComponentModel;
 using DevExpress.DevAV.ViewModels;
 using DevExpress.XtraEditors;
 using DevExpress.XtraMap;
@@ -51,7 +52,7 @@ namespace DevExpress.DevAV.Views {
         public void SetViewModel(MapViewModel viewModel) {
             mvvmContext.SetViewModel(typeof(MapViewModel), viewModel);
         }
-
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public Func<MapItemModel, DevExpress.XtraMap.MapItem> MapTemplate { get; set; }
     }
 }

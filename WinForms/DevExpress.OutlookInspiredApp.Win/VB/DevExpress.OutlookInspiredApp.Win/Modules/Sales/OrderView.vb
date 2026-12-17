@@ -5,7 +5,6 @@ Imports DevExpress.XtraRichEdit
 Imports DevExpress.XtraBars
 Imports DevExpress.XtraRichEdit.API.Native
 Imports System.ComponentModel
-Imports DevExpress.DevAV.Common.Utils
 
 Namespace DevExpress.DevAV.Modules
 
@@ -24,7 +23,6 @@ Namespace DevExpress.DevAV.Modules
             AddHandler ViewModel.EntityChanged, AddressOf ViewModel_EntityChanged
             AddHandler richEditControl.ZoomChanged, AddressOf richEditControl_ZoomChanged
             AddHandler richEditControl.CalculateDocumentVariable, AddressOf documentServer_CalculateDocumentVariable
-            SwapFluentIcons(Me)
         End Sub
 
         Protected Overrides Sub OnMVVMContextReleasing()

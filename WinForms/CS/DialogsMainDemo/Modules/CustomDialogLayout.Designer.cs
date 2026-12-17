@@ -127,7 +127,7 @@ namespace DevExpress.XtraDialogs.Demos  {
             // 
             this.btnBack.AutoSize = true;
             this.toolbarPanel.SetColumn(this.btnBack, 0);
-            this.btnBack.ImageOptions.SvgImage = global::DevExpress.XtraDialogs.Demos.Properties.Resources.navigateBack;
+            this.btnBack.ImageOptions.ImageUri.Uri = "icon%20builder/actions_arrow4left";
             this.btnBack.ImageOptions.SvgImageSize = new System.Drawing.Size(24, 24);
             this.btnBack.Location = new System.Drawing.Point(0, 1);
             this.btnBack.Margin = new System.Windows.Forms.Padding(0);
@@ -155,7 +155,7 @@ namespace DevExpress.XtraDialogs.Demos  {
             // 
             this.btnForward.AutoSize = true;
             this.toolbarPanel.SetColumn(this.btnForward, 1);
-            this.btnForward.ImageOptions.SvgImage = global::DevExpress.XtraDialogs.Demos.Properties.Resources.navigateForward;
+            this.btnForward.ImageOptions.ImageUri.Uri = "icon%20builder/actions_arrow4right";
             this.btnForward.ImageOptions.SvgImageSize = new System.Drawing.Size(24, 24);
             this.btnForward.Location = new System.Drawing.Point(30, 1);
             this.btnForward.Margin = new System.Windows.Forms.Padding(0);
@@ -171,7 +171,7 @@ namespace DevExpress.XtraDialogs.Demos  {
             // 
             this.btnUp.AutoSize = true;
             this.toolbarPanel.SetColumn(this.btnUp, 2);
-            this.btnUp.ImageOptions.SvgImage = global::DevExpress.XtraDialogs.Demos.Properties.Resources.navigateUp;
+            this.btnUp.ImageOptions.ImageUri.Uri = "icon%20builder/actions_arrow4up";
             this.btnUp.ImageOptions.SvgImageSize = new System.Drawing.Size(24, 24);
             this.btnUp.Location = new System.Drawing.Point(60, 1);
             this.btnUp.Margin = new System.Windows.Forms.Padding(0);

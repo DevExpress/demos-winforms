@@ -19,7 +19,6 @@ Namespace DevExpress.XtraCharts.Demos
         ''' </summary>
         Private Overloads Sub InitializeComponent()
             Me.components = New System.ComponentModel.Container()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.XtraCharts.Demos.GanttViewsDemo))
             Dim ganttDiagram1 As DevExpress.XtraCharts.GanttDiagram = New DevExpress.XtraCharts.GanttDiagram()
             Dim constantLine1 As DevExpress.XtraCharts.ConstantLine = New DevExpress.XtraCharts.ConstantLine()
             Dim series1 As DevExpress.XtraCharts.Series = New DevExpress.XtraCharts.Series()
@@ -151,8 +150,7 @@ Namespace DevExpress.XtraCharts.Demos
             Me.documentGantt.ControlName = "dockPanelGantt"
             Me.documentGantt.FloatLocation = New System.Drawing.Point(0, 0)
             Me.documentGantt.FloatSize = New System.Drawing.Size(200, 200)
-            Me.documentGantt.ImageOptions.SvgImage = CType((resources.GetObject("documentGantt.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
-            Me.documentGantt.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
+            Me.documentGantt.ImageOptions.ImageUri.Uri = "chart/charttype_gantt"
             Me.documentGantt.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.[False]
             Me.documentGantt.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.[True]
             Me.documentGantt.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.[False]
@@ -163,8 +161,7 @@ Namespace DevExpress.XtraCharts.Demos
             Me.documentGanttSideBySide.ControlName = "dockPanelGanttSideBySide"
             Me.documentGanttSideBySide.FloatLocation = New System.Drawing.Point(0, 0)
             Me.documentGanttSideBySide.FloatSize = New System.Drawing.Size(200, 200)
-            Me.documentGanttSideBySide.ImageOptions.SvgImage = CType((resources.GetObject("documentGanttSideBySide.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
-            Me.documentGanttSideBySide.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
+            Me.documentGanttSideBySide.ImageOptions.ImageUri.Uri = "chart/charttype_sidebysidegantt"
             Me.documentGanttSideBySide.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.[False]
             Me.documentGanttSideBySide.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.[True]
             Me.documentGanttSideBySide.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.[False]

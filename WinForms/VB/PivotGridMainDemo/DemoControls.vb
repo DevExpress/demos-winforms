@@ -8,7 +8,6 @@ Imports DevExpress.Internal
 Imports DevExpress.LookAndFeel
 Imports DevExpress.Skins
 Imports DevExpress.Utils
-Imports DevExpress.Utils.Svg
 Imports DevExpress.XtraBars
 Imports DevExpress.XtraBars.Ribbon
 Imports DevExpress.XtraEditors
@@ -127,15 +126,15 @@ Namespace DevExpress.XtraPivotGrid.Demos
                 If imlCategory Is Nothing Then
                     Dim _svgImageCollection As SvgImageCollection = New SvgImageCollection()
                     Dim assembly = GetType(TutorialControl).Assembly
-                    _svgImageCollection.Add(SvgImage.FromStream(ResourceImageHelperCore.FindStream("DevExpress.XtraPivotGrid.Demos.Resources.beverages.svg", assembly)))
-                    _svgImageCollection.Add(SvgImage.FromStream(ResourceImageHelperCore.FindStream("DevExpress.XtraPivotGrid.Demos.Resources.condiments.svg", assembly)))
-                    _svgImageCollection.Add(SvgImage.FromStream(ResourceImageHelperCore.FindStream("DevExpress.XtraPivotGrid.Demos.Resources.confections.svg", assembly)))
-                    _svgImageCollection.Add(SvgImage.FromStream(ResourceImageHelperCore.FindStream("DevExpress.XtraPivotGrid.Demos.Resources.dairyProduct.svg", assembly)))
-                    _svgImageCollection.Add(SvgImage.FromStream(ResourceImageHelperCore.FindStream("DevExpress.XtraPivotGrid.Demos.Resources.grainsCereals.svg", assembly)))
-                    _svgImageCollection.Add(SvgImage.FromStream(ResourceImageHelperCore.FindStream("DevExpress.XtraPivotGrid.Demos.Resources.meatPoultry.svg", assembly)))
-                    _svgImageCollection.Add(SvgImage.FromStream(ResourceImageHelperCore.FindStream("DevExpress.XtraPivotGrid.Demos.Resources.produce.svg", assembly)))
-                    _svgImageCollection.Add(SvgImage.FromStream(ResourceImageHelperCore.FindStream("DevExpress.XtraPivotGrid.Demos.Resources.seafood.svg", assembly)))
-                    _svgImageCollection.Add(SvgImage.FromStream(ResourceImageHelperCore.FindStream("DevExpress.XtraPivotGrid.Demos.Resources.sum.svg", assembly)))
+                    _svgImageCollection.Add("beverages", "windemoicons/windemo_beverages")
+                    _svgImageCollection.Add("condiments", "windemoicons/windemo_condiments")
+                    _svgImageCollection.Add("confections", "windemoicons/windemo_confections")
+                    _svgImageCollection.Add("dairyProduct", "windemoicons/windemo_dairyproduct")
+                    _svgImageCollection.Add("grainsCereals", "windemoicons/windemo_grains_cereals")
+                    _svgImageCollection.Add("meatPoultry", "windemoicons/windemo_meatpoultry")
+                    _svgImageCollection.Add("produce", "windemoicons/windemo_produce")
+                    _svgImageCollection.Add("seafood", "windemoicons/windemo_seafood")
+                    _svgImageCollection.Add("sum", "data/summary")
                     imlCategory = _svgImageCollection
                 End If
 
@@ -148,11 +147,11 @@ Namespace DevExpress.XtraPivotGrid.Demos
                 If imlHeaders Is Nothing Then
                     Dim assembly = GetType(TutorialControl).Assembly
                     Dim _svgImageCollection As SvgImageCollection = New SvgImageCollection()
-                    _svgImageCollection.Add(SvgImage.FromStream(ResourceImageHelperCore.FindStream("DevExpress.XtraPivotGrid.Demos.Resources.user.svg", assembly)))
-                    _svgImageCollection.Add(SvgImage.FromStream(ResourceImageHelperCore.FindStream("DevExpress.XtraPivotGrid.Demos.Resources.order_id.svg", assembly)))
-                    _svgImageCollection.Add(SvgImage.FromStream(ResourceImageHelperCore.FindStream("DevExpress.XtraPivotGrid.Demos.Resources.personalID.svg", assembly)))
-                    _svgImageCollection.Add(SvgImage.FromStream(ResourceImageHelperCore.FindStream("DevExpress.XtraPivotGrid.Demos.Resources.productSales.svg", assembly)))
-                    _svgImageCollection.Add(SvgImage.FromStream(ResourceImageHelperCore.FindStream("DevExpress.XtraPivotGrid.Demos.Resources.sum.svg", assembly)))
+                    _svgImageCollection.Add("user", "icon%20builder/actions_user")
+                    _svgImageCollection.Add("order_id", "windemoicons/windemo_order_id")
+                    _svgImageCollection.Add("personalID", "icon%20builder/security_personalid")
+                    _svgImageCollection.Add("productSales", "windemoicons/pivotgridmaindemo/pivotgridmaindemo_productsales")
+                    _svgImageCollection.Add("sum", "data/summary")
                     imlHeaders = _svgImageCollection
                 End If
 
@@ -274,7 +273,13 @@ Namespace DevExpress.XtraPivotGrid.Demos
                 If Not String.IsNullOrEmpty(dbFileName) Then
                     SetWaitDialogCaption(String.Format("Loading {0}...", tableName))
                     nwindDS = New DataSet()
-                    nwindDS.ReadXml(dbFileName)
+                    ' The file declares Discount as float. Load it as decimal to keep money calculations exact.
+                    nwindDS.ReadXmlSchema(dbFileName)
+                    For Each table As DataTable In nwindDS.Tables
+                        If table.Columns.Contains("Discount") Then table.Columns("Discount").DataType = GetType(Decimal)
+                    Next
+
+                    nwindDS.ReadXml(dbFileName, XmlReadMode.IgnoreSchema)
                 Else
                     Return Nothing
                 End If

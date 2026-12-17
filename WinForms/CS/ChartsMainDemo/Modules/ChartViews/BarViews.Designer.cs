@@ -17,7 +17,6 @@
         /// </summary>
         private void InitializeComponent() {
             this.components = new System.ComponentModel.Container();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(BarViewsDemo));
             DevExpress.XtraCharts.XYDiagram xyDiagram1 = new DevExpress.XtraCharts.XYDiagram();
             DevExpress.XtraCharts.SideBySideBarSeriesLabel sideBySideBarSeriesLabel1 = new DevExpress.XtraCharts.SideBySideBarSeriesLabel();
             DevExpress.XtraCharts.ChartTitle chartTitle1 = new DevExpress.XtraCharts.ChartTitle();
@@ -243,8 +242,7 @@
             this.documentBar.ControlName = "dockPanelBar";
             this.documentBar.FloatLocation = new System.Drawing.Point(0, 0);
             this.documentBar.FloatSize = new System.Drawing.Size(200, 200);
-            this.documentBar.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("documentBar.ImageOptions.SvgImage")));
-            this.documentBar.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
+            this.documentBar.ImageOptions.ImageUri.Uri = "chart/charttype_bar";
             this.documentBar.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.False;
             this.documentBar.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.True;
             this.documentBar.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.False;
@@ -255,8 +253,7 @@
             this.documentStackedBar.ControlName = "dockPanelStackedBar";
             this.documentStackedBar.FloatLocation = new System.Drawing.Point(0, 0);
             this.documentStackedBar.FloatSize = new System.Drawing.Size(200, 200);
-            this.documentStackedBar.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("documentStackedBar.ImageOptions.SvgImage")));
-            this.documentStackedBar.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
+            this.documentStackedBar.ImageOptions.ImageUri.Uri = "chart/charttype_barstacked";
             this.documentStackedBar.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.False;
             this.documentStackedBar.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.True;
             this.documentStackedBar.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.False;
@@ -267,8 +264,7 @@
             this.documentFullStackedBar.ControlName = "dockPanelFullStackedBar";
             this.documentFullStackedBar.FloatLocation = new System.Drawing.Point(156, 126);
             this.documentFullStackedBar.FloatSize = new System.Drawing.Size(200, 200);
-            this.documentFullStackedBar.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("documentFullStackedBar.ImageOptions.SvgImage")));
-            this.documentFullStackedBar.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
+            this.documentFullStackedBar.ImageOptions.ImageUri.Uri = "chart/charttype_barstacked100";
             this.documentFullStackedBar.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.False;
             this.documentFullStackedBar.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.True;
             this.documentFullStackedBar.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.False;
@@ -279,8 +275,7 @@
             this.documentStackedBarSideBySide.ControlName = "dockPanelStackedBarSideBySide";
             this.documentStackedBarSideBySide.FloatLocation = new System.Drawing.Point(0, 0);
             this.documentStackedBarSideBySide.FloatSize = new System.Drawing.Size(200, 200);
-            this.documentStackedBarSideBySide.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("documentStackedBarSideBySide.ImageOptions.SvgImage")));
-            this.documentStackedBarSideBySide.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
+            this.documentStackedBarSideBySide.ImageOptions.ImageUri.Uri = "chart/charttype_sidebysidebarstacked";
             this.documentStackedBarSideBySide.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.False;
             this.documentStackedBarSideBySide.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.True;
             this.documentStackedBarSideBySide.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.False;
@@ -291,8 +286,7 @@
             this.documentFullStackedBarSideBySide.ControlName = "dockPanelFullStackedBarSideBySide";
             this.documentFullStackedBarSideBySide.FloatLocation = new System.Drawing.Point(0, 0);
             this.documentFullStackedBarSideBySide.FloatSize = new System.Drawing.Size(200, 200);
-            this.documentFullStackedBarSideBySide.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("documentFullStackedBarSideBySide.ImageOptions.SvgImage")));
-            this.documentFullStackedBarSideBySide.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
+            this.documentFullStackedBarSideBySide.ImageOptions.ImageUri.Uri = "chart/charttype_sidebysidebarstacked100";
             this.documentFullStackedBarSideBySide.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.False;
             this.documentFullStackedBarSideBySide.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.True;
             this.documentFullStackedBarSideBySide.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.False;
@@ -303,8 +297,7 @@
             this.documentRangeBar.ControlName = "dockPanelRangeBar";
             this.documentRangeBar.FloatLocation = new System.Drawing.Point(0, 0);
             this.documentRangeBar.FloatSize = new System.Drawing.Size(200, 200);
-            this.documentRangeBar.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("documentRangeBar.ImageOptions.SvgImage")));
-            this.documentRangeBar.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
+            this.documentRangeBar.ImageOptions.ImageUri.Uri = "chart/charttype_rangebar";
             this.documentRangeBar.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.False;
             this.documentRangeBar.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.True;
             this.documentRangeBar.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.False;
@@ -315,8 +308,7 @@
             this.documentRangeBarSideBySide.ControlName = "dockPanelRangeBarSideBySide";
             this.documentRangeBarSideBySide.FloatLocation = new System.Drawing.Point(0, 0);
             this.documentRangeBarSideBySide.FloatSize = new System.Drawing.Size(200, 200);
-            this.documentRangeBarSideBySide.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("documentRangeBarSideBySide.ImageOptions.SvgImage")));
-            this.documentRangeBarSideBySide.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
+            this.documentRangeBarSideBySide.ImageOptions.ImageUri.Uri = "chart/charttype_sidebysiderangebar";
             this.documentRangeBarSideBySide.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.False;
             this.documentRangeBarSideBySide.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.True;
             this.documentRangeBarSideBySide.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.False;

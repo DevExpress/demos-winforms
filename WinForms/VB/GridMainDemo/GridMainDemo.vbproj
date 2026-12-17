@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?><Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" DefaultTargets="Build" ToolsVersion="16.0">
+﻿<?xml version="1.0" encoding="utf-8"?><Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003" DefaultTargets="Build" ToolsVersion="18.0">
   <Target Name="EmbedCodeExampleResources" BeforeTargets="PrepareForBuild">
     <ItemGroup>
       <EmbeddedResource Include="$(MSBuildProjectDirectory)\CodeExamples\*.*" />
@@ -18,7 +18,7 @@
     </RootNamespace>
     <BaseIntermediateOutputPath>obj_netFW</BaseIntermediateOutputPath>
     <DoNotCopyLocalIfInGac>true</DoNotCopyLocalIfInGac>
-    <ConvertToNet8Windows />
+    <ConvertToNet10Windows />
     <PlatformTarget>AnyCPU</PlatformTarget>
     <Prefer32Bit>true</Prefer32Bit>
     <ResolveAssemblyWarnOrErrorOnTargetArchitectureMismatch>None</ResolveAssemblyWarnOrErrorOnTargetArchitectureMismatch>
@@ -60,159 +60,159 @@
     <Reference Include="Accessibility">
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Data.v26.1">
+    <Reference Include="DevExpress.Data.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.DataAccess.v26.1.UI">
+    <Reference Include="DevExpress.DataAccess.v26.2.UI">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.DevAV.v26.1.Data">
+    <Reference Include="DevExpress.DevAV.v26.2.Data">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Docs.v26.1">
+    <Reference Include="DevExpress.Docs.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Images.v26.1">
+    <Reference Include="DevExpress.Images.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Map.v26.1.Core">
+    <Reference Include="DevExpress.Map.v26.2.Core">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Mvvm.v26.1">
+    <Reference Include="DevExpress.Mvvm.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.RichEdit.v26.1.Core">
+    <Reference Include="DevExpress.RichEdit.v26.2.Core">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Sparkline.v26.1.Core">
+    <Reference Include="DevExpress.Sparkline.v26.2.Core">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.BonusSkins.v26.1">
+    <Reference Include="DevExpress.BonusSkins.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Charts.v26.1.Core">
+    <Reference Include="DevExpress.Charts.v26.2.Core">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Data.Desktop.v26.1">
+    <Reference Include="DevExpress.Data.Desktop.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Drawing.v26.1">
+    <Reference Include="DevExpress.Drawing.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Printing.v26.1.Core">
+    <Reference Include="DevExpress.Printing.v26.2.Core">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Spreadsheet.v26.1.Core">
+    <Reference Include="DevExpress.Spreadsheet.v26.2.Core">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Tutorials.v26.1">
+    <Reference Include="DevExpress.Tutorials.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Utils.v26.1">
+    <Reference Include="DevExpress.Utils.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Xpo.v26.1">
+    <Reference Include="DevExpress.Xpo.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraBars.v26.1">
+    <Reference Include="DevExpress.XtraBars.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.DemoData.v26.1">
+    <Reference Include="DevExpress.DemoData.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraCharts.v26.1.Wizard">
+    <Reference Include="DevExpress.XtraCharts.v26.2.Wizard">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraCharts.v26.1">
+    <Reference Include="DevExpress.XtraCharts.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraCharts.v26.1.UI">
+    <Reference Include="DevExpress.XtraCharts.v26.2.UI">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraEditors.v26.1">
+    <Reference Include="DevExpress.XtraEditors.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraGauges.v26.1.Core">
+    <Reference Include="DevExpress.XtraGauges.v26.2.Core">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraGauges.v26.1.Win">
+    <Reference Include="DevExpress.XtraGauges.v26.2.Win">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraMap.v26.1">
+    <Reference Include="DevExpress.XtraMap.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraPrinting.v26.1">
+    <Reference Include="DevExpress.XtraPrinting.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraGrid.v26.1">
+    <Reference Include="DevExpress.XtraGrid.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraLayout.v26.1">
+    <Reference Include="DevExpress.XtraLayout.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraNavBar.v26.1">
+    <Reference Include="DevExpress.XtraNavBar.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.Office.v26.1.Core">
+    <Reference Include="DevExpress.Office.v26.2.Core">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.RichEdit.v26.1.Core">
+    <Reference Include="DevExpress.RichEdit.v26.2.Core">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraReports.v26.1">
+    <Reference Include="DevExpress.XtraReports.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraReports.v26.1.Extensions">
+    <Reference Include="DevExpress.XtraReports.v26.2.Extensions">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraRichEdit.v26.1">
+    <Reference Include="DevExpress.XtraRichEdit.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraSpreadsheet.v26.1">
+    <Reference Include="DevExpress.XtraSpreadsheet.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraTreeList.v26.1">
+    <Reference Include="DevExpress.XtraTreeList.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
-    <Reference Include="DevExpress.XtraVerticalGrid.v26.1">
+    <Reference Include="DevExpress.XtraVerticalGrid.v26.2">
       <HintPath></HintPath>
       <Private>False</Private>
     </Reference>
@@ -555,6 +555,12 @@
     <Compile Include="Modules\FindFilter.Designer.vb">
       <DependentUpon>FindFilter.vb</DependentUpon>
     </Compile>
+    <Compile Include="Modules\DateTimeOffsetValues.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Modules\DateTimeOffsetValues.Designer.vb">
+      <DependentUpon>DateTimeOffsetValues.vb</DependentUpon>
+    </Compile>
     <Compile Include="Modules\frmProduct.vb">
       <SubType>Form</SubType>
     </Compile>
@@ -858,7 +864,6 @@
     </EmbeddedResource>
     <EmbeddedResource Include="CodeInfo\GaugeEditor.xml" />
     <EmbeddedResource Include="CodeInfo\FilteringUI.xml" />
-    <EmbeddedResource Include="Images\CheckImage.svg" />
     <EmbeddedResource Include="CodeInfo\ExcelFiltering.xml" />
     <EmbeddedResource Include="CodeInfo\DragDrop.xml" />
     <EmbeddedResource Include="CodeInfo\VirtualServerMode.xml" />
@@ -866,26 +871,10 @@
     <EmbeddedResource Include="CodeInfo\DataUpdateRules.xml">
       <SubType>Designer</SubType>
     </EmbeddedResource>
-    <EmbeddedResource Include="Resources\about.svg" />
-    <EmbeddedResource Include="Resources\check.svg" />
-    <EmbeddedResource Include="Resources\close.svg" />
-    <EmbeddedResource Include="Resources\download.svg" />
-    <EmbeddedResource Include="Resources\Beverages.svg" />
-    <EmbeddedResource Include="Resources\condiments.svg" />
-    <EmbeddedResource Include="Resources\confections.svg" />
-    <EmbeddedResource Include="Resources\DairyProduct.svg" />
-    <EmbeddedResource Include="Resources\grains_cereals.svg" />
     <EmbeddedResource Include="Resources\isBlackFridayDiscount.svg" />
     <EmbeddedResource Include="Resources\Actions_Calendar.svg" />
     <Content Include="Resources\Mail.svg" />
     <Content Include="Resources\MailWithAttach.svg" />
-    <EmbeddedResource Include="Resources\starCheck.svg" />
-    <EmbeddedResource Include="Resources\starUncheck.svg" />
-    <EmbeddedResource Include="Resources\uncheck.svg" />
-    <EmbeddedResource Include="Resources\MeatPoultry.svg" />
-    <EmbeddedResource Include="Resources\produce.svg" />
-    <EmbeddedResource Include="Resources\Seafood.svg" />
-    <Content Include="Resources\Settings.svg" />
     <Content Include="Resources\VideosSmall.png" />
     <Content Include="dsNWindCategories.xsd">
       <Generator>MSDataSetGenerator</Generator>
@@ -897,43 +886,33 @@
     <Content Include="Resources\Medium.png" />
     <Content Include="Resources\List.png" />
     <Content Include="Resources\Content.png" />
-    <Content Include="Resources\CopyLarge.png" />
     <Content Include="Resources\CopyPathSmall.png" />
-    <Content Include="Resources\CopyToLarge.png" />
     <Content Include="Resources\CutSmall.png" />
     <Content Include="Resources\DeleteLarge.png" />
-    <Content Include="Resources\DesktopSmall.png" />
-    <Content Include="Resources\DocumentsSmall.png" />
-    <Content Include="Resources\DownloadsSmall.png" />
     <Content Include="Resources\EditSmall.png" />
     <Content Include="Resources\FavoritesSmall.png" />
-    <Content Include="Resources\HideSelectedItemsLarge.png" />
     <Content Include="Resources\InvertSelectionSmall.png" />
-    <Content Include="Resources\LibrarySmall.bmp" />
-    <Content Include="Resources\MoveToLarge.png" />
     <Content Include="Resources\MusicSmall.png" />
     <Content Include="Resources\NavigationPaneLarge.png" />
-    <Content Include="Resources\NewFolderSmall.png" />
-    <Content Include="Resources\NewItemSmall.png" />
     <Content Include="Resources\OpenSmall.png" />
-    <Content Include="Resources\OptionsLarge.png" />
-    <Content Include="Resources\PasteLarge.png" />
     <Content Include="Resources\PropertiesLarge.bmp" />
     <Content Include="Resources\HelpSmall.png" />
     <Content Include="Resources\properties_32x32.png" />
     <EmbeddedResource Include="CodeInfo\GridEditForm.xml" />
     <EmbeddedResource Include="CodeInfo\WebStyleColumnSelection.xml" />
-    <Content Include="Resources\RecentPlacesSmall.png" />
     <Content Include="Resources\RenameLarge.png" />
     <Content Include="Resources\sale-16x16.png" />
     <Content Include="Resources\Small.png" />
     <Content Include="Resources\Tiles.png" />
-    <Content Include="Resources\SelectedAllSmall.png" />
     <Content Include="Resources\SelectedNoneSmall.png" />
     <Content Include="Resources\Unknown-user.png" />
-    <Content Include="Resources\Forward.png" />
-    <Content Include="Resources\ReplyAll.png" />
-    <Content Include="Resources\Reply.png" />
+    <Content Include="Resources\Flags\ae.png" />
+    <Content Include="Resources\Flags\au.png" />
+    <Content Include="Resources\Flags\ca.png" />
+    <Content Include="Resources\Flags\de.png" />
+    <Content Include="Resources\Flags\gb.png" />
+    <Content Include="Resources\Flags\jp.png" />
+    <Content Include="Resources\Flags\us.png" />
     <EmbeddedResource Include="CodeInfo\TableView.xml" />
     <EmbeddedResource Include="CodeInfo\CellMerging.xml" />
     <EmbeddedResource Include="CodeInfo\CardViewControl.xml">
@@ -956,6 +935,7 @@
     <EmbeddedResource Include="CodeInfo\CustomDataSummaries.xml" />
     <EmbeddedResource Include="CodeInfo\CustomDraw.xml" />
     <EmbeddedResource Include="CodeInfo\DataSummaries.xml" />
+    <EmbeddedResource Include="CodeInfo\DateTimeOffsetValues.xml" />
     <EmbeddedResource Include="CodeInfo\FilterControl.xml" />
     <EmbeddedResource Include="CodeInfo\Filtering.xml" />
     <EmbeddedResource Include="CodeInfo\FindFilter.xml" />
@@ -1119,6 +1099,10 @@
     <EmbeddedResource Include="Modules\FindFilter.resx">
       <SubType>Designer</SubType>
       <DependentUpon>FindFilter.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Modules\DateTimeOffsetValues.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>DateTimeOffsetValues.vb</DependentUpon>
     </EmbeddedResource>
     <EmbeddedResource Include="Modules\frmProduct.resx">
       <SubType>Designer</SubType>

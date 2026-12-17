@@ -134,28 +134,28 @@
             // 
             this.bbiNew.Caption = "New";
             this.bbiNew.Id = 16;
-            this.bbiNew.ImageOptions.SvgImage = global::DevExpress.MVVM.Demos.Properties.Resources._new;
+            this.bbiNew.ImageOptions.ImageUri.Uri = "windemoicons/windemo_new";
             this.bbiNew.Name = "bbiNew";
             // 
             // bbiEdit
             // 
             this.bbiEdit.Caption = "Edit";
             this.bbiEdit.Id = 17;
-            this.bbiEdit.ImageOptions.SvgImage = global::DevExpress.MVVM.Demos.Properties.Resources.Action_Edit;
+            this.bbiEdit.ImageOptions.ImageUri.Uri = "xaf/action_edit";
             this.bbiEdit.Name = "bbiEdit";
             // 
             // bbiDelete
             // 
             this.bbiDelete.Caption = "Delete";
             this.bbiDelete.Id = 18;
-            this.bbiDelete.ImageOptions.SvgImage = global::DevExpress.MVVM.Demos.Properties.Resources.Action_Delete;
+            this.bbiDelete.ImageOptions.ImageUri.Uri = "xaf/action_delete";
             this.bbiDelete.Name = "bbiDelete";
             // 
             // bbiRefresh
             // 
             this.bbiRefresh.Caption = "Refresh";
             this.bbiRefresh.Id = 19;
-            this.bbiRefresh.ImageOptions.SvgImage = global::DevExpress.MVVM.Demos.Properties.Resources.Refresh;
+            this.bbiRefresh.ImageOptions.ImageUri.Uri = "xaf/action_refresh";
             this.bbiRefresh.Name = "bbiRefresh";
             // 
             // ribbonPageGroup2
@@ -170,7 +170,7 @@
             // 
             this.bbiPrintPreview.Caption = "Print Preview";
             this.bbiPrintPreview.Id = 14;
-            this.bbiPrintPreview.ImageOptions.SvgImage = global::DevExpress.MVVM.Demos.Properties.Resources.PrintingPreview;
+            this.bbiPrintPreview.ImageOptions.ImageUri.Uri = "xaf/action_printing_preview";
             this.bbiPrintPreview.Name = "bbiPrintPreview";
             // 
             // bsiRecordsCount

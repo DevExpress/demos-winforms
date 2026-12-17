@@ -33,8 +33,7 @@ Namespace DevExpress.DevAV.Modules
             Me.navigationContainer.SuspendLayout()
             Me.SuspendLayout()
             Me.btnNewQuote.Dock = System.Windows.Forms.DockStyle.Top
-            Me.btnNewQuote.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.btnNewQuote.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.NewOpportunities.svg?Size=16x16"
+            Me.btnNewQuote.ImageOptions.ImageUri.Uri = "icon/trend_add;Size16"
             Me.btnNewQuote.Location = New System.Drawing.Point(0, 0)
             Me.btnNewQuote.MaximumSize = New System.Drawing.Size(170, 28)
             Me.btnNewQuote.Name = "btnNewQuote"

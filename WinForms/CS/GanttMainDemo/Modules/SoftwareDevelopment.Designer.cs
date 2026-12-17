@@ -29,7 +29,6 @@ namespace DevExpress.XtraGantt.Demos {
         /// </summary>
         private void InitializeComponent() {
             this.components = new System.ComponentModel.Container();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(SoftwareDevelopment));
             this.ganttControl1 = new DevExpress.XtraGantt.GanttControl();
             this.taskNameColumn = new DevExpress.XtraTreeList.Columns.TreeListColumn();
             this.startDateColumn = new DevExpress.XtraTreeList.Columns.TreeListColumn();
@@ -184,7 +183,7 @@ namespace DevExpress.XtraGantt.Demos {
             this.constraintTypeColumn.ColumnEdit = this.repositoryItemImageComboBox1;
             this.constraintTypeColumn.FieldName = "ConstraintType";
             this.constraintTypeColumn.ImageOptions.Alignment = System.Drawing.StringAlignment.Center;
-            this.constraintTypeColumn.ImageOptions.SvgImage = global::DevExpress.XtraGantt.Demos.Properties.Resources.Constraints;
+            this.constraintTypeColumn.ImageOptions.ImageUri.Uri = "windemoicons/ganttmaindemo/ganttmaindemo_constraints";
             this.constraintTypeColumn.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.constraintTypeColumn.MaxWidth = 35;
             this.constraintTypeColumn.Name = "constraintTypeColumn";
@@ -220,14 +219,14 @@ namespace DevExpress.XtraGantt.Demos {
             // 
             // svgImageCollection1
             // 
-            this.svgImageCollection1.Add("As Soon As Possible", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.As Soon As Possible"))));
-            this.svgImageCollection1.Add("As Late As Possible", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.As Late As Possible"))));
-            this.svgImageCollection1.Add("Start No Earlier", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Start No Earlier"))));
-            this.svgImageCollection1.Add("Start No Later", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Start No Later"))));
-            this.svgImageCollection1.Add("Finish No Earlier", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Finish No Earlier"))));
-            this.svgImageCollection1.Add("Finish No Later", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Finish No Later"))));
-            this.svgImageCollection1.Add("Must Start On", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Must Start On"))));
-            this.svgImageCollection1.Add("Must Finish On", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Must Finish On"))));
+            this.svgImageCollection1.Add("As Soon As Possible", "windemoicons/ganttmaindemo/ganttmaindemo_as%20soon%20as%20possible");
+            this.svgImageCollection1.Add("As Late As Possible", "windemoicons/ganttmaindemo/ganttmaindemo_as%20late%20as%20possible");
+            this.svgImageCollection1.Add("Start No Earlier", "windemoicons/ganttmaindemo/ganttmaindemo_start%20no%20earlier");
+            this.svgImageCollection1.Add("Start No Later", "windemoicons/ganttmaindemo/ganttmaindemo_start%20no%20later");
+            this.svgImageCollection1.Add("Finish No Earlier", "windemoicons/ganttmaindemo/ganttmaindemo_finish%20no%20earlier");
+            this.svgImageCollection1.Add("Finish No Later", "windemoicons/ganttmaindemo/ganttmaindemo_finish%20no%20later");
+            this.svgImageCollection1.Add("Must Start On", "windemoicons/ganttmaindemo/ganttmaindemo_must%20start%20on");
+            this.svgImageCollection1.Add("Must Finish On", "windemoicons/ganttmaindemo/ganttmaindemo_must%20finish%20on");
             // 
             // constraintDateColumn
             // 

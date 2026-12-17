@@ -26,7 +26,6 @@ Namespace DevExpress.XtraRichEdit.Demos
         ''' </summary>
         Private Sub InitializeComponent()
             Me.components = New System.ComponentModel.Container()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.XtraRichEdit.Demos.MailMergeModule))
             Dim galleryItemGroup1 As DevExpress.XtraBars.Ribbon.GalleryItemGroup = New DevExpress.XtraBars.Ribbon.GalleryItemGroup()
             Dim superToolTip1 As DevExpress.Utils.SuperToolTip = New DevExpress.Utils.SuperToolTip()
             Dim toolTipTitleItem1 As DevExpress.Utils.ToolTipTitleItem = New DevExpress.Utils.ToolTipTitleItem()
@@ -153,7 +152,6 @@ Namespace DevExpress.XtraRichEdit.Demos
             ' stylesRibbonPageGroup1
             ' 
             Me.stylesRibbonPageGroup1.CaptionButtonVisible = DevExpress.Utils.DefaultBoolean.[True]
-            Me.stylesRibbonPageGroup1.ImageOptions.Image = CType((resources.GetObject("stylesRibbonPageGroup1.ImageOptions.Image")), System.Drawing.Image)
             Me.stylesRibbonPageGroup1.ItemLinks.Add(Me.galleryChangeStyleItem1)
             Me.stylesRibbonPageGroup1.Name = "stylesRibbonPageGroup1"
             ' 
@@ -643,9 +641,7 @@ Namespace DevExpress.XtraRichEdit.Demos
             ' 
             Me.mergeToNewDocumentItem.Caption = "Merge to New Document"
             Me.mergeToNewDocumentItem.Id = 68
-            Me.mergeToNewDocumentItem.ImageOptions.Image = CType((resources.GetObject("mergeToNewDocumentItem.ImageOptions.Image")), System.Drawing.Image)
-            Me.mergeToNewDocumentItem.ImageOptions.LargeImage = CType((resources.GetObject("mergeToNewDocumentItem.ImageOptions.LargeImage")), System.Drawing.Image)
-            Me.mergeToNewDocumentItem.ImageOptions.SvgImage = CType((resources.GetObject("mergeToNewDocumentItem.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.mergeToNewDocumentItem.ImageOptions.ImageUri.Uri = "richedit/mailmerge"
             Me.mergeToNewDocumentItem.Name = "mergeToNewDocumentItem"
             toolTipTitleItem1.Text = "Merge to New Document"
             superToolTip1.Items.Add(toolTipTitleItem1)

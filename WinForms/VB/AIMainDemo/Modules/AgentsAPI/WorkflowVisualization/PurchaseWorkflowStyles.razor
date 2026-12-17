@@ -1,0 +1,127 @@
+﻿@namespace DevExpress.AI.Demos
+
+@* The colors come from the skin (the --dxds-* variables), so the templates follow light and dark skins. *@
+<style>
+    .wfv {
+        --wfv-text: var(--dxds-color-content, #242424);
+        --wfv-text-subtle: var(--dxds-color-content-subtle, #444444);
+        --wfv-text-subtler: var(--dxds-color-content-subtler, #656565);
+        --wfv-primary: var(--dxds-color-content-primary, #0f6cbd);
+        --wfv-success: var(--dxds-color-content-success, #107c10);
+        --wfv-danger: var(--dxds-color-content-danger, #c50f1f);
+        --wfv-warning: var(--dxds-color-content-warning, #ad4100);
+        --wfv-border: var(--dxds-color-border, #cbcbcb);
+        --wfv-border-subtle: var(--dxds-color-border-subtle, #e1e1e1);
+        --wfv-bg: var(--dxds-color-bg, #ffffff);
+        --wfv-bg-block: var(--dxds-color-bg-high, #f5f5f5);
+        color: var(--wfv-text);
+        font-size: 14px;
+        line-height: 20px;
+    }
+
+    .wfv-block { background: var(--wfv-bg-block); border-radius: 8px; padding: 12px 12px 2px; min-width: 300px; }
+    .wfv-divider { display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--wfv-text-subtler); margin-bottom: 10px; }
+    .wfv-divider::before, .wfv-divider::after { content: ""; flex: 1; height: 1px; background: var(--wfv-border); }
+    .wfv-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 12px; }
+    .wfv-title { font-weight: 600; }
+    .wfv-status { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; white-space: nowrap; }
+    .wfv-status::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
+    .wfv-status.running, .wfv-status.muted { color: var(--wfv-text-subtler); }
+    .wfv-status.input { color: var(--wfv-primary); }
+    .wfv-status.paused { color: var(--wfv-warning); }
+    .wfv-status.done { color: var(--wfv-success); }
+    .wfv-status.failed { color: var(--wfv-danger); }
+    .wfv-error { color: var(--wfv-danger); font-size: 12px; margin-bottom: 8px; }
+
+    .wfv-step { display: flex; gap: 10px; }
+    .wfv-rail { width: 16px; flex-shrink: 0; display: flex; flex-direction: column; align-items: center; }
+    .wfv-line { width: 1px; flex: 1; background: var(--wfv-border); margin-top: 4px; min-height: 8px; }
+    .wfv-body { flex: 1; min-width: 0; padding-bottom: 14px; }
+    .wfv-step-head { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; }
+    .wfv-step-title { font-weight: 600; }
+    .wfv-step.upcoming .wfv-step-title, .wfv-step.skipped .wfv-step-title { color: var(--wfv-text-subtler); font-weight: 400; }
+    .wfv-text { font-size: 12px; line-height: 16px; color: var(--wfv-text-subtle); margin-top: 3px; }
+    .wfv-step.upcoming .wfv-text, .wfv-step.skipped .wfv-text { color: var(--wfv-text-subtler); }
+
+    .wfv-icon { width: 16px; height: 16px; margin-top: 2px; flex-shrink: 0; display: block; box-sizing: border-box; border-radius: 50%; }
+    .wfv-icon.upcoming { border: 1px solid var(--wfv-border); }
+    .wfv-icon.skipped { border: 1px dashed var(--wfv-border); }
+    .wfv-icon.running { border: 2px solid var(--wfv-border-subtle); border-top-color: var(--wfv-primary); animation: wfv-spin .8s linear infinite; }
+    @@keyframes wfv-spin { to { transform: rotate(360deg); } }
+
+    /* The icons are SVG masks: the image gives the shape, the background gives the color from the skin.
+       An icon sets its image in --wfv-mask; an element without it (an upcoming or running step) has no mask. */
+    .wfv-icon, .wfv-line-icon { mask: var(--wfv-mask) center / contain no-repeat; }
+    .wfv-line-icon { width: 14px; height: 14px; flex-shrink: 0; margin-top: 1px; }
+    .wfv-icon.done { background: var(--wfv-success); --wfv-mask: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='black' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'><circle cx='8' cy='8' r='6.5'/><path d='M5.2 8.2l2 2l3.6-4'/></svg>"); }
+    .wfv-icon.failed { background: var(--wfv-danger); --wfv-mask: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='black' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'><circle cx='8' cy='8' r='6.5'/><path d='M5.8 5.8l4.4 4.4M10.2 5.8l-4.4 4.4'/></svg>"); }
+    .wfv-icon.paused { background: var(--wfv-warning); --wfv-mask: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='black' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'><circle cx='8' cy='8' r='6.5'/><path d='M8 4.5V8l2.3 1.4'/></svg>"); }
+    .wfv-icon.input { background: var(--wfv-primary); --wfv-mask: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='black' stroke-width='1.4' stroke-linecap='round' stroke-linejoin='round'><circle cx='8' cy='8' r='6.5'/><circle cx='8' cy='8' r='3.5' fill='black' stroke='none'/></svg>"); }
+    .wfv-line-icon.ok { background: var(--wfv-success); --wfv-mask: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='black' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'><path d='M3 8.5l3 3l7-7'/></svg>"); }
+    .wfv-line-icon.warning { background: var(--wfv-warning); --wfv-mask: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='black' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'><path d='M8 2.5l6 11H2ZM8 6.5v3M8 11.6v.1'/></svg>"); }
+    .wfv-line-icon.error { background: var(--wfv-danger); --wfv-mask: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='black' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'><path d='M4 4l8 8M12 4l-8 8'/></svg>"); }
+    .wfv-line-icon.clock { background: currentColor; --wfv-mask: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='black' stroke-width='1.3' stroke-linecap='round' stroke-linejoin='round'><circle cx='8' cy='8' r='6.5'/><path d='M8 4.5V8l2.3 1.4'/></svg>"); margin-top: 0; }
+
+    .wfv-tag, .wfv-badge { font-size: 11px; line-height: 16px; border-radius: 4px; padding: 0 5px; border: 1px solid transparent; white-space: nowrap; }
+    /* WinForms skins map the semantic colors, not the decorative ones (purple, blue, gray), so the tags use semantic colors. */
+    .wfv-tag.agent { color: var(--wfv-primary); background: var(--dxds-color-bg-primary-subtle, #e7eff9); border-color: var(--dxds-color-border-primary, #b3d2f5); }
+    .wfv-tag.human { color: var(--wfv-warning); background: var(--dxds-color-bg-warning-subtle, #fff4ce); border-color: var(--dxds-color-border-warning, #f4d29c); }
+    .wfv-tag.code { color: var(--wfv-text-subtler); background: var(--dxds-color-bg-low, #f0f0f0); border-color: var(--wfv-border-subtle); }
+    .wfv-badge.input { color: var(--wfv-primary); background: var(--dxds-color-bg-primary-subtle, #e7eff9); }
+    .wfv-badge.paused { color: var(--wfv-warning); background: var(--dxds-color-bg-warning-subtle, #fff4ce); }
+    .wfv-badge.failed { color: var(--wfv-danger); background: var(--dxds-color-bg-danger-subtle, #fde7e9); }
+    .wfv-badge.skipped { color: var(--wfv-text-subtler); background: var(--dxds-color-bg-low, #f0f0f0); }
+    .wfv-badge.success { color: var(--wfv-success); background: var(--dxds-color-bg-success-subtle, #e7f2e6); border-color: var(--dxds-color-border-success, #b2ddae); }
+
+    .wfv-check { display: flex; gap: 6px; align-items: flex-start; font-size: 12px; line-height: 16px; color: var(--wfv-text-subtle); margin-top: 4px; }
+    .wfv-sub { display: flex; align-items: flex-start; gap: 8px; font-size: 12px; line-height: 16px; margin-top: 5px; color: var(--wfv-text-subtle); }
+    .wfv-sub-spinner { width: 14px; height: 14px; flex-shrink: 0; margin-top: 1px; box-sizing: border-box; border-radius: 50%;
+                       border: 2px solid var(--wfv-border-subtle); border-top-color: var(--wfv-primary); animation: wfv-spin .8s linear infinite; }
+    .wfv-sub-name { font-weight: 600; min-width: 84px; }
+
+    .wfv-card { background: var(--wfv-bg); border: 1px solid var(--wfv-border-subtle); border-radius: 8px; padding: 12px 14px; margin-top: 10px; }
+    .wfv-card-title { font-weight: 600; margin-bottom: 4px; display: flex; align-items: center; gap: 6px; }
+    .wfv-card-note { font-size: 12px; line-height: 16px; color: var(--wfv-text-subtle); margin-bottom: 10px; }
+    .wfv-quote { background: var(--wfv-bg-block); border-radius: 4px; padding: 8px 10px; margin: 6px 0 10px; }
+    .wfv-form { display: grid; grid-template-columns: 96px 1fr; gap: 8px 10px; align-items: center; }
+    .wfv-form label { font-size: 12px; color: var(--wfv-text-subtle); }
+    .wfv-total { display: flex; justify-content: flex-end; align-items: baseline; gap: 8px; margin-top: 10px; font-size: 12px; color: var(--wfv-text-subtle); }
+    .wfv-total strong { font-size: 16px; color: var(--wfv-text); }
+    .wfv-form-error { color: var(--wfv-danger); font-size: 12px; margin-top: 8px; }
+    .wfv-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 12px; flex-wrap: wrap; }
+
+    .wfv-offer { display: flex; align-items: center; gap: 10px; width: 100%; border: 1px solid var(--wfv-border-subtle); background: var(--wfv-bg); color: var(--wfv-text);
+                 border-radius: 6px; padding: 8px 10px; margin-bottom: 6px; text-align: left; font: inherit; cursor: pointer; }
+    .wfv-offer.selected { border-color: var(--wfv-primary); }
+    .wfv-offer:disabled { cursor: default; }
+    .wfv-radio { width: 16px; height: 16px; border-radius: 50%; border: 1px solid var(--wfv-text-subtler); flex-shrink: 0; box-sizing: border-box; }
+    .wfv-offer.selected .wfv-radio { border: 4px solid var(--wfv-primary); }
+    .wfv-offer-body { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 2px; }
+    .wfv-offer-name { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; font-size: 12px; font-weight: 600; }
+    .wfv-offer-detail { font-size: 12px; line-height: 16px; color: var(--wfv-text-subtle); }
+    .wfv-offer-late { font-size: 12px; color: var(--wfv-warning); }
+    .wfv-offer-price { font-weight: 600; white-space: nowrap; }
+
+    .wfv-chip { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; background: var(--wfv-bg-block); border: 1px solid var(--wfv-border-subtle); border-radius: 4px; padding: 2px 8px; color: var(--wfv-text-subtle); }
+    .wfv-demo { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin-top: 10px; padding: 6px 10px; border-radius: 4px; font-size: 12px; color: var(--wfv-text-subtle); background: var(--wfv-bg-block); }
+    .wfv-demo strong { font-variant-numeric: tabular-nums; }
+    .wfv-link { background: none; border: 0; padding: 0; margin-left: auto; color: var(--wfv-primary); text-decoration: underline; cursor: pointer; font: inherit; }
+    .wfv-pill { display: inline-flex; align-items: center; gap: 6px; font-size: 11px; border-radius: 10px; padding: 0 8px; line-height: 18px; }
+    .wfv-pill::before { content: ""; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
+    .wfv-pill.approved { color: var(--wfv-success); background: var(--dxds-color-bg-success-subtle, #e7f2e6); }
+    .wfv-pill.rejected { color: var(--wfv-danger); background: var(--dxds-color-bg-danger-subtle, #fde7e9); }
+    .wfv-fields { display: grid; grid-template-columns: 116px 1fr; gap: 3px 10px; font-size: 12px; margin: 8px 0 4px; }
+    .wfv-fields dt { color: var(--wfv-text-subtle); font-weight: 400; }
+    .wfv-fields dd { margin: 0; }
+
+    .wfv-start { max-width: 320px; margin: 16px auto 0; }
+    .wfv-suggestion { display: block; width: 100%; text-align: left; background: var(--wfv-bg); border: 1px solid var(--wfv-border-subtle); border-radius: 8px;
+                      padding: 10px 12px; margin-bottom: 8px; cursor: pointer; color: var(--wfv-text); font: inherit; }
+    .wfv-suggestion:hover { border-color: var(--wfv-border); }
+    .wfv-reset { text-align: center; margin-top: 12px; font-size: 12px; }
+    .wfv-reset .wfv-link { margin-left: 0; color: var(--wfv-text-subtle); }
+    .wfv-reset .wfv-link:hover { color: var(--wfv-primary); }
+    .wfv-reset .wfv-link:disabled { color: var(--wfv-text-subtler); cursor: default; }
+    .wfv-suggestion-title { display: flex; align-items: center; gap: 6px; font-weight: 600; }
+    .wfv-suggestion-text { display: block; font-size: 12px; line-height: 16px; color: var(--wfv-text-subtle); margin-top: 3px; }
+</style>

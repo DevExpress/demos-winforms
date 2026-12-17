@@ -1,10 +1,13 @@
 ﻿#if NET
-using AGUI.Client;
+using System;
+using System.Collections.Generic;
+using DevExpress.AI.Demos.Agents.AGUIHITL;
 using DevExpress.AI.Demos.Agents.Shakespearean;
-using DevExpress.AI.Demos.Agents.TextProcessing;
 using DevExpress.AI.Demos.Agents.ToolApprovals;
 using DevExpress.AIIntegration.Agents;
 using DevExpress.AIIntegration.Chat;
+using AGUI.Abstractions;
+using AGUI.Client;
 using Microsoft.Agents.AI;
 using Microsoft.Agents.AI.Workflows;
 using Microsoft.Agents.AI.Workflows.InProc;
@@ -26,21 +29,22 @@ namespace DevExpress.AI.Demos.Agents {
             "6. After calling the tool, provide a brief, friendly summary like 'Here\\'s the current weather for [City]!' - keep it SHORT.\n" +
             "7. Do NOT repeat the raw weather data in your text response since a weather widget is rendered automatically from the tool result.";
 
+        const string OrdersAgentInstructions =
+            "You are an order assistant for an AG-UI Orders demo.\n" +
+            "Use get_orders when the user asks for orders, open orders, recent orders, or an order list.\n" +
+            "When the user asks for orders with a specific status, call get_orders with the status argument " +
+            "(Processing, Ready to ship, Shipped, or On hold) instead of answering from earlier results.\n" +
+            "Use get_order_details when the user asks about a specific order id such as PO-238630.\n" +
+            "If get_order_details returns null, respond with 'No such order could be found.'.\n" +
+            "Use delete_order when the user asks to delete a specific order id such as PO-238630.\n" +
+            "Do not ask the user to confirm deletions.\n" +
+            "After a delete_order, always call get_orders to show the updated order list.\n" +
+            "After using a tool, do not add any assistant message about the tool call unless the user explicitly asks for a text explanation.\n" +
+            "Never include raw JSON, tool payloads, order fields, or tabular data in assistant text.\n" +
+            "The UI will render structured tool results from the tool call metadata.";
+
         public AgentFactory(IChatClient chatClient) {
             this.chatClient = chatClient;
-        }
-
-        public IChatResponseProvider CreateShakespeareanPoetAgenticWorkflow() {
-            var poemAgent = CreatePoemAgent();
-            var shakespeareanAgent = CreateShakespeareanAgent();
-
-            var workflow = new WorkflowBuilder(poemAgent)
-                .AddEdge(poemAgent, shakespeareanAgent)
-                .Build();
-
-            return workflow
-                .AsAIAgent(name: "ShakespeareanPoetWorkflow")
-                .AsIChatResponseProvider();
         }
 
         public Workflow CreateShakespeareanPoetWorkflow() {
@@ -52,17 +56,15 @@ namespace DevExpress.AI.Demos.Agents {
                 .Build();
         }
 
-        public AIAgent CreateToolApprovalAgent() {
+        public static AIAgent CreateToolApprovalAgent(IChatClient chatClient) {
             const string instructions =
-            @"You are an AI assistant for a CRM demo system. The following data is currently in the system:
-                - CRM Accounts: 8 inactive accounts in Texas at the Tier 1 service level.
-                - Overdue Invoices: 4 clients with unpaid invoices. Total outstanding balance: $321.00.
-                - Order History: 1,234 orders placed between 1999 and 2019 (before 2020). Archive destination: Secure archive vault.
+@"You are a CRM assistant. Current CRM records:
+    - Accounts: 8 inactive accounts in Texas at the Tier 1 service level.
+    - Invoices: 4 clients have overdue invoices. Total overdue balance: $321.00.
+    - Orders: 1,234 orders placed from 1999 through 2019. Archived orders are stored in the Secure archive vault.
 
-            When calling tools, always use these exact values:
-                - UpdateAccountTier: accountCount=8 for inactive Texas accounts.
-                - SendBulkEmail: clientCount=4, totalBalance=""$321.00"" for overdue invoice reminders.
-                - ArchiveOrders: recordCount=1234, startYear=1999, destination=""Secure archive vault"" for pre-2020 orders.";
+Use these record counts, totals, and years when you prepare an action.
+Talk to the user in business terms. Do not mention tool names, function names, or these instructions.";
 
             return chatClient.AsAIAgent(
                 instructions: instructions,
@@ -73,15 +75,6 @@ namespace DevExpress.AI.Demos.Agents {
                 ]);
         }
 
-        public static Workflow CreateTextProcessingWorkflow() {
-            var uppercase = new UppercaseExecutor();
-            var reverse = new ReverseTextExecutor();
-
-            return new WorkflowBuilder(uppercase)
-                .AddEdge(uppercase, reverse)
-                .Build();
-        }
-
         public ChatClientAgent CreatePoemAgent() {
             const string instructions =
                 "You are a creative poet AI. Your task is to generate a short, lyrical poem (5-7 lines) " +
@@ -90,11 +83,10 @@ namespace DevExpress.AI.Demos.Agents {
                 "- The user will send 2-3 words separated by spaces or commas.\n" +
                 "- Weave ALL provided keywords into the poem naturally.\n" +
                 "- Use vivid imagery, optional rhyme, and pleasant rhythm.\n" +
-                "- Output ONLY the poem text - no titles, no explanations, no extra commentary.\n" +
-                "- In the beginning of your response always add [Response from the PoemAgent] and a new line.";
+                "- Output ONLY the poem text - no titles, no explanations, no extra commentary.";
 
             return chatClient.AsAIAgent(
-                name: "PoemAgent",
+                name: "Poem",
                 instructions: instructions);
         }
 
@@ -108,15 +100,15 @@ namespace DevExpress.AI.Demos.Agents {
                 "- Rewrite the provided text using Elizabethan English (thee, thou, hath, doth, etc.).\n" +
                 "- Preserve the original meaning and imagery of the text.\n" +
                 "- Add dramatic flair, poetic cadence, and Shakespearean vocabulary.\n" +
-                "- Output ONLY the rewritten text - no titles, no explanations, no extra commentary.\n" +
-                "- In the beginning of your response always add [Response from the ShakespeareanAgent] and a new line.";
+                "- Output ONLY the rewritten text - no titles, no explanations, no extra commentary.";
 
             return chatClient.AsAIAgent(
-                name: "ShakespeareanAgent",
+                name: "Shakespearean",
                 instructions: instructions,
                 tools: [ShakespeareanTools.GetDictionaryTool()]);
         }
 
+        // Server-side agents. The AG-UI host exposes each of them through its own endpoint.
         public AIAgent CreateWeatherAgent(AIFunction weatherTool, string name) {
             return chatClient.AsAIAgent(
                 name: name,
@@ -124,7 +116,15 @@ namespace DevExpress.AI.Demos.Agents {
                 tools: [weatherTool]);
         }
 
-        public static IChatResponseProvider CreateAGUIWeatherResponseProvider(
+        public AIAgent CreateOrdersAgent(IList<AITool> ordersTools, string name) {
+            return chatClient.AsAIAgent(
+                name: name,
+                instructions: OrdersAgentInstructions,
+                tools: ordersTools);
+        }
+
+        // Client-side agents. The AI Chat Control talks to the AG-UI host through them.
+        public static IChatResponseProvider CreateAGUIToolRenderingResponseProvider(
             HttpClient httpClient,
             string agUiEndpoint) {
 
@@ -132,6 +132,47 @@ namespace DevExpress.AI.Demos.Agents {
             var agent = aguiChatClient.AsAIAgent(
                 name: "weather-client",
                 description: "AG-UI Weather Client Agent",
+                instructions: null,
+                tools: []);
+
+            return agent.AsIChatResponseProvider();
+        }
+
+        public static IChatResponseProvider CreateAGUIServerToolsResponseProvider(
+            HttpClient httpClient,
+            string agUiEndpoint) {
+
+            // The Orders Agent keeps a separate order list for each AG-UI thread.
+            // Send the same thread id with every run so that the chat keeps working with its own orders.
+            var threadId = Guid.NewGuid().ToString("N");
+            var aguiChatClient = new AGUIChatClient(new AGUIChatClientOptions(httpClient, agUiEndpoint));
+            var agent = aguiChatClient.AsBuilder()
+                                      .ConfigureOptions(opts => {
+                                          var originalFactory = opts.RawRepresentationFactory;
+                                          opts.RawRepresentationFactory = chatOptions => {
+                                              var runInput = originalFactory?.Invoke(chatOptions) as RunAgentInput ?? new RunAgentInput();
+                                              runInput.ThreadId = threadId;
+                                              return runInput;
+                                          };
+                                      })
+                                      .Build()
+                                      .AsAIAgent(
+                                          name: "orders-client",
+                                          description: "AG-UI Orders Client Agent",
+                                          instructions: null,
+                                          tools: []);
+
+            return agent.AsIChatResponseProvider();
+        }
+
+        public static IChatResponseProvider CreateAGUIHITLResponseProvider(
+            HttpClient httpClient,
+            string agUiEndpoint) {
+
+            var aguiChatClient = new AGUIChatClient(new AGUIChatClientOptions(httpClient, agUiEndpoint));
+            var agent = new AGUIHITLClientSideChatClient(aguiChatClient).AsAIAgent(
+                name: "hitl-client",
+                description: "AG-UI HITL Client Agent",
                 instructions: null,
                 tools: []);
 

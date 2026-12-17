@@ -372,7 +372,7 @@ Namespace DevExpress.XtraGrid.Demos
             ' 
             resources.ApplyResources(Me.colContactName, "colContactName")
             Me.colContactName.FieldName = "ContactName"
-            Me.colContactName.ImageOptions.SvgImage = CType((resources.GetObject("colContactName.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.colContactName.ImageOptions.ImageUri.Uri = "icon%20builder/security_personalid"
             Me.colContactName.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.colContactName.Name = "colContactName"
             Me.colContactName.RowIndex = 1
@@ -394,7 +394,7 @@ Namespace DevExpress.XtraGrid.Demos
             Me.gridBand1.Columns.Add(Me.colAddress)
             Me.gridBand1.Columns.Add(Me.colPhone)
             Me.gridBand1.Columns.Add(Me.colFax)
-            Me.gridBand1.ImageOptions.SvgImage = CType((resources.GetObject("gridBand1.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.gridBand1.ImageOptions.ImageUri.Uri = "business%20objects/bo_address"
             Me.gridBand1.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.gridBand1.VisibleIndex = 1
             ' 
@@ -502,7 +502,7 @@ Namespace DevExpress.XtraGrid.Demos
             Me.colUnitPrice1.DisplayFormat.FormatString = "c"
             Me.colUnitPrice1.DisplayFormat.FormatType = DevExpress.Utils.FormatType.Numeric
             Me.colUnitPrice1.FieldName = "UnitPrice"
-            Me.colUnitPrice1.ImageOptions.SvgImage = CType((resources.GetObject("colUnitPrice1.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.colUnitPrice1.ImageOptions.ImageUri.Uri = "icon%20builder/shopping_shoppingcart"
             Me.colUnitPrice1.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.colUnitPrice1.Name = "colUnitPrice1"
             ' 
@@ -512,7 +512,7 @@ Namespace DevExpress.XtraGrid.Demos
             Me.colSubTotal.DisplayFormat.FormatString = "c"
             Me.colSubTotal.DisplayFormat.FormatType = DevExpress.Utils.FormatType.Numeric
             Me.colSubTotal.FieldName = "SubTotal"
-            Me.colSubTotal.ImageOptions.SvgImage = CType((resources.GetObject("colSubTotal.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.colSubTotal.ImageOptions.ImageUri.Uri = "data/summary"
             Me.colSubTotal.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.colSubTotal.Name = "colSubTotal"
             Me.colSubTotal.OptionsColumn.AllowEdit = False
@@ -529,9 +529,9 @@ Namespace DevExpress.XtraGrid.Demos
             ' 
             ' svgImageCollection1
             ' 
-            Me.svgImageCollection1.Add("AutoZoom", CType((resources.GetObject("svgImageCollection1.AutoZoom")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("ManualZoom", CType((resources.GetObject("svgImageCollection1.ManualZoom")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("NoZoom", CType((resources.GetObject("svgImageCollection1.NoZoom")), DevExpress.Utils.Svg.SvgImage))
+            Me.svgImageCollection1.Add("AutoZoom", "windemoicons/gridmaindemo/gridmaindemo_autozoom")
+            Me.svgImageCollection1.Add("ManualZoom", "dashboards/zoom")
+            Me.svgImageCollection1.Add("NoZoom", "windemoicons/gridmaindemo/gridmaindemo_nozoom")
             Me.svgImageCollection1.Add("category", "image://svgimages/business objects/bo_category.svg")
             Me.svgImageCollection1.Add("product", "image://svgimages/business objects/bo_product.svg")
             ' 

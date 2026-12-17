@@ -24,7 +24,6 @@
         /// </summary>
         private void InitializeComponent() {
             this.components = new System.ComponentModel.Container();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ItemView));
             this.headerPane = new DevExpress.Utils.Layout.TablePanel();
             this.btnBack = new DevExpress.XtraEditors.SimpleButton();
             this.titleLabel = new DevExpress.XtraEditors.LabelControl();

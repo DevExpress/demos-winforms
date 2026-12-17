@@ -52,8 +52,7 @@ Namespace DevExpress.DevAV
             Me.moduleLayout.Root = Me.layoutControlGroup1
             Me.moduleLayout.Size = New System.Drawing.Size(310, 600)
             Me.moduleLayout.TabIndex = 4
-            Me.btnExport.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.btnExport.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.icon-export-40.png"
+            Me.btnExport.ImageOptions.ImageUri.Uri = "icon/save_export"
             Me.btnExport.ImageOptions.Location = DevExpress.XtraEditors.ImageLocation.TopCenter
             Me.btnExport.Location = New System.Drawing.Point(40, 89)
             Me.btnExport.MaximumSize = New System.Drawing.Size(75, 75)

@@ -62,16 +62,6 @@ Namespace DevExpress.XtraGantt.Demos.Properties
         End Property
 
         ''' <summary>
-        '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        ''' </summary>
-        Friend Shared ReadOnly Property Constraints As DevExpress.Utils.Svg.SvgImage
-            Get
-                Dim obj As Object = DevExpress.XtraGantt.Demos.Properties.Resources.ResourceManager.GetObject("Constraints", DevExpress.XtraGantt.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), DevExpress.Utils.Svg.SvgImage)
-            End Get
-        End Property
-
-        ''' <summary>
         '''   Looks up a localized string similar to WinForms Gantt Control.
         ''' </summary>
         Friend Shared ReadOnly Property DemoName As String

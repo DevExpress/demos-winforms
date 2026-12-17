@@ -1,4 +1,5 @@
-using System;
+﻿using System;
+using System.ComponentModel;
 using DevExpress.XtraScheduler.Reporting;
 
 namespace DevExpress.XtraScheduler.Demos.Reporting.TimelineStyle
@@ -14,10 +15,12 @@ namespace DevExpress.XtraScheduler.Demos.Reporting.TimelineStyle
 
 			InitializeComponent();
 		}
-		public int VisibleIntervalCount {
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
+        public int VisibleIntervalCount {
 			get { return reportTimelineView1.VisibleIntervalCount; }
             set { reportTimelineView1.VisibleIntervalCount = value; }
 		}
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public int VisibleResourceCount {
             get { return reportTimelineView1.VisibleResourceCount; }
             set { reportTimelineView1.VisibleResourceCount = value; }
@@ -25,6 +28,7 @@ namespace DevExpress.XtraScheduler.Demos.Reporting.TimelineStyle
         public TimeScaleCollection Scales {
             get { return reportTimelineView1.Scales; } 
         }
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public string FirstLevelTimeScale {
             get {
                 return firstTimeScale; 
@@ -36,6 +40,7 @@ namespace DevExpress.XtraScheduler.Demos.Reporting.TimelineStyle
                 UpdateTimeScales();
             } 
         }
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public string SecondLevelTimeScale {
             get {
                 return secondTimeScale; 

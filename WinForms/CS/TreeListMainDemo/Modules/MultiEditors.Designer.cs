@@ -187,8 +187,8 @@
             // 
             // svgImageCollection1
             // 
-            this.svgImageCollection1.Add("Beverages", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Beverages"))));
-            this.svgImageCollection1.Add("confections", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.confections"))));
+            this.svgImageCollection1.Add("Beverages", "windemoicons/windemo_beverages");
+            this.svgImageCollection1.Add("confections", "windemoicons/windemo_confections");
             // 
             // repositoryItemProgressBar1
             // 

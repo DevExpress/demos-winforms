@@ -19,7 +19,6 @@ Namespace DevExpress.XtraCharts.Demos
         ''' </summary>
         Private Overloads Sub InitializeComponent()
             Me.components = New System.ComponentModel.Container()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.XtraCharts.Demos.PolarViewsDemo))
             Dim series1 As DevExpress.XtraCharts.Series = New DevExpress.XtraCharts.Series()
             Dim radarPointSeriesLabel1 As DevExpress.XtraCharts.RadarPointSeriesLabel = New DevExpress.XtraCharts.RadarPointSeriesLabel()
             Dim polarPointSeriesView1 As DevExpress.XtraCharts.PolarPointSeriesView = New DevExpress.XtraCharts.PolarPointSeriesView()
@@ -202,8 +201,7 @@ Namespace DevExpress.XtraCharts.Demos
             Me.documentPoint.ControlName = "dockPanelPoint"
             Me.documentPoint.FloatLocation = New System.Drawing.Point(0, 0)
             Me.documentPoint.FloatSize = New System.Drawing.Size(200, 200)
-            Me.documentPoint.ImageOptions.SvgImage = CType((resources.GetObject("documentPoint.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
-            Me.documentPoint.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
+            Me.documentPoint.ImageOptions.ImageUri.Uri = "chart/charttype_polarpoint"
             Me.documentPoint.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.[False]
             Me.documentPoint.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.[True]
             Me.documentPoint.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.[False]
@@ -214,8 +212,7 @@ Namespace DevExpress.XtraCharts.Demos
             Me.documentLine.ControlName = "dockPanelLine"
             Me.documentLine.FloatLocation = New System.Drawing.Point(0, 0)
             Me.documentLine.FloatSize = New System.Drawing.Size(200, 200)
-            Me.documentLine.ImageOptions.SvgImage = CType((resources.GetObject("documentLine.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
-            Me.documentLine.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
+            Me.documentLine.ImageOptions.ImageUri.Uri = "chart/charttype_polarline"
             Me.documentLine.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.[False]
             Me.documentLine.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.[True]
             Me.documentLine.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.[False]
@@ -226,8 +223,7 @@ Namespace DevExpress.XtraCharts.Demos
             Me.documentArea.ControlName = "dockPanelArea"
             Me.documentArea.FloatLocation = New System.Drawing.Point(0, 0)
             Me.documentArea.FloatSize = New System.Drawing.Size(200, 200)
-            Me.documentArea.ImageOptions.SvgImage = CType((resources.GetObject("documentArea.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
-            Me.documentArea.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
+            Me.documentArea.ImageOptions.ImageUri.Uri = "chart/charttype_polararea"
             Me.documentArea.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.[False]
             Me.documentArea.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.[True]
             Me.documentArea.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.[False]
@@ -238,8 +234,7 @@ Namespace DevExpress.XtraCharts.Demos
             Me.documentScatterLine.ControlName = "dockPanelScatterLine"
             Me.documentScatterLine.FloatLocation = New System.Drawing.Point(0, 0)
             Me.documentScatterLine.FloatSize = New System.Drawing.Size(200, 200)
-            Me.documentScatterLine.ImageOptions.SvgImage = CType((resources.GetObject("documentScatterLine.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
-            Me.documentScatterLine.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
+            Me.documentScatterLine.ImageOptions.ImageUri.Uri = "chart/charttype_scatterpolarline"
             Me.documentScatterLine.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.[False]
             Me.documentScatterLine.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.[True]
             Me.documentScatterLine.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.[False]
@@ -250,8 +245,7 @@ Namespace DevExpress.XtraCharts.Demos
             Me.documentRangeArea.ControlName = "dockPanelRangeArea"
             Me.documentRangeArea.FloatLocation = New System.Drawing.Point(0, 0)
             Me.documentRangeArea.FloatSize = New System.Drawing.Size(200, 200)
-            Me.documentRangeArea.ImageOptions.SvgImage = CType((resources.GetObject("documentRangeArea.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
-            Me.documentRangeArea.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
+            Me.documentRangeArea.ImageOptions.ImageUri.Uri = "chart/charttype_polarrangearea"
             Me.documentRangeArea.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.[False]
             Me.documentRangeArea.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.[True]
             Me.documentRangeArea.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.[False]

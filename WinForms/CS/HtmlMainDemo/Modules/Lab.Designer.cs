@@ -72,7 +72,7 @@ namespace DevExpress.HTML.Demos {
             this.htmlCodeViewer.EnableIXtraResizeableControlInterfaceProxy = false;
             this.htmlCodeViewer.Location = new System.Drawing.Point(13, 36);
             this.htmlCodeViewer.Name = "htmlCodeViewer";
-            this.htmlCodeViewer.Size = new System.Drawing.Size(471, 572);
+            this.htmlCodeViewer.Size = new System.Drawing.Size(471, 528);
             this.htmlCodeViewer.TabIndex = 1;
             // 
             // cssCodeViewer
@@ -80,7 +80,7 @@ namespace DevExpress.HTML.Demos {
             this.cssCodeViewer.EnableIXtraResizeableControlInterfaceProxy = false;
             this.cssCodeViewer.Location = new System.Drawing.Point(13, 36);
             this.cssCodeViewer.Name = "cssCodeViewer";
-            this.cssCodeViewer.Size = new System.Drawing.Size(471, 572);
+            this.cssCodeViewer.Size = new System.Drawing.Size(471, 528);
             this.cssCodeViewer.TabIndex = 2;
             // 
             // htmlContentControl
@@ -96,55 +96,55 @@ namespace DevExpress.HTML.Demos {
             this.htmlContentControl.HtmlTemplate.Template = resources.GetString("htmlContentControl.HtmlTemplate.Template");
             this.htmlContentControl.Location = new System.Drawing.Point(10, 10);
             this.htmlContentControl.Name = "htmlContentControl";
-            this.htmlContentControl.Size = new System.Drawing.Size(539, 627);
+            this.htmlContentControl.Size = new System.Drawing.Size(423, 583);
             this.htmlContentControl.TabIndex = 0;
             // 
             // textEditPhone
             // 
             this.textEditPhone.EditValue = "(562) 559-5830";
-            this.textEditPhone.Location = new System.Drawing.Point(291, 290);
+            this.textEditPhone.Location = new System.Drawing.Point(224, 313);
             this.textEditPhone.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.textEditPhone.Name = "textEditPhone";
             this.textEditPhone.Properties.Appearance.Font = new System.Drawing.Font("Segoe UI", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.textEditPhone.Properties.Appearance.Options.UseFont = true;
             this.textEditPhone.Properties.BorderStyle = DevExpress.XtraEditors.Controls.BorderStyles.NoBorder;
-            this.textEditPhone.Size = new System.Drawing.Size(201, 18);
+            this.textEditPhone.Size = new System.Drawing.Size(135, 18);
             this.textEditPhone.TabIndex = 7;
             // 
             // textEditEmail
             // 
             this.textEditEmail.EditValue = "leahs@dx-email.com";
-            this.textEditEmail.Location = new System.Drawing.Point(47, 290);
+            this.textEditEmail.Location = new System.Drawing.Point(47, 313);
             this.textEditEmail.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.textEditEmail.Name = "textEditEmail";
             this.textEditEmail.Properties.Appearance.Font = new System.Drawing.Font("Segoe UI", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.textEditEmail.Properties.Appearance.Options.UseFont = true;
             this.textEditEmail.Properties.BorderStyle = DevExpress.XtraEditors.Controls.BorderStyles.NoBorder;
-            this.textEditEmail.Size = new System.Drawing.Size(202, 18);
+            this.textEditEmail.Size = new System.Drawing.Size(135, 18);
             this.textEditEmail.TabIndex = 6;
             // 
             // textEditFullName
             // 
             this.textEditFullName.EditValue = "Leah Simpson";
-            this.textEditFullName.Location = new System.Drawing.Point(291, 181);
+            this.textEditFullName.Location = new System.Drawing.Point(224, 194);
             this.textEditFullName.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.textEditFullName.Name = "textEditFullName";
             this.textEditFullName.Properties.Appearance.Font = new System.Drawing.Font("Segoe UI", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.textEditFullName.Properties.Appearance.Options.UseFont = true;
             this.textEditFullName.Properties.BorderStyle = DevExpress.XtraEditors.Controls.BorderStyles.NoBorder;
-            this.textEditFullName.Size = new System.Drawing.Size(201, 18);
+            this.textEditFullName.Size = new System.Drawing.Size(135, 18);
             this.textEditFullName.TabIndex = 5;
             // 
             // textEditDisplayName
             // 
             this.textEditDisplayName.EditValue = "Leah Test Coordinator";
-            this.textEditDisplayName.Location = new System.Drawing.Point(47, 181);
+            this.textEditDisplayName.Location = new System.Drawing.Point(47, 194);
             this.textEditDisplayName.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.textEditDisplayName.Name = "textEditDisplayName";
             this.textEditDisplayName.Properties.Appearance.Font = new System.Drawing.Font("Segoe UI", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.textEditDisplayName.Properties.Appearance.Options.UseFont = true;
             this.textEditDisplayName.Properties.BorderStyle = DevExpress.XtraEditors.Controls.BorderStyles.NoBorder;
-            this.textEditDisplayName.Size = new System.Drawing.Size(202, 18);
+            this.textEditDisplayName.Size = new System.Drawing.Size(135, 18);
             this.textEditDisplayName.TabIndex = 4;
             // 
             // svgImageCollection1
@@ -159,9 +159,9 @@ namespace DevExpress.HTML.Demos {
             // 
             this.leftPanel.Controls.Add(this.layoutControl1);
             this.leftPanel.Dock = System.Windows.Forms.DockStyle.Right;
-            this.leftPanel.Location = new System.Drawing.Point(559, 0);
+            this.leftPanel.Location = new System.Drawing.Point(443, 0);
             this.leftPanel.Name = "leftPanel";
-            this.leftPanel.Size = new System.Drawing.Size(498, 647);
+            this.leftPanel.Size = new System.Drawing.Size(498, 603);
             this.leftPanel.TabIndex = 2;
             this.leftPanel.Text = "sidePanel1";
             // 
@@ -176,13 +176,13 @@ namespace DevExpress.HTML.Demos {
             this.layoutControl1.Name = "layoutControl1";
             this.layoutControl1.OptionsCustomizationForm.DesignTimeCustomizationFormPositionAndSize = new System.Drawing.Rectangle(1172, 221, 650, 400);
             this.layoutControl1.Root = this.Root;
-            this.layoutControl1.Size = new System.Drawing.Size(497, 647);
+            this.layoutControl1.Size = new System.Drawing.Size(497, 603);
             this.layoutControl1.TabIndex = 3;
             this.layoutControl1.Text = "layoutControl1";
             // 
             // resetButton
             // 
-            this.resetButton.Location = new System.Drawing.Point(12, 613);
+            this.resetButton.Location = new System.Drawing.Point(12, 569);
             this.resetButton.Name = "resetButton";
             this.resetButton.Size = new System.Drawing.Size(473, 22);
             this.resetButton.StyleController = this.layoutControl1;
@@ -198,7 +198,7 @@ namespace DevExpress.HTML.Demos {
             this.lciResetButton,
             this.tabbedControlGroup1});
             this.Root.Name = "Root";
-            this.Root.Size = new System.Drawing.Size(497, 647);
+            this.Root.Size = new System.Drawing.Size(497, 603);
             this.Root.TextVisible = false;
             // 
             // lciResetButton
@@ -206,7 +206,7 @@ namespace DevExpress.HTML.Demos {
             this.lciResetButton.Control = this.resetButton;
             this.lciResetButton.ControlAlignment = System.Drawing.ContentAlignment.TopLeft;
             this.lciResetButton.CustomizationFormText = "lciResetButton";
-            this.lciResetButton.Location = new System.Drawing.Point(0, 601);
+            this.lciResetButton.Location = new System.Drawing.Point(0, 557);
             this.lciResetButton.Name = "lciResetButton";
             this.lciResetButton.Size = new System.Drawing.Size(477, 26);
             this.lciResetButton.TextVisible = false;
@@ -217,7 +217,7 @@ namespace DevExpress.HTML.Demos {
             this.tabbedControlGroup1.Name = "tabbedControlGroup1";
             this.tabbedControlGroup1.Padding = new DevExpress.XtraLayout.Utils.Padding(0, 0, 0, 0);
             this.tabbedControlGroup1.SelectedTabPage = this.htmlCodeViewerLCG;
-            this.tabbedControlGroup1.Size = new System.Drawing.Size(477, 601);
+            this.tabbedControlGroup1.Size = new System.Drawing.Size(477, 557);
             this.tabbedControlGroup1.TabPages.AddRange(new DevExpress.XtraLayout.BaseLayoutItem[] {
             this.htmlCodeViewerLCG,
             this.cssCodeViewerLCG});
@@ -228,7 +228,7 @@ namespace DevExpress.HTML.Demos {
             this.layoutControlItem1});
             this.htmlCodeViewerLCG.Location = new System.Drawing.Point(0, 0);
             this.htmlCodeViewerLCG.Name = "htmlCodeViewerLCG";
-            this.htmlCodeViewerLCG.Size = new System.Drawing.Size(471, 572);
+            this.htmlCodeViewerLCG.Size = new System.Drawing.Size(471, 528);
             this.htmlCodeViewerLCG.Text = "HTML";
             // 
             // layoutControlItem1
@@ -237,7 +237,7 @@ namespace DevExpress.HTML.Demos {
             this.layoutControlItem1.Location = new System.Drawing.Point(0, 0);
             this.layoutControlItem1.Name = "layoutControlItem1";
             this.layoutControlItem1.Padding = new DevExpress.XtraLayout.Utils.Padding(0, 0, 0, 0);
-            this.layoutControlItem1.Size = new System.Drawing.Size(471, 572);
+            this.layoutControlItem1.Size = new System.Drawing.Size(471, 528);
             this.layoutControlItem1.TextVisible = false;
             // 
             // cssCodeViewerLCG
@@ -246,7 +246,7 @@ namespace DevExpress.HTML.Demos {
             this.layoutControlItem2});
             this.cssCodeViewerLCG.Location = new System.Drawing.Point(0, 0);
             this.cssCodeViewerLCG.Name = "cssCodeViewerLCG";
-            this.cssCodeViewerLCG.Size = new System.Drawing.Size(471, 572);
+            this.cssCodeViewerLCG.Size = new System.Drawing.Size(471, 528);
             this.cssCodeViewerLCG.Text = "CSS";
             // 
             // layoutControlItem2
@@ -255,7 +255,7 @@ namespace DevExpress.HTML.Demos {
             this.layoutControlItem2.Location = new System.Drawing.Point(0, 0);
             this.layoutControlItem2.Name = "layoutControlItem2";
             this.layoutControlItem2.Padding = new DevExpress.XtraLayout.Utils.Padding(0, 0, 0, 0);
-            this.layoutControlItem2.Size = new System.Drawing.Size(471, 572);
+            this.layoutControlItem2.Size = new System.Drawing.Size(471, 528);
             this.layoutControlItem2.TextVisible = false;
             // 
             // panelControl1
@@ -266,7 +266,7 @@ namespace DevExpress.HTML.Demos {
             this.panelControl1.Location = new System.Drawing.Point(0, 0);
             this.panelControl1.Name = "panelControl1";
             this.panelControl1.Padding = new System.Windows.Forms.Padding(10);
-            this.panelControl1.Size = new System.Drawing.Size(559, 647);
+            this.panelControl1.Size = new System.Drawing.Size(443, 603);
             this.panelControl1.TabIndex = 8;
             // 
             // Lab
@@ -275,7 +275,7 @@ namespace DevExpress.HTML.Demos {
             this.Controls.Add(this.leftPanel);
             this.Name = "Lab";
             this.Padding = new System.Windows.Forms.Padding(0);
-            this.Size = new System.Drawing.Size(1057, 647);
+            this.Size = new System.Drawing.Size(941, 603);
             ((System.ComponentModel.ISupportInitialize)(this.htmlContentControl)).EndInit();
             this.htmlContentControl.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.textEditPhone.Properties)).EndInit();

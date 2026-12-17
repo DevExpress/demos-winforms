@@ -74,7 +74,7 @@ Namespace DevExpress.XtraDialogs.Demos
             Me.loadButton.AllowFocus = False
             Me.loadButton.ImageOptions.ImageToTextAlignment = DevExpress.XtraEditors.ImageAlignToText.TopCenter
             Me.loadButton.ImageOptions.Location = DevExpress.XtraEditors.ImageLocation.TopCenter
-            Me.loadButton.ImageOptions.SvgImage = Global.DevExpress.XtraDialogs.Demos.Properties.Resources.open
+            Me.loadButton.ImageOptions.ImageUri.Uri = "actions/open"
             Me.loadButton.ImageOptions.SvgImageSize = New System.Drawing.Size(90, 90)
             Me.loadButton.Location = New System.Drawing.Point(89, 3)
             Me.loadButton.Name = "loadButton"
@@ -89,7 +89,7 @@ Namespace DevExpress.XtraDialogs.Demos
             Me.saveButton.Enabled = False
             Me.saveButton.ImageOptions.ImageToTextAlignment = DevExpress.XtraEditors.ImageAlignToText.TopCenter
             Me.saveButton.ImageOptions.Location = DevExpress.XtraEditors.ImageLocation.TopCenter
-            Me.saveButton.ImageOptions.SvgImage = Global.DevExpress.XtraDialogs.Demos.Properties.Resources.save
+            Me.saveButton.ImageOptions.ImageUri.Uri = "diagramicons/save"
             Me.saveButton.ImageOptions.SvgImageSize = New System.Drawing.Size(90, 90)
             Me.saveButton.Location = New System.Drawing.Point(89, 129)
             Me.saveButton.Name = "saveButton"
@@ -103,7 +103,7 @@ Namespace DevExpress.XtraDialogs.Demos
             Me.workingFolderButton.AllowFocus = False
             Me.workingFolderButton.ImageOptions.ImageToTextAlignment = DevExpress.XtraEditors.ImageAlignToText.TopCenter
             Me.workingFolderButton.ImageOptions.Location = DevExpress.XtraEditors.ImageLocation.TopCenter
-            Me.workingFolderButton.ImageOptions.SvgImage = Global.DevExpress.XtraDialogs.Demos.Properties.Resources.folder
+            Me.workingFolderButton.ImageOptions.ImageUri.Uri = "icon%20builder/actions_folderclose"
             Me.workingFolderButton.ImageOptions.SvgImageSize = New System.Drawing.Size(90, 90)
             Me.workingFolderButton.Location = New System.Drawing.Point(89, 255)
             Me.workingFolderButton.Name = "workingFolderButton"

@@ -124,16 +124,6 @@ Namespace DevExpress.XtraBars.TileControlDemo.Properties
         ''' <summary>
         '''   Looks up a localized resource of type System.Drawing.Bitmap.
         ''' </summary>
-        Friend Shared ReadOnly Property Game As System.Drawing.Bitmap
-            Get
-                Dim obj As Object = DevExpress.XtraBars.TileControlDemo.Properties.Resources.ResourceManager.GetObject("Game", DevExpress.XtraBars.TileControlDemo.Properties.Resources.resourceCulture)
-                Return CType((obj), System.Drawing.Bitmap)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type System.Drawing.Bitmap.
-        ''' </summary>
         Friend Shared ReadOnly Property Games As System.Drawing.Bitmap
             Get
                 Dim obj As Object = DevExpress.XtraBars.TileControlDemo.Properties.Resources.ResourceManager.GetObject("Games", DevExpress.XtraBars.TileControlDemo.Properties.Resources.resourceCulture)

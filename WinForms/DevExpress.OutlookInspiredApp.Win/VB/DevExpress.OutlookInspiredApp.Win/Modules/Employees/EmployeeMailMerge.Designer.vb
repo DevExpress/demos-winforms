@@ -144,13 +144,6 @@ Namespace DevExpress.DevAV.Modules
             Me.layoutControlItem2 = New DevExpress.XtraLayout.LayoutControlItem()
             Me.richEditBarController1 = New DevExpress.XtraRichEdit.UI.RichEditBarController(Me.components)
             Me.ribbonPage1 = New DevExpress.XtraBars.Ribbon.RibbonPage()
-            Me.ribbonPageGroup3 = New DevExpress.XtraBars.Ribbon.RibbonPageGroup()
-            Me.barNavigationItem = New DevExpress.XtraBars.BarSubItem()
-            Me.ribbonPageGroup2 = New DevExpress.XtraBars.Ribbon.RibbonPageGroup()
-            Me.biFolderPaneSubItem = New DevExpress.XtraBars.BarSubItem()
-            Me.bmiFolderNormal = New DevExpress.XtraBars.BarCheckItem()
-            Me.bmiFolderMinimized = New DevExpress.XtraBars.BarCheckItem()
-            Me.bmiFolderOff = New DevExpress.XtraBars.BarCheckItem()
             Me.ribbonPageGroup5 = New DevExpress.XtraBars.Ribbon.RibbonPageGroup()
             Me.skinRibbonGalleryBarItem1 = New DevExpress.XtraBars.SkinRibbonGalleryBarItem()
             Me.roundedSkinPanel1 = New DevExpress.XtraEditors.RoundedSkinPanel()
@@ -184,7 +177,7 @@ Namespace DevExpress.DevAV.Modules
             Me.roundedSkinPanel2.SuspendLayout()
             Me.SuspendLayout()
             Me.stylesRibbonPageGroup1.CaptionButtonVisible = DevExpress.Utils.DefaultBoolean.[True]
-            Me.stylesRibbonPageGroup1.ImageOptions.Image = CType((resources.GetObject("stylesRibbonPageGroup1.ImageOptions.Image")), System.Drawing.Image)
+            Me.stylesRibbonPageGroup1.ImageOptions.ImageUri.Uri = "icon/text_style"
             Me.stylesRibbonPageGroup1.ItemLinks.Add(Me.galleryChangeStyleItem1)
             Me.stylesRibbonPageGroup1.Name = "stylesRibbonPageGroup1"
             Me.galleryChangeStyleItem1.Gallery.ColumnCount = 10
@@ -208,54 +201,44 @@ Namespace DevExpress.DevAV.Modules
             Me.biClose.Caption = "Close"
             Me.biClose.Id = 2
             Me.biClose.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.biClose.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.biClose.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Close.svg"
+            Me.biClose.ImageOptions.ImageUri.Uri = "icon/close_circle"
             Me.biClose.ItemShortcut = New DevExpress.XtraBars.BarShortcut(System.Windows.Forms.Keys.Escape)
             Me.biClose.Name = "biClose"
             Me.undoItem1.Id = 13
             Me.undoItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.undoItem1.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.undoItem1.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Undo.svg"
+            Me.undoItem1.ImageOptions.ImageUri.Uri = "icon/arrow_undo"
             Me.undoItem1.Name = "undoItem1"
             Me.redoItem1.Id = 14
             Me.redoItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.redoItem1.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.redoItem1.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Redo.svg"
+            Me.redoItem1.ImageOptions.ImageUri.Uri = "icon/arrow_redo"
             Me.redoItem1.Name = "redoItem1"
             Me.fileNewItem1.Id = 15
             Me.fileNewItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.fileNewItem1.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.fileNewItem1.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.New.svg"
+            Me.fileNewItem1.ImageOptions.ImageUri.Uri = "icon/document;Neutral"
             Me.fileNewItem1.Name = "fileNewItem1"
             Me.fileOpenItem1.Id = 16
             Me.fileOpenItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.fileOpenItem1.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.fileOpenItem1.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Open.svg"
+            Me.fileOpenItem1.ImageOptions.ImageUri.Uri = "icon/folder_open"
             Me.fileOpenItem1.Name = "fileOpenItem1"
             Me.fileSaveItem1.Id = 17
             Me.fileSaveItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.fileSaveItem1.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.fileSaveItem1.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Save.svg"
+            Me.fileSaveItem1.ImageOptions.ImageUri.Uri = "icon/save;Neutral"
             Me.fileSaveItem1.Name = "fileSaveItem1"
             Me.fileSaveAsItem1.Id = 18
             Me.fileSaveAsItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.fileSaveAsItem1.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.fileSaveAsItem1.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.SaveAs.svg"
+            Me.fileSaveAsItem1.ImageOptions.ImageUri.Uri = "icon/save_as"
             Me.fileSaveAsItem1.Name = "fileSaveAsItem1"
             Me.quickPrintItem1.Id = 20
             Me.quickPrintItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.quickPrintItem1.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.quickPrintItem1.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.PrintQuick.svg"
+            Me.quickPrintItem1.ImageOptions.ImageUri.Uri = "icon/printer_lightning"
             Me.quickPrintItem1.Name = "quickPrintItem1"
             Me.printItem1.Id = 21
             Me.printItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.printItem1.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.printItem1.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Print.svg"
+            Me.printItem1.ImageOptions.ImageUri.Uri = "icon/printer"
             Me.printItem1.Name = "printItem1"
             Me.printPreviewItem1.Id = 22
             Me.printPreviewItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[False]
-            Me.printPreviewItem1.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.printPreviewItem1.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.PrintPreview.svg"
+            Me.printPreviewItem1.ImageOptions.ImageUri.Uri = "icon/merge_field_view_data"
             Me.printPreviewItem1.Name = "printPreviewItem1"
             Me.pasteItem1.Id = 43
             Me.pasteItem1.Name = "pasteItem1"
@@ -573,7 +556,7 @@ Namespace DevExpress.DevAV.Modules
             Me.gridView.OptionsView.ShowHorizontalLines = DevExpress.Utils.DefaultBoolean.[False]
             Me.gridView.OptionsView.ShowIndicator = False
             Me.gridView.OptionsView.ShowVerticalLines = DevExpress.Utils.DefaultBoolean.[False]
-            Me.gridView.RowHeight = 25
+            Me.gridView.RowHeight = 36
             Me.gridBand1.Columns.Add(Me.colPhoto)
             Me.gridBand1.Name = "gridBand1"
             Me.gridBand1.OptionsBand.AllowSize = False
@@ -772,48 +755,9 @@ Namespace DevExpress.DevAV.Modules
             Me.richEditBarController1.BarItems.Add(Me.toggleSpellCheckAsYouTypeItem1)
             Me.richEditBarController1.BarItems.Add(Me.checkSpellingItem1)
             Me.richEditBarController1.Control = Me.richEditControl
-            Me.ribbonPage1.Groups.AddRange(New DevExpress.XtraBars.Ribbon.RibbonPageGroup() {Me.ribbonPageGroup3, Me.ribbonPageGroup2, Me.ribbonPageGroup5})
+            Me.ribbonPage1.Groups.AddRange(New DevExpress.XtraBars.Ribbon.RibbonPageGroup() {Me.ribbonPageGroup5})
             Me.ribbonPage1.Name = "ribbonPage1"
             Me.ribbonPage1.Text = "View"
-            Me.ribbonPageGroup3.AllowTextClipping = False
-            Me.ribbonPageGroup3.CaptionButtonVisible = DevExpress.Utils.DefaultBoolean.[False]
-            Me.ribbonPageGroup3.ItemLinks.Add(Me.barNavigationItem)
-            Me.ribbonPageGroup3.MergeOrder = 0
-            Me.ribbonPageGroup3.Name = "ribbonPageGroup3"
-            Me.ribbonPageGroup3.Text = "Module"
-            Me.barNavigationItem.Caption = "Navigation"
-            Me.barNavigationItem.Id = 2
-            Me.barNavigationItem.ImageOptions.Image = Global.DevExpress.DevAV.Properties.Resources.icon_navigate_16
-            Me.barNavigationItem.ImageOptions.LargeImage = Global.DevExpress.DevAV.Properties.Resources.icon_navigate_32
-            Me.barNavigationItem.ImageOptions.LargeImageIndex = 43
-            Me.barNavigationItem.Name = "barNavigationItem"
-            Me.barNavigationItem.ShowNavigationHeader = DevExpress.Utils.DefaultBoolean.[True]
-            Me.ribbonPageGroup2.AllowTextClipping = False
-            Me.ribbonPageGroup2.CaptionButtonVisible = DevExpress.Utils.DefaultBoolean.[False]
-            Me.ribbonPageGroup2.ItemLinks.Add(Me.biFolderPaneSubItem)
-            Me.ribbonPageGroup2.MergeOrder = 1
-            Me.ribbonPageGroup2.Name = "ribbonPageGroup2"
-            Me.ribbonPageGroup2.Text = "Layout"
-            Me.biFolderPaneSubItem.Caption = "Folder Pane"
-            Me.biFolderPaneSubItem.Id = 10
-            Me.biFolderPaneSubItem.ImageOptions.Image = Global.DevExpress.DevAV.Properties.Resources.icon_folder_panel_16
-            Me.biFolderPaneSubItem.ImageOptions.LargeImage = Global.DevExpress.DevAV.Properties.Resources.icon_folder_panel_32
-            Me.biFolderPaneSubItem.ImageOptions.LargeImageIndex = 42
-            Me.biFolderPaneSubItem.LinksPersistInfo.AddRange(New DevExpress.XtraBars.LinkPersistInfo() {New DevExpress.XtraBars.LinkPersistInfo(Me.bmiFolderNormal), New DevExpress.XtraBars.LinkPersistInfo(Me.bmiFolderMinimized), New DevExpress.XtraBars.LinkPersistInfo(Me.bmiFolderOff)})
-            Me.biFolderPaneSubItem.Name = "biFolderPaneSubItem"
-            Me.biFolderPaneSubItem.ShowNavigationHeader = DevExpress.Utils.DefaultBoolean.[True]
-            Me.bmiFolderNormal.Caption = "Normal"
-            Me.bmiFolderNormal.GroupIndex = 4
-            Me.bmiFolderNormal.Id = 6
-            Me.bmiFolderNormal.Name = "bmiFolderNormal"
-            Me.bmiFolderMinimized.Caption = "Minimized"
-            Me.bmiFolderMinimized.GroupIndex = 4
-            Me.bmiFolderMinimized.Id = 7
-            Me.bmiFolderMinimized.Name = "bmiFolderMinimized"
-            Me.bmiFolderOff.Caption = "Off"
-            Me.bmiFolderOff.GroupIndex = 4
-            Me.bmiFolderOff.Id = 7
-            Me.bmiFolderOff.Name = "bmiFolderOff"
             Me.ribbonPageGroup5.AllowTextClipping = False
             Me.ribbonPageGroup5.CaptionButtonVisible = DevExpress.Utils.DefaultBoolean.[False]
             Me.ribbonPageGroup5.ItemLinks.Add(Me.skinRibbonGalleryBarItem1)
@@ -1074,20 +1018,6 @@ Namespace DevExpress.DevAV.Modules
         Private bbiZoomDialog As DevExpress.XtraBars.BarButtonItem
 
         Private ribbonPage1 As DevExpress.XtraBars.Ribbon.RibbonPage
-
-        Private ribbonPageGroup3 As DevExpress.XtraBars.Ribbon.RibbonPageGroup
-
-        Private barNavigationItem As DevExpress.XtraBars.BarSubItem
-
-        Private ribbonPageGroup2 As DevExpress.XtraBars.Ribbon.RibbonPageGroup
-
-        Private biFolderPaneSubItem As DevExpress.XtraBars.BarSubItem
-
-        Private bmiFolderNormal As DevExpress.XtraBars.BarCheckItem
-
-        Private bmiFolderMinimized As DevExpress.XtraBars.BarCheckItem
-
-        Private bmiFolderOff As DevExpress.XtraBars.BarCheckItem
 
         Private ribbonPageGroup5 As DevExpress.XtraBars.Ribbon.RibbonPageGroup
 

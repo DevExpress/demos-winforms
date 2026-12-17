@@ -1,3 +1,4 @@
+Imports System.ComponentModel
 Imports DevExpress.XtraScheduler.Reporting
 
 Namespace DevExpress.XtraScheduler.Demos.Reporting.VisibleWeekDays
@@ -13,6 +14,7 @@ Namespace DevExpress.XtraScheduler.Demos.Reporting.VisibleWeekDays
             InitializeComponent()
         End Sub
 
+        <DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)>
         Public Property VisibleWeekDays As WeekDays Implements IVisibleWeekDaysReport.VisibleWeekDays
             Get
                 Return dayViewTimeCells1.VisibleWeekDays
@@ -23,6 +25,7 @@ Namespace DevExpress.XtraScheduler.Demos.Reporting.VisibleWeekDays
             End Set
         End Property
 
+        <DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)>
         Public Property DayCount As Integer
             Get
                 Return reportDayView1.VisibleDayCount

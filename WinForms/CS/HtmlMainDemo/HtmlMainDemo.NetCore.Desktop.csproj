@@ -12,7 +12,7 @@
   <PropertyGroup>
     <ProjectGuid>{E0D404B9-B231-0624-3EB3-DB9EFF486CB2}</ProjectGuid>
     <EnableDefaultItems>False</EnableDefaultItems>
-    <TargetFramework>net8.0-windows</TargetFramework>
+    <TargetFramework>net10.0-windows</TargetFramework>
     <UseWPF>True</UseWPF>
     <UseWindowsForms>True</UseWindowsForms>
     <EnableWindowsTargeting>True</EnableWindowsTargeting>
@@ -51,9 +51,9 @@
     <DefineConstants>TRACE;</DefineConstants>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="DevExpress.Win.BonusSkins" VersionOverride="26.1.7" />
-    <PackageReference Include="DevExpress.Win.Demos" VersionOverride="26.1.7" />
-    <PackageReference Include="DevExpress.Win.Design" VersionOverride="26.1.7" />
+    <PackageReference Include="DevExpress.Win.BonusSkins" VersionOverride="26.2.3" />
+    <PackageReference Include="DevExpress.Win.Demos" VersionOverride="26.2.3" />
+    <PackageReference Include="DevExpress.Win.Design" VersionOverride="26.2.3" />
     
     
     
@@ -407,12 +407,6 @@
       <DesignTime>True</DesignTime>
       <DependentUpon>Resources.resx</DependentUpon>
     </Compile>
-    <EmbeddedResource Include="CodeExamples.Modules\Css.resx">
-      <DependentUpon>Css.cs</DependentUpon>
-    </EmbeddedResource>
-    <EmbeddedResource Include="CodeExamples.Modules\Layout.resx">
-      <DependentUpon>Layout.cs</DependentUpon>
-    </EmbeddedResource>
     <EmbeddedResource Include="Modules\AccordionControl\AccordionControlModule.resx">
       <DependentUpon>AccordionControlModule.cs</DependentUpon>
       <SubType>Designer</SubType>

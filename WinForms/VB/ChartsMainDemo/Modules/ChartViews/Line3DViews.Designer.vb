@@ -19,7 +19,6 @@ Namespace DevExpress.XtraCharts.Demos
         ''' </summary>
         Private Overloads Sub InitializeComponent()
             Me.components = New System.ComponentModel.Container()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.XtraCharts.Demos.Line3DViewsDemo))
             Dim xyDiagram3D1 As DevExpress.XtraCharts.XYDiagram3D = New DevExpress.XtraCharts.XYDiagram3D()
             Dim series1 As DevExpress.XtraCharts.Series = New DevExpress.XtraCharts.Series()
             Dim line3DSeriesLabel1 As DevExpress.XtraCharts.Line3DSeriesLabel = New DevExpress.XtraCharts.Line3DSeriesLabel()
@@ -181,8 +180,7 @@ Namespace DevExpress.XtraCharts.Demos
             Me.documentLine3D.ControlName = "dockPanelLine3D"
             Me.documentLine3D.FloatLocation = New System.Drawing.Point(0, 0)
             Me.documentLine3D.FloatSize = New System.Drawing.Size(200, 200)
-            Me.documentLine3D.ImageOptions.SvgImage = CType((resources.GetObject("documentLine3D.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
-            Me.documentLine3D.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
+            Me.documentLine3D.ImageOptions.ImageUri.Uri = "chart/charttype_line3d"
             Me.documentLine3D.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.[False]
             Me.documentLine3D.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.[True]
             Me.documentLine3D.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.[False]
@@ -193,8 +191,7 @@ Namespace DevExpress.XtraCharts.Demos
             Me.documentStepLine3D.ControlName = "dockPanelStepLine3D"
             Me.documentStepLine3D.FloatLocation = New System.Drawing.Point(0, 0)
             Me.documentStepLine3D.FloatSize = New System.Drawing.Size(200, 200)
-            Me.documentStepLine3D.ImageOptions.SvgImage = CType((resources.GetObject("documentStepLine3D.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
-            Me.documentStepLine3D.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
+            Me.documentStepLine3D.ImageOptions.ImageUri.Uri = "chart/charttype_stepline3d"
             Me.documentStepLine3D.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.[False]
             Me.documentStepLine3D.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.[True]
             Me.documentStepLine3D.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.[False]
@@ -205,8 +202,7 @@ Namespace DevExpress.XtraCharts.Demos
             Me.documentSpline3D.ControlName = "dockPanelSpline3D"
             Me.documentSpline3D.FloatLocation = New System.Drawing.Point(0, 0)
             Me.documentSpline3D.FloatSize = New System.Drawing.Size(200, 200)
-            Me.documentSpline3D.ImageOptions.SvgImage = CType((resources.GetObject("documentSpline3D.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
-            Me.documentSpline3D.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
+            Me.documentSpline3D.ImageOptions.ImageUri.Uri = "chart/charttype_spline3d"
             Me.documentSpline3D.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.[False]
             Me.documentSpline3D.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.[True]
             Me.documentSpline3D.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.[False]
@@ -217,8 +213,7 @@ Namespace DevExpress.XtraCharts.Demos
             Me.documentStackedLine3D.ControlName = "dockPanelStackedLine3D"
             Me.documentStackedLine3D.FloatLocation = New System.Drawing.Point(0, 0)
             Me.documentStackedLine3D.FloatSize = New System.Drawing.Size(200, 200)
-            Me.documentStackedLine3D.ImageOptions.SvgImage = CType((resources.GetObject("documentStackedLine3D.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
-            Me.documentStackedLine3D.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
+            Me.documentStackedLine3D.ImageOptions.ImageUri.Uri = "chart/charttype_line3dstacked"
             Me.documentStackedLine3D.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.[False]
             Me.documentStackedLine3D.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.[True]
             Me.documentStackedLine3D.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.[False]
@@ -229,8 +224,7 @@ Namespace DevExpress.XtraCharts.Demos
             Me.documentFullStackedLine3D.ControlName = "dockPanelFullStackedLine3D"
             Me.documentFullStackedLine3D.FloatLocation = New System.Drawing.Point(0, 0)
             Me.documentFullStackedLine3D.FloatSize = New System.Drawing.Size(200, 200)
-            Me.documentFullStackedLine3D.ImageOptions.SvgImage = CType((resources.GetObject("documentFullStackedLine3D.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
-            Me.documentFullStackedLine3D.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
+            Me.documentFullStackedLine3D.ImageOptions.ImageUri.Uri = "chart/charttype_line3dstacked100"
             Me.documentFullStackedLine3D.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.[False]
             Me.documentFullStackedLine3D.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.[True]
             Me.documentFullStackedLine3D.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.[False]

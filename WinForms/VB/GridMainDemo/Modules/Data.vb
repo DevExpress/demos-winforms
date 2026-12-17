@@ -22,7 +22,6 @@ Imports DevExpress.XtraGrid.Views.Base
 Imports DevExpress.XtraGrid.Views.Grid
 Imports DevExpress.XtraRichEdit
 Imports DevExpress.Data.Filtering
-Imports DevExpress.Utils.Svg
 Imports DevExpress.DXperience.Demos
 Imports DevExpress.DevAV
 Imports DevExpress.Internal
@@ -317,14 +316,14 @@ Namespace DevExpress.XtraGrid.Demos
 
         Public Property Quantity As Integer
 
-        Public Property Discount As Single
+        Public Property Discount As Decimal
 
         Public Property Selector As Boolean
 
         Public Shared Function GetOrderItems(ByVal tbl As DataTable) As List(Of OrderItem)
             Dim ret As List(Of OrderItem) = New List(Of OrderItem)(tbl.Rows.Count)
             For Each row As DataRow In tbl.Rows
-                ret.Add(New OrderItem() With {.OrderID = CInt(row("OrderID")), .ProductID = CInt(row("ProductID")), .Discount = CSng(row("Discount")), .Quantity = CShort(row("Quantity")), .UnitPrice = CDec(row("UnitPrice"))})
+                ret.Add(New OrderItem() With {.OrderID = CInt(row("OrderID")), .ProductID = CInt(row("ProductID")), .Discount = CDec(row("Discount")), .Quantity = CShort(row("Quantity")), .UnitPrice = CDec(row("UnitPrice"))})
             Next
 
             Return ret
@@ -1087,6 +1086,113 @@ Namespace DevExpress.XtraGrid.Demos
         End Function
     End Module
 
+    Public Class Airport
+
+        Public Sub New(ByVal airportCode As String, ByVal cityName As String, ByVal countryIsoCode As String, ByVal timeZoneId As String)
+            Code = airportCode
+            City = cityName
+            CountryCode = countryIsoCode
+            Zone = TimeZoneInfo.FindSystemTimeZoneById(timeZoneId)
+        End Sub
+
+        Public ReadOnly Property Code As String
+
+        Public ReadOnly Property City As String
+
+        Public ReadOnly Property CountryCode As String
+
+        Public ReadOnly Property Zone As TimeZoneInfo
+
+        Public ReadOnly Property Name As String
+            Get
+                Return $"{Code} ({City})"
+            End Get
+        End Property
+
+        Public ReadOnly Property DisplayText As String
+            Get
+                Return $"{Name} {Zone.DisplayName}"
+            End Get
+        End Property
+    End Class
+
+    Public Class Flight
+
+        Public Sub New(ByVal originCode As String, ByVal destinationCode As String, ByVal departureTime As DateTimeOffset, ByVal arrivalTime As DateTimeOffset)
+            Origin = originCode
+            Destination = destinationCode
+            Departure = departureTime
+            Arrival = arrivalTime
+        End Sub
+
+        Public Property Origin As String
+
+        Public Property Destination As String
+
+        Public Property Departure As DateTimeOffset
+
+        Public Property Arrival As DateTimeOffset
+    End Class
+
+    Public Module FlightDataGenerator
+
+        Private ReadOnly vancouver As Airport = New Airport("YVR", "Vancouver", "CA", "Pacific Standard Time")
+
+        Private ReadOnly berlin As Airport = New Airport("BER", "Berlin", "DE", "W. Europe Standard Time")
+
+        Private ReadOnly tokyo As Airport = New Airport("HND", "Tokyo", "JP", "Tokyo Standard Time")
+
+        Private ReadOnly newYork As Airport = New Airport("JFK", "New York", "US", "Eastern Standard Time")
+
+        Private ReadOnly london As Airport = New Airport("LHR", "London", "GB", "GMT Standard Time")
+
+        Private ReadOnly dubai As Airport = New Airport("DXB", "Dubai", "AE", "Arabian Standard Time")
+
+        Private ReadOnly sydney As Airport = New Airport("SYD", "Sydney", "AU", "AUS Eastern Standard Time")
+
+        Public Function GetAirports() As Airport()
+            Return New Airport() {vancouver, berlin, tokyo, newYork, london, dubai, sydney}
+        End Function
+
+        Public Function GetHubs() As Airport()
+            Return New Airport() {vancouver, berlin, tokyo}
+        End Function
+
+        Public Function GenerateFlights() As List(Of Flight)
+            Dim today As Date = Date.SpecifyKind(TutorialConstants.Today, DateTimeKind.Unspecified)
+            Dim flights As List(Of Flight) = New List(Of Flight)()
+            AddDailyFlights(flights, vancouver, berlin, 600, today)
+            AddDailyFlights(flights, vancouver, tokyo, 600, today)
+            AddDailyFlights(flights, vancouver, newYork, 330, today)
+            AddDailyFlights(flights, vancouver, london, 570, today)
+            AddDailyFlights(flights, vancouver, sydney, 930, today)
+            AddDailyFlights(flights, berlin, vancouver, 600, today)
+            AddDailyFlights(flights, berlin, tokyo, 780, today)
+            AddDailyFlights(flights, berlin, newYork, 540, today)
+            AddDailyFlights(flights, berlin, london, 120, today)
+            AddDailyFlights(flights, berlin, dubai, 360, today)
+            AddDailyFlights(flights, tokyo, vancouver, 570, today)
+            AddDailyFlights(flights, tokyo, berlin, 720, today)
+            AddDailyFlights(flights, tokyo, newYork, 750, today)
+            AddDailyFlights(flights, tokyo, dubai, 660, today)
+            AddDailyFlights(flights, tokyo, sydney, 570, today)
+            Return flights
+        End Function
+
+        Private Sub AddDailyFlights(ByVal flights As List(Of Flight), ByVal origin As Airport, ByVal destination As Airport, ByVal durationMinutes As Integer, ByVal today As Date)
+            Dim departureTime As TimeSpan = TimeSpan.FromMinutes(5 * TutorialConstants.Random.Next(24 * 60 \ 5))
+            For day As Integer = -1 To 1
+                flights.Add(CreateFlight(origin, destination, durationMinutes, today.AddDays(day).Add(departureTime)))
+            Next
+        End Sub
+
+        Private Function CreateFlight(ByVal origin As Airport, ByVal destination As Airport, ByVal durationMinutes As Integer, ByVal localDeparture As Date) As Flight
+            Dim departure As DateTimeOffset = New DateTimeOffset(localDeparture, origin.Zone.GetUtcOffset(localDeparture))
+            Dim arrival As DateTimeOffset = TimeZoneInfo.ConvertTime(departure.AddMinutes(durationMinutes), destination.Zone)
+            Return New Flight(origin.Code, destination.Code, departure, arrival)
+        End Function
+    End Module
+
     Public Class DemoHelper
 
         Private Shared categorySvgImagesCore As SvgImageCollection
@@ -1096,14 +1202,14 @@ Namespace DevExpress.XtraGrid.Demos
                 If categorySvgImagesCore Is Nothing Then
                     categorySvgImagesCore = New SvgImageCollection()
                     Dim assembly = GetType(DemoHelper).Assembly
-                    categorySvgImagesCore.Add(SvgImage.FromStream(ResourceImageHelperCore.FindStream("DevExpress.XtraGrid.Demos.Resources.Beverages.svg", assembly)))
-                    categorySvgImagesCore.Add(SvgImage.FromStream(ResourceImageHelperCore.FindStream("DevExpress.XtraGrid.Demos.Resources.condiments.svg", assembly)))
-                    categorySvgImagesCore.Add(SvgImage.FromStream(ResourceImageHelperCore.FindStream("DevExpress.XtraGrid.Demos.Resources.confections.svg", assembly)))
-                    categorySvgImagesCore.Add(SvgImage.FromStream(ResourceImageHelperCore.FindStream("DevExpress.XtraGrid.Demos.Resources.DairyProduct.svg", assembly)))
-                    categorySvgImagesCore.Add(SvgImage.FromStream(ResourceImageHelperCore.FindStream("DevExpress.XtraGrid.Demos.Resources.grains_cereals.svg", assembly)))
-                    categorySvgImagesCore.Add(SvgImage.FromStream(ResourceImageHelperCore.FindStream("DevExpress.XtraGrid.Demos.Resources.MeatPoultry.svg", assembly)))
-                    categorySvgImagesCore.Add(SvgImage.FromStream(ResourceImageHelperCore.FindStream("DevExpress.XtraGrid.Demos.Resources.produce.svg", assembly)))
-                    categorySvgImagesCore.Add(SvgImage.FromStream(ResourceImageHelperCore.FindStream("DevExpress.XtraGrid.Demos.Resources.Seafood.svg", assembly)))
+                    categorySvgImagesCore.Add("Beverages", "windemoicons/windemo_beverages")
+                    categorySvgImagesCore.Add("condiments", "windemoicons/windemo_condiments")
+                    categorySvgImagesCore.Add("confections", "windemoicons/windemo_confections")
+                    categorySvgImagesCore.Add("DairyProduct", "windemoicons/windemo_dairyproduct")
+                    categorySvgImagesCore.Add("grains_cereals", "windemoicons/windemo_grains_cereals")
+                    categorySvgImagesCore.Add("MeatPoultry", "windemoicons/windemo_meatpoultry")
+                    categorySvgImagesCore.Add("produce", "windemoicons/windemo_produce")
+                    categorySvgImagesCore.Add("Seafood", "windemoicons/windemo_seafood")
                 End If
 
                 Return categorySvgImagesCore

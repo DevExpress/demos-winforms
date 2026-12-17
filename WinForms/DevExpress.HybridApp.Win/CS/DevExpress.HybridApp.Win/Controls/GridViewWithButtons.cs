@@ -82,6 +82,7 @@ namespace DevExpress.XtraGrid.Views.Grid {
             }
         }
 
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public bool ShowButtons {
             get {
                 return showButtons;

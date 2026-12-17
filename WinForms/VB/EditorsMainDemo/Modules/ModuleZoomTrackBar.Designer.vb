@@ -18,7 +18,6 @@ Namespace DevExpress.XtraEditors.Demos
         ''' the contents of this method with the code editor.
         ''' </summary>
         Private Sub InitializeComponent()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.XtraEditors.Demos.ModuleZoomTrackBar))
             Me.layoutControl1 = New DevExpress.XtraLayout.LayoutControl()
             Me.lbValue = New DevExpress.XtraEditors.LabelControl()
             Me.seMiddle = New DevExpress.XtraEditors.SpinEdit()
@@ -348,7 +347,7 @@ Namespace DevExpress.XtraEditors.Demos
             ' 
             ' layoutControlGroup4
             ' 
-            Me.layoutControlGroup4.CaptionImageOptions.SvgImage = CType((resources.GetObject("layoutControlGroup4.CaptionImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.layoutControlGroup4.CaptionImageOptions.ImageUri.Uri = "icon%20builder/actions_info"
             Me.layoutControlGroup4.CaptionImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.layoutControlGroup4.Items.AddRange(New DevExpress.XtraLayout.BaseLayoutItem() {Me.layoutControlItem10})
             Me.layoutControlGroup4.Location = New System.Drawing.Point(360, 292)

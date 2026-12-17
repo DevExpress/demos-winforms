@@ -111,7 +111,7 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             ' btnManyPages
             ' 
             Me.btnManyPages.ImageOptions.Location = DevExpress.XtraEditors.ImageLocation.MiddleCenter
-            Me.btnManyPages.ImageOptions.SvgImage = Global.DevExpress.XtraSpreadsheet.Demos.Properties.Resources.ManyPages
+            Me.btnManyPages.ImageOptions.ImageUri.Uri = "windemoicons/windemo_page_"
             Me.btnManyPages.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.btnManyPages.Location = New System.Drawing.Point(167, 8)
             Me.btnManyPages.Name = "btnManyPages"
@@ -123,7 +123,7 @@ Namespace DevExpress.XtraSpreadsheet.Demos
             ' btnWholePage
             ' 
             Me.btnWholePage.ImageOptions.Location = DevExpress.XtraEditors.ImageLocation.MiddleCenter
-            Me.btnWholePage.ImageOptions.SvgImage = Global.DevExpress.XtraSpreadsheet.Demos.Properties.Resources.WholePage
+            Me.btnWholePage.ImageOptions.ImageUri.Uri = "richedit/pagemarginsmoderate"
             Me.btnWholePage.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.btnWholePage.Location = New System.Drawing.Point(138, 8)
             Me.btnWholePage.Name = "btnWholePage"

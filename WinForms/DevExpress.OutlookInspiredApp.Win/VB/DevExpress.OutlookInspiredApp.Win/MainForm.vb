@@ -5,7 +5,6 @@ Imports System.IO
 Imports System.Linq
 Imports System.Windows.Forms
 Imports DevExpress.Customization
-Imports DevExpress.DevAV.Common.Utils
 Imports DevExpress.DevAV.Modules
 Imports DevExpress.DevAV.ViewModels
 Imports DevExpress.DXperience.Demos
@@ -80,7 +79,6 @@ Rules:
             InitChatPanelControl()
             AddHandler LookAndFeel.StyleChanged, AddressOf LookAndFeel_StyleChanged
             bciShowChatControl.Checked = True
-            SwapFluentIcons(Me)
         End Sub
 
         Private Sub InitChatPanelControl()
@@ -217,9 +215,9 @@ Rules:
         End Function
 
         Private Function TakeModuleInterval(ByVal num As Integer) As Integer
-            Dim x As Integer = 1
-            If num = 2 Then x = 2
-            Return 1000 * x
+            Const baseIntervalMs As Integer = 1000
+            Dim useDoubleInterval As Boolean = num = 0 OrElse num = 2
+            Return If(useDoubleInterval, baseIntervalMs * 2, baseIntervalMs)
         End Function
 
         Protected Overrides Sub OnShown(ByVal e As EventArgs)

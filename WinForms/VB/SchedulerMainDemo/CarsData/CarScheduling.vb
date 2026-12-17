@@ -32,6 +32,6 @@ Namespace DevExpress.XtraScheduler.Demos
 
         Public Property CarId As Integer?
 
-        Public Property Price As Double
+        Public Property Price As Decimal
     End Class
 End Namespace

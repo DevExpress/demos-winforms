@@ -169,7 +169,7 @@ Namespace DevExpress.XtraEditors.Demos
                 Dim superToolTip As SuperToolTip = New SuperToolTip()
                 Dim toolTipItem As ToolTipItem = New ToolTipItem()
                 toolTipItem.Text = If(canRemoveFormating, StringPainter.Default.RemoveFormat(textStyleToolTip(index)), textStyleToolTip(index))
-                toolTipItem.ImageOptions.SvgImage = svgImageCollection1(0)
+                toolTipItem.ImageOptions.ImageUri.Uri = "outlook%20inspired/task"
                 superToolTip.Items.AddTitle(If(canRemoveFormating, StringPainter.Default.RemoveFormat(titleStyleToolTip(index)), titleStyleToolTip(index)))
                 superToolTip.Items.Add(toolTipItem)
                 superToolTip.Items.AddSeparator()
@@ -190,7 +190,7 @@ Namespace DevExpress.XtraEditors.Demos
                     _clockLabelControl.Text = "<b><size=+5>12:00:00 AM</b><br>Wednesday, September 30, 2110"
                     _clockLabelControl.Padding = New Padding(10)
                     _clockLabelControl.AutoSizeMode = LabelAutoSizeMode.Vertical
-                    _clockLabelControl.ImageOptions.SvgImage = svgImageCollection1(1)
+                    _clockLabelControl.ImageOptions.ImageUri.Uri = "outlook%20inspired/shipmentawaiting"
                     behaviorManager1.Attach(Of ClockBehavior)(_clockLabelControl, Sub(behavior)
                         behavior.Properties.TimeOptions.Color = Color.CornflowerBlue
                         behavior.Properties.TimeOptions.FontStyle = FontStyle.Bold

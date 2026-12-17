@@ -16,7 +16,6 @@ namespace DevExpress.XtraEditors.Demos {
         /// </summary>
         private void InitializeComponent() {
             this.components = new System.ComponentModel.Container();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ModuleImageComboBoxEdit));
             this.layoutControl1 = new DevExpress.XtraLayout.LayoutControl();
             this.ceLargeImages = new DevExpress.XtraEditors.CheckEdit();
             this.icbAlignment = new DevExpress.XtraEditors.ImageComboBoxEdit();
@@ -223,16 +222,16 @@ namespace DevExpress.XtraEditors.Demos {
             // 
             // svgImageCollection1
             // 
-            this.svgImageCollection1.Add("Time", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Time"))));
-            this.svgImageCollection1.Add("Design", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Design"))));
-            this.svgImageCollection1.Add("Mail", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Mail"))));
-            this.svgImageCollection1.Add("Pie", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Pie"))));
-            this.svgImageCollection1.Add("Actions_32x32_Home", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Actions_32x32_Home"))));
-            this.svgImageCollection1.Add("Tag", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Tag"))));
-            this.svgImageCollection1.Add("PersonalID", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.PersonalID"))));
-            this.svgImageCollection1.Add("Database", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Database"))));
-            this.svgImageCollection1.Add("task", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.task"))));
-            this.svgImageCollection1.Add("Video", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Video"))));
+            this.svgImageCollection1.Add("Time", "spreadsheet/time");
+            this.svgImageCollection1.Add("Design", "windemoicons/windemo_design");
+            this.svgImageCollection1.Add("Mail", "windemoicons/windemo_contactus");
+            this.svgImageCollection1.Add("Pie", "business%20objects/bo_dashboard");
+            this.svgImageCollection1.Add("Actions_32x32_Home", "business%20objects/bo_address");
+            this.svgImageCollection1.Add("Tag", "windemoicons/windemo_tag");
+            this.svgImageCollection1.Add("PersonalID", "icon%20builder/security_personalid");
+            this.svgImageCollection1.Add("Database", "icon%20builder/actions_database");
+            this.svgImageCollection1.Add("task", "windemoicons/windemo_task");
+            this.svgImageCollection1.Add("Video", "windemoicons/windemo_video");
             // 
             // cePopupSizeable
             // 
@@ -738,16 +737,16 @@ namespace DevExpress.XtraEditors.Demos {
             // svgImageCollection2
             // 
             this.svgImageCollection2.ImageSize = new System.Drawing.Size(32, 32);
-            this.svgImageCollection2.Add("Time", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection2.Time"))));
-            this.svgImageCollection2.Add("Design", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection2.Design"))));
-            this.svgImageCollection2.Add("Mail", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection2.Mail"))));
-            this.svgImageCollection2.Add("Pie", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection2.Pie"))));
-            this.svgImageCollection2.Add("Actions_32x32_Home", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection2.Actions_32x32_Home"))));
-            this.svgImageCollection2.Add("Tag", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection2.Tag"))));
-            this.svgImageCollection2.Add("PersonalID", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection2.PersonalID"))));
-            this.svgImageCollection2.Add("Database", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection2.Database"))));
-            this.svgImageCollection2.Add("task", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection2.task"))));
-            this.svgImageCollection2.Add("Video", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection2.Video"))));
+            this.svgImageCollection2.Add("Time", "spreadsheet/time");
+            this.svgImageCollection2.Add("Design", "windemoicons/windemo_design");
+            this.svgImageCollection2.Add("Mail", "windemoicons/windemo_contactus");
+            this.svgImageCollection2.Add("Pie", "business%20objects/bo_dashboard");
+            this.svgImageCollection2.Add("Actions_32x32_Home", "business%20objects/bo_address");
+            this.svgImageCollection2.Add("Tag", "windemoicons/windemo_tag");
+            this.svgImageCollection2.Add("PersonalID", "icon%20builder/security_personalid");
+            this.svgImageCollection2.Add("Database", "icon%20builder/actions_database");
+            this.svgImageCollection2.Add("task", "windemoicons/windemo_task");
+            this.svgImageCollection2.Add("Video", "windemoicons/windemo_video");
             // 
             // tabPane1
             // 

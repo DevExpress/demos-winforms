@@ -1,3 +1,4 @@
+Imports System.ComponentModel
 Imports DevExpress.XtraScheduler.Reporting
 
 Namespace DevExpress.XtraScheduler.Demos.Reporting.Appearance
@@ -18,6 +19,7 @@ Namespace DevExpress.XtraScheduler.Demos.Reporting.Appearance
             End Get
         End Property
 
+        <DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)>
         Public Property AppointmentsColorSchema As PrintColorSchema
             Get
                 Return dayViewTimeCells1.PrintColorSchemas.Appointment
@@ -28,6 +30,7 @@ Namespace DevExpress.XtraScheduler.Demos.Reporting.Appearance
             End Set
         End Property
 
+        <DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)>
         Public Property ReportColorSchema As PrintColorSchema
             Get
                 Return PrintColorSchema

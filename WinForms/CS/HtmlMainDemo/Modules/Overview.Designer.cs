@@ -69,7 +69,7 @@ namespace DevExpress.HTML.Demos {
             this.htmlContentControl.HtmlImages = this.svgImageCollection1;
             this.htmlContentControl.HtmlTemplate.Styles = resources.GetString("htmlContentControl.HtmlTemplate.Styles");
             this.htmlContentControl.HtmlTemplate.Template = resources.GetString("htmlContentControl.HtmlTemplate.Template");
-            this.htmlContentControl.Location = new System.Drawing.Point(17, 11);
+            this.htmlContentControl.Location = new System.Drawing.Point(11, 11);
             this.htmlContentControl.Margin = new System.Windows.Forms.Padding(0);
             this.htmlContentControl.MinimumSize = new System.Drawing.Size(0, 630);
             this.htmlContentControl.Name = "htmlContentControl";
@@ -141,7 +141,7 @@ namespace DevExpress.HTML.Demos {
     "en;\r\npadding:20px;\r\ncolor:@ControlText;\r\n}\r\n.text{\r\n\tword-wrap: normal;\r\n\tfont-s" +
     "ize:10pt;\r\n}";
             this.htmlOverviewDescription.HtmlTemplate.Template = resources.GetString("htmlOverviewDescription.HtmlTemplate.Template");
-            this.htmlOverviewDescription.Location = new System.Drawing.Point(652, 11);
+            this.htmlOverviewDescription.Location = new System.Drawing.Point(646, 11);
             this.htmlOverviewDescription.Margin = new System.Windows.Forms.Padding(0);
             this.htmlOverviewDescription.Name = "htmlOverviewDescription";
             this.htmlOverviewDescription.Size = new System.Drawing.Size(382, 630);
@@ -158,7 +158,7 @@ namespace DevExpress.HTML.Demos {
             this.layoutControl1.Name = "layoutControl1";
             this.layoutControl1.OptionsCustomizationForm.DesignTimeCustomizationFormPositionAndSize = new System.Drawing.Rectangle(1822, 1242, 650, 400);
             this.layoutControl1.Root = this.Root;
-            this.layoutControl1.Size = new System.Drawing.Size(1051, 651);
+            this.layoutControl1.Size = new System.Drawing.Size(928, 604);
             this.layoutControl1.TabIndex = 2;
             this.layoutControl1.Text = "layoutControl1";
             // 
@@ -194,13 +194,13 @@ namespace DevExpress.HTML.Demos {
             rowDefinition1,
             rowDefinition2,
             rowDefinition3});
-            this.Root.Size = new System.Drawing.Size(1051, 652);
+            this.Root.Size = new System.Drawing.Size(1039, 652);
             this.Root.TextVisible = false;
             // 
             // layoutControlItem2
             // 
             this.layoutControlItem2.Control = this.htmlOverviewDescription;
-            this.layoutControlItem2.Location = new System.Drawing.Point(627, 1);
+            this.layoutControlItem2.Location = new System.Drawing.Point(621, 1);
             this.layoutControlItem2.Name = "layoutControlItem2";
             this.layoutControlItem2.OptionsTableLayoutItem.ColumnIndex = 2;
             this.layoutControlItem2.OptionsTableLayoutItem.RowIndex = 1;
@@ -211,7 +211,7 @@ namespace DevExpress.HTML.Demos {
             // layoutControlItem1
             // 
             this.layoutControlItem1.Control = this.htmlContentControl;
-            this.layoutControlItem1.Location = new System.Drawing.Point(7, 1);
+            this.layoutControlItem1.Location = new System.Drawing.Point(1, 1);
             this.layoutControlItem1.MaxSize = new System.Drawing.Size(0, 670);
             this.layoutControlItem1.MinSize = new System.Drawing.Size(24, 670);
             this.layoutControlItem1.Name = "layoutControlItem1";
@@ -229,7 +229,7 @@ namespace DevExpress.HTML.Demos {
             this.Controls.Add(this.layoutControl1);
             this.Margin = new System.Windows.Forms.Padding(4, 5, 4, 5);
             this.Name = "Overview";
-            this.Size = new System.Drawing.Size(1056, 656);
+            this.Size = new System.Drawing.Size(933, 609);
             ((System.ComponentModel.ISupportInitialize)(this.htmlContentControl)).EndInit();
             this.htmlContentControl.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.textEditPhone.Properties)).EndInit();

@@ -184,7 +184,7 @@
             // 
             this.tabNavigationPage1.Caption = "tabNavigationPage1";
             this.tabNavigationPage1.Controls.Add(this.galleryControl1);
-            this.tabNavigationPage1.ImageOptions.SvgImage = global::DevExpress.ApplicationUI.Demos.Properties.Resources.Document4;
+            this.tabNavigationPage1.ImageOptions.ImageUri.Uri = "windemoicons/windemo_document4";
             this.tabNavigationPage1.Name = "tabNavigationPage1";
             this.tabNavigationPage1.Size = new System.Drawing.Size(262, 498);
             // 
@@ -222,7 +222,7 @@
             this.tabNavigationPage2.BackgroundPadding = new System.Windows.Forms.Padding(0);
             this.tabNavigationPage2.Caption = "tabNavigationPage2";
             this.tabNavigationPage2.Controls.Add(this.layoutControl1);
-            this.tabNavigationPage2.ImageOptions.SvgImage = global::DevExpress.ApplicationUI.Demos.Properties.Resources.Settings;
+            this.tabNavigationPage2.ImageOptions.ImageUri.Uri = "dashboards/scatterchartlabeloptions";
             this.tabNavigationPage2.Name = "tabNavigationPage2";
             this.tabNavigationPage2.Size = new System.Drawing.Size(274, 510);
             // 

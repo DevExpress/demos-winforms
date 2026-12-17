@@ -34,7 +34,6 @@ namespace DevExpress.DevAV.Modules {
             InitViewKind();
             InitViewLayout();
             InitEditors();
-            FluentIconHelper.SwapFluentIcons(this);
         }
         protected override void OnDisposing() {
             CollectionPresenter.Dispose();

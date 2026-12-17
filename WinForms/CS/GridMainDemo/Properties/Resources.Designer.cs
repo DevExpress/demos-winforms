@@ -19,7 +19,7 @@ namespace DevExpress.XtraGrid.Demos.Properties {
     // class via a tool like ResGen or Visual Studio.
     // To add or remove a member, edit your .ResX file then rerun ResGen
     // with the /str option, or rebuild your VS project.
-    [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Resources.Tools.StronglyTypedResourceBuilder", "17.0.0.0")]
+    [global::System.CodeDom.Compiler.GeneratedCodeAttribute("System.Resources.Tools.StronglyTypedResourceBuilder", "18.0.0.0")]
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute()]
     [global::System.Runtime.CompilerServices.CompilerGeneratedAttribute()]
     internal class Resources {
@@ -57,16 +57,6 @@ namespace DevExpress.XtraGrid.Demos.Properties {
             }
             set {
                 resourceCulture = value;
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        /// </summary>
-        internal static DevExpress.Utils.Svg.SvgImage about {
-            get {
-                object obj = ResourceManager.GetObject("about", resourceCulture);
-                return ((DevExpress.Utils.Svg.SvgImage)(obj));
             }
         }
         
@@ -503,16 +493,6 @@ namespace DevExpress.XtraGrid.Demos.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        /// </summary>
-        internal static DevExpress.Utils.Svg.SvgImage check {
-            get {
-                object obj = ResourceManager.GetObject("check", resourceCulture);
-                return ((DevExpress.Utils.Svg.SvgImage)(obj));
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Check Box Row Select.
         /// </summary>
         internal static string CheckBoxRowSelect {
@@ -639,16 +619,6 @@ namespace DevExpress.XtraGrid.Demos.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        /// </summary>
-        internal static DevExpress.Utils.Svg.SvgImage close {
-            get {
-                object obj = ResourceManager.GetObject("close", resourceCulture);
-                return ((DevExpress.Utils.Svg.SvgImage)(obj));
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Color Edit.
         /// </summary>
         internal static string ColorEdit {
@@ -714,9 +684,9 @@ namespace DevExpress.XtraGrid.Demos.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap CopyLarge {
+        internal static System.Drawing.Bitmap countryAE {
             get {
-                object obj = ResourceManager.GetObject("CopyLarge", resourceCulture);
+                object obj = ResourceManager.GetObject("countryAE", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -724,9 +694,59 @@ namespace DevExpress.XtraGrid.Demos.Properties {
         /// <summary>
         ///   Looks up a localized resource of type System.Drawing.Bitmap.
         /// </summary>
-        internal static System.Drawing.Bitmap CopyToLarge {
+        internal static System.Drawing.Bitmap countryAU {
             get {
-                object obj = ResourceManager.GetObject("CopyToLarge", resourceCulture);
+                object obj = ResourceManager.GetObject("countryAU", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap countryCA {
+            get {
+                object obj = ResourceManager.GetObject("countryCA", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap countryDE {
+            get {
+                object obj = ResourceManager.GetObject("countryDE", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap countryGB {
+            get {
+                object obj = ResourceManager.GetObject("countryGB", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap countryJP {
+            get {
+                object obj = ResourceManager.GetObject("countryJP", resourceCulture);
+                return ((System.Drawing.Bitmap)(obj));
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized resource of type System.Drawing.Bitmap.
+        /// </summary>
+        internal static System.Drawing.Bitmap countryUS {
+            get {
+                object obj = ResourceManager.GetObject("countryUS", resourceCulture);
                 return ((System.Drawing.Bitmap)(obj));
             }
         }
@@ -888,16 +908,6 @@ namespace DevExpress.XtraGrid.Demos.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized resource of type System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap DesktopSmall {
-            get {
-                object obj = ResourceManager.GetObject("DesktopSmall", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Directories.
         /// </summary>
         internal static string Directories {
@@ -925,41 +935,11 @@ namespace DevExpress.XtraGrid.Demos.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized resource of type System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap DocumentsSmall {
-            get {
-                object obj = ResourceManager.GetObject("DocumentsSmall", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to DOCX document (*.docx)|*.docx.
         /// </summary>
         internal static string DOCXFilter {
             get {
                 return ResourceManager.GetString("DOCXFilter", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        /// </summary>
-        internal static DevExpress.Utils.Svg.SvgImage download {
-            get {
-                object obj = ResourceManager.GetObject("download", resourceCulture);
-                return ((DevExpress.Utils.Svg.SvgImage)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized resource of type System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap DownloadsSmall {
-            get {
-                object obj = ResourceManager.GetObject("DownloadsSmall", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
             }
         }
         
@@ -1288,16 +1268,6 @@ namespace DevExpress.XtraGrid.Demos.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized resource of type System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap Forward {
-            get {
-                object obj = ResourceManager.GetObject("Forward", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to From.
         /// </summary>
         internal static string FromString {
@@ -1474,16 +1444,6 @@ namespace DevExpress.XtraGrid.Demos.Properties {
         internal static string HideColumnsSelector {
             get {
                 return ResourceManager.GetString("HideColumnsSelector", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized resource of type System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap HideSelectedItemsLarge {
-            get {
-                object obj = ResourceManager.GetObject("HideSelectedItemsLarge", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
             }
         }
         
@@ -1728,16 +1688,6 @@ namespace DevExpress.XtraGrid.Demos.Properties {
         internal static string Level {
             get {
                 return ResourceManager.GetString("Level", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized resource of type System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap LibrarySmall {
-            get {
-                object obj = ResourceManager.GetObject("LibrarySmall", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
             }
         }
         
@@ -2122,16 +2072,6 @@ namespace DevExpress.XtraGrid.Demos.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized resource of type System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap MoveToLarge {
-            get {
-                object obj = ResourceManager.GetObject("MoveToLarge", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to MRU Column Filter List Count:.
         /// </summary>
         internal static string MRUColumnFilterListCount {
@@ -2195,26 +2135,6 @@ namespace DevExpress.XtraGrid.Demos.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized resource of type System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap NewFolderSmall {
-            get {
-                object obj = ResourceManager.GetObject("NewFolderSmall", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized resource of type System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap NewItemSmall {
-            get {
-                object obj = ResourceManager.GetObject("NewItemSmall", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to No filter....
         /// </summary>
         internal static string NoFilter {
@@ -2269,16 +2189,6 @@ namespace DevExpress.XtraGrid.Demos.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized resource of type System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap OptionsLarge {
-            get {
-                object obj = ResourceManager.GetObject("OptionsLarge", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Order.
         /// </summary>
         internal static string Order {
@@ -2320,16 +2230,6 @@ namespace DevExpress.XtraGrid.Demos.Properties {
         internal static string Other {
             get {
                 return ResourceManager.GetString("Other", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized resource of type System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap PasteLarge {
-            get {
-                object obj = ResourceManager.GetObject("PasteLarge", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
             }
         }
         
@@ -2505,16 +2405,6 @@ namespace DevExpress.XtraGrid.Demos.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized resource of type System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap RecentPlacesSmall {
-            get {
-                object obj = ResourceManager.GetObject("RecentPlacesSmall", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to This is a description for the {0} record..
         /// </summary>
         internal static string RecordDescription {
@@ -2529,26 +2419,6 @@ namespace DevExpress.XtraGrid.Demos.Properties {
         internal static string Relevance {
             get {
                 return ResourceManager.GetString("Relevance", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized resource of type System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap Reply {
-            get {
-                object obj = ResourceManager.GetObject("Reply", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized resource of type System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap ReplyAll {
-            get {
-                object obj = ResourceManager.GetObject("ReplyAll", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
             }
         }
         
@@ -2616,16 +2486,6 @@ namespace DevExpress.XtraGrid.Demos.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized resource of type System.Drawing.Bitmap.
-        /// </summary>
-        internal static System.Drawing.Bitmap SelectedAllSmall {
-            get {
-                object obj = ResourceManager.GetObject("SelectedAllSmall", resourceCulture);
-                return ((System.Drawing.Bitmap)(obj));
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Selected Cells.
         /// </summary>
         internal static string SelectedCells {
@@ -2649,16 +2509,6 @@ namespace DevExpress.XtraGrid.Demos.Properties {
         internal static string SelectionOptions {
             get {
                 return ResourceManager.GetString("SelectionOptions", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        /// </summary>
-        internal static DevExpress.Utils.Svg.SvgImage Settings {
-            get {
-                object obj = ResourceManager.GetObject("Settings", resourceCulture);
-                return ((DevExpress.Utils.Svg.SvgImage)(obj));
             }
         }
         
@@ -2978,31 +2828,11 @@ namespace DevExpress.XtraGrid.Demos.Properties {
         }
         
         /// <summary>
-        ///   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        /// </summary>
-        internal static DevExpress.Utils.Svg.SvgImage starCheck {
-            get {
-                object obj = ResourceManager.GetObject("starCheck", resourceCulture);
-                return ((DevExpress.Utils.Svg.SvgImage)(obj));
-            }
-        }
-        
-        /// <summary>
         ///   Looks up a localized string similar to Start Demo.
         /// </summary>
         internal static string StartDemo {
             get {
                 return ResourceManager.GetString("StartDemo", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        /// </summary>
-        internal static DevExpress.Utils.Svg.SvgImage starUncheck {
-            get {
-                object obj = ResourceManager.GetObject("starUncheck", resourceCulture);
-                return ((DevExpress.Utils.Svg.SvgImage)(obj));
             }
         }
         
@@ -3192,16 +3022,6 @@ namespace DevExpress.XtraGrid.Demos.Properties {
         internal static string TrackBar {
             get {
                 return ResourceManager.GetString("TrackBar", resourceCulture);
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        /// </summary>
-        internal static DevExpress.Utils.Svg.SvgImage uncheck {
-            get {
-                object obj = ResourceManager.GetObject("uncheck", resourceCulture);
-                return ((DevExpress.Utils.Svg.SvgImage)(obj));
             }
         }
         

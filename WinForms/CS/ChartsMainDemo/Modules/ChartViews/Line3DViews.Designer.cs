@@ -17,7 +17,6 @@
         /// </summary>
         private void InitializeComponent() {
             this.components = new System.ComponentModel.Container();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Line3DViewsDemo));
             DevExpress.XtraCharts.XYDiagram3D xyDiagram3D1 = new DevExpress.XtraCharts.XYDiagram3D();
             DevExpress.XtraCharts.Series series1 = new DevExpress.XtraCharts.Series();
             DevExpress.XtraCharts.Line3DSeriesLabel line3DSeriesLabel1 = new DevExpress.XtraCharts.Line3DSeriesLabel();
@@ -184,8 +183,7 @@
             this.documentLine3D.ControlName = "dockPanelLine3D";
             this.documentLine3D.FloatLocation = new System.Drawing.Point(0, 0);
             this.documentLine3D.FloatSize = new System.Drawing.Size(200, 200);
-            this.documentLine3D.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("documentLine3D.ImageOptions.SvgImage")));
-            this.documentLine3D.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
+            this.documentLine3D.ImageOptions.ImageUri.Uri = "chart/charttype_line3d";
             this.documentLine3D.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.False;
             this.documentLine3D.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.True;
             this.documentLine3D.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.False;
@@ -196,8 +194,7 @@
             this.documentStepLine3D.ControlName = "dockPanelStepLine3D";
             this.documentStepLine3D.FloatLocation = new System.Drawing.Point(0, 0);
             this.documentStepLine3D.FloatSize = new System.Drawing.Size(200, 200);
-            this.documentStepLine3D.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("documentStepLine3D.ImageOptions.SvgImage")));
-            this.documentStepLine3D.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
+            this.documentStepLine3D.ImageOptions.ImageUri.Uri = "chart/charttype_stepline3d";
             this.documentStepLine3D.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.False;
             this.documentStepLine3D.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.True;
             this.documentStepLine3D.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.False;
@@ -208,8 +205,7 @@
             this.documentSpline3D.ControlName = "dockPanelSpline3D";
             this.documentSpline3D.FloatLocation = new System.Drawing.Point(0, 0);
             this.documentSpline3D.FloatSize = new System.Drawing.Size(200, 200);
-            this.documentSpline3D.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("documentSpline3D.ImageOptions.SvgImage")));
-            this.documentSpline3D.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
+            this.documentSpline3D.ImageOptions.ImageUri.Uri = "chart/charttype_spline3d";
             this.documentSpline3D.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.False;
             this.documentSpline3D.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.True;
             this.documentSpline3D.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.False;
@@ -220,8 +216,7 @@
             this.documentStackedLine3D.ControlName = "dockPanelStackedLine3D";
             this.documentStackedLine3D.FloatLocation = new System.Drawing.Point(0, 0);
             this.documentStackedLine3D.FloatSize = new System.Drawing.Size(200, 200);
-            this.documentStackedLine3D.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("documentStackedLine3D.ImageOptions.SvgImage")));
-            this.documentStackedLine3D.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
+            this.documentStackedLine3D.ImageOptions.ImageUri.Uri = "chart/charttype_line3dstacked";
             this.documentStackedLine3D.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.False;
             this.documentStackedLine3D.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.True;
             this.documentStackedLine3D.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.False;
@@ -232,8 +227,7 @@
             this.documentFullStackedLine3D.ControlName = "dockPanelFullStackedLine3D";
             this.documentFullStackedLine3D.FloatLocation = new System.Drawing.Point(0, 0);
             this.documentFullStackedLine3D.FloatSize = new System.Drawing.Size(200, 200);
-            this.documentFullStackedLine3D.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("documentFullStackedLine3D.ImageOptions.SvgImage")));
-            this.documentFullStackedLine3D.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
+            this.documentFullStackedLine3D.ImageOptions.ImageUri.Uri = "chart/charttype_line3dstacked100";
             this.documentFullStackedLine3D.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.False;
             this.documentFullStackedLine3D.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.True;
             this.documentFullStackedLine3D.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.False;

@@ -50,7 +50,7 @@ Namespace XtraReportsDemos.AIOperations
             Me.noteLabelControl.AutoSizeMode = DevExpress.XtraEditors.LabelAutoSizeMode.Vertical
             Me.noteLabelControl.ImageAlignToText = DevExpress.XtraEditors.ImageAlignToText.LeftCenter
             Me.noteLabelControl.ImageOptions.Alignment = System.Drawing.ContentAlignment.MiddleLeft
-            Me.noteLabelControl.ImageOptions.SvgImage = CType((resources.GetObject("noteLabelControl.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.noteLabelControl.ImageOptions.ImageUri.Uri = "icon%20builder/actions_info"
             Me.noteLabelControl.IndentBetweenImageAndText = 12
             Me.noteLabelControl.Location = New System.Drawing.Point(16, 16)
             Me.noteLabelControl.Name = "noteLabelControl"

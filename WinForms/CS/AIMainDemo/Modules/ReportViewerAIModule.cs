@@ -8,7 +8,6 @@ namespace DevExpress.AI.Demos {
         public ReportViewerAIModule() {
             AutoMergeRibbon = true;
             InitializeComponent();
-            UpdatePaddings();
             if(DemoHelper.IsTesting)
                 return;//Don't load Report
             using (Stream manifestResourceStream = Assembly.GetExecutingAssembly().GetManifestResourceStream("DevExpress.AI.Demos.Data.TableReport.prnx")) {
@@ -18,10 +17,6 @@ namespace DevExpress.AI.Demos {
                 report.PrintingSystem.LoadDocument(manifestResourceStream);
                 documentViewerControl1.DocumentSource = report;
             }
-            
-        }
-        protected override void UpdatePaddings() {
-            UpdateBottomSpacings(lciUcDisclaimerPanel1, ucDisclaimerPanel1.RoundedPanelOffset);
         }
     }
 }

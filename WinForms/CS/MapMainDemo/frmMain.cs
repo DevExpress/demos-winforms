@@ -52,7 +52,6 @@ namespace DevExpress.XtraMap.Demos {
         readonly static bool isWin7 = Environment.OSVersion.Version.Major == 6 && Environment.OSVersion.Version.Minor == 1;
         static bool isFilteringEnabled = false;
         //
-        [System.Security.SecurityCritical]
         public static bool ShouldDoWndProc(Message message) {
             return !isWin7 || !isFilteringEnabled || (message.Msg != 0x3 && message.Msg != 0x47);
         }

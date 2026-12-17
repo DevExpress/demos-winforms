@@ -103,7 +103,11 @@ namespace DevExpress.XtraPivotGrid.Demos.Modules {
             pivotGridStyleFormatCondition3.Condition = DevExpress.XtraGrid.FormatConditionEnum.Greater;
             pivotGridStyleFormatCondition3.Field = this.fieldDiscount;
             pivotGridStyleFormatCondition3.FieldName = "fieldDiscount";
-            pivotGridStyleFormatCondition3.Value1 = 0.1F;
+            pivotGridStyleFormatCondition3.Value1 = new decimal(new int[] {
+            1,
+            0,
+            0,
+            65536});
             this.pivotGridControl1.FormatConditions.AddRange(new DevExpress.XtraPivotGrid.PivotGridStyleFormatCondition[] {
             pivotGridStyleFormatCondition1,
             pivotGridStyleFormatCondition2,

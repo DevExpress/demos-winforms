@@ -27,7 +27,6 @@ Namespace DevExpress.XtraEditors.Demos.Modules
         Private Sub InitializeComponent()
             Me.components = New System.ComponentModel.Container()
             Dim windowsUIButtonImageOptions1 As DevExpress.XtraBars.Docking2010.WindowsUIButtonImageOptions = New DevExpress.XtraBars.Docking2010.WindowsUIButtonImageOptions()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.XtraEditors.Demos.Modules.TimerControl))
             Dim windowsUIButtonImageOptions2 As DevExpress.XtraBars.Docking2010.WindowsUIButtonImageOptions = New DevExpress.XtraBars.Docking2010.WindowsUIButtonImageOptions()
             Me.timeLabel = New DevExpress.XtraEditors.LabelControl()
             Me.windowsUIButtonPanelStart = New DevExpress.XtraBars.Docking2010.WindowsUIButtonPanel()
@@ -55,7 +54,7 @@ Namespace DevExpress.XtraEditors.Demos.Modules
             ' windowsUIButtonPanelStart
             ' 
             Me.windowsUIButtonPanelStart.AllowGlyphSkinning = False
-            windowsUIButtonImageOptions1.SvgImage = CType((resources.GetObject("windowsUIButtonImageOptions1.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            windowsUIButtonImageOptions1.ImageUri.Uri = "outlook%20inspired/notstarted"
             Me.windowsUIButtonPanelStart.Buttons.AddRange(New DevExpress.XtraEditors.ButtonPanel.IBaseButton() {New DevExpress.XtraBars.Docking2010.WindowsUIButton("Start", False, windowsUIButtonImageOptions1, DevExpress.XtraBars.Docking2010.ButtonStyle.PushButton, "", -1, True, Nothing, True, False, True, Nothing, -1, False)})
             Me.windowsUIButtonPanelStart.ContentAlignment = System.Drawing.ContentAlignment.MiddleRight
             Me.windowsUIButtonPanelStart.Dock = System.Windows.Forms.DockStyle.Right
@@ -74,7 +73,7 @@ Namespace DevExpress.XtraEditors.Demos.Modules
             ' windowsUIButtonPanelCancel
             ' 
             Me.windowsUIButtonPanelCancel.AllowGlyphSkinning = False
-            windowsUIButtonImageOptions2.SvgImage = CType((resources.GetObject("windowsUIButtonImageOptions2.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            windowsUIButtonImageOptions2.ImageUri.Uri = "outlook%20inspired/close"
             Me.windowsUIButtonPanelCancel.Buttons.AddRange(New DevExpress.XtraEditors.ButtonPanel.IBaseButton() {New DevExpress.XtraBars.Docking2010.WindowsUIButton("Cancel", False, windowsUIButtonImageOptions2, DevExpress.XtraBars.Docking2010.ButtonStyle.PushButton, "", -1, False, Nothing, True, False, True, Nothing, -1, False)})
             Me.windowsUIButtonPanelCancel.ContentAlignment = System.Drawing.ContentAlignment.MiddleRight
             Me.windowsUIButtonPanelCancel.Dock = System.Windows.Forms.DockStyle.Left

@@ -52,8 +52,7 @@ namespace DevExpress.DevAV {
             
             this.btnDueDate.Checked = true;
             this.btnDueDate.GroupIndex = 1;
-            this.btnDueDate.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.btnDueDate.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.ShowDueDate.svg";
+            this.btnDueDate.ImageUri.Uri = "icon/calendar_due_date";
             this.btnDueDate.Location = new System.Drawing.Point(0, 0);
             this.btnDueDate.MaximumSize = new System.Drawing.Size(0, 40);
             this.btnDueDate.MinimumSize = new System.Drawing.Size(0, 40);
@@ -68,8 +67,7 @@ namespace DevExpress.DevAV {
             
             
             this.btnStartDate.GroupIndex = 1;
-            this.btnStartDate.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.btnStartDate.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.ShowStartDate.svg";
+            this.btnStartDate.ImageUri.Uri = "icon/calendar_timer";
             this.btnStartDate.Location = new System.Drawing.Point(0, 40);
             this.btnStartDate.MaximumSize = new System.Drawing.Size(0, 40);
             this.btnStartDate.MinimumSize = new System.Drawing.Size(0, 40);

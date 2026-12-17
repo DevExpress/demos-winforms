@@ -17,11 +17,11 @@ using DevExpress.XtraGantt.TimeLine;
 
 namespace DevExpress.XtraGantt.Demos {
     public class GanttRibbonMenuManager : RibbonMenuManager {
-        const string AllowResizeImageName = "AllowResize";
-        const string FixedPanelImageName = "FixedPanel";
-        const string PanelVisibilityImageName = "PanelVisibility";
-        const string ShowCriticalPathImageName = "ShowCriticalPath";
-        const string TimelinePositionImageName = "TimelinePosition";
+        const string AllowResizeImageUri = "richedit/reviewingpane";
+        const string FixedPanelImageUri = "outlook%20inspired/icon_scale";
+        const string PanelVisibilityImageUri = "windemoicons/ganttmaindemo/ganttmaindemo_panelvisibility";
+        const string ShowCriticalPathImageUri = "windemoicons/ganttmaindemo/ganttmaindemo_criticalpath";
+        const string TimelinePositionImageUri = "windemoicons/ganttmaindemo/ganttmaindemo_timelineposition";
 
         BarSubItem bsiFixedPanel;
         BarSubItem bsiPanelVisibility;
@@ -40,7 +40,6 @@ namespace DevExpress.XtraGantt.Demos {
         BarCheckItem bciTimelinePositionNone;
         BarButtonItem bbiShowCriticalPath;
         GanttControl ganttControl;
-        SvgImageCollection svgImagesCore;
 
         public GanttRibbonMenuManager(RibbonMainForm form) : base(form) {
             CreateViewMenu(form.ReservGroup1, form.Ribbon);
@@ -58,7 +57,7 @@ namespace DevExpress.XtraGantt.Demos {
             ribbonControl.Items.Add(bbiAllowResize);
             pageGroup.ItemLinks.Add(bbiAllowResize);
             bbiAllowResize.Down = true;
-            bbiAllowResize.ImageOptions.SvgImage = SvgImages[AllowResizeImageName];
+            bbiAllowResize.ImageOptions.ImageUri.Uri = AllowResizeImageUri;
         }
         BarCheckItem CreateBarCheckItem(BarSubItem parentItem, object name, int groupIndex, ItemClickEventHandler handler, bool @checked = false, SvgImage image = null) {
             BarCheckItem checkItem = CreateCheckItem(groupIndex, name, @checked, image);
@@ -77,7 +76,7 @@ namespace DevExpress.XtraGantt.Demos {
         }
         void CreateFixedPanelCheckItem(RibbonPageGroup group, RibbonControl ribbonControl) {
             bsiFixedPanel = new BarSubItem(Manager, "Fixed Panel");
-            bsiFixedPanel.ImageOptions.SvgImage = SvgImages[FixedPanelImageName];
+            bsiFixedPanel.ImageOptions.ImageUri.Uri = FixedPanelImageUri;
             ribbonControl.Items.Add(bsiFixedPanel);
             group.ItemLinks.Add(bsiFixedPanel);
 
@@ -92,7 +91,7 @@ namespace DevExpress.XtraGantt.Demos {
         }
         void CreatePanelVisibilityItem(RibbonPageGroup pageGroup, RibbonControl ribbonControl) {
             bsiPanelVisibility = new BarSubItem(Manager, "Panel Visibility");
-            bsiPanelVisibility.ImageOptions.SvgImage = SvgImages[PanelVisibilityImageName];
+            bsiPanelVisibility.ImageOptions.ImageUri.Uri = PanelVisibilityImageUri;
             ribbonControl.Items.Add(bsiPanelVisibility);
             pageGroup.ItemLinks.Add(bsiPanelVisibility);
 
@@ -110,7 +109,7 @@ namespace DevExpress.XtraGantt.Demos {
         }
         void CreateTimelinePositionItem(RibbonPageGroup pageGroup, RibbonControl ribbonControl) {
             bsiTimelinePosition = new BarSubItem(Manager, "Timeline Position");
-            bsiTimelinePosition.ImageOptions.SvgImage = SvgImages[TimelinePositionImageName];
+            bsiTimelinePosition.ImageOptions.ImageUri.Uri = TimelinePositionImageUri;
             ribbonControl.Items.Add(bsiTimelinePosition);
             pageGroup.ItemLinks.Add(bsiTimelinePosition);
 
@@ -140,7 +139,7 @@ namespace DevExpress.XtraGantt.Demos {
             ribbonControl.Items.Add(bbiShowCriticalPath);
             pageGroup.ItemLinks.Add(bbiShowCriticalPath);
             bbiShowCriticalPath.Down = true;
-            bbiShowCriticalPath.ImageOptions.SvgImage = SvgImages[ShowCriticalPathImageName];
+            bbiShowCriticalPath.ImageOptions.ImageUri.Uri = ShowCriticalPathImageUri;
         }
         void RefreshViewMenuItems() {
             bbiAllowResize.Down = OptionsSplitter.AllowResize;
@@ -193,20 +192,6 @@ namespace DevExpress.XtraGantt.Demos {
                 if(ganttControl != null)
                     return ganttControl.OptionsView;
                 return null;
-            }
-        }
-        SvgImageCollection SvgImages {
-            get {
-                if(svgImagesCore == null) {
-                    svgImagesCore = new SvgImageCollection();
-                    Assembly @assembly = typeof(GanttRibbonMenuManager).Assembly;
-                    svgImagesCore.Add(PanelVisibilityImageName, SvgImage.FromStream(ResourceImageHelper.FindStream("DevExpress.XtraGantt.Demos.Resources.PanelVisibility.svg", @assembly)));
-                    svgImagesCore.Add(FixedPanelImageName, SvgImage.FromStream(ResourceImageHelper.FindStream("DevExpress.XtraGantt.Demos.Resources.FixedPanel.svg", @assembly)));
-                    svgImagesCore.Add(AllowResizeImageName, SvgImage.FromStream(ResourceImageHelper.FindStream("DevExpress.XtraGantt.Demos.Resources.AllowResize.svg", @assembly)));
-                    svgImagesCore.Add(ShowCriticalPathImageName, SvgImage.FromStream(ResourceImageHelper.FindStream("DevExpress.XtraGantt.Demos.Resources.CriticalPath.svg", @assembly)));
-                    svgImagesCore.Add(TimelinePositionImageName, SvgImage.FromStream(ResourceImageHelper.FindStream("DevExpress.XtraGantt.Demos.Resources.TimelinePosition.svg", @assembly)));
-                }
-                return svgImagesCore;
             }
         }
 

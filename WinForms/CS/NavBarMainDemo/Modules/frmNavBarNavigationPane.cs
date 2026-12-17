@@ -109,10 +109,20 @@ namespace DevExpress.XtraNavBar.Demos {
             }
         }
 
+        int groupImageIndex = -1;
         void ActiveGroupChanged(string caption, int index) {
             label1.Text = caption;
-            pictureEdit1.SvgImage = svgImageCollection2[index];
+            groupImageIndex = index;
+            UpdateGroupImage();
             ShowPanel(caption);
+        }
+        void UpdateGroupImage() {
+            if(groupImageIndex >= 0)
+                pictureEdit1.SvgImage = svgImageCollection2[groupImageIndex];
+        }
+        protected override void OnLookAndFeelChanged() {
+            base.OnLookAndFeelChanged();
+            UpdateGroupImage();
         }
 
         void navBarItem_LinkClicked(object sender, DevExpress.XtraNavBar.NavBarLinkEventArgs e) {

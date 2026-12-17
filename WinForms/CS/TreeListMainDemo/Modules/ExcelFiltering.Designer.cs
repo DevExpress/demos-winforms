@@ -23,7 +23,6 @@
         /// the contents of this method with the code editor.
         /// </summary>
         private void InitializeComponent() {
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ExcelFiltering));
             DevExpress.XtraTreeList.StyleFormatConditions.TreeListFormatRule treeListFormatRule1 = new DevExpress.XtraTreeList.StyleFormatConditions.TreeListFormatRule();
             DevExpress.XtraEditors.FormatConditionRuleIconSet formatConditionRuleIconSet1 = new DevExpress.XtraEditors.FormatConditionRuleIconSet();
             DevExpress.XtraEditors.FormatConditionIconSet formatConditionIconSet1 = new DevExpress.XtraEditors.FormatConditionIconSet();
@@ -81,7 +80,7 @@
             // 
             this.bcDiscount.ColumnEdit = this.textEditForDiscount;
             this.bcDiscount.FieldName = "Discount";
-            this.bcDiscount.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("bcDiscount.ImageOptions.SvgImage")));
+            this.bcDiscount.ImageOptions.ImageUri.Uri = "icon%20builder/actions_rating";
             this.bcDiscount.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.bcDiscount.Name = "bcDiscount";
             this.bcDiscount.Visible = true;

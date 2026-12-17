@@ -18,7 +18,7 @@ Namespace DevExpress.XtraGrid.Demos.Properties
     ' class via a tool like ResGen or Visual Studio.
     ' To add or remove a member, edit your .ResX file then rerun ResGen
     ' with the /str option, or rebuild your VS project.
-    <Global.System.CodeDom.Compiler.GeneratedCodeAttribute("System.Resources.Tools.StronglyTypedResourceBuilder", "17.0.0.0")>
+    <Global.System.CodeDom.Compiler.GeneratedCodeAttribute("System.Resources.Tools.StronglyTypedResourceBuilder", "18.0.0.0")>
     <Global.System.Diagnostics.DebuggerNonUserCodeAttribute()>
     <Global.System.Runtime.CompilerServices.CompilerGeneratedAttribute()>
     Friend Class Resources
@@ -59,16 +59,6 @@ Namespace DevExpress.XtraGrid.Demos.Properties
             Set(ByVal value As Global.System.Globalization.CultureInfo)
                 DevExpress.XtraGrid.Demos.Properties.Resources.resourceCulture = value
             End Set
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        ''' </summary>
-        Friend Shared ReadOnly Property about As DevExpress.Utils.Svg.SvgImage
-            Get
-                Dim obj As Object = DevExpress.XtraGrid.Demos.Properties.Resources.ResourceManager.GetObject("about", DevExpress.XtraGrid.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), DevExpress.Utils.Svg.SvgImage)
-            End Get
         End Property
 
         ''' <summary>
@@ -504,16 +494,6 @@ Namespace DevExpress.XtraGrid.Demos.Properties
         End Property
 
         ''' <summary>
-        '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        ''' </summary>
-        Friend Shared ReadOnly Property check As DevExpress.Utils.Svg.SvgImage
-            Get
-                Dim obj As Object = DevExpress.XtraGrid.Demos.Properties.Resources.ResourceManager.GetObject("check", DevExpress.XtraGrid.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), DevExpress.Utils.Svg.SvgImage)
-            End Get
-        End Property
-
-        ''' <summary>
         '''   Looks up a localized string similar to Check Box Row Select.
         ''' </summary>
         Friend Shared ReadOnly Property CheckBoxRowSelect As String
@@ -640,16 +620,6 @@ Namespace DevExpress.XtraGrid.Demos.Properties
         End Property
 
         ''' <summary>
-        '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        ''' </summary>
-        Friend Shared ReadOnly Property close As DevExpress.Utils.Svg.SvgImage
-            Get
-                Dim obj As Object = DevExpress.XtraGrid.Demos.Properties.Resources.ResourceManager.GetObject("close", DevExpress.XtraGrid.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), DevExpress.Utils.Svg.SvgImage)
-            End Get
-        End Property
-
-        ''' <summary>
         '''   Looks up a localized string similar to Color Edit.
         ''' </summary>
         Friend Shared ReadOnly Property ColorEdit As String
@@ -715,9 +685,9 @@ Namespace DevExpress.XtraGrid.Demos.Properties
         ''' <summary>
         '''   Looks up a localized resource of type System.Drawing.Bitmap.
         ''' </summary>
-        Friend Shared ReadOnly Property CopyLarge As System.Drawing.Bitmap
+        Friend Shared ReadOnly Property countryAE As System.Drawing.Bitmap
             Get
-                Dim obj As Object = DevExpress.XtraGrid.Demos.Properties.Resources.ResourceManager.GetObject("CopyLarge", DevExpress.XtraGrid.Demos.Properties.Resources.resourceCulture)
+                Dim obj As Object = DevExpress.XtraGrid.Demos.Properties.Resources.ResourceManager.GetObject("countryAE", DevExpress.XtraGrid.Demos.Properties.Resources.resourceCulture)
                 Return CType((obj), System.Drawing.Bitmap)
             End Get
         End Property
@@ -725,9 +695,59 @@ Namespace DevExpress.XtraGrid.Demos.Properties
         ''' <summary>
         '''   Looks up a localized resource of type System.Drawing.Bitmap.
         ''' </summary>
-        Friend Shared ReadOnly Property CopyToLarge As System.Drawing.Bitmap
+        Friend Shared ReadOnly Property countryAU As System.Drawing.Bitmap
             Get
-                Dim obj As Object = DevExpress.XtraGrid.Demos.Properties.Resources.ResourceManager.GetObject("CopyToLarge", DevExpress.XtraGrid.Demos.Properties.Resources.resourceCulture)
+                Dim obj As Object = DevExpress.XtraGrid.Demos.Properties.Resources.ResourceManager.GetObject("countryAU", DevExpress.XtraGrid.Demos.Properties.Resources.resourceCulture)
+                Return CType((obj), System.Drawing.Bitmap)
+            End Get
+        End Property
+
+        ''' <summary>
+        '''   Looks up a localized resource of type System.Drawing.Bitmap.
+        ''' </summary>
+        Friend Shared ReadOnly Property countryCA As System.Drawing.Bitmap
+            Get
+                Dim obj As Object = DevExpress.XtraGrid.Demos.Properties.Resources.ResourceManager.GetObject("countryCA", DevExpress.XtraGrid.Demos.Properties.Resources.resourceCulture)
+                Return CType((obj), System.Drawing.Bitmap)
+            End Get
+        End Property
+
+        ''' <summary>
+        '''   Looks up a localized resource of type System.Drawing.Bitmap.
+        ''' </summary>
+        Friend Shared ReadOnly Property countryDE As System.Drawing.Bitmap
+            Get
+                Dim obj As Object = DevExpress.XtraGrid.Demos.Properties.Resources.ResourceManager.GetObject("countryDE", DevExpress.XtraGrid.Demos.Properties.Resources.resourceCulture)
+                Return CType((obj), System.Drawing.Bitmap)
+            End Get
+        End Property
+
+        ''' <summary>
+        '''   Looks up a localized resource of type System.Drawing.Bitmap.
+        ''' </summary>
+        Friend Shared ReadOnly Property countryGB As System.Drawing.Bitmap
+            Get
+                Dim obj As Object = DevExpress.XtraGrid.Demos.Properties.Resources.ResourceManager.GetObject("countryGB", DevExpress.XtraGrid.Demos.Properties.Resources.resourceCulture)
+                Return CType((obj), System.Drawing.Bitmap)
+            End Get
+        End Property
+
+        ''' <summary>
+        '''   Looks up a localized resource of type System.Drawing.Bitmap.
+        ''' </summary>
+        Friend Shared ReadOnly Property countryJP As System.Drawing.Bitmap
+            Get
+                Dim obj As Object = DevExpress.XtraGrid.Demos.Properties.Resources.ResourceManager.GetObject("countryJP", DevExpress.XtraGrid.Demos.Properties.Resources.resourceCulture)
+                Return CType((obj), System.Drawing.Bitmap)
+            End Get
+        End Property
+
+        ''' <summary>
+        '''   Looks up a localized resource of type System.Drawing.Bitmap.
+        ''' </summary>
+        Friend Shared ReadOnly Property countryUS As System.Drawing.Bitmap
+            Get
+                Dim obj As Object = DevExpress.XtraGrid.Demos.Properties.Resources.ResourceManager.GetObject("countryUS", DevExpress.XtraGrid.Demos.Properties.Resources.resourceCulture)
                 Return CType((obj), System.Drawing.Bitmap)
             End Get
         End Property
@@ -889,16 +909,6 @@ Namespace DevExpress.XtraGrid.Demos.Properties
         End Property
 
         ''' <summary>
-        '''   Looks up a localized resource of type System.Drawing.Bitmap.
-        ''' </summary>
-        Friend Shared ReadOnly Property DesktopSmall As System.Drawing.Bitmap
-            Get
-                Dim obj As Object = DevExpress.XtraGrid.Demos.Properties.Resources.ResourceManager.GetObject("DesktopSmall", DevExpress.XtraGrid.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), System.Drawing.Bitmap)
-            End Get
-        End Property
-
-        ''' <summary>
         '''   Looks up a localized string similar to Directories.
         ''' </summary>
         Friend Shared ReadOnly Property Directories As String
@@ -926,41 +936,11 @@ Namespace DevExpress.XtraGrid.Demos.Properties
         End Property
 
         ''' <summary>
-        '''   Looks up a localized resource of type System.Drawing.Bitmap.
-        ''' </summary>
-        Friend Shared ReadOnly Property DocumentsSmall As System.Drawing.Bitmap
-            Get
-                Dim obj As Object = DevExpress.XtraGrid.Demos.Properties.Resources.ResourceManager.GetObject("DocumentsSmall", DevExpress.XtraGrid.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), System.Drawing.Bitmap)
-            End Get
-        End Property
-
-        ''' <summary>
         '''   Looks up a localized string similar to DOCX document (*.docx)|*.docx.
         ''' </summary>
         Friend Shared ReadOnly Property DOCXFilter As String
             Get
                 Return DevExpress.XtraGrid.Demos.Properties.Resources.ResourceManager.GetString("DOCXFilter", DevExpress.XtraGrid.Demos.Properties.Resources.resourceCulture)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        ''' </summary>
-        Friend Shared ReadOnly Property download As DevExpress.Utils.Svg.SvgImage
-            Get
-                Dim obj As Object = DevExpress.XtraGrid.Demos.Properties.Resources.ResourceManager.GetObject("download", DevExpress.XtraGrid.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), DevExpress.Utils.Svg.SvgImage)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type System.Drawing.Bitmap.
-        ''' </summary>
-        Friend Shared ReadOnly Property DownloadsSmall As System.Drawing.Bitmap
-            Get
-                Dim obj As Object = DevExpress.XtraGrid.Demos.Properties.Resources.ResourceManager.GetObject("DownloadsSmall", DevExpress.XtraGrid.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), System.Drawing.Bitmap)
             End Get
         End Property
 
@@ -1289,16 +1269,6 @@ Namespace DevExpress.XtraGrid.Demos.Properties
         End Property
 
         ''' <summary>
-        '''   Looks up a localized resource of type System.Drawing.Bitmap.
-        ''' </summary>
-        Friend Shared ReadOnly Property Forward As System.Drawing.Bitmap
-            Get
-                Dim obj As Object = DevExpress.XtraGrid.Demos.Properties.Resources.ResourceManager.GetObject("Forward", DevExpress.XtraGrid.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), System.Drawing.Bitmap)
-            End Get
-        End Property
-
-        ''' <summary>
         '''   Looks up a localized string similar to From.
         ''' </summary>
         Friend Shared ReadOnly Property FromString As String
@@ -1475,16 +1445,6 @@ Namespace DevExpress.XtraGrid.Demos.Properties
         Friend Shared ReadOnly Property HideColumnsSelector As String
             Get
                 Return DevExpress.XtraGrid.Demos.Properties.Resources.ResourceManager.GetString("HideColumnsSelector", DevExpress.XtraGrid.Demos.Properties.Resources.resourceCulture)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type System.Drawing.Bitmap.
-        ''' </summary>
-        Friend Shared ReadOnly Property HideSelectedItemsLarge As System.Drawing.Bitmap
-            Get
-                Dim obj As Object = DevExpress.XtraGrid.Demos.Properties.Resources.ResourceManager.GetObject("HideSelectedItemsLarge", DevExpress.XtraGrid.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), System.Drawing.Bitmap)
             End Get
         End Property
 
@@ -1729,16 +1689,6 @@ Namespace DevExpress.XtraGrid.Demos.Properties
         Friend Shared ReadOnly Property Level As String
             Get
                 Return DevExpress.XtraGrid.Demos.Properties.Resources.ResourceManager.GetString("Level", DevExpress.XtraGrid.Demos.Properties.Resources.resourceCulture)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type System.Drawing.Bitmap.
-        ''' </summary>
-        Friend Shared ReadOnly Property LibrarySmall As System.Drawing.Bitmap
-            Get
-                Dim obj As Object = DevExpress.XtraGrid.Demos.Properties.Resources.ResourceManager.GetObject("LibrarySmall", DevExpress.XtraGrid.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), System.Drawing.Bitmap)
             End Get
         End Property
 
@@ -2123,16 +2073,6 @@ Namespace DevExpress.XtraGrid.Demos.Properties
         End Property
 
         ''' <summary>
-        '''   Looks up a localized resource of type System.Drawing.Bitmap.
-        ''' </summary>
-        Friend Shared ReadOnly Property MoveToLarge As System.Drawing.Bitmap
-            Get
-                Dim obj As Object = DevExpress.XtraGrid.Demos.Properties.Resources.ResourceManager.GetObject("MoveToLarge", DevExpress.XtraGrid.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), System.Drawing.Bitmap)
-            End Get
-        End Property
-
-        ''' <summary>
         '''   Looks up a localized string similar to MRU Column Filter List Count:.
         ''' </summary>
         Friend Shared ReadOnly Property MRUColumnFilterListCount As String
@@ -2196,26 +2136,6 @@ Namespace DevExpress.XtraGrid.Demos.Properties
         End Property
 
         ''' <summary>
-        '''   Looks up a localized resource of type System.Drawing.Bitmap.
-        ''' </summary>
-        Friend Shared ReadOnly Property NewFolderSmall As System.Drawing.Bitmap
-            Get
-                Dim obj As Object = DevExpress.XtraGrid.Demos.Properties.Resources.ResourceManager.GetObject("NewFolderSmall", DevExpress.XtraGrid.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), System.Drawing.Bitmap)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type System.Drawing.Bitmap.
-        ''' </summary>
-        Friend Shared ReadOnly Property NewItemSmall As System.Drawing.Bitmap
-            Get
-                Dim obj As Object = DevExpress.XtraGrid.Demos.Properties.Resources.ResourceManager.GetObject("NewItemSmall", DevExpress.XtraGrid.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), System.Drawing.Bitmap)
-            End Get
-        End Property
-
-        ''' <summary>
         '''   Looks up a localized string similar to No filter....
         ''' </summary>
         Friend Shared ReadOnly Property NoFilter As String
@@ -2270,16 +2190,6 @@ Namespace DevExpress.XtraGrid.Demos.Properties
         End Property
 
         ''' <summary>
-        '''   Looks up a localized resource of type System.Drawing.Bitmap.
-        ''' </summary>
-        Friend Shared ReadOnly Property OptionsLarge As System.Drawing.Bitmap
-            Get
-                Dim obj As Object = DevExpress.XtraGrid.Demos.Properties.Resources.ResourceManager.GetObject("OptionsLarge", DevExpress.XtraGrid.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), System.Drawing.Bitmap)
-            End Get
-        End Property
-
-        ''' <summary>
         '''   Looks up a localized string similar to Order.
         ''' </summary>
         Friend Shared ReadOnly Property Order As String
@@ -2321,16 +2231,6 @@ Namespace DevExpress.XtraGrid.Demos.Properties
         Friend Shared ReadOnly Property Other As String
             Get
                 Return DevExpress.XtraGrid.Demos.Properties.Resources.ResourceManager.GetString("Other", DevExpress.XtraGrid.Demos.Properties.Resources.resourceCulture)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type System.Drawing.Bitmap.
-        ''' </summary>
-        Friend Shared ReadOnly Property PasteLarge As System.Drawing.Bitmap
-            Get
-                Dim obj As Object = DevExpress.XtraGrid.Demos.Properties.Resources.ResourceManager.GetObject("PasteLarge", DevExpress.XtraGrid.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), System.Drawing.Bitmap)
             End Get
         End Property
 
@@ -2506,16 +2406,6 @@ Namespace DevExpress.XtraGrid.Demos.Properties
         End Property
 
         ''' <summary>
-        '''   Looks up a localized resource of type System.Drawing.Bitmap.
-        ''' </summary>
-        Friend Shared ReadOnly Property RecentPlacesSmall As System.Drawing.Bitmap
-            Get
-                Dim obj As Object = DevExpress.XtraGrid.Demos.Properties.Resources.ResourceManager.GetObject("RecentPlacesSmall", DevExpress.XtraGrid.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), System.Drawing.Bitmap)
-            End Get
-        End Property
-
-        ''' <summary>
         '''   Looks up a localized string similar to This is a description for the {0} record..
         ''' </summary>
         Friend Shared ReadOnly Property RecordDescription As String
@@ -2530,26 +2420,6 @@ Namespace DevExpress.XtraGrid.Demos.Properties
         Friend Shared ReadOnly Property Relevance As String
             Get
                 Return DevExpress.XtraGrid.Demos.Properties.Resources.ResourceManager.GetString("Relevance", DevExpress.XtraGrid.Demos.Properties.Resources.resourceCulture)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type System.Drawing.Bitmap.
-        ''' </summary>
-        Friend Shared ReadOnly Property Reply As System.Drawing.Bitmap
-            Get
-                Dim obj As Object = DevExpress.XtraGrid.Demos.Properties.Resources.ResourceManager.GetObject("Reply", DevExpress.XtraGrid.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), System.Drawing.Bitmap)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type System.Drawing.Bitmap.
-        ''' </summary>
-        Friend Shared ReadOnly Property ReplyAll As System.Drawing.Bitmap
-            Get
-                Dim obj As Object = DevExpress.XtraGrid.Demos.Properties.Resources.ResourceManager.GetObject("ReplyAll", DevExpress.XtraGrid.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), System.Drawing.Bitmap)
             End Get
         End Property
 
@@ -2617,16 +2487,6 @@ Namespace DevExpress.XtraGrid.Demos.Properties
         End Property
 
         ''' <summary>
-        '''   Looks up a localized resource of type System.Drawing.Bitmap.
-        ''' </summary>
-        Friend Shared ReadOnly Property SelectedAllSmall As System.Drawing.Bitmap
-            Get
-                Dim obj As Object = DevExpress.XtraGrid.Demos.Properties.Resources.ResourceManager.GetObject("SelectedAllSmall", DevExpress.XtraGrid.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), System.Drawing.Bitmap)
-            End Get
-        End Property
-
-        ''' <summary>
         '''   Looks up a localized string similar to Selected Cells.
         ''' </summary>
         Friend Shared ReadOnly Property SelectedCells As String
@@ -2650,16 +2510,6 @@ Namespace DevExpress.XtraGrid.Demos.Properties
         Friend Shared ReadOnly Property SelectionOptions As String
             Get
                 Return DevExpress.XtraGrid.Demos.Properties.Resources.ResourceManager.GetString("SelectionOptions", DevExpress.XtraGrid.Demos.Properties.Resources.resourceCulture)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        ''' </summary>
-        Friend Shared ReadOnly Property Settings As DevExpress.Utils.Svg.SvgImage
-            Get
-                Dim obj As Object = DevExpress.XtraGrid.Demos.Properties.Resources.ResourceManager.GetObject("Settings", DevExpress.XtraGrid.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), DevExpress.Utils.Svg.SvgImage)
             End Get
         End Property
 
@@ -2979,31 +2829,11 @@ Namespace DevExpress.XtraGrid.Demos.Properties
         End Property
 
         ''' <summary>
-        '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        ''' </summary>
-        Friend Shared ReadOnly Property starCheck As DevExpress.Utils.Svg.SvgImage
-            Get
-                Dim obj As Object = DevExpress.XtraGrid.Demos.Properties.Resources.ResourceManager.GetObject("starCheck", DevExpress.XtraGrid.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), DevExpress.Utils.Svg.SvgImage)
-            End Get
-        End Property
-
-        ''' <summary>
         '''   Looks up a localized string similar to Start Demo.
         ''' </summary>
         Friend Shared ReadOnly Property StartDemo As String
             Get
                 Return DevExpress.XtraGrid.Demos.Properties.Resources.ResourceManager.GetString("StartDemo", DevExpress.XtraGrid.Demos.Properties.Resources.resourceCulture)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        ''' </summary>
-        Friend Shared ReadOnly Property starUncheck As DevExpress.Utils.Svg.SvgImage
-            Get
-                Dim obj As Object = DevExpress.XtraGrid.Demos.Properties.Resources.ResourceManager.GetObject("starUncheck", DevExpress.XtraGrid.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), DevExpress.Utils.Svg.SvgImage)
             End Get
         End Property
 
@@ -3193,16 +3023,6 @@ Namespace DevExpress.XtraGrid.Demos.Properties
         Friend Shared ReadOnly Property TrackBar As String
             Get
                 Return DevExpress.XtraGrid.Demos.Properties.Resources.ResourceManager.GetString("TrackBar", DevExpress.XtraGrid.Demos.Properties.Resources.resourceCulture)
-            End Get
-        End Property
-
-        ''' <summary>
-        '''   Looks up a localized resource of type DevExpress.Utils.Svg.SvgImage.
-        ''' </summary>
-        Friend Shared ReadOnly Property uncheck As DevExpress.Utils.Svg.SvgImage
-            Get
-                Dim obj As Object = DevExpress.XtraGrid.Demos.Properties.Resources.ResourceManager.GetObject("uncheck", DevExpress.XtraGrid.Demos.Properties.Resources.resourceCulture)
-                Return CType((obj), DevExpress.Utils.Svg.SvgImage)
             End Get
         End Property
 

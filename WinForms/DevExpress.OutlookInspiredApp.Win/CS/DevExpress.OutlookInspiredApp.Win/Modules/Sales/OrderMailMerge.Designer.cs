@@ -132,7 +132,7 @@ namespace DevExpress.DevAV.Modules {
             
             
             this.stylesRibbonPageGroup1.CaptionButtonVisible = DevExpress.Utils.DefaultBoolean.True;
-            this.stylesRibbonPageGroup1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("stylesRibbonPageGroup1.ImageOptions.Image")));
+            this.stylesRibbonPageGroup1.ImageOptions.ImageUri.Uri = "icon/text_style";
             this.stylesRibbonPageGroup1.ItemLinks.Add(this.galleryChangeStyleItem1);
             this.stylesRibbonPageGroup1.Name = "stylesRibbonPageGroup1";
             
@@ -247,8 +247,7 @@ namespace DevExpress.DevAV.Modules {
             this.biClose.Caption = "Close";
             this.biClose.Id = 2;
             this.biClose.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.biClose.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.biClose.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Close.svg";
+            this.biClose.ImageOptions.ImageUri.Uri = "icon/close_circle";
             this.biClose.ItemShortcut = new DevExpress.XtraBars.BarShortcut(System.Windows.Forms.Keys.Escape);
             this.biClose.Name = "biClose";
             
@@ -256,72 +255,63 @@ namespace DevExpress.DevAV.Modules {
             
             this.undoItem1.Id = 13;
             this.undoItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.undoItem1.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.undoItem1.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Undo.svg";
+            this.undoItem1.ImageOptions.ImageUri.Uri = "icon/arrow_undo";
             this.undoItem1.Name = "undoItem1";
             
             
             
             this.redoItem1.Id = 14;
             this.redoItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.redoItem1.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.redoItem1.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Redo.svg";
+            this.redoItem1.ImageOptions.ImageUri.Uri = "icon/arrow_redo";
             this.redoItem1.Name = "redoItem1";
             
             
             
             this.fileNewItem1.Id = 15;
             this.fileNewItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.fileNewItem1.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.fileNewItem1.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.New.svg";
+            this.fileNewItem1.ImageOptions.ImageUri.Uri = "icon/document;Neutral";
             this.fileNewItem1.Name = "fileNewItem1";
             
             
             
             this.fileOpenItem1.Id = 16;
             this.fileOpenItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.fileOpenItem1.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.fileOpenItem1.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Open.svg";
+            this.fileOpenItem1.ImageOptions.ImageUri.Uri = "icon/folder_open";
             this.fileOpenItem1.Name = "fileOpenItem1";
             
             
             
             this.fileSaveItem1.Id = 17;
             this.fileSaveItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.fileSaveItem1.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.fileSaveItem1.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Save.svg";
+            this.fileSaveItem1.ImageOptions.ImageUri.Uri = "icon/save;Neutral";
             this.fileSaveItem1.Name = "fileSaveItem1";
             
             
             
             this.fileSaveAsItem1.Id = 18;
             this.fileSaveAsItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.fileSaveAsItem1.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.fileSaveAsItem1.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.SaveAs.svg";
+            this.fileSaveAsItem1.ImageOptions.ImageUri.Uri = "icon/save_as";
             this.fileSaveAsItem1.Name = "fileSaveAsItem1";
             
             
             
             this.quickPrintItem1.Id = 20;
             this.quickPrintItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.quickPrintItem1.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.quickPrintItem1.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.PrintQuick.svg";
+            this.quickPrintItem1.ImageOptions.ImageUri.Uri = "icon/printer_lightning";
             this.quickPrintItem1.Name = "quickPrintItem1";
             
             
             
             this.printItem1.Id = 21;
             this.printItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.printItem1.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.printItem1.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Print.svg";
+            this.printItem1.ImageOptions.ImageUri.Uri = "icon/printer";
             this.printItem1.Name = "printItem1";
             
             
             
             this.printPreviewItem1.Id = 22;
             this.printPreviewItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.printPreviewItem1.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.printPreviewItem1.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.PrintPreview.svg";
+            this.printPreviewItem1.ImageOptions.ImageUri.Uri = "icon/merge_field_view_data";
             this.printPreviewItem1.Name = "printPreviewItem1";
             
             
@@ -689,8 +679,7 @@ namespace DevExpress.DevAV.Modules {
             this.bbiThisMonth.Caption = "This Month";
             this.bbiThisMonth.Id = 90;
             this.bbiThisMonth.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.bbiThisMonth.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.bbiThisMonth.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.SalesPeriodMonth.svg";
+            this.bbiThisMonth.ImageOptions.ImageUri.Uri = "icon/calendar_cart";
             this.bbiThisMonth.Name = "bbiThisMonth";
             
             
@@ -698,8 +687,7 @@ namespace DevExpress.DevAV.Modules {
             this.bbiPrevMonth.Caption = "Last Month";
             this.bbiPrevMonth.Id = 91;
             this.bbiPrevMonth.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.bbiPrevMonth.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.bbiPrevMonth.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.SalesPeriodMonth.svg";
+            this.bbiPrevMonth.ImageOptions.ImageUri.Uri = "icon/calendar_cart";
             this.bbiPrevMonth.Name = "bbiPrevMonth";
             
             

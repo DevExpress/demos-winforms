@@ -56,7 +56,10 @@ Namespace DevExpress.XtraGrid.Demos
 
         Protected Overrides Function InitNWindXMLData(ByVal dataFileName As String) As DataSet
             Dim ds As DataSet = New DataSet()
-            ds.ReadXml(dataFileName)
+            ' The file declares Discount as float. Load it as decimal to keep money calculations exact.
+            ds.ReadXmlSchema(dataFileName)
+            ds.Tables(tblGrid).Columns("Discount").DataType = GetType(Decimal)
+            ds.ReadXml(dataFileName, XmlReadMode.IgnoreSchema)
             gridControl1.DataSource = ds.Tables(tblGrid)
             repositoryItemLookUpEdit1.DataSource = ds.Tables(tblLookUp)
             Return ds
@@ -68,7 +71,7 @@ Namespace DevExpress.XtraGrid.Demos
             validationControl2.spinEdit1.EditValue = 40
             validationControl3.imageComboBoxEdit1.SelectedIndex = 1
             validationControl3.imageComboBoxEdit2.SelectedIndex = 2
-            validationControl3.spinEdit2.EditValue = 0.2
+            validationControl3.spinEdit2.EditValue = 0.2D
         End Sub
 
 #End Region
@@ -99,7 +102,7 @@ Namespace DevExpress.XtraGrid.Demos
         End Sub
 
         Private Sub gridView1_ValidateRow(ByVal sender As Object, ByVal e As Views.Base.ValidateRowEventArgs)
-            Dim val As Single = Convert.ToSingle(gridView1.GetRowCellValue(e.RowHandle, gridColumn3)) * Convert.ToInt16(gridView1.GetRowCellValue(e.RowHandle, gridColumn4)) * (1 - Convert.ToSingle(gridView1.GetRowCellValue(e.RowHandle, gridColumn5))) 'Total Sum
+            Dim val As Decimal = Convert.ToDecimal(gridView1.GetRowCellValue(e.RowHandle, gridColumn3)) * Convert.ToInt16(gridView1.GetRowCellValue(e.RowHandle, gridColumn4)) * (1 - Convert.ToDecimal(gridView1.GetRowCellValue(e.RowHandle, gridColumn5))) 'Total Sum
             If val < 0 Then
                 e.ErrorText = String.Format("{0}" & Microsoft.VisualBasic.Constants.vbCrLf, Properties.Resources.SubTotalGreaterEqual)
                 e.Valid = False

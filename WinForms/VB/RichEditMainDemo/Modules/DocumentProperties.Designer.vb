@@ -169,7 +169,7 @@ Namespace DevExpress.XtraRichEdit.Demos
             ' 
             Me.barSubItem1.Caption = "Insert Document Property"
             Me.barSubItem1.Id = 16
-            Me.barSubItem1.ImageOptions.SvgImage = Global.DevExpress.XtraRichEdit.Demos.Properties.Resources.InsertDocumentProperty
+            Me.barSubItem1.ImageOptions.ImageUri.Uri = "windemoicons/richeditmaindemo/richeditmaindemo_insertdocumentproperty"
             Me.barSubItem1.LinksPersistInfo.AddRange(New DevExpress.XtraBars.LinkPersistInfo() {New DevExpress.XtraBars.LinkPersistInfo(Me.insertCategoryItem), New DevExpress.XtraBars.LinkPersistInfo(Me.insertCreatedItem), New DevExpress.XtraBars.LinkPersistInfo(Me.insertCreatorItem), New DevExpress.XtraBars.LinkPersistInfo(Me.insertDescriptionItem), New DevExpress.XtraBars.LinkPersistInfo(Me.insertKeywordsItem), New DevExpress.XtraBars.LinkPersistInfo(Me.insertLastModifiedByItem), New DevExpress.XtraBars.LinkPersistInfo(Me.insertLastPrintedItem), New DevExpress.XtraBars.LinkPersistInfo(Me.insertModifiedItem), New DevExpress.XtraBars.LinkPersistInfo(Me.insertRevisionItem), New DevExpress.XtraBars.LinkPersistInfo(Me.insertSubjectItem), New DevExpress.XtraBars.LinkPersistInfo(Me.insertTitleItem)})
             Me.barSubItem1.Name = "barSubItem1"
             ' 

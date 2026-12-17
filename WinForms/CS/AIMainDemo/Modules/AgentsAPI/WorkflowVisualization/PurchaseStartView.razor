@@ -1,0 +1,85 @@
+﻿@namespace DevExpress.AI.Demos
+@using System
+@using System.Linq
+@using DevExpress.AI.Demos.Agents.WorkflowVisualization
+@using Microsoft.AspNetCore.Components
+@using Microsoft.AspNetCore.Components.Web
+@implements IDisposable
+
+<PurchaseWorkflowStyles />
+@* The empty chat: the requests that wait for the manager and the sample requests. *@
+<div class="wfv">
+    <div class="wfv-start">
+        @foreach(PurchaseRequestRecord request in State.Store.GetRequests().Where(item => item.CanOpen && item.IsWaitingForManager).Reverse()) {
+            string id = request.Id;
+            <button type="button" class="wfv-suggestion" @onclick="() => State.OpenRequest(id)">
+                <span class="wfv-suggestion-title">
+                    @(request.HasManagerReply ? "Resume " : "Open ")@request.Id
+                    <span class="wfv-badge @GetBadgeCss(request)">@GetBadgeText(request)</span>
+                </span>
+                <span class="wfv-suggestion-text">@GetDescription(request)</span>
+            </button>
+        }
+        @foreach(SampleRequest sample in Samples) {
+            <button type="button" class="wfv-suggestion" @onclick="() => State.SendRequest(sample.Text)">
+                <span class="wfv-suggestion-title">@sample.Title</span>
+                <span class="wfv-suggestion-text">@sample.Description</span>
+            </button>
+        }
+        @* Removes the requests made in the demo and their workflows. *@
+        @if(State.Store.HasDemoRequests) {
+            <div class="wfv-reset">
+                <button type="button" class="wfv-link" disabled="@State.Store.IsResponding" @onclick="State.ResetDemoData">Reset demo data</button>
+            </div>
+        }
+    </div>
+</div>
+
+@code {
+    sealed class SampleRequest {
+        public SampleRequest(string title, string description, string text) {
+            Title = title;
+            Description = description;
+            Text = text;
+        }
+        public string Title { get; }
+        public string Description { get; }
+        public string Text { get; }
+    }
+
+    // Each sample request goes its own way: through the manager's approval, without approval, and over the budget.
+    static readonly SampleRequest[] Samples = {
+        new SampleRequest("Request new laptops", "3 laptops for new designers, up to $2,000 each",
+            "I need 3 laptops for our new designers, up to $2,000 each, within three weeks."),
+        new SampleRequest("Order office chairs", "2 ergonomic chairs for the support team",
+            "Order 2 ergonomic chairs for the support team, about $350 each."),
+        new SampleRequest("Equip the sales team", "10 tablets for field sales, $1,299 each",
+            "We need 10 tablets for the sales team, $1,299 each, by the end of next month."),
+    };
+
+    [Parameter, EditorRequired] public WorkflowVisualizationContext State { get; set; } = default!;
+
+    protected override void OnInitialized() {
+        State.Changed += OnContextChanged;
+        // The chat shows this view when it has no messages: after the Clear button, too.
+        State.OnChatCleared();
+    }
+
+    void OnContextChanged(object sender, EventArgs e) => InvokeAsync(StateHasChanged);
+
+    public void Dispose() {
+        State.Changed -= OnContextChanged;
+    }
+
+    static string GetBadgeCss(PurchaseRequestRecord request) =>
+        !request.HasManagerReply ? "paused" : request.Approved == true ? "success" : "failed";
+
+    static string GetBadgeText(PurchaseRequestRecord request) =>
+        !request.HasManagerReply ? "Waiting" : request.Approved == true ? "Approved" : "Rejected";
+
+    static string GetDescription(PurchaseRequestRecord request) {
+        if(!request.HasManagerReply)
+            return request.Item + " · waiting for approval from " + PurchaseCatalog.Manager + ", response expected in " + PurchaseFormat.Countdown(request.ReplyDueUtc.Value - DateTime.UtcNow);
+        return request.Item + " · " + (request.Approved == true ? "approved" : "rejected") + " by " + PurchaseCatalog.Manager + ". Continue the workflow.";
+    }
+}

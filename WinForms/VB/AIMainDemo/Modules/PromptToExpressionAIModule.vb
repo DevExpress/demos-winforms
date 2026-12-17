@@ -15,11 +15,6 @@ Namespace DevExpress.AI.Demos
         Public Sub New()
             InitializeComponent()
             InitGridControl()
-            UpdatePaddings()
-        End Sub
-
-        Protected Overrides Sub UpdatePaddings()
-            UpdateBottomSpacings(lciUcDisclaimerPanel1, ucDisclaimerPanel1.RoundedPanelOffset)
         End Sub
 
         Private Sub InitGridControl()

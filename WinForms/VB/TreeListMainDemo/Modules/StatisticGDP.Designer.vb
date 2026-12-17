@@ -134,8 +134,8 @@ Namespace DevExpress.XtraTreeList.Demos
             Me.tlcGDPGrowth.OptionsColumn.AllowFocus = False
             Me.tlcGDPGrowth.OptionsColumn.ShowInCustomizationForm = False
             Me.tlcGDPGrowth.ShowUnboundExpressionMenu = True
+            Me.tlcGDPGrowth.UnboundDataType = GetType(Double)
             Me.tlcGDPGrowth.UnboundExpression = "([GDPBy2015] - [GDPBy2014]) / [GDPBy2015]"
-            Me.tlcGDPGrowth.UnboundType = DevExpress.XtraTreeList.Data.UnboundColumnType.[Decimal]
             Me.tlcGDPGrowth.Visible = True
             Me.tlcGDPGrowth.VisibleIndex = 9
             ' 

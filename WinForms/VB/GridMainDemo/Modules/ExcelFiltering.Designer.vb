@@ -46,7 +46,6 @@ Namespace DevExpress.XtraGrid.Demos
             Dim formatConditionIconSetIcon9 As DevExpress.XtraEditors.FormatConditionIconSetIcon = New DevExpress.XtraEditors.FormatConditionIconSetIcon()
             Dim gridFormatRule4 As DevExpress.XtraGrid.GridFormatRule = New DevExpress.XtraGrid.GridFormatRule()
             Dim formatConditionRuleDataBar1 As DevExpress.XtraEditors.FormatConditionRuleDataBar = New DevExpress.XtraEditors.FormatConditionRuleDataBar()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.XtraGrid.Demos.ExcelFiltering))
             Me.bcDiscount = New DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn()
             Me.repositoryItemTextEdit4 = New DevExpress.XtraEditors.Repository.RepositoryItemTextEdit()
             Me.bcMPGCity = New DevExpress.XtraGrid.Views.BandedGrid.BandedGridColumn()
@@ -391,8 +390,8 @@ Namespace DevExpress.XtraGrid.Demos
             ' 
             ' svgImages
             ' 
-            Me.svgImages.Add("performance", CType((resources.GetObject("svgImages.performance")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImages.Add("Discount", CType((resources.GetObject("svgImages.Discount")), DevExpress.Utils.Svg.SvgImage))
+            Me.svgImages.Add("performance", "windemoicons/gridmaindemo/gridmaindemo_performance")
+            Me.svgImages.Add("Discount", "icon%20builder/shopping_percent")
             ' 
             ' ExcelFiltering
             ' 

@@ -165,12 +165,12 @@ Namespace DevExpress.XtraGrid.Demos
             ' 
             ' svgImageCollection1
             ' 
-            Me.svgImageCollection1.Add("system.Drawing.Bitmap", CType((resources.GetObject("svgImageCollection1.system.Drawing.Bitmap")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("system.Drawing.Bitmap_1", CType((resources.GetObject("svgImageCollection1.system.Drawing.Bitmap_1")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("system.Drawing.Bitmap_2", CType((resources.GetObject("svgImageCollection1.system.Drawing.Bitmap_2")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("system.Drawing.Bitmap_3", CType((resources.GetObject("svgImageCollection1.system.Drawing.Bitmap_3")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("system.Drawing.Bitmap_4", CType((resources.GetObject("svgImageCollection1.system.Drawing.Bitmap_4")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Icon", CType((resources.GetObject("svgImageCollection1.Icon")), DevExpress.Utils.Svg.SvgImage))
+            Me.svgImageCollection1.Add("system.Drawing.Bitmap", "icon%20builder/actions_arrow1down")
+            Me.svgImageCollection1.Add("system.Drawing.Bitmap_1", "windemoicons/gridmaindemo/gridmaindemo_system_drawing_bitmap_1")
+            Me.svgImageCollection1.Add("system.Drawing.Bitmap_2", "icon%20builder/actions_envelopeopen")
+            Me.svgImageCollection1.Add("system.Drawing.Bitmap_3", "icon%20builder/actions_envelopeclose")
+            Me.svgImageCollection1.Add("system.Drawing.Bitmap_4", "outlook%20inspired/attachfile")
+            Me.svgImageCollection1.Add("Icon", "icon%20builder/actions_flag")
             ' 
             ' colPriority
             ' 

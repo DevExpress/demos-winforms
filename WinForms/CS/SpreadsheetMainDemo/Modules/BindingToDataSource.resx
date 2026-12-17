@@ -125,7 +125,7 @@
     <value>spreadsheetControl1</value>
   </data>
   <data name="&gt;&gt;spreadsheetControl1.Type" xml:space="preserve">
-    <value>DevExpress.XtraSpreadsheet.SpreadsheetControl, DevExpress.XtraSpreadsheet.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraSpreadsheet.SpreadsheetControl, DevExpress.XtraSpreadsheet.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;spreadsheetControl1.Parent" xml:space="preserve">
     <value>$this</value>
@@ -147,7 +147,7 @@
     <value>ribbonControl1</value>
   </data>
   <data name="&gt;&gt;ribbonControl1.Type" xml:space="preserve">
-    <value>DevExpress.XtraBars.Ribbon.RibbonControl, DevExpress.XtraBars.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraBars.Ribbon.RibbonControl, DevExpress.XtraBars.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;ribbonControl1.Parent" xml:space="preserve">
     <value>$this</value>
@@ -162,8 +162,8 @@
   <data name="cbxBindToData.Location" type="System.Drawing.Point, System.Drawing">
     <value>100, 102</value>
   </data>
-  <assembly alias="DevExpress.Utils.v26.1" name="DevExpress.Utils.v26.1, Culture=neutral"></assembly>
-  <data name="cbxBindToData.Properties.Buttons" type="DevExpress.XtraEditors.Controls.ButtonPredefines, DevExpress.Utils.v26.1">
+  <assembly alias="DevExpress.Utils.v26.2" name="DevExpress.Utils.v26.2, Culture=neutral"></assembly>
+  <data name="cbxBindToData.Properties.Buttons" type="DevExpress.XtraEditors.Controls.ButtonPredefines, DevExpress.Utils.v26.2">
     <value>Combo</value>
   </data>
   <data name="cbxBindToData.Properties.Items" xml:space="preserve">
@@ -182,7 +182,7 @@
     <value>cbxBindToData</value>
   </data>
   <data name="&gt;&gt;cbxBindToData.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.ComboBoxEdit, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.ComboBoxEdit, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;cbxBindToData.Parent" xml:space="preserve">
     <value>layoutControl1</value>
@@ -206,7 +206,7 @@
     <value>lbBindToData</value>
   </data>
   <data name="&gt;&gt;lbBindToData.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.LabelControl, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.LabelControl, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;lbBindToData.Parent" xml:space="preserve">
     <value>layoutControl1</value>
@@ -223,7 +223,7 @@
   <data name="edProductName.Location" type="System.Drawing.Point, System.Drawing">
     <value>100, 39</value>
   </data>
-  <data name="edProductName.Properties.Buttons" type="DevExpress.XtraEditors.Controls.ButtonPredefines, DevExpress.Utils.v26.1">
+  <data name="edProductName.Properties.Buttons" type="DevExpress.XtraEditors.Controls.ButtonPredefines, DevExpress.Utils.v26.2">
     <value>Combo</value>
   </data>
   <data name="edProductName.Properties.NullText" xml:space="preserve">
@@ -239,7 +239,7 @@
     <value>edProductName</value>
   </data>
   <data name="&gt;&gt;edProductName.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.LookUpEdit, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.LookUpEdit, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;edProductName.Parent" xml:space="preserve">
     <value>layoutControl1</value>
@@ -263,7 +263,7 @@
     <value>lbProduct</value>
   </data>
   <data name="&gt;&gt;lbProduct.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.LabelControl, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.LabelControl, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;lbProduct.Parent" xml:space="preserve">
     <value>layoutControl1</value>
@@ -287,7 +287,7 @@
     <value>chbDiscount</value>
   </data>
   <data name="&gt;&gt;chbDiscount.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.CheckEdit, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.CheckEdit, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;chbDiscount.Parent" xml:space="preserve">
     <value>layoutControl1</value>
@@ -314,7 +314,7 @@
     <value>btnReset</value>
   </data>
   <data name="&gt;&gt;btnReset.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.SimpleButton, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.SimpleButton, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;btnReset.Parent" xml:space="preserve">
     <value>layoutControl1</value>
@@ -331,7 +331,7 @@
   <data name="edOrderId.Location" type="System.Drawing.Point, System.Drawing">
     <value>100, 12</value>
   </data>
-  <data name="edOrderId.Properties.Buttons" type="DevExpress.XtraEditors.Controls.ButtonPredefines, DevExpress.Utils.v26.1">
+  <data name="edOrderId.Properties.Buttons" type="DevExpress.XtraEditors.Controls.ButtonPredefines, DevExpress.Utils.v26.2">
     <value>Combo</value>
   </data>
   <data name="edOrderId.Properties.NullText" xml:space="preserve">
@@ -347,7 +347,7 @@
     <value>edOrderId</value>
   </data>
   <data name="&gt;&gt;edOrderId.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.LookUpEdit, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.LookUpEdit, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;edOrderId.Parent" xml:space="preserve">
     <value>layoutControl1</value>
@@ -371,7 +371,7 @@
     <value>lbOrderId</value>
   </data>
   <data name="&gt;&gt;lbOrderId.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.LabelControl, DevExpress.XtraEditors.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.LabelControl, DevExpress.XtraEditors.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;lbOrderId.Parent" xml:space="preserve">
     <value>layoutControl1</value>
@@ -398,7 +398,7 @@
     <value>layoutControl1</value>
   </data>
   <data name="&gt;&gt;layoutControl1.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControl, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControl, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControl1.Parent" xml:space="preserve">
     <value>sidePanel1</value>
@@ -425,7 +425,7 @@
     <value>sidePanel1</value>
   </data>
   <data name="&gt;&gt;sidePanel1.Type" xml:space="preserve">
-    <value>DevExpress.XtraEditors.SidePanel, DevExpress.Utils.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraEditors.SidePanel, DevExpress.Utils.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;sidePanel1.Parent" xml:space="preserve">
     <value>$this</value>
@@ -446,103 +446,103 @@
     <value>pivotTableToolsRibbonPageCategory1</value>
   </data>
   <data name="&gt;&gt;pivotTableToolsRibbonPageCategory1.Type" xml:space="preserve">
-    <value>DevExpress.XtraSpreadsheet.UI.PivotTableToolsRibbonPageCategory, DevExpress.XtraSpreadsheet.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraSpreadsheet.UI.PivotTableToolsRibbonPageCategory, DevExpress.XtraSpreadsheet.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;pivotTableAnalyzeRibbonPage1.Name" xml:space="preserve">
     <value>pivotTableAnalyzeRibbonPage1</value>
   </data>
   <data name="&gt;&gt;pivotTableAnalyzeRibbonPage1.Type" xml:space="preserve">
-    <value>DevExpress.XtraSpreadsheet.UI.PivotTableAnalyzeRibbonPage, DevExpress.XtraSpreadsheet.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraSpreadsheet.UI.PivotTableAnalyzeRibbonPage, DevExpress.XtraSpreadsheet.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;fileRibbonPage1.Name" xml:space="preserve">
     <value>fileRibbonPage1</value>
   </data>
   <data name="&gt;&gt;fileRibbonPage1.Type" xml:space="preserve">
-    <value>DevExpress.XtraSpreadsheet.UI.FileRibbonPage, DevExpress.XtraSpreadsheet.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraSpreadsheet.UI.FileRibbonPage, DevExpress.XtraSpreadsheet.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;homeRibbonPage1.Name" xml:space="preserve">
     <value>homeRibbonPage1</value>
   </data>
   <data name="&gt;&gt;homeRibbonPage1.Type" xml:space="preserve">
-    <value>DevExpress.XtraSpreadsheet.UI.HomeRibbonPage, DevExpress.XtraSpreadsheet.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraSpreadsheet.UI.HomeRibbonPage, DevExpress.XtraSpreadsheet.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;insertRibbonPage1.Name" xml:space="preserve">
     <value>insertRibbonPage1</value>
   </data>
   <data name="&gt;&gt;insertRibbonPage1.Type" xml:space="preserve">
-    <value>DevExpress.XtraSpreadsheet.UI.InsertRibbonPage, DevExpress.XtraSpreadsheet.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraSpreadsheet.UI.InsertRibbonPage, DevExpress.XtraSpreadsheet.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;formulasRibbonPage1.Name" xml:space="preserve">
     <value>formulasRibbonPage1</value>
   </data>
   <data name="&gt;&gt;formulasRibbonPage1.Type" xml:space="preserve">
-    <value>DevExpress.XtraSpreadsheet.UI.FormulasRibbonPage, DevExpress.XtraSpreadsheet.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraSpreadsheet.UI.FormulasRibbonPage, DevExpress.XtraSpreadsheet.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;dataRibbonPage1.Name" xml:space="preserve">
     <value>dataRibbonPage1</value>
   </data>
   <data name="&gt;&gt;dataRibbonPage1.Type" xml:space="preserve">
-    <value>DevExpress.XtraSpreadsheet.UI.DataRibbonPage, DevExpress.XtraSpreadsheet.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraSpreadsheet.UI.DataRibbonPage, DevExpress.XtraSpreadsheet.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;reviewRibbonPage1.Name" xml:space="preserve">
     <value>reviewRibbonPage1</value>
   </data>
   <data name="&gt;&gt;reviewRibbonPage1.Type" xml:space="preserve">
-    <value>DevExpress.XtraSpreadsheet.UI.ReviewRibbonPage, DevExpress.XtraSpreadsheet.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraSpreadsheet.UI.ReviewRibbonPage, DevExpress.XtraSpreadsheet.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;Root.Name" xml:space="preserve">
     <value>Root</value>
   </data>
   <data name="&gt;&gt;Root.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlGroup, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlGroup, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControlItem1.Name" xml:space="preserve">
     <value>layoutControlItem1</value>
   </data>
   <data name="&gt;&gt;layoutControlItem1.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControlItem2.Name" xml:space="preserve">
     <value>layoutControlItem2</value>
   </data>
   <data name="&gt;&gt;layoutControlItem2.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControlItem3.Name" xml:space="preserve">
     <value>layoutControlItem3</value>
   </data>
   <data name="&gt;&gt;layoutControlItem3.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControlItem4.Name" xml:space="preserve">
     <value>layoutControlItem4</value>
   </data>
   <data name="&gt;&gt;layoutControlItem4.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControlItem5.Name" xml:space="preserve">
     <value>layoutControlItem5</value>
   </data>
   <data name="&gt;&gt;layoutControlItem5.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControlItem6.Name" xml:space="preserve">
     <value>layoutControlItem6</value>
   </data>
   <data name="&gt;&gt;layoutControlItem6.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControlItem7.Name" xml:space="preserve">
     <value>layoutControlItem7</value>
   </data>
   <data name="&gt;&gt;layoutControlItem7.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;layoutControlItem8.Name" xml:space="preserve">
     <value>layoutControlItem8</value>
   </data>
   <data name="&gt;&gt;layoutControlItem8.Type" xml:space="preserve">
-    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.1, Culture=neutral</value>
+    <value>DevExpress.XtraLayout.LayoutControlItem, DevExpress.XtraLayout.v26.2, Culture=neutral</value>
   </data>
   <data name="&gt;&gt;$this.Name" xml:space="preserve">
     <value>BindingToDataSourceModule</value>

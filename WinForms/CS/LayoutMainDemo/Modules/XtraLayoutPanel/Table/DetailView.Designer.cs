@@ -24,7 +24,6 @@
         /// </summary>
         private void InitializeComponent() {
             this.components = new System.ComponentModel.Container();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(DetailView));
             this.tablePanel = new DevExpress.Utils.Layout.TablePanel();
             this.deHireDate = new DevExpress.XtraEditors.DateEdit();
             this.deBirthDate = new DevExpress.XtraEditors.DateEdit();
@@ -200,10 +199,10 @@
             // 
             // imageList
             // 
-            this.imageList.Add("Actions_AddColumn", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("imageList.Actions_AddColumn"))));
-            this.imageList.Add("Actions_AddColumn_Hot", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("imageList.Actions_AddColumn_Hot"))));
-            this.imageList.Add("Actions_AddRow", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("imageList.Actions_AddRow"))));
-            this.imageList.Add("Actions_AddRow_Hot", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("imageList.Actions_AddRow_Hot"))));
+            this.imageList.Add("Actions_AddColumn", "windemoicons/layoutmaindemo/layoutmaindemo_actions_addcolumn");
+            this.imageList.Add("Actions_AddColumn_Hot", "windemoicons/layoutmaindemo/layoutmaindemo_actions_addcolumn_hot");
+            this.imageList.Add("Actions_AddRow", "windemoicons/layoutmaindemo/layoutmaindemo_actions_addrow");
+            this.imageList.Add("Actions_AddRow_Hot", "windemoicons/layoutmaindemo/layoutmaindemo_actions_addrow_hot");
             // 
             // stackPanel
             // 

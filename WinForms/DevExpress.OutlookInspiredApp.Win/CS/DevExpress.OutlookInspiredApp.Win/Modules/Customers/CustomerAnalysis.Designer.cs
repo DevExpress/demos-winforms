@@ -4917,8 +4917,7 @@ namespace DevExpress.DevAV.Modules {
             
             this.biClose.Caption = "Close";
             this.biClose.Id = 719;
-            this.biClose.ImageOptions.Image = global::DevExpress.DevAV.Properties.Resources.icon_close_16;
-            this.biClose.ImageOptions.LargeImage = global::DevExpress.DevAV.Properties.Resources.icon_close_32;
+            this.biClose.ImageOptions.ImageUri.Uri = "icon/close_circle";
             this.biClose.Name = "biClose";
             
             

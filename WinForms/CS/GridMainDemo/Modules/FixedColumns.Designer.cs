@@ -258,17 +258,17 @@ namespace DevExpress.XtraGrid.Demos {
             // 
             // svgImageCollection1
             // 
-            this.svgImageCollection1.Add("ContactName", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.ContactName"))));
-            this.svgImageCollection1.Add("Home", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Home"))));
-            this.svgImageCollection1.Add("Company", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Company"))));
-            this.svgImageCollection1.Add("NotFixed", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.NotFixed"))));
-            this.svgImageCollection1.Add("FixedLeft", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.FixedLeft"))));
-            this.svgImageCollection1.Add("FixedRight", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.FixedRight"))));
-            this.svgImageCollection1.Add("City", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.City"))));
-            this.svgImageCollection1.Add("Country", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Country"))));
-            this.svgImageCollection1.Add("Fax", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Fax"))));
-            this.svgImageCollection1.Add("PostalCode", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.PostalCode"))));
-            this.svgImageCollection1.Add("Region", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Region"))));
+            this.svgImageCollection1.Add("ContactName", "icon%20builder/security_personalid");
+            this.svgImageCollection1.Add("Home", "windemoicons/gridmaindemo/gridmaindemo_home");
+            this.svgImageCollection1.Add("Company", "icon%20builder/business_bank");
+            this.svgImageCollection1.Add("NotFixed", "windemoicons/gridmaindemo/gridmaindemo_notfixed");
+            this.svgImageCollection1.Add("FixedLeft", "windemoicons/gridmaindemo/gridmaindemo_fixedleft");
+            this.svgImageCollection1.Add("FixedRight", "windemoicons/gridmaindemo/gridmaindemo_fixedright");
+            this.svgImageCollection1.Add("City", "windemoicons/gridmaindemo/gridmaindemo_city");
+            this.svgImageCollection1.Add("Country", "windemoicons/gridmaindemo/gridmaindemo_country");
+            this.svgImageCollection1.Add("Fax", "windemoicons/gridmaindemo/gridmaindemo_fax");
+            this.svgImageCollection1.Add("PostalCode", "windemoicons/gridmaindemo/gridmaindemo_postalcode");
+            this.svgImageCollection1.Add("Region", "windemoicons/gridmaindemo/gridmaindemo_region");
             this.svgImageCollection1.Add("glyph_phone", "image://svgimages/outlook inspired/glyph_phone.svg");
             // 
             // numFixedLineWidth1

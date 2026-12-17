@@ -62,7 +62,7 @@ Namespace DevExpress.XtraLayout.Demos
             Me.btnPrintPreview.Appearance.Options.UseFont = True
             Me.btnPrintPreview.ImageOptions.ImageToTextAlignment = DevExpress.XtraEditors.ImageAlignToText.LeftCenter
             Me.btnPrintPreview.ImageOptions.ImageToTextIndent = 10
-            Me.btnPrintPreview.ImageOptions.SvgImage = Global.DevExpress.XtraLayout.Demos.Properties.Resources.print
+            Me.btnPrintPreview.ImageOptions.ImageUri.Uri = "print/print"
             Me.btnPrintPreview.Location = New System.Drawing.Point(612, 12)
             Me.btnPrintPreview.Name = "btnPrintPreview"
             Me.btnPrintPreview.Size = New System.Drawing.Size(188, 41)

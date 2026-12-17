@@ -16,7 +16,6 @@ namespace DevExpress.XtraEditors.Demos {
         /// </summary>
         private void InitializeComponent() {
             this.components = new System.ComponentModel.Container();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ModuleNavigator));
             this.layoutControl1 = new DevExpress.XtraLayout.LayoutControl();
             this.meFiringEvents = new DevExpress.XtraEditors.MemoEdit();
             this.ceShowPageButtons = new DevExpress.XtraEditors.CheckEdit();
@@ -157,8 +156,8 @@ namespace DevExpress.XtraEditors.Demos {
             // 
             // svgImageCollection1
             // 
-            this.svgImageCollection1.Add("Security_Lock", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Security_Lock"))));
-            this.svgImageCollection1.Add("Find", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Find"))));
+            this.svgImageCollection1.Add("Security_Lock", "icon%20builder/security_lock");
+            this.svgImageCollection1.Add("Find", "find/find");
             // 
             // ceShowEditingButtons
             // 

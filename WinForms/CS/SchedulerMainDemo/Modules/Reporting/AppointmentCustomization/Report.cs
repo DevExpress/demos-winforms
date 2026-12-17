@@ -1,8 +1,9 @@
-using System;
+﻿using System;
 using DevExpress.XtraScheduler.Reporting;
 using System.Drawing;
 using DevExpress.XtraScheduler.Drawing;
 using DevExpress.Utils;
+using System.ComponentModel;
 
 namespace DevExpress.XtraScheduler.Demos.Reporting.AppointmentCustomization
 {
@@ -33,14 +34,22 @@ namespace DevExpress.XtraScheduler.Demos.Reporting.AppointmentCustomization
 			InitializeComponent();
             this.fCustomImages = DevExpress.Utils.Controls.ImageHelper.CreateImageCollectionFromResources(DemoUtils.FindResourceName("Images.appointment_icons.png"), System.Reflection.Assembly.GetExecutingAssembly(), new Size(15, 15));
 		}
-        
+
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public bool AllowInitAppointmentText { get { return _allowInitAppointmentText; } set { _allowInitAppointmentText = value; } }
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public bool AllowInitAppointmentImages { get { return _allowInitAppointmentImages; } set { _allowInitAppointmentImages = value; } }
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public bool ShowStartTime { get { return _showStartTime; } set { _showStartTime = value; } }
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public bool ShowEndTime { get { return _showEndTime; } set { _showEndTime = value; } }
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public AppointmentStatusDisplayType StatusDisplayType { get { return _statusDisplayType; } set { _statusDisplayType = value; } }
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public AppointmentTimeDisplayType TimeDisplayType { get { return _timeDisplayType; } set { _timeDisplayType = value; } }
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public bool ShowBell { get { return _showBell; } set { _showBell = value; } }
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public bool ShowRecurrence { get { return _showRecurrence; } set { _showRecurrence = value; } }
         
         private void dayViewTimeCells1_AppointmentViewInfoCustomizing(object sender, AppointmentViewInfoCustomizingEventArgs e) {

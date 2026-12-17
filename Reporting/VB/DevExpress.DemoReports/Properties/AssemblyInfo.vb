@@ -7,7 +7,7 @@ Imports System.Runtime.InteropServices
 <Assembly:AssemblyTitle("DevExpress.DemoReports")>
 <Assembly:AssemblyDescription("DemoReports")>
 <Assembly:AssemblyConfiguration("")>
-<Assembly:AssemblyCompany("Developer Express Inc.")>
+<Assembly:AssemblyCompany(AssemblyInfo.AssemblyCompany)>
 <Assembly:AssemblyProduct("DevExpress.DemoReports")>
 <Assembly:AssemblyCopyright(AssemblyInfo.AssemblyCopyright)>
 <Assembly:AssemblyTrademark("")>

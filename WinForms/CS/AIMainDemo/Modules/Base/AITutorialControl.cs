@@ -1,4 +1,7 @@
 ﻿using DevExpress.AIIntegration.WinForms;
+#if NET
+using DevExpress.AIIntegration.WinForms.Chat;
+#endif
 using DevExpress.DXperience.Demos;
 using DevExpress.XtraEditors;
 
@@ -15,17 +18,21 @@ namespace DevExpress.AI.Demos {
         protected override void DoShow() {
             base.DoShow();
             UpdatePaddings();
+#if NET
+            (RibbonMenuManager as AIRibbonMenuManager)?.ShowChatCommands(ChatControl);
+#endif
         }
+        protected override void DoHide() {
+#if NET
+            (RibbonMenuManager as AIRibbonMenuManager)?.HideChatCommands(ChatControl);
+#endif
+            base.DoHide();
+        }
+#if NET
+        // The chat that the ribbon's chat commands (Clear Chat) apply to while this module is shown.
+        protected virtual AIChatControl ChatControl => null;
+#endif
         protected virtual void UpdatePaddings() { }
-
-        protected void UpdateBottomSpacings(XtraLayout.LayoutControlItem layoutControlItem, int roundedPanelOffset) {
-            layoutControlItem.Spacing = new XtraLayout.Utils.Padding(
-                            layoutControlItem.Spacing.Left,
-                            layoutControlItem.Spacing.Right,
-                            layoutControlItem.Spacing.Top,
-                            -roundedPanelOffset
-                            );
-        }
 
         protected void UpdateTopSpacings(XtraLayout.LayoutControlItem layoutControlItem, int roundedPanelOffset) {
             layoutControlItem.Spacing = new XtraLayout.Utils.Padding(

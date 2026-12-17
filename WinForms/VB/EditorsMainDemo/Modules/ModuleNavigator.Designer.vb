@@ -19,7 +19,6 @@ Namespace DevExpress.XtraEditors.Demos
         ''' </summary>
         Private Sub InitializeComponent()
             Me.components = New System.ComponentModel.Container()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.XtraEditors.Demos.ModuleNavigator))
             Me.layoutControl1 = New DevExpress.XtraLayout.LayoutControl()
             Me.meFiringEvents = New DevExpress.XtraEditors.MemoEdit()
             Me.ceShowPageButtons = New DevExpress.XtraEditors.CheckEdit()
@@ -158,8 +157,8 @@ Namespace DevExpress.XtraEditors.Demos
             ' 
             ' svgImageCollection1
             ' 
-            Me.svgImageCollection1.Add("Security_Lock", CType((resources.GetObject("svgImageCollection1.Security_Lock")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Find", CType((resources.GetObject("svgImageCollection1.Find")), DevExpress.Utils.Svg.SvgImage))
+            Me.svgImageCollection1.Add("Security_Lock", "icon%20builder/security_lock")
+            Me.svgImageCollection1.Add("Find", "find/find")
             ' 
             ' ceShowEditingButtons
             ' 

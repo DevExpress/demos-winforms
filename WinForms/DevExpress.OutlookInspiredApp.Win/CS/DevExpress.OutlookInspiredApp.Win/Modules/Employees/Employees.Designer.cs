@@ -190,8 +190,7 @@ namespace DevExpress.DevAV.Modules {
             this.biNewEmployee.Caption = "New Employee";
             this.biNewEmployee.Id = 1;
             this.biNewEmployee.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.biNewEmployee.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.biNewEmployee.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.NewEmploye.svg";
+            this.biNewEmployee.ImageOptions.ImageUri.Uri = "icon/user_add";
             this.biNewEmployee.Name = "biNewEmployee";
             
             
@@ -199,8 +198,7 @@ namespace DevExpress.DevAV.Modules {
             this.biNewGroup.Caption = "New Group";
             this.biNewGroup.Id = 2;
             this.biNewGroup.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.biNewGroup.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.biNewGroup.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.NewGroup.svg";
+            this.biNewGroup.ImageOptions.ImageUri.Uri = "icon/user_group;Neutral";
             this.biNewGroup.Name = "biNewGroup";
             
             
@@ -208,8 +206,7 @@ namespace DevExpress.DevAV.Modules {
             this.biDelete.Caption = "Delete";
             this.biDelete.Id = 3;
             this.biDelete.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.biDelete.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.biDelete.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Delete.svg";
+            this.biDelete.ImageOptions.ImageUri.Uri = "icon/close";
             this.biDelete.Name = "biDelete";
             
             
@@ -218,8 +215,7 @@ namespace DevExpress.DevAV.Modules {
             this.biShowList.GroupIndex = 1;
             this.biShowList.Id = 4;
             this.biShowList.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.biShowList.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.biShowList.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.List.svg";
+            this.biShowList.ImageOptions.ImageUri.Uri = "icon/list_items";
             this.biShowList.ImageOptions.LargeImageIndex = 37;
             this.biShowList.Name = "biShowList";
             
@@ -229,8 +225,7 @@ namespace DevExpress.DevAV.Modules {
             this.biShowCard.GroupIndex = 1;
             this.biShowCard.Id = 5;
             this.biShowCard.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.biShowCard.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.biShowCard.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Card.svg";
+            this.biShowCard.ImageOptions.ImageUri.Uri = "icon/contact_card";
             this.biShowCard.Name = "biShowCard";
             
             
@@ -238,8 +233,7 @@ namespace DevExpress.DevAV.Modules {
             this.biMap.Caption = "Map It";
             this.biMap.Id = 8;
             this.biMap.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.biMap.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.biMap.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Mapit.svg";
+            this.biMap.ImageOptions.ImageUri.Uri = "icon/location_red";
             this.biMap.Name = "biMap";
             
             
@@ -247,8 +241,7 @@ namespace DevExpress.DevAV.Modules {
             this.biNewSubItem.Caption = "New Items";
             this.biNewSubItem.Id = 10;
             this.biNewSubItem.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.biNewSubItem.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.biNewSubItem.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.NewItem.svg";
+            this.biNewSubItem.ImageOptions.ImageUri.Uri = "icon/user_details";
             this.biNewSubItem.ImageOptions.LargeImageIndex = 29;
             this.biNewSubItem.LinksPersistInfo.AddRange(new DevExpress.XtraBars.LinkPersistInfo[] {
             new DevExpress.XtraBars.LinkPersistInfo(this.bmiNewEmployee),
@@ -261,8 +254,7 @@ namespace DevExpress.DevAV.Modules {
             this.bmiNewEmployee.Caption = "New Employee";
             this.bmiNewEmployee.Id = 11;
             this.bmiNewEmployee.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.bmiNewEmployee.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.bmiNewEmployee.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.NewEmploye.svg?Size=16x16";
+            this.bmiNewEmployee.ImageOptions.ImageUri.Uri = "icon/user_add";
             this.bmiNewEmployee.Name = "bmiNewEmployee";
             
             
@@ -270,8 +262,7 @@ namespace DevExpress.DevAV.Modules {
             this.bmiNewGroup.Caption = "New Group";
             this.bmiNewGroup.Id = 12;
             this.bmiNewGroup.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.bmiNewGroup.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.bmiNewGroup.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.NewGroup.svg?Size=16x16";
+            this.bmiNewGroup.ImageOptions.ImageUri.Uri = "icon/user_group;Neutral";
             this.bmiNewGroup.Name = "bmiNewGroup";
             
             
@@ -279,8 +270,7 @@ namespace DevExpress.DevAV.Modules {
             this.biChangeViewSubItem.Caption = "Change View";
             this.biChangeViewSubItem.Id = 10;
             this.biChangeViewSubItem.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.biChangeViewSubItem.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.biChangeViewSubItem.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.ChangeView.svg";
+            this.biChangeViewSubItem.ImageOptions.ImageUri.Uri = "icon/arrow_sync_blue";
             this.biChangeViewSubItem.ImageOptions.LargeImageIndex = 40;
             this.biChangeViewSubItem.LinksPersistInfo.AddRange(new DevExpress.XtraBars.LinkPersistInfo[] {
             new DevExpress.XtraBars.LinkPersistInfo(this.bmiShowList),
@@ -293,8 +283,7 @@ namespace DevExpress.DevAV.Modules {
             this.bmiShowList.Caption = "List";
             this.bmiShowList.GroupIndex = 3;
             this.bmiShowList.Id = 4;
-            this.bmiShowList.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.bmiShowList.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.List.svg?Size=32x32";
+            this.bmiShowList.ImageOptions.ImageUri.Uri = "icon/list_items";
             this.bmiShowList.Name = "bmiShowList";
             
             
@@ -302,8 +291,7 @@ namespace DevExpress.DevAV.Modules {
             this.bmiShowCard.Caption = "Card";
             this.bmiShowCard.GroupIndex = 3;
             this.bmiShowCard.Id = 5;
-            this.bmiShowCard.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.bmiShowCard.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Card.svg?Size=32x32";
+            this.bmiShowCard.ImageOptions.ImageUri.Uri = "icon/contact_card";
             this.bmiShowCard.ImageOptions.LargeImageIndex = 34;
             this.bmiShowCard.Name = "bmiShowCard";
             
@@ -312,8 +300,7 @@ namespace DevExpress.DevAV.Modules {
             this.biDataPaneSubItem.Caption = "Data Pane";
             this.biDataPaneSubItem.Id = 10;
             this.biDataPaneSubItem.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.biDataPaneSubItem.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.biDataPaneSubItem.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.DataPanel.svg";
+            this.biDataPaneSubItem.ImageOptions.ImageUri.Uri = "icon/panel_data_text";
             this.biDataPaneSubItem.ImageOptions.LargeImageIndex = 41;
             this.biDataPaneSubItem.LinksPersistInfo.AddRange(new DevExpress.XtraBars.LinkPersistInfo[] {
             new DevExpress.XtraBars.LinkPersistInfo(this.bmiHorizontalLayout),
@@ -328,8 +315,7 @@ namespace DevExpress.DevAV.Modules {
             this.bmiHorizontalLayout.GroupIndex = 2;
             this.bmiHorizontalLayout.Id = 6;
             this.bmiHorizontalLayout.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.bmiHorizontalLayout.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.bmiHorizontalLayout.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.PanelRight.svg?Size=16x16";
+            this.bmiHorizontalLayout.ImageOptions.ImageUri.Uri = "icon/panel_right_fill";
             this.bmiHorizontalLayout.Name = "bmiHorizontalLayout";
             
             
@@ -338,8 +324,7 @@ namespace DevExpress.DevAV.Modules {
             this.bmiVerticalLayout.GroupIndex = 2;
             this.bmiVerticalLayout.Id = 7;
             this.bmiVerticalLayout.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.bmiVerticalLayout.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.bmiVerticalLayout.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.PanelBottom.svg?Size=16x16";
+            this.bmiVerticalLayout.ImageOptions.ImageUri.Uri = "icon/panel_bottom_fill";
             this.bmiVerticalLayout.Name = "bmiVerticalLayout";
             
             
@@ -348,8 +333,7 @@ namespace DevExpress.DevAV.Modules {
             this.bmiHideDetail.GroupIndex = 2;
             this.bmiHideDetail.Id = 7;
             this.bmiHideDetail.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.bmiHideDetail.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.bmiHideDetail.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.PanelOff.svg?Size=16x16";
+            this.bmiHideDetail.ImageOptions.ImageUri.Uri = "icon/panel_right_eye_off";
             this.bmiHideDetail.Name = "bmiHideDetail";
             
             
@@ -357,8 +341,7 @@ namespace DevExpress.DevAV.Modules {
             this.biResetView.Caption = "Reset View";
             this.biResetView.Id = 9;
             this.biResetView.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.biResetView.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.biResetView.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.ResetView.svg";
+            this.biResetView.ImageOptions.ImageUri.Uri = "icon/arrow_counterclockwise";
             this.biResetView.Name = "biResetView";
             
             
@@ -366,8 +349,7 @@ namespace DevExpress.DevAV.Modules {
             this.biPrintSubItem.Caption = "Print";
             this.biPrintSubItem.Id = 10;
             this.biPrintSubItem.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.biPrintSubItem.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.biPrintSubItem.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Print.svg";
+            this.biPrintSubItem.ImageOptions.ImageUri.Uri = "icon/printer";
             this.biPrintSubItem.ImageOptions.LargeImageIndex = 30;
             this.biPrintSubItem.LinksPersistInfo.AddRange(new DevExpress.XtraBars.LinkPersistInfo[] {
             new DevExpress.XtraBars.LinkPersistInfo(this.bmiPrintProfile),
@@ -382,8 +364,7 @@ namespace DevExpress.DevAV.Modules {
             this.bmiPrintProfile.Caption = "Employee Profile";
             this.bmiPrintProfile.GroupIndex = 5;
             this.bmiPrintProfile.Id = 6;
-            this.bmiPrintProfile.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.bmiPrintProfile.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.PrintItems.icon-employee-profile-16.png";
+            this.bmiPrintProfile.ImageOptions.ImageUri.Uri = "icon/document_page_person";
             this.bmiPrintProfile.Name = "bmiPrintProfile";
             
             
@@ -391,8 +372,7 @@ namespace DevExpress.DevAV.Modules {
             this.bmiPrintSummary.Caption = "Summary Report";
             this.bmiPrintSummary.GroupIndex = 5;
             this.bmiPrintSummary.Id = 6;
-            this.bmiPrintSummary.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.bmiPrintSummary.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.PrintItems.icon-employee-summary-16.png";
+            this.bmiPrintSummary.ImageOptions.ImageUri.Uri = "icon/document_data";
             this.bmiPrintSummary.Name = "bmiPrintSummary";
             
             
@@ -400,8 +380,7 @@ namespace DevExpress.DevAV.Modules {
             this.bmiPrintDirectory.Caption = "Directory";
             this.bmiPrintDirectory.GroupIndex = 5;
             this.bmiPrintDirectory.Id = 6;
-            this.bmiPrintDirectory.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.bmiPrintDirectory.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.PrintItems.icon-employee-directory-16.png";
+            this.bmiPrintDirectory.ImageOptions.ImageUri.Uri = "icon/document_folder";
             this.bmiPrintDirectory.Name = "bmiPrintDirectory";
             
             
@@ -409,8 +388,7 @@ namespace DevExpress.DevAV.Modules {
             this.bmiPrintTaskList.Caption = "Task List";
             this.bmiPrintTaskList.GroupIndex = 5;
             this.bmiPrintTaskList.Id = 6;
-            this.bmiPrintTaskList.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.bmiPrintTaskList.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.PrintItems.icon-employee-task-list-16.png";
+            this.bmiPrintTaskList.ImageOptions.ImageUri.Uri = "icon/task_list_square";
             this.bmiPrintTaskList.Name = "bmiPrintTaskList";
             
             
@@ -418,8 +396,7 @@ namespace DevExpress.DevAV.Modules {
             this.biMailMerge.Caption = "Mail Merge";
             this.biMailMerge.Id = 10;
             this.biMailMerge.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.biMailMerge.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.biMailMerge.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.MailMerge.svg";
+            this.biMailMerge.ImageOptions.ImageUri.Uri = "icon/document_mail";
             this.biMailMerge.Name = "biMailMerge";
             
             
@@ -427,8 +404,7 @@ namespace DevExpress.DevAV.Modules {
             this.biEdit.Caption = "Edit";
             this.biEdit.Id = 13;
             this.biEdit.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.biEdit.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.biEdit.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Edit.svg";
+            this.biEdit.ImageOptions.ImageUri.Uri = "icon/edit_pen";
             this.biEdit.Name = "biEdit";
             
             
@@ -441,25 +417,15 @@ namespace DevExpress.DevAV.Modules {
             this.galleryQuickLetters.Gallery.DrawImageBackground = false;
             galleryItemGroup2.Caption = "Group1";
             galleryItem6.Caption = "Thank You Note";
-            galleryItem6.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            galleryItem6.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.QuickItems.icon-employee-quick-thank-16.png" +
-    "";
+            galleryItem6.ImageOptions.ImageUri.Uri = "icon/thumb_like";
             galleryItem7.Caption = "Employee Award";
-            galleryItem7.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            galleryItem7.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.QuickItems.icon-employee-quick-award-16.png" +
-    "";
+            galleryItem7.ImageOptions.ImageUri.Uri = "icon/trophy";
             galleryItem8.Caption = "Service Excellence";
-            galleryItem8.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            galleryItem8.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.QuickItems.icon-employee-quick-exellece-16." +
-    "png";
+            galleryItem8.ImageOptions.ImageUri.Uri = "icon/award";
             galleryItem9.Caption = "Probation Notice";
-            galleryItem9.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            galleryItem9.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.QuickItems.icon-employee-quick-probation-no" +
-    "tice-16.png";
+            galleryItem9.ImageOptions.ImageUri.Uri = "icon/timer_chronometer_started";
             galleryItem10.Caption = "Welcome To DevAV";
-            galleryItem10.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            galleryItem10.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.QuickItems.icon-employee-quick-welcome-16.p" +
-    "ng";
+            galleryItem10.ImageOptions.ImageUri.Uri = "icon/handshake";
             galleryItemGroup2.Items.AddRange(new DevExpress.XtraBars.Ribbon.GalleryItem[] {
             galleryItem6,
             galleryItem7,
@@ -477,8 +443,7 @@ namespace DevExpress.DevAV.Modules {
             this.galleryQuickLetters.Gallery.ItemTextPadding = skinPaddingEdges4;
             this.galleryQuickLetters.Gallery.ShowItemText = true;
             this.galleryQuickLetters.Id = 15;
-            this.galleryQuickLetters.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.galleryQuickLetters.ImageOptions.ImageUri.Uri = "business%20objects/bo_document";
+            this.galleryQuickLetters.ImageOptions.ImageUri.Uri = "icon/document;Neutral";
             this.galleryQuickLetters.Name = "galleryQuickLetters";
             
             
@@ -486,8 +451,7 @@ namespace DevExpress.DevAV.Modules {
             this.biMeeting.Caption = "Meeting";
             this.biMeeting.Id = 1;
             this.biMeeting.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.biMeeting.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.biMeeting.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Meeting.svg";
+            this.biMeeting.ImageOptions.ImageUri.Uri = "icon/calendar_meeting_green";
             this.biMeeting.Name = "biMeeting";
             
             
@@ -495,8 +459,7 @@ namespace DevExpress.DevAV.Modules {
             this.biTask.Caption = "Task";
             this.biTask.Id = 2;
             this.biTask.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.biTask.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.biTask.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Task.svg";
+            this.biTask.ImageOptions.ImageUri.Uri = "icon/clipboard_task_list";
             this.biTask.Name = "biTask";
             
             
@@ -504,8 +467,7 @@ namespace DevExpress.DevAV.Modules {
             this.biViewSettings.Caption = "View Settings";
             this.biViewSettings.Id = 3;
             this.biViewSettings.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.biViewSettings.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.biViewSettings.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.ViewSetting.svg";
+            this.biViewSettings.ImageOptions.ImageUri.Uri = "icon/settings_gear";
             this.biViewSettings.Name = "biViewSettings";
             
             
@@ -513,8 +475,7 @@ namespace DevExpress.DevAV.Modules {
             this.biReverseSort.Caption = "Reverse Sort";
             this.biReverseSort.Id = 4;
             this.biReverseSort.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.biReverseSort.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.biReverseSort.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.ReversSort.svg?Size=16x16";
+            this.biReverseSort.ImageOptions.ImageUri.Uri = "icon/sort_bidirectional";
             this.biReverseSort.Name = "biReverseSort";
             this.biReverseSort.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.biReverseSort_ItemClick);
             
@@ -523,8 +484,7 @@ namespace DevExpress.DevAV.Modules {
             this.biAddColumns.Caption = "Add Columns";
             this.biAddColumns.Id = 5;
             this.biAddColumns.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.biAddColumns.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.biAddColumns.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.AddColumn.svg?Size=16x16";
+            this.biAddColumns.ImageOptions.ImageUri.Uri = "icon/table_column_insert";
             this.biAddColumns.Name = "biAddColumns";
             this.biAddColumns.CheckedChanged += new DevExpress.XtraBars.ItemClickEventHandler(this.biAddColumns_ItemCheckedChanged);
             
@@ -533,8 +493,7 @@ namespace DevExpress.DevAV.Modules {
             this.biExpandCollapse.Caption = "Expand/Collapse";
             this.biExpandCollapse.Id = 6;
             this.biExpandCollapse.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.biExpandCollapse.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.biExpandCollapse.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.ExpandCollapse.svg?Size=16x16";
+            this.biExpandCollapse.ImageOptions.ImageUri.Uri = "icon/circle_minus_plus";
             this.biExpandCollapse.Name = "biExpandCollapse";
             this.biExpandCollapse.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.biExpandCollapse_ItemClick);
             
@@ -624,8 +583,7 @@ namespace DevExpress.DevAV.Modules {
             this.biNewCustomFilter.Caption = "Custom Filter";
             this.biNewCustomFilter.Id = 9;
             this.biNewCustomFilter.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.biNewCustomFilter.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.biNewCustomFilter.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Filter.svg";
+            this.biNewCustomFilter.ImageOptions.ImageUri.Uri = "icon/filter_funnel_yellow";
             this.biNewCustomFilter.Name = "biNewCustomFilter";
             
             
@@ -742,7 +700,6 @@ namespace DevExpress.DevAV.Modules {
             this.colPrefix.Caption = "Prefix";
             this.colPrefix.FieldName = "Prefix";
             this.colPrefix.ImageOptions.Alignment = System.Drawing.StringAlignment.Center;
-            this.colPrefix.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.colPrefix.Name = "colPrefix";
             this.colPrefix.OptionsColumn.AllowFocus = false;
             this.colPrefix.OptionsColumn.AllowMove = false;

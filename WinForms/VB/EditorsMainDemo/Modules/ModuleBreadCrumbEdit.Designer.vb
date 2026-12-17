@@ -26,7 +26,6 @@ Namespace DevExpress.XtraEditors.Demos
         ''' </summary>
         Private Sub InitializeComponent()
             Me.components = New System.ComponentModel.Container()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.XtraEditors.Demos.ModuleBreadCrumbEdit))
             Dim breadCrumbNode1 As DevExpress.XtraEditors.BreadCrumbNode = New DevExpress.XtraEditors.BreadCrumbNode()
             Dim breadCrumbNode2 As DevExpress.XtraEditors.BreadCrumbNode = New DevExpress.XtraEditors.BreadCrumbNode()
             Dim columnDefinition1 As DevExpress.XtraLayout.ColumnDefinition = New DevExpress.XtraLayout.ColumnDefinition()
@@ -184,11 +183,11 @@ Namespace DevExpress.XtraEditors.Demos
             ' 
             ' svgImageCollection1
             ' 
-            Me.svgImageCollection1.Add("Folder", CType((resources.GetObject("svgImageCollection1.Folder")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("GrayFolder", CType((resources.GetObject("svgImageCollection1.GrayFolder")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("CheckBox", CType((resources.GetObject("svgImageCollection1.CheckBox")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Action_Delete", CType((resources.GetObject("svgImageCollection1.Action_Delete")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Settings", CType((resources.GetObject("svgImageCollection1.Settings")), DevExpress.Utils.Svg.SvgImage))
+            Me.svgImageCollection1.Add("Folder", "windemoicons/editorsmaindemo/editorsmaindemo_folder")
+            Me.svgImageCollection1.Add("GrayFolder", "windemoicons/editorsmaindemo/editorsmaindemo_grayfolder")
+            Me.svgImageCollection1.Add("CheckBox", "content/checkbox")
+            Me.svgImageCollection1.Add("Action_Delete", "outlook%20inspired/delete")
+            Me.svgImageCollection1.Add("Settings", "dashboards/scatterchartlabeloptions")
             ' 
             ' ceShowRootGlyph
             ' 
@@ -321,7 +320,7 @@ Namespace DevExpress.XtraEditors.Demos
             ' 
             ' layoutControlGroup3
             ' 
-            Me.layoutControlGroup3.CaptionImageOptions.SvgImage = CType((resources.GetObject("layoutControlGroup3.CaptionImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.layoutControlGroup3.CaptionImageOptions.ImageUri.Uri = "windemoicons/windemo_order_id"
             Me.layoutControlGroup3.CaptionImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.layoutControlGroup3.Items.AddRange(New DevExpress.XtraLayout.BaseLayoutItem() {Me.layoutControlItem3, Me.layoutControlItem5})
             Me.layoutControlGroup3.Location = New System.Drawing.Point(300, 118)

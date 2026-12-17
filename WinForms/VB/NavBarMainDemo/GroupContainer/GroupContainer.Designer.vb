@@ -21,7 +21,6 @@ Namespace DevExpress.XtraNavBar.Demos
         ''' the contents of this method with the code editor.
         ''' </summary>
         Private Sub InitializeComponent()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.XtraNavBar.Demos.GroupContainer))
             Me.navBarControl1 = New DevExpress.XtraNavBar.NavBarControl()
             Me.navBarGroup1 = New DevExpress.XtraNavBar.NavBarGroup()
             Me.navBarGroupControlContainer1 = New DevExpress.XtraNavBar.NavBarGroupControlContainer()
@@ -110,8 +109,8 @@ Namespace DevExpress.XtraNavBar.Demos
             Me.navBarGroup1.ControlContainer = Me.navBarGroupControlContainer1
             Me.navBarGroup1.Expanded = True
             Me.navBarGroup1.GroupStyle = DevExpress.XtraNavBar.NavBarGroupStyle.ControlContainer
+            Me.navBarGroup1.ImageOptions.ImageUri.Uri = "dashboards/zoom"
             Me.navBarGroup1.ImageOptions.SmallImageSize = New System.Drawing.Size(16, 16)
-            Me.navBarGroup1.ImageOptions.SvgImage = CType((resources.GetObject("navBarGroup1.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
             Me.navBarGroup1.Name = "navBarGroup1"
             ' 
             ' navBarGroupControlContainer1
@@ -384,8 +383,8 @@ Namespace DevExpress.XtraNavBar.Demos
             Me.navBarGroup2.ControlContainer = Me.navBarGroupControlContainer3
             Me.navBarGroup2.Expanded = True
             Me.navBarGroup2.GroupStyle = DevExpress.XtraNavBar.NavBarGroupStyle.ControlContainer
+            Me.navBarGroup2.ImageOptions.ImageUri.Uri = "windemoicons/navbarmaindemo/navbarmaindemo_navbargroup2"
             Me.navBarGroup2.ImageOptions.SmallImageSize = New System.Drawing.Size(16, 16)
-            Me.navBarGroup2.ImageOptions.SvgImage = CType((resources.GetObject("navBarGroup2.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
             Me.navBarGroup2.Name = "navBarGroup2"
             ' 
             ' navBarGroup3
@@ -393,8 +392,8 @@ Namespace DevExpress.XtraNavBar.Demos
             Me.navBarGroup3.Caption = "More advanced options"
             Me.navBarGroup3.ControlContainer = Me.navBarGroupControlContainer4
             Me.navBarGroup3.GroupStyle = DevExpress.XtraNavBar.NavBarGroupStyle.ControlContainer
+            Me.navBarGroup3.ImageOptions.ImageUri.Uri = "dashboards/scatterchartlabeloptions"
             Me.navBarGroup3.ImageOptions.SmallImageSize = New System.Drawing.Size(16, 16)
-            Me.navBarGroup3.ImageOptions.SvgImage = CType((resources.GetObject("navBarGroup3.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
             Me.navBarGroup3.Name = "navBarGroup3"
             ' 
             ' panelControl1

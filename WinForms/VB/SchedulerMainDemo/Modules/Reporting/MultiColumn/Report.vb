@@ -1,3 +1,4 @@
+Imports System.ComponentModel
 Imports DevExpress.XtraScheduler.Reporting
 
 Namespace DevExpress.XtraScheduler.Demos.Reporting.MultiColumn
@@ -12,6 +13,7 @@ Namespace DevExpress.XtraScheduler.Demos.Reporting.MultiColumn
             InitializeComponent()
         End Sub
 
+        <DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)>
         Public Property VisibleWeekDayColumnCount As Integer
             Get
                 Return reportWeekView1.VisibleWeekDayColumnCount
@@ -24,6 +26,7 @@ Namespace DevExpress.XtraScheduler.Demos.Reporting.MultiColumn
             End Set
         End Property
 
+        <DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)>
         Public Property ColumnArrangement As ColumnArrangementMode
             Get
                 Return reportWeekView1.ColumnArrangement

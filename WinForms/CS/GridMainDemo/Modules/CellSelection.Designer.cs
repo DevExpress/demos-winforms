@@ -191,7 +191,7 @@
             // 
             resources.ApplyResources(this.colContactName, "colContactName");
             this.colContactName.FieldName = "ContactName";
-            this.colContactName.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("colContactName.ImageOptions.SvgImage")));
+            this.colContactName.ImageOptions.ImageUri.Uri = "business%20objects/bo_contact";
             this.colContactName.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.colContactName.Name = "colContactName";
             // 
@@ -205,7 +205,7 @@
             // 
             resources.ApplyResources(this.colAddress, "colAddress");
             this.colAddress.FieldName = "Address";
-            this.colAddress.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("colAddress.ImageOptions.SvgImage")));
+            this.colAddress.ImageOptions.ImageUri.Uri = "business%20objects/bo_address";
             this.colAddress.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.colAddress.Name = "colAddress";
             // 

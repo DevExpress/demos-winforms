@@ -276,7 +276,7 @@
             simpleContextButton1.AlignmentOptions.Panel = DevExpress.Utils.ContextItemPanel.Center;
             simpleContextButton1.AlignmentOptions.Position = DevExpress.Utils.ContextItemPosition.Far;
             simpleContextButton1.Id = new System.Guid("74cd286d-bd43-4aa1-98ba-7c5f073ced69");
-            simpleContextButton1.ImageOptionsCollection.ItemNormal.SvgImage = global::DevExpress.XtraEditors.Demos.Properties.Resources.customeremployees;
+            simpleContextButton1.ImageOptionsCollection.ItemNormal.ImageUri.Uri = "windemoicons/editorsmaindemo/editorsmaindemo_customeremployees";
             simpleContextButton1.Name = "SimpleContextButton";
             simpleContextButton1.ToolTip = "Employee Details";
             simpleContextButton1.Visibility = DevExpress.Utils.ContextItemVisibility.Hidden;

@@ -16,7 +16,6 @@ namespace DevExpress.ApplicationUI.Demos {
 
         private void InitializeComponent() {
             this.components = new System.ComponentModel.Container();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(DocumentManagerTabbedDocuments));
             this.documentManager = new DevExpress.XtraBars.Docking2010.DocumentManager(this.components);
             this.barAndDockingController1 = new DevExpress.XtraBars.BarAndDockingController(this.components);
             this.ribbonControl1 = new DevExpress.XtraBars.Ribbon.RibbonControl();
@@ -48,7 +47,6 @@ namespace DevExpress.ApplicationUI.Demos {
             this.repositoryItemSpinEdit2 = new DevExpress.XtraEditors.Repository.RepositoryItemSpinEdit();
             this.repositoryItemTextEdit3 = new DevExpress.XtraEditors.Repository.RepositoryItemTextEdit();
             this.tabbedView = new DevExpress.XtraBars.Docking2010.Views.Tabbed.TabbedView(this.components);
-            this.svgImageCollection1 = new DevExpress.Utils.SvgImageCollection(this.components);
             ((System.ComponentModel.ISupportInitialize)(this.documentManager)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.barAndDockingController1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.ribbonControl1)).BeginInit();
@@ -65,7 +63,6 @@ namespace DevExpress.ApplicationUI.Demos {
             ((System.ComponentModel.ISupportInitialize)(this.repositoryItemSpinEdit2)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.repositoryItemTextEdit3)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.tabbedView)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.svgImageCollection1)).BeginInit();
             this.SuspendLayout();
             // 
             // documentManager
@@ -331,14 +328,6 @@ namespace DevExpress.ApplicationUI.Demos {
             // 
             this.tabbedView.DocumentProperties.AllowPin = true;
             // 
-            // svgImageCollection1
-            // 
-            this.svgImageCollection1.Add("Document4", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Document4"))));
-            this.svgImageCollection1.Add("Document", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Document"))));
-            this.svgImageCollection1.Add("Document1", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Document1"))));
-            this.svgImageCollection1.Add("Document2", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Document2"))));
-            this.svgImageCollection1.Add("Document5", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Document5"))));
-            // 
             // DocumentManagerTabbedDocuments
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
@@ -364,7 +353,6 @@ namespace DevExpress.ApplicationUI.Demos {
             ((System.ComponentModel.ISupportInitialize)(this.repositoryItemSpinEdit2)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.repositoryItemTextEdit3)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.tabbedView)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.svgImageCollection1)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -404,6 +392,5 @@ namespace DevExpress.ApplicationUI.Demos {
         private XtraBars.Ribbon.RibbonPageGroup ribbonPageGroup5;
         private XtraBars.BarCheckItem bciDockGuides;
         private XtraBars.BarDockingMenuItem barDockingMenuItem1;
-        private Utils.SvgImageCollection svgImageCollection1;
     }
 }

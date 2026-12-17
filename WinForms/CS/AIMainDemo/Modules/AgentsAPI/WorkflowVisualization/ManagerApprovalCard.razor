@@ -1,0 +1,79 @@
+﻿@namespace DevExpress.AI.Demos
+@using System
+@using System.Collections.Generic
+@using System.Threading.Tasks
+@using DevExpress.AI.Demos.Agents.WorkflowVisualization
+@using DevExpress.AIIntegration.Agents.Workflows
+@using DevExpress.AIIntegration.Blazor.Chat
+@using DevExpress.Blazor
+@using Microsoft.AspNetCore.Components
+@using Microsoft.AspNetCore.Components.Web
+@using Microsoft.Extensions.AI
+
+@* The workflow waits for the manager. It is saved to the request record, and nothing runs until the reply arrives. *@
+@if(record != null && record.HasManagerReply) {
+    <div class="wfv-card">
+        <div class="wfv-card-title">
+            <span class="wfv-pill @(record.Approved == true ? "approved" : "rejected")">@(record.Approved == true ? "Approved" : "Rejected")</span>
+            @PurchaseCatalog.Manager replied
+        </div>
+        <div class="wfv-quote">“@record.ManagerComment”</div>
+        <div class="wfv-card-note">The reply is saved with @RequestId. The workflow resumes from the Manager Approval step.</div>
+        <div class="wfv-actions">
+            <DxButton Text="Continue the workflow" RenderStyle="ButtonRenderStyle.Primary" Enabled="@(CanAnswer && !submitting)" Click="ContinueAsync" />
+        </div>
+    </div>
+}
+else {
+    <div class="wfv-card">
+        <div class="wfv-card-title">Waiting for @PurchaseCatalog.Manager</div>
+        <div class="wfv-card-note">
+            The workflow is saved to the @RequestId record and is pending.
+            Start another request or close the app: this request continues from the same step when the reply arrives.
+        </div>
+        @if(record?.SavedAt != null) {
+            <span class="wfv-chip">Checkpoint saved · today at @PurchaseFormat.Time(record.SavedAt.Value)@(record.CheckpointSize > 0 ? " · " + WorkflowVisualizationContext.FormatSize(record.CheckpointSize) : "")</span>
+        }
+        @if(record?.ReplyDueUtc != null) {
+            <div class="wfv-demo">
+                <span class="wfv-line-icon clock"></span>
+                <span>Demo: Michael's reply is expected in <strong>@PurchaseFormat.Countdown(record.ReplyDueUtc.Value - DateTime.UtcNow)</strong></span>
+                <button type="button" class="wfv-link" @onclick="ReplyNow">Reply now</button>
+            </div>
+        }
+        <div class="wfv-actions">
+            <DxButton Text="Start another request" RenderStyle="ButtonRenderStyle.Primary" Enabled="@(!State.Store.IsResponding)" Click="State.StartAnotherRequest" />
+        </div>
+    </div>
+}
+
+@code {
+    PurchaseRequestRecord record = null!;
+    bool submitting;
+
+    [CascadingParameter] public IAIChat Chat { get; set; } = default!;
+    [Parameter, EditorRequired] public WorkflowRequest Request { get; set; } = default!;
+    [Parameter, EditorRequired] public string RequestId { get; set; } = default!;
+    [Parameter, EditorRequired] public WorkflowVisualizationContext State { get; set; } = default!;
+    [Parameter] public bool CanAnswer { get; set; }
+
+    protected override void OnParametersSet() {
+        record = State.Store.Find(RequestId);
+    }
+
+    void ReplyNow() => State.Store.ReplyNow(RequestId);
+
+    // The manager's reply is stored with the request. The answer resumes the workflow from its checkpoint.
+    async Task ContinueAsync() {
+        if(record == null || record.Approved == null)
+            return;
+        submitting = true;
+        try {
+            var decision = new ManagerDecision { Approved = record.Approved.Value, Comment = record.ManagerComment };
+            await Chat.SendMessageAsync(new List<AIContent> { new WorkflowExternalResponseContent(Request.Id, decision) });
+        }
+        finally {
+            submitting = false;
+        }
+    }
+}

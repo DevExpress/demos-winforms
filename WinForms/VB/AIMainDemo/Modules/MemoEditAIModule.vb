@@ -8,17 +8,12 @@ Namespace DevExpress.AI.Demos
         Public Sub New()
             InitializeComponent()
             UpdatePicture()
-            UpdatePaddings()
             layoutControlGroup3.Padding = New XtraLayout.Utils.Padding(0, layoutControlGroup3.Padding.Right, 0, layoutControlGroup3.Padding.Bottom)
         End Sub
 
         Protected Overrides Sub OnLookAndFeelChanged()
             MyBase.OnLookAndFeelChanged()
             UpdatePicture()
-        End Sub
-
-        Protected Overrides Sub UpdatePaddings()
-            UpdateBottomSpacings(lciUcDisclaimerPanel1, ucDisclaimerPanel1.RoundedPanelOffset)
         End Sub
 
         Private Sub UpdatePicture()

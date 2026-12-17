@@ -7,6 +7,7 @@ using System.Drawing;
 using DevExpress.XtraEditors.Controls;
 // </popupContainerEditSample>
 // </icbShowDropDown>
+using DevExpress.Data.Helpers;
 using DevExpress.XtraEditors;
 using System.Windows.Forms;
 using System.Globalization;
@@ -77,7 +78,7 @@ namespace DevExpress.XtraEditors.Demos {
         // <popupContainerEditSample>
         private void popupContainerEditSample_QueryPopUp(object sender, System.ComponentModel.CancelEventArgs e) {
             ilbFont.SelectedValue = CurrentFont.Name;
-            seSize.Value = Convert.ToDecimal(CurrentFont.Size);
+            seSize.Value = DecimalConverterWithRounding.FromSingle(CurrentFont.Size);
             foreach(CheckedListBoxItem item in clbStyle.Items)
                 item.CheckState = (CurrentFontStyle.IndexOf(item.Value.ToString()) > -1) ? CheckState.Checked : CheckState.Unchecked;
         }

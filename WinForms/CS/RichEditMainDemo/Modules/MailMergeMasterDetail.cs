@@ -13,11 +13,9 @@ using DevExpress.XtraRichEdit.API.Native;
 using DevExpress.XtraRichEdit.Demos.Modules.CustomDraw;
 using DevExpress.XtraRichEdit.Demos.Modules.MailMerge;
 using DevExpress.XtraRichEdit.UI;
-using static System.Windows.Forms.VisualStyles.VisualStyleElement.Menu;
 
 namespace DevExpress.XtraRichEdit.Demos {
     public partial class MailMergeMasterDetailModule : MailMergeModuleBase {
-        public bool HighlightRegions { get; set; }
         public override RichEditControl RichEdit {
             get { return templateRichEditControl; }
         }

@@ -24,7 +24,6 @@
         /// </summary>
         private void InitializeComponent() {
             this.components = new System.ComponentModel.Container();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ModuleGuides));
             this.normalBackColorRepositoryItem = new DevExpress.XtraEditors.Repository.RepositoryItemColorEdit();
             this.adornerUIManager = new DevExpress.Utils.VisualEffects.AdornerUIManager(this.components);
             this.guide1 = new DevExpress.Utils.VisualEffects.Guide();
@@ -135,7 +134,7 @@
             // 
             this.styleNavigationPage.Caption = "Style changed";
             this.styleNavigationPage.Controls.Add(this.appearanceAccordionControl);
-            this.styleNavigationPage.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("styleNavigationPage.ImageOptions.SvgImage")));
+            this.styleNavigationPage.ImageOptions.ImageUri.Uri = "diagramicons/brush";
             this.styleNavigationPage.ImageOptions.SvgImageSize = new System.Drawing.Size(24, 24);
             this.styleNavigationPage.Name = "styleNavigationPage";
             this.styleNavigationPage.Size = new System.Drawing.Size(241, 121);
@@ -213,7 +212,7 @@
             // 
             this.settingsNavigationPage.Caption = "Text changed";
             this.settingsNavigationPage.Controls.Add(this.textAccordionControl);
-            this.settingsNavigationPage.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("settingsNavigationPage.ImageOptions.SvgImage")));
+            this.settingsNavigationPage.ImageOptions.ImageUri.Uri = "dashboards/scatterchartlabeloptions";
             this.settingsNavigationPage.ImageOptions.SvgImageSize = new System.Drawing.Size(24, 24);
             this.settingsNavigationPage.Name = "settingsNavigationPage";
             this.settingsNavigationPage.Size = new System.Drawing.Size(259, 134);

@@ -47,10 +47,16 @@ namespace DevExpress.DevAV.Chat.Internal {
 		}
 		public static string GetHash(string password, string salt, int iterationCount = 1024) {
 			byte[] saltBytes = Convert.FromBase64String(salt);
+#if NET
+			byte[] derivedKey = Rfc2898DeriveBytes.Pbkdf2(password ?? string.Empty, saltBytes,
+				iterations: iterationCount, hashAlgorithm: HashAlgorithmName.SHA512, 32);
+			return Convert.ToBase64String(derivedKey);
+#else
 			using(var pbkdf2 = new Rfc2898DeriveBytes(password ?? string.Empty, saltBytes,
 				iterations: iterationCount, hashAlgorithm: HashAlgorithmName.SHA512)) {
 				return Convert.ToBase64String(pbkdf2.GetBytes(32));
 			}
+#endif
 		}
 	}
 }

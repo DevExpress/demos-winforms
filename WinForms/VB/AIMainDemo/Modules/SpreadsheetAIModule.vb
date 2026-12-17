@@ -12,11 +12,6 @@ Namespace DevExpress.AI.Demos
             InitializeComponent()
             Dim documentStream = Assembly.GetExecutingAssembly().GetManifestResourceStream("DevExpress.AI.Demos.Data.LoanAmortizationSchedule.xlsx")
             spreadsheetControl1.LoadDocument(documentStream, DocumentFormat.OpenXml)
-            UpdatePaddings()
-        End Sub
-
-        Protected Overrides Sub UpdatePaddings()
-            UpdateBottomSpacings(lciUcDisclaimerPanel1, ucDisclaimerPanel1.RoundedPanelOffset)
         End Sub
 
         Protected Overrides Sub DoHide()

@@ -121,26 +121,7 @@
     <value>17, 17</value>
   </metadata>
   <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a"></assembly>
-  <data name="stylesRibbonPageGroup1.ImageOptions.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABGdBTUEAALGPC/xhBQAAAxxJREFUOE91
-        U2tIk2EYPe6b01lL5yXNnM5dvM1LTVELVCQxm5uWl7RP5yXNtLylGVJmZrFymWSUlTkLXRfNbpQFBf2R
-        /BcEkUXWn8DIqFB/VD+kJ961RIseePn4+J5z3nPO83yIqrqEqAoLInf0AYAgtu5yzrq9wxRRcm5a4r9W
-        HMyfQlDeKai3noQq2wzFlg4Q0cJBRPlFhJdegKbkPCMQxtUN3o1vHKLICgvJM9p4RqrMMkOReQyBGSbI
-        9UeXEoQVnUWI8QwDOyh11d4xtYPfY+uvzUfvHiBFxrFHAERyw1H469ohS2uDLPXQUoIQvtsmEQCnMXZX
-        hxWdmdBWWh5G11hJnds17xm9LZipYA32crC/c7anKqcTquxO9kEUlHPyaUD6wQ4N31Gs3TVAGuM5WpW4
-        xwzAcRHY8Vk53/Nip/HrVbky1+bL5lPfFBqQfoRWxpbGObv7ua2p6P8SVWYhv5QDHx0lq1bYbxWN81sG
-        3+6ropl7wzQi8/8Mma6NEQg1xm6TKtv8GoAHAKmG77oUWWYhucFE0gi+EMAyqyHO+qZuB809uEn3DBup
-        TCDotwUDQKzKOvFOkdlBcsNxkutNFF7SS+GlvRSSf5qka4ofD29bf+PZznyau3Od7utTqZATDnkDyxmY
-        U6Y3J/skNtEK9cZ4ABJ2hC5Sn1D+7HRo/mkqKqj/OdZpptnrA3Q7NZlyBNwNd+CPLTgF6tv7PGMqXzKZ
-        C1kDLgpdS19FZQuNjo7R1Ncf1FlcTzqBw4gb4MrAm1iXtzYrWJ3dNeOh3X4ZvyWxpJ32J7qm9WT6vrqS
-        60Pvp+eo6vAj8gpqvOUsELkx8NvNeiQxgtUbWsk3uYU8tJUkUW3OB+DcEC9JHilRfpscraHxVjmdT3Mn
-        T0WtlRN5SW0TE/sjDkCMXSq7lUli3sUJMqeACwavD1PjzTQ7aaWeBDE1RIo+2acjsG3f4lqyloCzKWH5
-        7SdHkmhiqJq6U1ypOcqR8gK5PczWor7/EojyArmC7Wrh/XI199yo4KybVgsy7OGybP6tvwhYk8hui42J
-        AdkaL/4XltQvgQ46/n3HfBgAAAAASUVORK5CYII=
-</value>
-  </data>
-  <metadata name="bindingSource.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
+    <metadata name="bindingSource.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">
     <value>273, 17</value>
   </metadata>
   <metadata name="spellChecker1.TrayLocation" type="System.Drawing.Point, System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a">

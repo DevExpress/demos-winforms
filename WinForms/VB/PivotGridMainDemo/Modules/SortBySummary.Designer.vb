@@ -107,7 +107,7 @@ Namespace DevExpress.XtraPivotGrid.Demos.Modules
             pivotGridStyleFormatCondition3.Condition = DevExpress.XtraGrid.FormatConditionEnum.Greater
             pivotGridStyleFormatCondition3.Field = Me.fieldDiscount
             pivotGridStyleFormatCondition3.FieldName = "fieldDiscount"
-            pivotGridStyleFormatCondition3.Value1 = 0.1F
+            pivotGridStyleFormatCondition3.Value1 = New Decimal(New Integer() {1, 0, 0, 65536})
             Me.pivotGridControl1.FormatConditions.AddRange(New DevExpress.XtraPivotGrid.PivotGridStyleFormatCondition() {pivotGridStyleFormatCondition1, pivotGridStyleFormatCondition2, pivotGridStyleFormatCondition3})
             Me.pivotGridControl1.Location = New System.Drawing.Point(0, 0)
             Me.pivotGridControl1.Name = "pivotGridControl1"

@@ -118,49 +118,10 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089"></assembly>
-  <data name="meatPoultry" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\meatPoultry.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
-  </data>
-  <data name="dairyProduct" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\dairyProduct.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
-  </data>
-  <data name="sum" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\sum.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
-  </data>
-  <data name="grainsCereals" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\grainsCereals.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
-  </data>
-  <data name="beverages" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\beverages.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
-  </data>
-  <data name="seafood" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\seafood.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
-  </data>
-  <data name="confections" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\confections.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
-  </data>
-  <data name="condiments" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\condiments.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
-  </data>
-  <data name="produce" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\produce.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
-  </data>
-  <data name="order_id" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\order_id.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
-  </data>
-  <data name="personalID" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\personalID.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
-  </data>
-  <data name="productSales" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\productSales.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
-  </data>
-  <data name="user" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\user.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
-  </data>
   <data name="Actions_Calendar" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\Actions_Calendar.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\Actions_Calendar.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
   <data name="isBlackFridayDiscount" type="System.Resources.ResXFileRef, System.Windows.Forms">
-    <value>..\Resources\isBlackFridayDiscount.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.1, Culture=neutral</value>
+    <value>..\Resources\isBlackFridayDiscount.svg;DevExpress.Utils.Svg.SvgImage, DevExpress.Data.v26.2, Culture=neutral</value>
   </data>
 </root>

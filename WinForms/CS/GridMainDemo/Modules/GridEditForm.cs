@@ -46,8 +46,7 @@ namespace DevExpress.XtraGrid.Demos {
             ParentFormMain.MainPage.Groups.Insert(3, pgOptions);
             BarButtonItem bItem = new BarButtonItem(ParentFormMain.Ribbon.Manager, "Options");
             bItem.Hint = pgOptions.Text;
-            bItem.ImageOptions.SvgImage = Properties.Resources.Settings;
-            bItem.ImageOptions.SvgImageSize = new Size(32, 32);
+            bItem.ImageOptions.ImageUri.Uri = "dashboards/scatterchartlabeloptions";
             bItem.ItemClick += new ItemClickEventHandler(OptionsItemClick);
             pgOptions.ItemLinks.Add(bItem);
         }

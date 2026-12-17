@@ -26,7 +26,6 @@ Namespace DevExpress.XtraGrid.Demos
         ''' </summary>
         Private Sub InitializeComponent()
             Dim simpleContextButton1 As DevExpress.Utils.SimpleContextButton = New DevExpress.Utils.SimpleContextButton()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.XtraGrid.Demos.KanbanBoard))
             Dim tableRowDefinition1 As DevExpress.XtraEditors.TableLayout.TableRowDefinition = New DevExpress.XtraEditors.TableLayout.TableRowDefinition()
             Dim tableRowDefinition2 As DevExpress.XtraEditors.TableLayout.TableRowDefinition = New DevExpress.XtraEditors.TableLayout.TableRowDefinition()
             Dim tableRowDefinition3 As DevExpress.XtraEditors.TableLayout.TableRowDefinition = New DevExpress.XtraEditors.TableLayout.TableRowDefinition()
@@ -122,7 +121,7 @@ Namespace DevExpress.XtraGrid.Demos
             simpleContextButton1.AlignmentOptions.Panel = DevExpress.Utils.ContextItemPanel.Center
             simpleContextButton1.AlignmentOptions.Position = DevExpress.Utils.ContextItemPosition.Far
             simpleContextButton1.Id = New System.Guid("cb2e2e03-435e-4146-921e-8679c0fc7372")
-            simpleContextButton1.ImageOptionsCollection.ItemNormal.SvgImage = CType((resources.GetObject("resource.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            simpleContextButton1.ImageOptionsCollection.ItemNormal.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_simplecontextbutton1"
             simpleContextButton1.ImageOptionsCollection.ItemNormal.SvgImageSize = New System.Drawing.Size(16, 16)
             simpleContextButton1.Name = "btnAdd"
             simpleContextButton1.ToolTip = "Add a new card"
@@ -175,7 +174,7 @@ Namespace DevExpress.XtraGrid.Demos
             tileViewItemElement3.TextAlignment = DevExpress.XtraEditors.TileItemContentAlignment.MiddleCenter
             tileViewItemElement3.TextVisible = False
             tileViewItemElement4.ImageOptions.ImageAlignment = DevExpress.XtraEditors.TileItemContentAlignment.MiddleLeft
-            tileViewItemElement4.ImageOptions.SvgImage = CType((resources.GetObject("resource.SvgImage1")), DevExpress.Utils.Svg.SvgImage)
+            tileViewItemElement4.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_tileviewitemelement4"
             tileViewItemElement4.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             tileViewItemElement4.Name = "Attachment"
             tileViewItemElement4.RowIndex = 3
@@ -186,7 +185,7 @@ Namespace DevExpress.XtraGrid.Demos
             tileViewItemElement5.AnchorElementIndex = 3
             tileViewItemElement5.AnchorIndent = 0
             tileViewItemElement5.ImageOptions.ImageAlignment = DevExpress.XtraEditors.TileItemContentAlignment.MiddleLeft
-            tileViewItemElement5.ImageOptions.SvgImage = CType((resources.GetObject("resource.SvgImage2")), DevExpress.Utils.Svg.SvgImage)
+            tileViewItemElement5.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_tileviewitemelement5"
             tileViewItemElement5.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             tileViewItemElement5.Name = "Description"
             tileViewItemElement5.RowIndex = 3
@@ -199,7 +198,7 @@ Namespace DevExpress.XtraGrid.Demos
             tileViewItemElement6.Appearance.Normal.Options.UseFont = True
             tileViewItemElement6.ImageOptions.ImageAlignment = DevExpress.XtraEditors.TileItemContentAlignment.MiddleLeft
             tileViewItemElement6.ImageOptions.ImageToTextAlignment = DevExpress.XtraEditors.TileControlImageToTextAlignment.Left
-            tileViewItemElement6.ImageOptions.SvgImage = CType((resources.GetObject("resource.SvgImage3")), DevExpress.Utils.Svg.SvgImage)
+            tileViewItemElement6.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_tileviewitemelement6"
             tileViewItemElement6.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             tileViewItemElement6.Name = "Progress"
             tileViewItemElement6.RowIndex = 3

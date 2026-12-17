@@ -1,7 +1,6 @@
 Imports System
 Imports System.Drawing
 Imports System.IO
-Imports DevExpress.DevAV.Common.Utils
 Imports DevExpress.DevAV.Presenters
 Imports DevExpress.DevAV.Reports
 Imports DevExpress.DevAV.ViewModels
@@ -23,7 +22,6 @@ Namespace DevExpress.DevAV.Modules
             BindCommands()
             BindEditors()
             UpdateColors()
-            SwapFluentIcons(Me)
         End Sub
 
         Protected Overrides Sub OnDisposing()

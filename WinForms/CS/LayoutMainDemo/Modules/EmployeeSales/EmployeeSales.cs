@@ -1,5 +1,6 @@
 ﻿using DevExpress.LookAndFeel;
 using DevExpress.XtraBars.Docking2010.Customization;
+using DevExpress.Data.Helpers;
 using DevExpress.XtraEditors;
 using DevExpress.XtraGrid;
 using DevExpress.XtraGrid.Views.BandedGrid;
@@ -201,7 +202,7 @@ namespace DevExpress.XtraLayout.Demos {
                 EmployeeProductKey key = new EmployeeProductKey(row.EmployeeID, row.ProductID);
                 EmployeeProductAnalytics oldResult = null;
                 dictionary.TryGetValue(key, out oldResult);
-                decimal totalSale = new decimal(((decimal.ToInt32(row.UnitPrice) * row.Quantity) * (1f - row.Discount)));
+                decimal totalSale = decimal.ToInt32(row.UnitPrice) * row.Quantity * (1 - DecimalConverterWithRounding.FromSingle(row.Discount));
                 decimal totalQuantities = row.Quantity;
                 if(oldResult == null)
                     oldResult = new EmployeeProductAnalytics(totalSale, key, totalQuantities, row.OrderDate, totalSale);

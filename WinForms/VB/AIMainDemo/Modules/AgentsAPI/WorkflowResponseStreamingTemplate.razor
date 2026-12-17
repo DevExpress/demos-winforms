@@ -1,0 +1,49 @@
+﻿@namespace DevExpress.AI.Demos
+@using System.Collections.Generic
+@using System.Linq
+@using DevExpress.AIIntegration.Agents.Workflows
+@using DevExpress.AIIntegration.Blazor.Chat
+@using Microsoft.AspNetCore.Components
+
+@* A workflow message carries a snapshot of the run. The template shows the text of each agent while the agent writes it. *@
+@if(GetRun() is WorkflowRun run) {
+    @foreach(WorkflowAgentResponse response in GetAgentTexts(run)) {
+        <div style="font-weight: 600">@response.Author Agent Response:</div>
+        @ToHtml(response.Text)
+    }
+    @* While the run goes on, the chat shows its own progress indicator under the message. *@
+    @if(run.Status == WorkflowStatus.Failed) {
+        <div>@run.Error</div>
+    }
+}
+else if(Message.Role == ChatMessageRole.User) {
+    <span style="white-space: pre-wrap">@Message.Text</span>
+}
+else {
+    @ToHtml(Message.Text)
+}
+
+@code {
+    [Parameter, EditorRequired] public BlazorChatMessage Message { get; set; } = default!;
+
+    // The latest run snapshot of the message, or null for an ordinary message.
+    WorkflowRun GetRun() {
+        WorkflowRunContent content = Message.Contents.OfType<WorkflowRunContent>().LastOrDefault();
+        return content?.Run;
+    }
+
+    // The messages of the agents, in the order the run produced them.
+    static IEnumerable<WorkflowAgentResponse> GetAgentTexts(WorkflowRun run) {
+        foreach(WorkflowSuperStep step in run.Steps) {
+            foreach(WorkflowSuperStepExecutor executor in step.Executors) {
+                foreach(WorkflowAgentResponse response in executor.AgentResponses) {
+                    // A tool call of an agent is a message without text.
+                    if(!string.IsNullOrEmpty(response.Text))
+                        yield return response;
+                }
+            }
+        }
+    }
+
+    static MarkupString ToHtml(string markdown) => new MarkupString(MarkdownRenderHelper.ToHtml(markdown));
+}

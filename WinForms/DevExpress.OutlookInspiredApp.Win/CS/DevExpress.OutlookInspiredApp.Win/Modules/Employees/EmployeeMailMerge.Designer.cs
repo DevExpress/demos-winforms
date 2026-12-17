@@ -142,13 +142,6 @@ namespace DevExpress.DevAV.Modules {
             this.layoutControlItem2 = new DevExpress.XtraLayout.LayoutControlItem();
             this.richEditBarController1 = new DevExpress.XtraRichEdit.UI.RichEditBarController(this.components);
             this.ribbonPage1 = new DevExpress.XtraBars.Ribbon.RibbonPage();
-            this.ribbonPageGroup3 = new DevExpress.XtraBars.Ribbon.RibbonPageGroup();
-            this.barNavigationItem = new DevExpress.XtraBars.BarSubItem();
-            this.ribbonPageGroup2 = new DevExpress.XtraBars.Ribbon.RibbonPageGroup();
-            this.biFolderPaneSubItem = new DevExpress.XtraBars.BarSubItem();
-            this.bmiFolderNormal = new DevExpress.XtraBars.BarCheckItem();
-            this.bmiFolderMinimized = new DevExpress.XtraBars.BarCheckItem();
-            this.bmiFolderOff = new DevExpress.XtraBars.BarCheckItem();
             this.ribbonPageGroup5 = new DevExpress.XtraBars.Ribbon.RibbonPageGroup();
             this.skinRibbonGalleryBarItem1 = new DevExpress.XtraBars.SkinRibbonGalleryBarItem();
             this.roundedSkinPanel1 = new DevExpress.XtraEditors.RoundedSkinPanel();
@@ -185,7 +178,7 @@ namespace DevExpress.DevAV.Modules {
             
             
             this.stylesRibbonPageGroup1.CaptionButtonVisible = DevExpress.Utils.DefaultBoolean.True;
-            this.stylesRibbonPageGroup1.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("stylesRibbonPageGroup1.ImageOptions.Image")));
+            this.stylesRibbonPageGroup1.ImageOptions.ImageUri.Uri = "icon/text_style";
             this.stylesRibbonPageGroup1.ItemLinks.Add(this.galleryChangeStyleItem1);
             this.stylesRibbonPageGroup1.Name = "stylesRibbonPageGroup1";
             
@@ -300,8 +293,7 @@ namespace DevExpress.DevAV.Modules {
             this.biClose.Caption = "Close";
             this.biClose.Id = 2;
             this.biClose.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.biClose.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.biClose.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Close.svg";
+            this.biClose.ImageOptions.ImageUri.Uri = "icon/close_circle";
             this.biClose.ItemShortcut = new DevExpress.XtraBars.BarShortcut(System.Windows.Forms.Keys.Escape);
             this.biClose.Name = "biClose";
             
@@ -309,72 +301,63 @@ namespace DevExpress.DevAV.Modules {
             
             this.undoItem1.Id = 13;
             this.undoItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.undoItem1.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.undoItem1.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Undo.svg";
+            this.undoItem1.ImageOptions.ImageUri.Uri = "icon/arrow_undo";
             this.undoItem1.Name = "undoItem1";
             
             
             
             this.redoItem1.Id = 14;
             this.redoItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.redoItem1.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.redoItem1.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Redo.svg";
+            this.redoItem1.ImageOptions.ImageUri.Uri = "icon/arrow_redo";
             this.redoItem1.Name = "redoItem1";
             
             
             
             this.fileNewItem1.Id = 15;
             this.fileNewItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.fileNewItem1.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.fileNewItem1.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.New.svg";
+            this.fileNewItem1.ImageOptions.ImageUri.Uri = "icon/document;Neutral";
             this.fileNewItem1.Name = "fileNewItem1";
             
             
             
             this.fileOpenItem1.Id = 16;
             this.fileOpenItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.fileOpenItem1.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.fileOpenItem1.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Open.svg";
+            this.fileOpenItem1.ImageOptions.ImageUri.Uri = "icon/folder_open";
             this.fileOpenItem1.Name = "fileOpenItem1";
             
             
             
             this.fileSaveItem1.Id = 17;
             this.fileSaveItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.fileSaveItem1.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.fileSaveItem1.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Save.svg";
+            this.fileSaveItem1.ImageOptions.ImageUri.Uri = "icon/save;Neutral";
             this.fileSaveItem1.Name = "fileSaveItem1";
             
             
             
             this.fileSaveAsItem1.Id = 18;
             this.fileSaveAsItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.fileSaveAsItem1.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.fileSaveAsItem1.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.SaveAs.svg";
+            this.fileSaveAsItem1.ImageOptions.ImageUri.Uri = "icon/save_as";
             this.fileSaveAsItem1.Name = "fileSaveAsItem1";
             
             
             
             this.quickPrintItem1.Id = 20;
             this.quickPrintItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.quickPrintItem1.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.quickPrintItem1.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.PrintQuick.svg";
+            this.quickPrintItem1.ImageOptions.ImageUri.Uri = "icon/printer_lightning";
             this.quickPrintItem1.Name = "quickPrintItem1";
             
             
             
             this.printItem1.Id = 21;
             this.printItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.printItem1.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.printItem1.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Print.svg";
+            this.printItem1.ImageOptions.ImageUri.Uri = "icon/printer";
             this.printItem1.Name = "printItem1";
             
             
             
             this.printPreviewItem1.Id = 22;
             this.printPreviewItem1.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.printPreviewItem1.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.printPreviewItem1.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.PrintPreview.svg";
+            this.printPreviewItem1.ImageOptions.ImageUri.Uri = "icon/merge_field_view_data";
             this.printPreviewItem1.Name = "printPreviewItem1";
             
             
@@ -963,7 +946,7 @@ namespace DevExpress.DevAV.Modules {
             this.gridView.OptionsView.ShowHorizontalLines = DevExpress.Utils.DefaultBoolean.False;
             this.gridView.OptionsView.ShowIndicator = false;
             this.gridView.OptionsView.ShowVerticalLines = DevExpress.Utils.DefaultBoolean.False;
-            this.gridView.RowHeight = 25;
+            this.gridView.RowHeight = 36;
             
             
             
@@ -1232,74 +1215,9 @@ namespace DevExpress.DevAV.Modules {
             
             
             this.ribbonPage1.Groups.AddRange(new DevExpress.XtraBars.Ribbon.RibbonPageGroup[] {
-            this.ribbonPageGroup3,
-            this.ribbonPageGroup2,
             this.ribbonPageGroup5});
             this.ribbonPage1.Name = "ribbonPage1";
             this.ribbonPage1.Text = "View";
-            
-            
-            
-            this.ribbonPageGroup3.AllowTextClipping = false;
-            this.ribbonPageGroup3.CaptionButtonVisible = DevExpress.Utils.DefaultBoolean.False;
-            this.ribbonPageGroup3.ItemLinks.Add(this.barNavigationItem);
-            this.ribbonPageGroup3.MergeOrder = 0;
-            this.ribbonPageGroup3.Name = "ribbonPageGroup3";
-            this.ribbonPageGroup3.Text = "Module";
-            
-            
-            
-            this.barNavigationItem.Caption = "Navigation";
-            this.barNavigationItem.Id = 2;
-            this.barNavigationItem.ImageOptions.Image = global::DevExpress.DevAV.Properties.Resources.icon_navigate_16;
-            this.barNavigationItem.ImageOptions.LargeImage = global::DevExpress.DevAV.Properties.Resources.icon_navigate_32;
-            this.barNavigationItem.ImageOptions.LargeImageIndex = 43;
-            this.barNavigationItem.Name = "barNavigationItem";
-            this.barNavigationItem.ShowNavigationHeader = DevExpress.Utils.DefaultBoolean.True;
-            
-            
-            
-            this.ribbonPageGroup2.AllowTextClipping = false;
-            this.ribbonPageGroup2.CaptionButtonVisible = DevExpress.Utils.DefaultBoolean.False;
-            this.ribbonPageGroup2.ItemLinks.Add(this.biFolderPaneSubItem);
-            this.ribbonPageGroup2.MergeOrder = 1;
-            this.ribbonPageGroup2.Name = "ribbonPageGroup2";
-            this.ribbonPageGroup2.Text = "Layout";
-            
-            
-            
-            this.biFolderPaneSubItem.Caption = "Folder Pane";
-            this.biFolderPaneSubItem.Id = 10;
-            this.biFolderPaneSubItem.ImageOptions.Image = global::DevExpress.DevAV.Properties.Resources.icon_folder_panel_16;
-            this.biFolderPaneSubItem.ImageOptions.LargeImage = global::DevExpress.DevAV.Properties.Resources.icon_folder_panel_32;
-            this.biFolderPaneSubItem.ImageOptions.LargeImageIndex = 42;
-            this.biFolderPaneSubItem.LinksPersistInfo.AddRange(new DevExpress.XtraBars.LinkPersistInfo[] {
-            new DevExpress.XtraBars.LinkPersistInfo(this.bmiFolderNormal),
-            new DevExpress.XtraBars.LinkPersistInfo(this.bmiFolderMinimized),
-            new DevExpress.XtraBars.LinkPersistInfo(this.bmiFolderOff)});
-            this.biFolderPaneSubItem.Name = "biFolderPaneSubItem";
-            this.biFolderPaneSubItem.ShowNavigationHeader = DevExpress.Utils.DefaultBoolean.True;
-            
-            
-            
-            this.bmiFolderNormal.Caption = "Normal";
-            this.bmiFolderNormal.GroupIndex = 4;
-            this.bmiFolderNormal.Id = 6;
-            this.bmiFolderNormal.Name = "bmiFolderNormal";
-            
-            
-            
-            this.bmiFolderMinimized.Caption = "Minimized";
-            this.bmiFolderMinimized.GroupIndex = 4;
-            this.bmiFolderMinimized.Id = 7;
-            this.bmiFolderMinimized.Name = "bmiFolderMinimized";
-            
-            
-            
-            this.bmiFolderOff.Caption = "Off";
-            this.bmiFolderOff.GroupIndex = 4;
-            this.bmiFolderOff.Id = 7;
-            this.bmiFolderOff.Name = "bmiFolderOff";
             
             
             
@@ -1479,13 +1397,6 @@ namespace DevExpress.DevAV.Modules {
         private XtraBars.BarEditItem beZoomLevel;
         private XtraBars.BarButtonItem bbiZoomDialog;
         private XtraBars.Ribbon.RibbonPage ribbonPage1;
-        private XtraBars.Ribbon.RibbonPageGroup ribbonPageGroup3;
-        private XtraBars.BarSubItem barNavigationItem;
-        private XtraBars.Ribbon.RibbonPageGroup ribbonPageGroup2;
-        private XtraBars.BarSubItem biFolderPaneSubItem;
-        private XtraBars.BarCheckItem bmiFolderNormal;
-        private XtraBars.BarCheckItem bmiFolderMinimized;
-        private XtraBars.BarCheckItem bmiFolderOff;
         private XtraBars.Ribbon.RibbonPageGroup ribbonPageGroup5;
         private XtraBars.SkinRibbonGalleryBarItem skinRibbonGalleryBarItem1;
         private XtraEditors.Repository.RepositoryItemZoomTrackBar zoomLevelTrackBar;

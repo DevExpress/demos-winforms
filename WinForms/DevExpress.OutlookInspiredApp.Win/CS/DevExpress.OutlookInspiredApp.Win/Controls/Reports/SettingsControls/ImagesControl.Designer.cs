@@ -52,8 +52,7 @@ namespace DevExpress.DevAV {
             
             this.btnDisplayImages.Checked = true;
             this.btnDisplayImages.GroupIndex = 1;
-            this.btnDisplayImages.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.btnDisplayImages.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.ShowProduct.svg";
+            this.btnDisplayImages.ImageOptions.ImageUri.Uri = "icon/list_items";
             this.btnDisplayImages.Location = new System.Drawing.Point(0, 0);
             this.btnDisplayImages.MaximumSize = new System.Drawing.Size(0, 40);
             this.btnDisplayImages.MinimumSize = new System.Drawing.Size(0, 40);
@@ -68,8 +67,7 @@ namespace DevExpress.DevAV {
             
             
             this.btnHideImages.GroupIndex = 1;
-            this.btnHideImages.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.btnHideImages.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.HideProduct.svg";
+            this.btnHideImages.ImageOptions.ImageUri.Uri = "icon/list_items;Neutral";
             this.btnHideImages.Location = new System.Drawing.Point(0, 40);
             this.btnHideImages.MaximumSize = new System.Drawing.Size(0, 40);
             this.btnHideImages.MinimumSize = new System.Drawing.Size(0, 40);

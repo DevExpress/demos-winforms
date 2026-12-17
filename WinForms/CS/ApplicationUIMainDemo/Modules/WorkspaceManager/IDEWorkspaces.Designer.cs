@@ -25,7 +25,6 @@
         private void InitializeComponent() {
             this.components = new System.ComponentModel.Container();
             DevExpress.Utils.Animation.CombTransition combTransition1 = new DevExpress.Utils.Animation.CombTransition();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(IDEWorkspaces));
             DevExpress.XtraBars.Docking2010.Views.Tabbed.DockingContainer dockingContainer1 = new DevExpress.XtraBars.Docking2010.Views.Tabbed.DockingContainer();
             this.documentGroup1 = new DevExpress.XtraBars.Docking2010.Views.Tabbed.DocumentGroup(this.components);
             this.document1 = new DevExpress.XtraBars.Docking2010.Views.Tabbed.Document(this.components);
@@ -175,81 +174,63 @@
             // 
             this.barButtonItem5.Caption = "New File";
             this.barButtonItem5.Id = 4;
-            this.barButtonItem5.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("barButtonItem5.ImageOptions.Image")));
-            this.barButtonItem5.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("barButtonItem5.ImageOptions.LargeImage")));
-            this.barButtonItem5.ImageOptions.SvgImage = global::DevExpress.ApplicationUI.Demos.Properties.Resources._new;
+            this.barButtonItem5.ImageOptions.ImageUri.Uri = "actions/new";
             this.barButtonItem5.Name = "barButtonItem5";
             // 
             // barButtonItem6
             // 
             this.barButtonItem6.Caption = "Open";
             this.barButtonItem6.Id = 5;
-            this.barButtonItem6.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("barButtonItem6.ImageOptions.Image")));
-            this.barButtonItem6.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("barButtonItem6.ImageOptions.LargeImage")));
-            this.barButtonItem6.ImageOptions.SvgImage = global::DevExpress.ApplicationUI.Demos.Properties.Resources.open;
+            this.barButtonItem6.ImageOptions.ImageUri.Uri = "actions/open";
             this.barButtonItem6.Name = "barButtonItem6";
             // 
             // barButtonItem7
             // 
             this.barButtonItem7.Caption = "Save";
             this.barButtonItem7.Id = 6;
-            this.barButtonItem7.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("barButtonItem7.ImageOptions.Image")));
-            this.barButtonItem7.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("barButtonItem7.ImageOptions.LargeImage")));
-            this.barButtonItem7.ImageOptions.SvgImage = global::DevExpress.ApplicationUI.Demos.Properties.Resources.save;
+            this.barButtonItem7.ImageOptions.ImageUri.Uri = "outlook%20inspired/save";
             this.barButtonItem7.Name = "barButtonItem7";
             // 
             // barButtonItem8
             // 
             this.barButtonItem8.Caption = "Print";
             this.barButtonItem8.Id = 7;
-            this.barButtonItem8.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("barButtonItem8.ImageOptions.Image")));
-            this.barButtonItem8.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("barButtonItem8.ImageOptions.LargeImage")));
-            this.barButtonItem8.ImageOptions.SvgImage = global::DevExpress.ApplicationUI.Demos.Properties.Resources.print;
+            this.barButtonItem8.ImageOptions.ImageUri.Uri = "dashboards/print";
             this.barButtonItem8.Name = "barButtonItem8";
             // 
             // barButtonItem9
             // 
             this.barButtonItem9.Caption = "Cut";
             this.barButtonItem9.Id = 8;
-            this.barButtonItem9.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("barButtonItem9.ImageOptions.Image")));
-            this.barButtonItem9.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("barButtonItem9.ImageOptions.LargeImage")));
-            this.barButtonItem9.ImageOptions.SvgImage = global::DevExpress.ApplicationUI.Demos.Properties.Resources.cut;
+            this.barButtonItem9.ImageOptions.ImageUri.Uri = "edit/cut";
             this.barButtonItem9.Name = "barButtonItem9";
             // 
             // barButtonItem10
             // 
             this.barButtonItem10.Caption = "Copy";
             this.barButtonItem10.Id = 9;
-            this.barButtonItem10.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("barButtonItem10.ImageOptions.Image")));
-            this.barButtonItem10.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("barButtonItem10.ImageOptions.LargeImage")));
-            this.barButtonItem10.ImageOptions.SvgImage = global::DevExpress.ApplicationUI.Demos.Properties.Resources.copy;
+            this.barButtonItem10.ImageOptions.ImageUri.Uri = "dashboards/duplicate";
             this.barButtonItem10.Name = "barButtonItem10";
             // 
             // barButtonItem11
             // 
             this.barButtonItem11.Caption = "Paste";
             this.barButtonItem11.Id = 10;
-            this.barButtonItem11.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("barButtonItem11.ImageOptions.Image")));
-            this.barButtonItem11.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("barButtonItem11.ImageOptions.LargeImage")));
-            this.barButtonItem11.ImageOptions.SvgImage = global::DevExpress.ApplicationUI.Demos.Properties.Resources.pastespecial;
+            this.barButtonItem11.ImageOptions.ImageUri.Uri = "richedit/pastespecial";
             this.barButtonItem11.Name = "barButtonItem11";
             // 
             // barButtonItem12
             // 
             this.barButtonItem12.Caption = "Undo";
             this.barButtonItem12.Id = 11;
-            this.barButtonItem12.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("barButtonItem12.ImageOptions.Image")));
-            this.barButtonItem12.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("barButtonItem12.ImageOptions.LargeImage")));
-            this.barButtonItem12.ImageOptions.SvgImage = global::DevExpress.ApplicationUI.Demos.Properties.Resources.undo;
+            this.barButtonItem12.ImageOptions.ImageUri.Uri = "history/undo";
             this.barButtonItem12.Name = "barButtonItem12";
             // 
             // barButtonItem13
             // 
             this.barButtonItem13.Caption = "Redo";
             this.barButtonItem13.Id = 12;
-            this.barButtonItem13.ImageOptions.Image = ((System.Drawing.Image)(resources.GetObject("barButtonItem13.ImageOptions.Image")));
-            this.barButtonItem13.ImageOptions.LargeImage = ((System.Drawing.Image)(resources.GetObject("barButtonItem13.ImageOptions.LargeImage")));
-            this.barButtonItem13.ImageOptions.SvgImage = global::DevExpress.ApplicationUI.Demos.Properties.Resources.redo;
+            this.barButtonItem13.ImageOptions.ImageUri.Uri = "history/redo";
             this.barButtonItem13.Name = "barButtonItem13";
             // 
             // bar2
@@ -412,54 +393,54 @@
             // 
             // toolboxSvgImages
             // 
-            this.toolboxSvgImages.Add("Label", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("toolboxSvgImages.Label"))));
-            this.toolboxSvgImages.Add("Button", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("toolboxSvgImages.Button"))));
-            this.toolboxSvgImages.Add("CheckBox", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("toolboxSvgImages.CheckBox"))));
-            this.toolboxSvgImages.Add("RadioButton", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("toolboxSvgImages.RadioButton"))));
-            this.toolboxSvgImages.Add("CheckedComboBox", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("toolboxSvgImages.CheckedComboBox"))));
-            this.toolboxSvgImages.Add("ListBox", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("toolboxSvgImages.ListBox"))));
-            this.toolboxSvgImages.Add("CheckBoxList", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("toolboxSvgImages.CheckBoxList"))));
-            this.toolboxSvgImages.Add("DataGrid", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("toolboxSvgImages.DataGrid"))));
-            this.toolboxSvgImages.Add("ListView", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("toolboxSvgImages.ListView"))));
-            this.toolboxSvgImages.Add("SpliterControl", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("toolboxSvgImages.SpliterControl"))));
-            this.toolboxSvgImages.Add("SplitContainerControl", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("toolboxSvgImages.SplitContainerControl"))));
-            this.toolboxSvgImages.Add("Panel", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("toolboxSvgImages.Panel"))));
-            this.toolboxSvgImages.Add("TableLayoutPanel", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("toolboxSvgImages.TableLayoutPanel"))));
-            this.toolboxSvgImages.Add("GroupBox", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("toolboxSvgImages.GroupBox"))));
-            this.toolboxSvgImages.Add("TabControl", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("toolboxSvgImages.TabControl"))));
-            this.toolboxSvgImages.Add("LabelControl_DX", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("toolboxSvgImages.LabelControl_DX"))));
-            this.toolboxSvgImages.Add("SimpleButton_DX", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("toolboxSvgImages.SimpleButton_DX"))));
-            this.toolboxSvgImages.Add("CheckButton_DX", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("toolboxSvgImages.CheckButton_DX"))));
-            this.toolboxSvgImages.Add("ToggleSwitch_DX", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("toolboxSvgImages.ToggleSwitch_DX"))));
-            this.toolboxSvgImages.Add("CheckEdit_DX", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("toolboxSvgImages.CheckEdit_DX"))));
-            this.toolboxSvgImages.Add("RadioGroup_DX", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("toolboxSvgImages.RadioGroup_DX"))));
-            this.toolboxSvgImages.Add("TextEdit_DX", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("toolboxSvgImages.TextEdit_DX"))));
-            this.toolboxSvgImages.Add("MemoEdit_DX", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("toolboxSvgImages.MemoEdit_DX"))));
-            this.toolboxSvgImages.Add("ButtonEdit_DX", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("toolboxSvgImages.ButtonEdit_DX"))));
-            this.toolboxSvgImages.Add("SpinEdit_DX", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("toolboxSvgImages.SpinEdit_DX"))));
-            this.toolboxSvgImages.Add("CalcEdit_DX", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("toolboxSvgImages.CalcEdit_DX"))));
-            this.toolboxSvgImages.Add("ColorEdit_DX", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("toolboxSvgImages.ColorEdit_DX"))));
-            this.toolboxSvgImages.Add("DateControl_DX", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("toolboxSvgImages.DateControl_DX"))));
-            this.toolboxSvgImages.Add("DateEdit_DX", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("toolboxSvgImages.DateEdit_DX"))));
-            this.toolboxSvgImages.Add("TimeEdit_DX", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("toolboxSvgImages.TimeEdit_DX"))));
-            this.toolboxSvgImages.Add("LookUpEdit_DX", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("toolboxSvgImages.LookUpEdit_DX"))));
-            this.toolboxSvgImages.Add("ListBoxControl_DX", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("toolboxSvgImages.ListBoxControl_DX"))));
-            this.toolboxSvgImages.Add("PictureEdit_DX", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("toolboxSvgImages.PictureEdit_DX"))));
-            this.toolboxSvgImages.Add("RangeControl_DX", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("toolboxSvgImages.RangeControl_DX"))));
-            this.toolboxSvgImages.Add("XrtaTabControl_DX", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("toolboxSvgImages.XrtaTabControl_DX"))));
-            this.toolboxSvgImages.Add("BarManager_DX", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("toolboxSvgImages.BarManager_DX"))));
-            this.toolboxSvgImages.Add("DocumentManager_DX", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("toolboxSvgImages.DocumentManager_DX"))));
-            this.toolboxSvgImages.Add("PopupMenu_DX", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("toolboxSvgImages.PopupMenu_DX"))));
-            this.toolboxSvgImages.Add("RadialMenu_DX", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("toolboxSvgImages.RadialMenu_DX"))));
-            this.toolboxSvgImages.Add("TileControl_DX", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("toolboxSvgImages.TileControl_DX"))));
-            this.toolboxSvgImages.Add("GridControl_DX", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("toolboxSvgImages.GridControl_DX"))));
-            this.toolboxSvgImages.Add("GridLookUpEdit_DX", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("toolboxSvgImages.GridLookUpEdit_DX"))));
-            this.toolboxSvgImages.Add("PDFViewer_DX", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("toolboxSvgImages.PDFViewer_DX"))));
-            this.toolboxSvgImages.Add("ChartControl_DX", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("toolboxSvgImages.ChartControl_DX"))));
-            this.toolboxSvgImages.Add("SpreadsheetControl_DX", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("toolboxSvgImages.SpreadsheetControl_DX"))));
-            this.toolboxSvgImages.Add("SchedulerControl_DX", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("toolboxSvgImages.SchedulerControl_DX"))));
-            this.toolboxSvgImages.Add("PivotGridControl_DX", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("toolboxSvgImages.PivotGridControl_DX"))));
-            this.toolboxSvgImages.Add("Map_DX", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("toolboxSvgImages.Map_DX"))));
+            this.toolboxSvgImages.Add("Label", "windemoicons/windemo_label");
+            this.toolboxSvgImages.Add("Button", "windemoicons/windemo_button");
+            this.toolboxSvgImages.Add("CheckBox", "windemoicons/windemo_checkbox");
+            this.toolboxSvgImages.Add("RadioButton", "windemoicons/windemo_radiobutton");
+            this.toolboxSvgImages.Add("CheckedComboBox", "windemoicons/windemo_checkedcombobox");
+            this.toolboxSvgImages.Add("ListBox", "windemoicons/windemo_listbox");
+            this.toolboxSvgImages.Add("CheckBoxList", "windemoicons/windemo_checkboxlist");
+            this.toolboxSvgImages.Add("DataGrid", "windemoicons/windemo_datagrid");
+            this.toolboxSvgImages.Add("ListView", "windemoicons/windemo_listview");
+            this.toolboxSvgImages.Add("SpliterControl", "windemoicons/windemo_splitercontrol");
+            this.toolboxSvgImages.Add("SplitContainerControl", "windemoicons/windemo_splitcontainercontrol");
+            this.toolboxSvgImages.Add("Panel", "windemoicons/windemo_panel");
+            this.toolboxSvgImages.Add("TableLayoutPanel", "windemoicons/windemo_tablelayoutpanel");
+            this.toolboxSvgImages.Add("GroupBox", "windemoicons/windemo_groupbox");
+            this.toolboxSvgImages.Add("TabControl", "windemoicons/windemo_tabcontrol");
+            this.toolboxSvgImages.Add("LabelControl_DX", "windemoicons/windemo_labelcontrol_dx");
+            this.toolboxSvgImages.Add("SimpleButton_DX", "windemoicons/windemo_simplebutton_dx");
+            this.toolboxSvgImages.Add("CheckButton_DX", "windemoicons/windemo_checkbutton_dx");
+            this.toolboxSvgImages.Add("ToggleSwitch_DX", "windemoicons/windemo_toggleswitch_dx");
+            this.toolboxSvgImages.Add("CheckEdit_DX", "windemoicons/windemo_checkedit_dx");
+            this.toolboxSvgImages.Add("RadioGroup_DX", "windemoicons/windemo_radiogroup_dx");
+            this.toolboxSvgImages.Add("TextEdit_DX", "windemoicons/windemo_textedit_dx");
+            this.toolboxSvgImages.Add("MemoEdit_DX", "windemoicons/windemo_memoedit_dx");
+            this.toolboxSvgImages.Add("ButtonEdit_DX", "windemoicons/windemo_buttonedit_dx");
+            this.toolboxSvgImages.Add("SpinEdit_DX", "windemoicons/windemo_spinedit_dx");
+            this.toolboxSvgImages.Add("CalcEdit_DX", "windemoicons/windemo_calcedit_dx");
+            this.toolboxSvgImages.Add("ColorEdit_DX", "windemoicons/windemo_coloredit_dx");
+            this.toolboxSvgImages.Add("DateControl_DX", "windemoicons/windemo_datecontrol_dx");
+            this.toolboxSvgImages.Add("DateEdit_DX", "windemoicons/windemo_dateedit_dx");
+            this.toolboxSvgImages.Add("TimeEdit_DX", "windemoicons/windemo_timeedit_dx");
+            this.toolboxSvgImages.Add("LookUpEdit_DX", "windemoicons/windemo_lookupedit_dx");
+            this.toolboxSvgImages.Add("ListBoxControl_DX", "windemoicons/windemo_listboxcontrol_dx");
+            this.toolboxSvgImages.Add("PictureEdit_DX", "richedit/insertfigurecaption");
+            this.toolboxSvgImages.Add("RangeControl_DX", "windemoicons/windemo_rangecontrol_dx");
+            this.toolboxSvgImages.Add("XrtaTabControl_DX", "windemoicons/windemo_xrtatabcontrol_dx");
+            this.toolboxSvgImages.Add("BarManager_DX", "windemoicons/windemo_barmanager_dx");
+            this.toolboxSvgImages.Add("DocumentManager_DX", "windemoicons/windemo_documentmanager_dx");
+            this.toolboxSvgImages.Add("PopupMenu_DX", "windemoicons/windemo_popupmenu_dx");
+            this.toolboxSvgImages.Add("RadialMenu_DX", "windemoicons/windemo_radialmenu_dx");
+            this.toolboxSvgImages.Add("TileControl_DX", "windemoicons/windemo_tilecontrol_dx");
+            this.toolboxSvgImages.Add("GridControl_DX", "windemoicons/windemo_gridcontrol_dx");
+            this.toolboxSvgImages.Add("GridLookUpEdit_DX", "windemoicons/windemo_gridlookupedit_dx");
+            this.toolboxSvgImages.Add("PDFViewer_DX", "windemoicons/windemo_pdfviewer_dx");
+            this.toolboxSvgImages.Add("ChartControl_DX", "windemoicons/windemo_chartcontrol_dx");
+            this.toolboxSvgImages.Add("SpreadsheetControl_DX", "windemoicons/windemo_spreadsheetcontrol_dx");
+            this.toolboxSvgImages.Add("SchedulerControl_DX", "icon%20builder/actions_clock");
+            this.toolboxSvgImages.Add("PivotGridControl_DX", "windemoicons/windemo_pivotgridcontrol_dx");
+            this.toolboxSvgImages.Add("Map_DX", "icon%20builder/travel_mappointer");
             // 
             // panelContainer1
             // 

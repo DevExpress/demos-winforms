@@ -82,6 +82,10 @@ Namespace XtraReportsDemos
 
         Private galleryContainerPanel As Panel
 
+        Private contentPanel As Panel
+
+        Private buttonPanel As Panel
+
         Private roundedPanel As DemoRoundedPanel
 
         Protected lcc As DevExpress.XtraLayout.LayoutControl
@@ -92,7 +96,7 @@ Namespace XtraReportsDemos
 
         Protected lciHeader As DevExpress.XtraLayout.LayoutControlItem
 
-        Private tableLayoutPanel As TableLayoutPanel
+        Private isUpdatingGalleryHeight As Boolean
 
 #End Region
 #Region "Windows Form Designer generated code"
@@ -100,14 +104,16 @@ Namespace XtraReportsDemos
             lblTitle = New LabelControl()
             btnRunDesigner = New SimpleButton()
             gallery = New FeatureGalleryControl()
-            Me.tableLayoutPanel = New Windows.Forms.TableLayoutPanel()
+            contentPanel = New Panel()
+            buttonPanel = New Panel()
             galleryContainerPanel = New Panel()
             roundedPanel = New DemoRoundedPanel()
             lcc = New DevExpress.XtraLayout.LayoutControl()
             lcgRoot = New DevExpress.XtraLayout.LayoutControlGroup()
             lciHeader = New DevExpress.XtraLayout.LayoutControlItem()
             lciContent = New DevExpress.XtraLayout.LayoutControlItem()
-            Me.tableLayoutPanel.SuspendLayout()
+            contentPanel.SuspendLayout()
+            buttonPanel.SuspendLayout()
             galleryContainerPanel.SuspendLayout()
             CType(roundedPanel, System.ComponentModel.ISupportInitialize).BeginInit()
             roundedPanel.SuspendLayout()
@@ -120,86 +126,88 @@ Namespace XtraReportsDemos
             ' 
             ' lblTitle
             ' 
-            lblTitle.Anchor = AnchorStyles.None
-            lblTitle.Appearance.Font = New System.Drawing.Font("Tahoma", 14F, System.Drawing.FontStyle.Bold)
+            lblTitle.Appearance.Font = New System.Drawing.Font("Tahoma", 10F, System.Drawing.FontStyle.Bold)
             lblTitle.Appearance.Options.UseFont = True
             lblTitle.Appearance.Options.UseTextOptions = True
-            lblTitle.Appearance.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Center
+            lblTitle.Appearance.TextOptions.HAlignment = DevExpress.Utils.HorzAlignment.Near
             lblTitle.Appearance.TextOptions.VAlignment = DevExpress.Utils.VertAlignment.Center
             lblTitle.AutoSizeMode = LabelAutoSizeMode.Horizontal
-            lblTitle.Location = New System.Drawing.Point(600, 116)
-            lblTitle.Margin = New Padding(0, 54, 0, 27)
+            lblTitle.Dock = DockStyle.Top
+            lblTitle.Location = New System.Drawing.Point(64, 64)
+            lblTitle.Margin = New Padding(0)
             lblTitle.Name = "lblTitle"
-            lblTitle.Size = New System.Drawing.Size(127, 45)
+            lblTitle.Size = New System.Drawing.Size(188, 16)
             lblTitle.TabIndex = 1
             lblTitle.Text = "lblTitle"
             ' 
             ' btnRunDesigner
             ' 
-            btnRunDesigner.Anchor = AnchorStyles.None
             btnRunDesigner.Appearance.BackColor = DevExpress.LookAndFeel.DXSkinColors.FillColors.Primary
             btnRunDesigner.Appearance.Options.UseBackColor = True
             btnRunDesigner.AutoSize = True
-            btnRunDesigner.Location = New System.Drawing.Point(577, 221)
-            btnRunDesigner.Margin = New Padding(0, 27, 0, 54)
+            btnRunDesigner.Location = New System.Drawing.Point(0, 0)
+            btnRunDesigner.Margin = New Padding(0)
             btnRunDesigner.Name = "btnRunDesigner"
-            btnRunDesigner.Padding = New Padding(16, 0, 16, 0)
-            btnRunDesigner.Size = New System.Drawing.Size(174, 56)
+            btnRunDesigner.Padding = New Padding(24, 6, 24, 6)
+            btnRunDesigner.Size = New System.Drawing.Size(104, 32)
             btnRunDesigner.TabIndex = 2
             btnRunDesigner.Text = "Run Designer"
             AddHandler btnRunDesigner.Click, New EventHandler(AddressOf runDesignerBtn_Click)
             ' 
             ' gallery
             ' 
-            gallery.AutoSize = True
-            gallery.AutoSizeMode = Windows.Forms.AutoSizeMode.GrowAndShrink
+            gallery.AutoSize = False
             gallery.Dock = DockStyle.Top
             gallery.Location = New System.Drawing.Point(0, 0)
             gallery.Margin = New Padding(0)
             gallery.Name = "gallery"
-            gallery.Padding = New Padding(50, 0, 50, 0)
-            gallery.Size = New System.Drawing.Size(1322, 0)
+            gallery.Padding = New Padding(0)
+            gallery.Size = New System.Drawing.Size(1268, 0)
             gallery.TabIndex = 3
             ' 
-            ' tableLayoutPanel
+            ' contentPanel
             ' 
-            Me.tableLayoutPanel.BackColor = System.Drawing.Color.Transparent
-            Me.tableLayoutPanel.ColumnCount = 1
-            Me.tableLayoutPanel.ColumnStyles.Add(New ColumnStyle(SizeType.Percent, 100F))
-            Me.tableLayoutPanel.Controls.Add(btnRunDesigner, 0, 3)
-            Me.tableLayoutPanel.Controls.Add(lblTitle, 0, 1)
-            Me.tableLayoutPanel.Controls.Add(galleryContainerPanel, 0, 2)
-            Me.tableLayoutPanel.Dock = DockStyle.Fill
-            Me.tableLayoutPanel.Location = New System.Drawing.Point(34, 34)
-            Me.tableLayoutPanel.Margin = New Padding(0)
-            Me.tableLayoutPanel.MinimumSize = New System.Drawing.Size(64, 64)
-            Me.tableLayoutPanel.Name = "tableLayoutPanel"
-            Me.tableLayoutPanel.RowCount = 5
-            Me.tableLayoutPanel.RowStyles.Add(New RowStyle(SizeType.Percent, 50F))
-            Me.tableLayoutPanel.RowStyles.Add(New RowStyle())
-            Me.tableLayoutPanel.RowStyles.Add(New RowStyle())
-            Me.tableLayoutPanel.RowStyles.Add(New RowStyle())
-            Me.tableLayoutPanel.RowStyles.Add(New RowStyle(SizeType.Percent, 50F))
-            Me.tableLayoutPanel.RowStyles.Add(New RowStyle(SizeType.Absolute, 20F))
-            Me.tableLayoutPanel.Size = New System.Drawing.Size(1328, 393)
-            Me.tableLayoutPanel.TabIndex = 1
+            contentPanel.BackColor = System.Drawing.Color.Transparent
+            contentPanel.Controls.Add(buttonPanel)
+            contentPanel.Controls.Add(galleryContainerPanel)
+            contentPanel.Controls.Add(lblTitle)
+            contentPanel.Dock = DockStyle.Fill
+            contentPanel.Location = New System.Drawing.Point(0, 0)
+            contentPanel.Margin = New Padding(0)
+            contentPanel.MinimumSize = New System.Drawing.Size(64, 64)
+            contentPanel.Name = "contentPanel"
+            contentPanel.Padding = New Padding(64)
+            contentPanel.Size = New System.Drawing.Size(1396, 461)
+            contentPanel.TabIndex = 1
+            ' 
+            ' buttonPanel
+            ' 
+            buttonPanel.AutoSize = True
+            buttonPanel.AutoSizeMode = Windows.Forms.AutoSizeMode.GrowAndShrink
+            buttonPanel.Controls.Add(btnRunDesigner)
+            buttonPanel.Dock = DockStyle.Top
+            buttonPanel.Location = New System.Drawing.Point(64, 0)
+            buttonPanel.Margin = New Padding(0)
+            buttonPanel.Name = "buttonPanel"
+            buttonPanel.Size = New System.Drawing.Size(1268, 32)
+            buttonPanel.TabIndex = 2
             ' 
             ' galleryContainerPanel
             ' 
             galleryContainerPanel.AutoScroll = True
-            galleryContainerPanel.AutoSize = True
             galleryContainerPanel.Controls.Add(gallery)
             galleryContainerPanel.Dock = DockStyle.Top
-            galleryContainerPanel.Location = New System.Drawing.Point(3, 191)
+            galleryContainerPanel.Location = New System.Drawing.Point(64, 80)
+            galleryContainerPanel.Margin = New Padding(0)
             galleryContainerPanel.Name = "galleryContainerPanel"
-            galleryContainerPanel.Size = New System.Drawing.Size(1322, 0)
-            galleryContainerPanel.TabIndex = 4
+            galleryContainerPanel.Size = New System.Drawing.Size(1268, 0)
+            galleryContainerPanel.TabIndex = 3
             ' 
             ' roundedPanel
             ' 
             roundedPanel.Appearance.BackColor = System.Drawing.Color.Transparent
             roundedPanel.Appearance.Options.UseBackColor = True
-            roundedPanel.Controls.Add(Me.tableLayoutPanel)
+            roundedPanel.Controls.Add(contentPanel)
             roundedPanel.Location = New System.Drawing.Point(0, 220)
             roundedPanel.Margin = New Padding(0)
             roundedPanel.Name = "roundedPanel"
@@ -256,9 +264,10 @@ Namespace XtraReportsDemos
             Me.Controls.Add(lcc)
             Name = "ReportDesignerModuleBase"
             Size = New System.Drawing.Size(1396, 681)
-            AddHandler Resize, New EventHandler(AddressOf OnResize)
-            Me.tableLayoutPanel.ResumeLayout(False)
-            Me.tableLayoutPanel.PerformLayout()
+            buttonPanel.ResumeLayout(False)
+            buttonPanel.PerformLayout()
+            contentPanel.ResumeLayout(False)
+            contentPanel.PerformLayout()
             galleryContainerPanel.ResumeLayout(False)
             galleryContainerPanel.PerformLayout()
             CType(roundedPanel, System.ComponentModel.ISupportInitialize).EndInit()
@@ -274,7 +283,10 @@ Namespace XtraReportsDemos
 #End Region
         Public Sub New()
             InitializeComponent()
+            AddHandler contentPanel.SizeChanged, AddressOf OnContentPanelSizeChanged
+            AddHandler gallery.SizeChanged, AddressOf OnGallerySizeChanged
             lblTitle.Text = Title
+            UpdateThemeColors()
         End Sub
 
         Protected Overrides Sub OnLoad(ByVal e As EventArgs)
@@ -289,6 +301,12 @@ Namespace XtraReportsDemos
         Protected Overrides Sub OnFirstLoad()
             MyBase.OnFirstLoad()
             gallery.InitializeGallery(GetFeatureInfos())
+            UpdateGalleryHeight()
+        End Sub
+
+        Protected Overrides Sub OnLookAndFeelChanged()
+            MyBase.OnLookAndFeelChanged()
+            UpdateThemeColors()
         End Sub
 
         Protected Overridable ReadOnly Property Title As String = ""
@@ -303,7 +321,7 @@ Namespace XtraReportsDemos
                 size = form.Size
             End Using
 
-            Dim waitFormLocation As Point = tableLayoutPanel.PointToScreen(New Point((Width - size.Width) \ 2, (Height - size.Height) \ 2))
+            Dim waitFormLocation As Point = contentPanel.PointToScreen(New Point((Width - size.Width) \ 2, (Height - size.Height) \ 2))
             SplashScreenManager.ShowForm(Me, GetType(DemoWaitForm), True, False, SplashFormStartPosition.Manual, waitFormLocation)
             Using report As XtraReport = CreateReport()
                 Using form As MainFormBase = CreateDesignerForm()
@@ -338,12 +356,36 @@ Namespace XtraReportsDemos
             Return False
         End Function
 
-        Private Overloads Sub OnResize(ByVal sender As Object, ByVal e As EventArgs)
-            Dim availableHeight As Integer = tableLayoutPanel.ClientSize.Height
-            Dim reservedHeight As Integer = lblTitle.Height + btnRunDesigner.Height + lblTitle.Margin.Vertical + btnRunDesigner.Margin.Vertical
-            Dim maxGalleryHeight As Integer = availableHeight - reservedHeight
-            galleryContainerPanel.MaximumSize = New Size(tableLayoutPanel.ClientSize.Width, maxGalleryHeight)
-            galleryContainerPanel.MinimumSize = New Size(0, 0)
+        Private Sub OnContentPanelSizeChanged(ByVal sender As Object, ByVal e As EventArgs)
+            UpdateGalleryHeight()
+        End Sub
+
+        Private Sub OnGallerySizeChanged(ByVal sender As Object, ByVal e As EventArgs)
+            UpdateGalleryHeight()
+        End Sub
+
+        Private Sub UpdateGalleryHeight()
+            If isUpdatingGalleryHeight OrElse contentPanel.ClientSize.Width = 0 Then Return
+            Dim availableHeight As Integer = contentPanel.ClientSize.Height - contentPanel.Padding.Vertical - lblTitle.Height - buttonPanel.Height
+            Dim galleryHeight As Integer = Math.Min(gallery.Height, Math.Max(0, availableHeight))
+            If galleryContainerPanel.Height = galleryHeight Then Return
+            isUpdatingGalleryHeight = True
+            Try
+                galleryContainerPanel.Height = galleryHeight
+            Finally
+                isUpdatingGalleryHeight = False
+            End Try
+        End Sub
+
+        Private Sub UpdateThemeColors()
+            Dim skin = CommonSkins.GetSkin(LookAndFeel)
+            Dim windowColor = skin.TranslateColor(SystemColors.Window)
+            Dim windowTextColor = skin.TranslateColor(SystemColors.WindowText)
+            contentPanel.BackColor = windowColor
+            galleryContainerPanel.BackColor = windowColor
+            gallery.UpdateThemeColors(windowColor, windowTextColor)
+            lblTitle.Appearance.ForeColor = windowTextColor
+            lblTitle.Appearance.Options.UseForeColor = True
         End Sub
     End Class
 End Namespace

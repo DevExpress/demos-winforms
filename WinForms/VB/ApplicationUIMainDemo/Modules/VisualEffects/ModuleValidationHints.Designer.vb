@@ -365,21 +365,21 @@ Namespace DevExpress.ApplicationUI.Demos.VisualEffects
             ' 
             ' vhName
             ' 
-            Me.vhName.Properties.IndeterminateState.ImageOptions.SvgImage = CType((resources.GetObject("vhName.Properties.IndeterminateState.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.vhName.Properties.IndeterminateState.ImageOptions.ImageUri.Uri = "icon%20builder/actions_info"
             Me.vhName.Properties.IndeterminateState.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.vhName.Properties.IndeterminateState.Text = "Required!"
             Me.vhName.TargetElement = Me.teName
             ' 
             ' vhUserName
             ' 
-            Me.vhUserName.Properties.IndeterminateState.ImageOptions.SvgImage = CType((resources.GetObject("vhUserName.Properties.IndeterminateState.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.vhUserName.Properties.IndeterminateState.ImageOptions.ImageUri.Uri = "icon%20builder/actions_info"
             Me.vhUserName.Properties.IndeterminateState.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.vhUserName.Properties.IndeterminateState.Text = "Required!"
             Me.vhUserName.TargetElement = Me.teUserName
             ' 
             ' vhPassword
             ' 
-            Me.vhPassword.Properties.IndeterminateState.ImageOptions.SvgImage = CType((resources.GetObject("vhPassword.Properties.IndeterminateState.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.vhPassword.Properties.IndeterminateState.ImageOptions.ImageUri.Uri = "icon%20builder/actions_info"
             Me.vhPassword.Properties.IndeterminateState.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.vhPassword.Properties.IndeterminateState.Text = "Required!"
             Me.vhPassword.TargetElement = Me.tePassword
@@ -391,7 +391,7 @@ Namespace DevExpress.ApplicationUI.Demos.VisualEffects
             ' 
             ' vhEMail
             ' 
-            Me.vhEMail.Properties.IndeterminateState.ImageOptions.SvgImage = CType((resources.GetObject("vhEMail.Properties.IndeterminateState.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.vhEMail.Properties.IndeterminateState.ImageOptions.ImageUri.Uri = "icon%20builder/actions_info"
             Me.vhEMail.Properties.IndeterminateState.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.vhEMail.Properties.IndeterminateState.Text = "Required!"
             Me.vhEMail.TargetElement = Me.teEMail

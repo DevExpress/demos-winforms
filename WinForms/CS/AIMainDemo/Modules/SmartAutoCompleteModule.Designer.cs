@@ -22,10 +22,8 @@
             this.panelControl1 = new DevExpress.XtraEditors.PanelControl();
             this.memoEdit1 = new DevExpress.XtraEditors.MemoEdit();
             this.layoutControl2 = new DevExpress.XtraLayout.LayoutControl();
-            this.ucDisclaimerPanel1 = new DevExpress.AI.Demos.ucDisclaimerPanel();
             this.layoutControlGroup1 = new DevExpress.XtraLayout.LayoutControlGroup();
             this.lciRoundedSkinPanel = new DevExpress.XtraLayout.LayoutControlItem();
-            this.lciUcDisclaimerPanel1 = new DevExpress.XtraLayout.LayoutControlItem();
             this.sidePanel1 = new DevExpress.XtraEditors.SidePanel();
             this.tabPane1 = new DevExpress.XtraBars.Navigation.TabPane();
             this.tabNavigationPage1 = new DevExpress.XtraBars.Navigation.TabNavigationPage();
@@ -46,7 +44,6 @@
             this.layoutControl2.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.layoutControlGroup1)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.lciRoundedSkinPanel)).BeginInit();
-            ((System.ComponentModel.ISupportInitialize)(this.lciUcDisclaimerPanel1)).BeginInit();
             this.sidePanel1.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.tabPane1)).BeginInit();
             this.tabPane1.SuspendLayout();
@@ -102,7 +99,6 @@
             // layoutControl2
             // 
             this.layoutControl2.AllowCustomization = false;
-            this.layoutControl2.Controls.Add(this.ucDisclaimerPanel1);
             this.layoutControl2.Controls.Add(this.roundedSkinPanel);
             this.layoutControl2.Dock = System.Windows.Forms.DockStyle.Fill;
             this.layoutControl2.Location = new System.Drawing.Point(0, 0);
@@ -114,21 +110,12 @@
             this.layoutControl2.TabIndex = 6;
             this.layoutControl2.Text = "layoutControl2";
             // 
-            // ucDisclaimerPanel1
-            // 
-            this.ucDisclaimerPanel1.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink;
-            this.ucDisclaimerPanel1.Location = new System.Drawing.Point(0, 0);
-            this.ucDisclaimerPanel1.Name = "ucDisclaimerPanel1";
-            this.ucDisclaimerPanel1.Size = new System.Drawing.Size(784, 103);
-            this.ucDisclaimerPanel1.TabIndex = 6;
-            // 
             // layoutControlGroup1
             // 
             this.layoutControlGroup1.EnableIndentsWithoutBorders = DevExpress.Utils.DefaultBoolean.False;
             this.layoutControlGroup1.GroupBordersVisible = false;
             this.layoutControlGroup1.Items.AddRange(new DevExpress.XtraLayout.BaseLayoutItem[] {
-            this.lciRoundedSkinPanel,
-            this.lciUcDisclaimerPanel1});
+            this.lciRoundedSkinPanel});
             this.layoutControlGroup1.Name = "Root";
             this.layoutControlGroup1.Size = new System.Drawing.Size(784, 432);
             this.layoutControlGroup1.TextVisible = false;
@@ -136,20 +123,11 @@
             // lciRoundedSkinPanel
             // 
             this.lciRoundedSkinPanel.Control = this.roundedSkinPanel;
-            this.lciRoundedSkinPanel.Location = new System.Drawing.Point(0, 103);
+            this.lciRoundedSkinPanel.Location = new System.Drawing.Point(0, 0);
             this.lciRoundedSkinPanel.Name = "lciRoundedSkinPanel";
             this.lciRoundedSkinPanel.Padding = new DevExpress.XtraLayout.Utils.Padding(0, 0, 0, 0);
-            this.lciRoundedSkinPanel.Size = new System.Drawing.Size(784, 329);
+            this.lciRoundedSkinPanel.Size = new System.Drawing.Size(784, 432);
             this.lciRoundedSkinPanel.TextVisible = false;
-            // 
-            // lciUcDisclaimerPanel1
-            // 
-            this.lciUcDisclaimerPanel1.Control = this.ucDisclaimerPanel1;
-            this.lciUcDisclaimerPanel1.Location = new System.Drawing.Point(0, 0);
-            this.lciUcDisclaimerPanel1.Name = "lciUcDisclaimerPanel1";
-            this.lciUcDisclaimerPanel1.Padding = new DevExpress.XtraLayout.Utils.Padding(0, 0, 0, 0);
-            this.lciUcDisclaimerPanel1.Size = new System.Drawing.Size(784, 103);
-            this.lciUcDisclaimerPanel1.TextVisible = false;
             // 
             // sidePanel1
             // 
@@ -269,7 +247,6 @@
             this.layoutControl2.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.layoutControlGroup1)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.lciRoundedSkinPanel)).EndInit();
-            ((System.ComponentModel.ISupportInitialize)(this.lciUcDisclaimerPanel1)).EndInit();
             this.sidePanel1.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.tabPane1)).EndInit();
             this.tabPane1.ResumeLayout(false);
@@ -299,8 +276,6 @@
         private XtraLayout.LayoutControl layoutControl2;
         private XtraLayout.LayoutControlGroup layoutControlGroup1;
         private XtraLayout.LayoutControlItem lciRoundedSkinPanel;
-        private ucDisclaimerPanel ucDisclaimerPanel1;
-        private XtraLayout.LayoutControlItem lciUcDisclaimerPanel1;
         private XtraEditors.RoundedSkinPanel roundedSkinPanel;
         private AIIntegration.WinForms.AIEvents aiEvents1;
         private XtraEditors.PanelControl panelControl1;

@@ -258,13 +258,13 @@ Namespace DevExpress.XtraGrid.Demos
             ' 
             ' svgImageCollection1
             ' 
-            Me.svgImageCollection1.Add("Discount", CType((resources.GetObject("svgImageCollection1.Discount")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Sales", CType((resources.GetObject("svgImageCollection1.Sales")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("UnitPrice", CType((resources.GetObject("svgImageCollection1.UnitPrice")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Product", CType((resources.GetObject("svgImageCollection1.Product")), DevExpress.Utils.Svg.SvgImage))
-            Me.svgImageCollection1.Add("Quantity", CType((resources.GetObject("svgImageCollection1.Quantity")), DevExpress.Utils.Svg.SvgImage))
+            Me.svgImageCollection1.Add("Discount", "icon%20builder/shopping_percent")
+            Me.svgImageCollection1.Add("Sales", "icon%20builder/shopping_shoppingcart")
+            Me.svgImageCollection1.Add("UnitPrice", "dashboards/currency")
+            Me.svgImageCollection1.Add("Product", "icon%20builder/shopping_box")
+            Me.svgImageCollection1.Add("Quantity", "icon%20builder/shopping_shoppingbasket")
             Me.svgImageCollection1.Add("bo_order_item", "image://svgimages/business objects/bo_order_item.svg")
-            Me.svgImageCollection1.Add("amount", CType((resources.GetObject("svgImageCollection1.amount")), DevExpress.Utils.Svg.SvgImage))
+            Me.svgImageCollection1.Add("amount", "windemoicons/windemo_tag")
             ' 
             ' simpleButton1
             ' 

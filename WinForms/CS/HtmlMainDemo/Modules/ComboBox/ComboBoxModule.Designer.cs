@@ -42,7 +42,7 @@
             // 
             this.sidePanel1.Controls.Add(this.comboBoxTemplateViewer1);
             this.sidePanel1.Dock = System.Windows.Forms.DockStyle.Right;
-            this.sidePanel1.Location = new System.Drawing.Point(410, 0);
+            this.sidePanel1.Location = new System.Drawing.Point(318, 0);
             this.sidePanel1.Name = "sidePanel1";
             this.sidePanel1.Size = new System.Drawing.Size(642, 494);
             this.sidePanel1.TabIndex = 0;
@@ -70,7 +70,7 @@
             new DevExpress.Utils.Layout.TablePanelRow(DevExpress.Utils.Layout.TablePanelEntityStyle.Relative, 1F),
             new DevExpress.Utils.Layout.TablePanelRow(DevExpress.Utils.Layout.TablePanelEntityStyle.Absolute, 200F),
             new DevExpress.Utils.Layout.TablePanelRow(DevExpress.Utils.Layout.TablePanelEntityStyle.Relative, 3F)});
-            this.tablePanel1.Size = new System.Drawing.Size(410, 494);
+            this.tablePanel1.Size = new System.Drawing.Size(318, 494);
             this.tablePanel1.TabIndex = 1;
             // 
             // groupControl1
@@ -78,7 +78,7 @@
             this.tablePanel1.SetColumn(this.groupControl1, 1);
             this.groupControl1.Controls.Add(this.comboBoxEdit1);
             this.groupControl1.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.groupControl1.Location = new System.Drawing.Point(58, 77);
+            this.groupControl1.Location = new System.Drawing.Point(12, 77);
             this.groupControl1.Name = "groupControl1";
             this.groupControl1.Padding = new System.Windows.Forms.Padding(10, 70, 10, 15);
             this.tablePanel1.SetRow(this.groupControl1, 1);
@@ -115,7 +115,7 @@
             this.Controls.Add(this.tablePanel1);
             this.Controls.Add(this.sidePanel1);
             this.Name = "ComboBoxModule";
-            this.Size = new System.Drawing.Size(1052, 494);
+            this.Size = new System.Drawing.Size(960, 494);
             this.sidePanel1.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.tablePanel1)).EndInit();
             this.tablePanel1.ResumeLayout(false);

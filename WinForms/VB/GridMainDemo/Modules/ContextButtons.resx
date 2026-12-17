@@ -118,33 +118,4 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <assembly alias="System.Drawing" name="System.Drawing, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a"></assembly>
-  <data name="resource.Image" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABGdBTUEAALGPC/xhBQAAABl0RVh0U29m
-        dHdhcmUAQWRvYmUgSW1hZ2VSZWFkeXHJZTwAAAAjdEVYdFRpdGxlAENhbmNlbDtTdG9wO0V4aXQ7QmFy
-        cztSaWJib247TJaWsgAAAMRJREFUOE+lk9ENwjAQQzsKg/i7YyHxT6dgDxBfXacSAxS9qFddTFIJ+LDa
-        OLZ1d0kGSYNhlDRJmiUtG/iHY6/S58VJ0lXSS9LaAXto0FYBELeGoQe0JSQCSM2CZ8PkHJ4SQF+57MsW
-        yveIwzNCMpwgHzYkDGEOoAn9BMGEc2lnM2Swl7UzJMeUyV6Im8HSC/CyQe6/CvAWWuZeSGnhaIiU7e18
-        DNGPMQy55xa3HyPwi3S3dYvbLxL4+ypHyM+PKeOr5/wGz6hLcE73wPoAAAAASUVORK5CYII=
-</value>
-  </data>
-  <data name="resource.Image1" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABGdBTUEAALGPC/xhBQAAABl0RVh0U29m
-        dHdhcmUAQWRvYmUgSW1hZ2VSZWFkeXHJZTwAAAAVdEVYdFRpdGxlAE5leHQ7QXJyb3c7RG93bil7wQMA
-        AADESURBVDhPpVPBDYMwDMwSbHO/jsIelZiGbzeoeLIDm/BIdZFtucEuLX2cEPbdxbGdAqA4DABGADOA
-        DcAuX/4zzrzxa63Fi28AHgDqBzBP3sGAwTUQRCCvmagBywpPJqGPCcgf1IB36wlnBsSoBmxQn/zGYFYD
-        dtknlsTA4oJNDTgqS4iokZ3BM6hmzyqYZDKLiFR8zyqIejAxqQjEhPUgm0IzScSETSHdA7lOHyPe9oD4
-        axO9SVaJPzl8C4rfX6Pv9hW8AEYjtKbU2CQRAAAAAElFTkSuQmCC
-</value>
-  </data>
-  <data name="resource.Image2" type="System.Drawing.Bitmap, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
-    <value>
-        iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAABGdBTUEAALGPC/xhBQAAABl0RVh0U29m
-        dHdhcmUAQWRvYmUgSW1hZ2VSZWFkeXHJZTwAAAALdEVYdFRpdGxlAEluZm87bRIthgAAAJRJREFUOE+t
-        k9ENhCAQBSnlCplvqzursBjbMbEAzBBNdCM5TvyYBPbtvrALJCAFBmAEZmDZcW1M7ZJ/3nyAL7ACuYKa
-        OeZeDAxMNwU1zC0mh4GuMekX1hQD+7o9ds45SYzvWDMoOpwothjIqOiEo9BqMCt6TVFoNVheMai20EBp
-        oXuI3dcoXQ9Jup/yYfL4M5356ztvZLmNTBui8+EAAAAASUVORK5CYII=
-</value>
-  </data>
 </root>

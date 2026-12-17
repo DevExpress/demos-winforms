@@ -23,7 +23,6 @@
         /// the contents of this method with the code editor.
         /// </summary>
         private void InitializeComponent() {
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ModuleTileNavPane));
             DevExpress.XtraEditors.TileItemElement tileItemElement1 = new DevExpress.XtraEditors.TileItemElement();
             DevExpress.XtraEditors.TileItemElement tileItemElement2 = new DevExpress.XtraEditors.TileItemElement();
             DevExpress.XtraEditors.TileItemElement tileItemElement3 = new DevExpress.XtraEditors.TileItemElement();
@@ -311,7 +310,7 @@
             // navButtonHome
             // 
             this.navButtonHome.Caption = null;
-            this.navButtonHome.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("navButtonHome.ImageOptions.SvgImage")));
+            this.navButtonHome.ImageOptions.ImageUri.Uri = "windemoicons/applicationuimaindemo/applicationuimaindemo_navbuttonhome";
             this.navButtonHome.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.navButtonHome.Name = "navButtonHome";
             this.navButtonHome.ElementClick += new DevExpress.XtraBars.Navigation.NavElementClickEventHandler(this.navButtonHome_ElementClick);
@@ -326,7 +325,7 @@
             // 
             this.catCreateNew.Alignment = DevExpress.XtraBars.Navigation.NavButtonAlignment.Right;
             this.catCreateNew.Caption = "Create";
-            this.catCreateNew.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("catCreateNew.ImageOptions.SvgImage")));
+            this.catCreateNew.ImageOptions.ImageUri.Uri = "windemoicons/applicationuimaindemo/applicationuimaindemo_catcreatenew";
             this.catCreateNew.Items.AddRange(new DevExpress.XtraBars.Navigation.TileNavItem[] {
             this.tileNavItem6,
             this.tileNavItem7,
@@ -429,7 +428,7 @@
             // 
             this.navButtonSettings.Alignment = DevExpress.XtraBars.Navigation.NavButtonAlignment.Right;
             this.navButtonSettings.Caption = null;
-            this.navButtonSettings.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("navButtonSettings.ImageOptions.SvgImage")));
+            this.navButtonSettings.ImageOptions.ImageUri.Uri = "windemoicons/applicationuimaindemo/applicationuimaindemo_tileitemelement28";
             this.navButtonSettings.Name = "navButtonSettings";
             this.navButtonSettings.ElementClick += new DevExpress.XtraBars.Navigation.NavElementClickEventHandler(this.navButtonSettings_ElementClick);
             // 
@@ -437,7 +436,7 @@
             // 
             this.navButtonHelp.Alignment = DevExpress.XtraBars.Navigation.NavButtonAlignment.Right;
             this.navButtonHelp.Caption = null;
-            this.navButtonHelp.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("navButtonHelp.ImageOptions.SvgImage")));
+            this.navButtonHelp.ImageOptions.ImageUri.Uri = "windemoicons/applicationuimaindemo/applicationuimaindemo_navbuttonhelp";
             this.navButtonHelp.Name = "navButtonHelp";
             this.navButtonHelp.ElementClick += new DevExpress.XtraBars.Navigation.NavElementClickEventHandler(this.navButtonHelp_ElementClick);
             // 
@@ -455,7 +454,7 @@
             // 
             // 
             this.catSales.Tile.DropDownOptions.BeakColor = System.Drawing.Color.Empty;
-            tileItemElement14.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("catSales.TileImageOptions.SvgImage")));
+            tileItemElement14.ImageOptions.ImageUri.Uri = "windemoicons/applicationuimaindemo/applicationuimaindemo_tileitemelement14";
             tileItemElement14.Text = "Sales";
             this.catSales.Tile.Elements.Add(tileItemElement14);
             this.catSales.Tile.Name = "tileBarItem2";
@@ -472,7 +471,7 @@
             // 
             // 
             this.tileNavItem1.Tile.DropDownOptions.BeakColor = System.Drawing.Color.Empty;
-            tileItemElement9.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("tileNavItem1.TileImageOptions.SvgImage")));
+            tileItemElement9.ImageOptions.ImageUri.Uri = "windemoicons/applicationuimaindemo/applicationuimaindemo_tileitemelement14";
             tileItemElement9.Text = "Dashboards";
             this.tileNavItem1.Tile.Elements.Add(tileItemElement9);
             this.tileNavItem1.Tile.Name = "tileBarItem1";
@@ -486,7 +485,7 @@
             // 
             this.tileNavSubItem1.Tile.DropDownOptions.BeakColor = System.Drawing.Color.Empty;
             tileItemElement7.ImageOptions.ImageAlignment = DevExpress.XtraEditors.TileItemContentAlignment.TopRight;
-            tileItemElement7.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("tileNavSubItem1.TileImageOptions.SvgImage")));
+            tileItemElement7.ImageOptions.ImageUri.Uri = "windemoicons/applicationuimaindemo/applicationuimaindemo_tileitemelement7";
             tileItemElement7.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             tileItemElement7.Text = "Marketing Dashboard";
             this.tileNavSubItem1.Tile.Elements.Add(tileItemElement7);
@@ -501,7 +500,7 @@
             // 
             this.tileNavSubItem2.Tile.DropDownOptions.BeakColor = System.Drawing.Color.Empty;
             tileItemElement8.ImageOptions.ImageAlignment = DevExpress.XtraEditors.TileItemContentAlignment.TopRight;
-            tileItemElement8.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("tileNavSubItem2.TileImageOptions.SvgImage")));
+            tileItemElement8.ImageOptions.ImageUri.Uri = "windemoicons/applicationuimaindemo/applicationuimaindemo_tileitemelement14";
             tileItemElement8.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             tileItemElement8.Text = "Social Dashboard";
             this.tileNavSubItem2.Tile.Elements.Add(tileItemElement8);
@@ -517,7 +516,7 @@
             this.tileNavItem2.Tile.AppearanceItem.Normal.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(0)))), ((int)(((byte)(133)))), ((int)(((byte)(153)))));
             this.tileNavItem2.Tile.AppearanceItem.Normal.Options.UseBackColor = true;
             this.tileNavItem2.Tile.DropDownOptions.BeakColor = System.Drawing.Color.Empty;
-            tileItemElement10.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("tileNavItem2.TileImageOptions.SvgImage")));
+            tileItemElement10.ImageOptions.ImageUri.Uri = "windemoicons/applicationuimaindemo/applicationuimaindemo_tileitemelement10";
             tileItemElement10.Text = "What\'s new";
             this.tileNavItem2.Tile.Elements.Add(tileItemElement10);
             this.tileNavItem2.Tile.Name = "tileBarItem2";
@@ -532,7 +531,7 @@
             this.tileNavItem3.Tile.AppearanceItem.Normal.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(82)))), ((int)(((byte)(82)))), ((int)(((byte)(82)))));
             this.tileNavItem3.Tile.AppearanceItem.Normal.Options.UseBackColor = true;
             this.tileNavItem3.Tile.DropDownOptions.BeakColor = System.Drawing.Color.Empty;
-            tileItemElement11.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("tileNavItem3.TileImageOptions.SvgImage")));
+            tileItemElement11.ImageOptions.ImageUri.Uri = "dashboards/editdatasource";
             tileItemElement11.Text = "Activities";
             this.tileNavItem3.Tile.Elements.Add(tileItemElement11);
             this.tileNavItem3.Tile.Name = "tileBarItem3";
@@ -547,7 +546,7 @@
             this.tileNavItem4.Tile.AppearanceItem.Normal.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(204)))), ((int)(((byte)(112)))), ((int)(((byte)(0)))));
             this.tileNavItem4.Tile.AppearanceItem.Normal.Options.UseBackColor = true;
             this.tileNavItem4.Tile.DropDownOptions.BeakColor = System.Drawing.Color.Empty;
-            tileItemElement12.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("tileNavItem4.TileImageOptions.SvgImage")));
+            tileItemElement12.ImageOptions.ImageUri.Uri = "windemoicons/applicationuimaindemo/applicationuimaindemo_tileitemelement12";
             tileItemElement12.Text = "Accounts";
             this.tileNavItem4.Tile.Elements.Add(tileItemElement12);
             this.tileNavItem4.Tile.Name = "tileBarItem4";
@@ -562,7 +561,7 @@
             this.tileNavItem5.Tile.AppearanceItem.Normal.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(62)))), ((int)(((byte)(112)))), ((int)(((byte)(56)))));
             this.tileNavItem5.Tile.AppearanceItem.Normal.Options.UseBackColor = true;
             this.tileNavItem5.Tile.DropDownOptions.BeakColor = System.Drawing.Color.Empty;
-            tileItemElement13.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("tileNavItem5.TileImageOptions.SvgImage")));
+            tileItemElement13.ImageOptions.ImageUri.Uri = "data/sortasc";
             tileItemElement13.Text = "Contacts";
             this.tileNavItem5.Tile.Elements.Add(tileItemElement13);
             this.tileNavItem5.Tile.Name = "tileBarItem5";
@@ -579,7 +578,7 @@
             // 
             // 
             this.catServices.Tile.DropDownOptions.BeakColor = System.Drawing.Color.Empty;
-            tileItemElement21.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("catServices.TileImageOptions.SvgImage")));
+            tileItemElement21.ImageOptions.ImageUri.Uri = "windemoicons/applicationuimaindemo/applicationuimaindemo_tileitemelement21";
             tileItemElement21.Text = "Service";
             this.catServices.Tile.Elements.Add(tileItemElement21);
             this.catServices.Tile.Name = "tileBarItem3";
@@ -592,7 +591,7 @@
             // 
             // 
             this.tileNavItem14.Tile.DropDownOptions.BeakColor = System.Drawing.Color.Empty;
-            tileItemElement15.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("tileNavItem14.TileImageOptions.SvgImage")));
+            tileItemElement15.ImageOptions.ImageUri.Uri = "windemoicons/applicationuimaindemo/applicationuimaindemo_tileitemelement15";
             tileItemElement15.Text = "Queues";
             this.tileNavItem14.Tile.Elements.Add(tileItemElement15);
             this.tileNavItem14.Tile.Name = "tileBarItem3";
@@ -607,7 +606,7 @@
             this.tileNavItem13.Tile.AppearanceItem.Normal.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(118)))), ((int)(((byte)(38)))), ((int)(((byte)(140)))));
             this.tileNavItem13.Tile.AppearanceItem.Normal.Options.UseBackColor = true;
             this.tileNavItem13.Tile.DropDownOptions.BeakColor = System.Drawing.Color.Empty;
-            tileItemElement16.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("tileNavItem13.TileImageOptions.SvgImage")));
+            tileItemElement16.ImageOptions.ImageUri.Uri = "windemoicons/applicationuimaindemo/applicationuimaindemo_tileitemelement16";
             tileItemElement16.Text = "Service calendar";
             this.tileNavItem13.Tile.Elements.Add(tileItemElement16);
             this.tileNavItem13.Tile.Name = "tileBarItem2";
@@ -625,7 +624,7 @@
             // 
             // 
             this.tileNavItem12.Tile.DropDownOptions.BeakColor = System.Drawing.Color.Empty;
-            tileItemElement20.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("tileNavItem12.TileImageOptions.SvgImage")));
+            tileItemElement20.ImageOptions.ImageUri.Uri = "windemoicons/applicationuimaindemo/applicationuimaindemo_tileitemelement24";
             tileItemElement20.Text = "Cases";
             this.tileNavItem12.Tile.Elements.Add(tileItemElement20);
             this.tileNavItem12.Tile.Name = "tileBarItem1";
@@ -677,7 +676,7 @@
             // 
             // 
             this.catMarketing.Tile.DropDownOptions.BeakColor = System.Drawing.Color.Empty;
-            tileItemElement24.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("catMarketing.TileImageOptions.SvgImage")));
+            tileItemElement24.ImageOptions.ImageUri.Uri = "windemoicons/applicationuimaindemo/applicationuimaindemo_tileitemelement24";
             tileItemElement24.Text = "Marketing";
             this.catMarketing.Tile.Elements.Add(tileItemElement24);
             this.catMarketing.Tile.Name = "tileBarItem4";
@@ -690,7 +689,7 @@
             // 
             // 
             this.tileNavItem15.Tile.DropDownOptions.BeakColor = System.Drawing.Color.Empty;
-            tileItemElement22.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("tileNavItem15.TileImageOptions.SvgImage")));
+            tileItemElement22.ImageOptions.ImageUri.Uri = "windemoicons/applicationuimaindemo/applicationuimaindemo_tileitemelement22";
             tileItemElement22.Text = "Leads";
             this.tileNavItem15.Tile.Elements.Add(tileItemElement22);
             this.tileNavItem15.Tile.Name = "tileBarItem1";
@@ -705,7 +704,7 @@
             this.tileNavItem16.Tile.AppearanceItem.Normal.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(204)))), ((int)(((byte)(112)))), ((int)(((byte)(0)))));
             this.tileNavItem16.Tile.AppearanceItem.Normal.Options.UseBackColor = true;
             this.tileNavItem16.Tile.DropDownOptions.BeakColor = System.Drawing.Color.Empty;
-            tileItemElement23.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("tileNavItem16.TileImageOptions.SvgImage")));
+            tileItemElement23.ImageOptions.ImageUri.Uri = "windemoicons/applicationuimaindemo/applicationuimaindemo_tileitemelement23";
             tileItemElement23.Text = "Marketing lists";
             this.tileNavItem16.Tile.Elements.Add(tileItemElement23);
             this.tileNavItem16.Tile.Name = "tileBarItem2";
@@ -722,7 +721,7 @@
             // 
             // 
             this.catSettings.Tile.DropDownOptions.BeakColor = System.Drawing.Color.Empty;
-            tileItemElement28.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("catSettings.TileImageOptions.SvgImage")));
+            tileItemElement28.ImageOptions.ImageUri.Uri = "windemoicons/applicationuimaindemo/applicationuimaindemo_tileitemelement28";
             tileItemElement28.Text = "Settings";
             this.catSettings.Tile.Elements.Add(tileItemElement28);
             this.catSettings.Tile.Name = "tileBarItem5";
@@ -735,7 +734,7 @@
             // 
             // 
             this.tileNavItem17.Tile.DropDownOptions.BeakColor = System.Drawing.Color.Empty;
-            tileItemElement25.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("tileNavItem17.TileImageOptions.SvgImage")));
+            tileItemElement25.ImageOptions.ImageUri.Uri = "windemoicons/applicationuimaindemo/applicationuimaindemo_tileitemelement15";
             tileItemElement25.Text = "Templates";
             this.tileNavItem17.Tile.Elements.Add(tileItemElement25);
             this.tileNavItem17.Tile.Name = "tileBarItem1";
@@ -748,7 +747,7 @@
             // 
             // 
             this.tileNavItem18.Tile.DropDownOptions.BeakColor = System.Drawing.Color.Empty;
-            tileItemElement26.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("tileNavItem18.TileImageOptions.SvgImage")));
+            tileItemElement26.ImageOptions.ImageUri.Uri = "dashboards/manual";
             tileItemElement26.Text = "Customizations";
             this.tileNavItem18.Tile.Elements.Add(tileItemElement26);
             this.tileNavItem18.Tile.Name = "tileBarItem2";
@@ -761,7 +760,7 @@
             // 
             // 
             this.tileNavItem19.Tile.DropDownOptions.BeakColor = System.Drawing.Color.Empty;
-            tileItemElement27.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("tileNavItem19.TileImageOptions.SvgImage")));
+            tileItemElement27.ImageOptions.ImageUri.Uri = "windemoicons/applicationuimaindemo/applicationuimaindemo_tileitemelement27";
             tileItemElement27.Text = "Email configuration";
             this.tileNavItem19.Tile.Elements.Add(tileItemElement27);
             this.tileNavItem19.Tile.Name = "tileBarItem3";
@@ -774,7 +773,7 @@
             // 
             // 
             this.catHelp.Tile.DropDownOptions.BeakColor = System.Drawing.Color.Empty;
-            tileItemElement29.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("catHelp.TileImageOptions.SvgImage")));
+            tileItemElement29.ImageOptions.ImageUri.Uri = "windemoicons/applicationuimaindemo/applicationuimaindemo_tileitemelement29";
             tileItemElement29.Text = "Help";
             this.catHelp.Tile.Elements.Add(tileItemElement29);
             this.catHelp.Tile.Name = "tileBarItem6";

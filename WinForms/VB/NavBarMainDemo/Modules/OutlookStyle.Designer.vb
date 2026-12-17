@@ -22,7 +22,6 @@ Namespace DevExpress.XtraNavBar.Demos
         ''' </summary>
         Private Sub InitializeComponent()
             Me.components = New System.ComponentModel.Container()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.XtraNavBar.Demos.OutlookStyle))
             Me.gridColumn2 = New DevExpress.XtraGrid.Columns.GridColumn()
             Me.repositoryItemImageComboBox2 = New DevExpress.XtraEditors.Repository.RepositoryItemImageComboBox()
             Me.svgImageCollection2 = New DevExpress.Utils.SvgImageCollection(Me.components)
@@ -81,7 +80,7 @@ Namespace DevExpress.XtraNavBar.Demos
             Me.svgImageCollection2.Add("movedown", "image://svgimages/arrows/movedown.svg")
             Me.svgImageCollection2.Add("followup", "image://svgimages/outlook inspired/followup.svg")
             Me.svgImageCollection2.Add("singlepageview", "image://svgimages/pdf viewer/singlepageview.svg")
-            Me.svgImageCollection2.Add("Mail", CType((resources.GetObject("svgImageCollection2.Mail")), DevExpress.Utils.Svg.SvgImage))
+            Me.svgImageCollection2.Add("Mail", "windemoicons/windemo_contactus")
             Me.svgImageCollection2.Add("actions_attach", "image://svgimages/icon builder/actions_attach.svg")
             ' 
             ' gridColumn1

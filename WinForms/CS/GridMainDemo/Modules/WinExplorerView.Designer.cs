@@ -26,7 +26,6 @@ namespace DevExpress.XtraGrid.Demos {
         /// </summary>
         private void InitializeComponent() {
             this.components = new System.ComponentModel.Container();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ExplorerView));
             DevExpress.Utils.SuperToolTip superToolTip1 = new DevExpress.Utils.SuperToolTip();
             DevExpress.Utils.ToolTipItem toolTipItem1 = new DevExpress.Utils.ToolTipItem();
             DevExpress.XtraBars.Ribbon.GalleryItemGroup galleryItemGroup1 = new DevExpress.XtraBars.Ribbon.GalleryItemGroup();
@@ -261,7 +260,7 @@ namespace DevExpress.XtraGrid.Demos {
             this.ButtonItemHelp.Caption = "Help";
             this.ButtonItemHelp.Id = 15;
             this.ButtonItemHelp.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.True;
-            this.ButtonItemHelp.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("ButtonItemHelp.ImageOptions.SvgImage")));
+            this.ButtonItemHelp.ImageOptions.ImageUri.Uri = "outlook%20inspired/needassistance";
             this.ButtonItemHelp.Name = "ButtonItemHelp";
             this.ButtonItemHelp.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.OnHelpButtonItemClick);
             // 
@@ -269,7 +268,7 @@ namespace DevExpress.XtraGrid.Demos {
             // 
             this.ButtonItemNavigationPane.Caption = "Navigation pane";
             this.ButtonItemNavigationPane.Id = 16;
-            this.ButtonItemNavigationPane.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("ButtonItemNavigationPane.ImageOptions.SvgImage")));
+            this.ButtonItemNavigationPane.ImageOptions.ImageUri.Uri = "xaf/navigationoptions";
             this.ButtonItemNavigationPane.LinksPersistInfo.AddRange(new DevExpress.XtraBars.LinkPersistInfo[] {
             new DevExpress.XtraBars.LinkPersistInfo(this.ButtonCheckItemNavigationPane),
             new DevExpress.XtraBars.LinkPersistInfo(this.ButtonCheckItemShowFavorites, true),
@@ -332,7 +331,7 @@ namespace DevExpress.XtraGrid.Demos {
             // 
             this.btnHideSelectedItems.Caption = "Hide selected items";
             this.btnHideSelectedItems.Id = 29;
-            this.btnHideSelectedItems.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("btnHideSelectedItems.ImageOptions.SvgImage")));
+            this.btnHideSelectedItems.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_btnhideselecteditems";
             this.btnHideSelectedItems.Name = "btnHideSelectedItems";
             this.btnHideSelectedItems.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.Large;
             // 
@@ -340,7 +339,7 @@ namespace DevExpress.XtraGrid.Demos {
             // 
             this.ButtonItemCopy.Caption = "Copy";
             this.ButtonItemCopy.Id = 38;
-            this.ButtonItemCopy.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("ButtonItemCopy.ImageOptions.SvgImage")));
+            this.ButtonItemCopy.ImageOptions.ImageUri.Uri = "dashboards/duplicate";
             this.ButtonItemCopy.Name = "ButtonItemCopy";
             this.ButtonItemCopy.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.Large;
             toolTipItem1.Text = "The command is not implemented";
@@ -351,7 +350,7 @@ namespace DevExpress.XtraGrid.Demos {
             // 
             this.ButtonItemPaste.Caption = "Paste";
             this.ButtonItemPaste.Id = 39;
-            this.ButtonItemPaste.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("ButtonItemPaste.ImageOptions.SvgImage")));
+            this.ButtonItemPaste.ImageOptions.ImageUri.Uri = "edit/paste";
             this.ButtonItemPaste.Name = "ButtonItemPaste";
             this.ButtonItemPaste.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.Large;
             // 
@@ -359,7 +358,7 @@ namespace DevExpress.XtraGrid.Demos {
             // 
             this.ButtonItemCut.Caption = "Cut";
             this.ButtonItemCut.Id = 40;
-            this.ButtonItemCut.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("ButtonItemCut.ImageOptions.SvgImage")));
+            this.ButtonItemCut.ImageOptions.ImageUri.Uri = "icon%20builder/actions_cut";
             this.ButtonItemCut.ImageOptions.SvgImageSize = new System.Drawing.Size(8, 8);
             this.ButtonItemCut.Name = "ButtonItemCut";
             this.ButtonItemCut.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithText;
@@ -369,7 +368,7 @@ namespace DevExpress.XtraGrid.Demos {
             this.btnCopyItem.Caption = "Copy path";
             this.btnCopyItem.Enabled = false;
             this.btnCopyItem.Id = 41;
-            this.btnCopyItem.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("btnCopyItem.ImageOptions.SvgImage")));
+            this.btnCopyItem.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_btncopyitem";
             this.btnCopyItem.ImageOptions.SvgImageSize = new System.Drawing.Size(8, 8);
             this.btnCopyItem.Name = "btnCopyItem";
             this.btnCopyItem.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithText;
@@ -380,7 +379,7 @@ namespace DevExpress.XtraGrid.Demos {
             this.ButtonItemMoveTo.Caption = "Move to";
             this.ButtonItemMoveTo.Enabled = false;
             this.ButtonItemMoveTo.Id = 43;
-            this.ButtonItemMoveTo.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("ButtonItemMoveTo.ImageOptions.SvgImage")));
+            this.ButtonItemMoveTo.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_buttonitemmoveto";
             this.ButtonItemMoveTo.LinksPersistInfo.AddRange(new DevExpress.XtraBars.LinkPersistInfo[] {
             new DevExpress.XtraBars.LinkPersistInfo(this.ButtonItemDocuments),
             new DevExpress.XtraBars.LinkPersistInfo(this.ButtonItemMusic),
@@ -394,14 +393,14 @@ namespace DevExpress.XtraGrid.Demos {
             // 
             this.ButtonItemDocuments.Caption = "Documents";
             this.ButtonItemDocuments.Id = 106;
-            this.ButtonItemDocuments.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("ButtonItemDocuments.ImageOptions.SvgImage")));
+            this.ButtonItemDocuments.ImageOptions.ImageUri.Uri = "pdf%20viewer/singlepageview";
             this.ButtonItemDocuments.Name = "ButtonItemDocuments";
             // 
             // ButtonItemMusic
             // 
             this.ButtonItemMusic.Caption = "Music";
             this.ButtonItemMusic.Id = 107;
-            this.ButtonItemMusic.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("ButtonItemMusic.ImageOptions.SvgImage")));
+            this.ButtonItemMusic.ImageOptions.ImageUri.Uri = "windemoicons/windemo_document2";
             this.ButtonItemMusic.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.ButtonItemMusic.Name = "ButtonItemMusic";
             // 
@@ -409,14 +408,14 @@ namespace DevExpress.XtraGrid.Demos {
             // 
             this.ButtonItemVideos.Caption = "Videos";
             this.ButtonItemVideos.Id = 108;
-            this.ButtonItemVideos.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("ButtonItemVideos.ImageOptions.SvgImage")));
+            this.ButtonItemVideos.ImageOptions.ImageUri.Uri = "windemoicons/windemo_video";
             this.ButtonItemVideos.Name = "ButtonItemVideos";
             // 
             // ButtonItemPictures
             // 
             this.ButtonItemPictures.Caption = "Pictures";
             this.ButtonItemPictures.Id = 109;
-            this.ButtonItemPictures.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("ButtonItemPictures.ImageOptions.SvgImage")));
+            this.ButtonItemPictures.ImageOptions.ImageUri.Uri = "richedit/insertfigurecaption";
             this.ButtonItemPictures.Name = "ButtonItemPictures";
             // 
             // ButtonItemChooseLocation
@@ -430,7 +429,7 @@ namespace DevExpress.XtraGrid.Demos {
             this.ButtonItemCopyTo.Caption = "Copy to";
             this.ButtonItemCopyTo.Enabled = false;
             this.ButtonItemCopyTo.Id = 44;
-            this.ButtonItemCopyTo.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("ButtonItemCopyTo.ImageOptions.SvgImage")));
+            this.ButtonItemCopyTo.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_buttonitemcopyto";
             this.ButtonItemCopyTo.LinksPersistInfo.AddRange(new DevExpress.XtraBars.LinkPersistInfo[] {
             new DevExpress.XtraBars.LinkPersistInfo(this.ButtonItemDocuments),
             new DevExpress.XtraBars.LinkPersistInfo(this.ButtonItemMusic),
@@ -444,7 +443,7 @@ namespace DevExpress.XtraGrid.Demos {
             // 
             this.ButtonItemRename.Caption = "Rename";
             this.ButtonItemRename.Id = 46;
-            this.ButtonItemRename.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("ButtonItemRename.ImageOptions.SvgImage")));
+            this.ButtonItemRename.ImageOptions.ImageUri.Uri = "dashboards/renamedatasource";
             this.ButtonItemRename.Name = "ButtonItemRename";
             this.ButtonItemRename.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.Large;
             // 
@@ -452,7 +451,7 @@ namespace DevExpress.XtraGrid.Demos {
             // 
             this.ButtonItemNewFolder.Caption = "New folder";
             this.ButtonItemNewFolder.Id = 47;
-            this.ButtonItemNewFolder.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("ButtonItemNewFolder.ImageOptions.SvgImage")));
+            this.ButtonItemNewFolder.ImageOptions.ImageUri.Uri = "dashboards/open";
             this.ButtonItemNewFolder.Name = "ButtonItemNewFolder";
             this.ButtonItemNewFolder.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithText;
             // 
@@ -460,7 +459,7 @@ namespace DevExpress.XtraGrid.Demos {
             // 
             this.ButtonItemNewItem.Caption = "New item";
             this.ButtonItemNewItem.Id = 48;
-            this.ButtonItemNewItem.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("ButtonItemNewItem.ImageOptions.SvgImage")));
+            this.ButtonItemNewItem.ImageOptions.ImageUri.Uri = "dashboards/new";
             this.ButtonItemNewItem.LinksPersistInfo.AddRange(new DevExpress.XtraBars.LinkPersistInfo[] {
             new DevExpress.XtraBars.LinkPersistInfo(this.ButtonItemNewFolder),
             new DevExpress.XtraBars.LinkPersistInfo(this.ButtonItemNewShortcut),
@@ -519,7 +518,7 @@ namespace DevExpress.XtraGrid.Demos {
             // 
             this.ButtonItemEdit.Caption = "Edit";
             this.ButtonItemEdit.Id = 52;
-            this.ButtonItemEdit.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("ButtonItemEdit.ImageOptions.SvgImage")));
+            this.ButtonItemEdit.ImageOptions.ImageUri.Uri = "xaf/action_edit";
             this.ButtonItemEdit.Name = "ButtonItemEdit";
             this.ButtonItemEdit.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithText;
             // 
@@ -527,7 +526,7 @@ namespace DevExpress.XtraGrid.Demos {
             // 
             this.ButtonItemSelectAll.Caption = "Select all";
             this.ButtonItemSelectAll.Id = 54;
-            this.ButtonItemSelectAll.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("ButtonItemSelectAll.ImageOptions.SvgImage")));
+            this.ButtonItemSelectAll.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_buttonitemselectall";
             this.ButtonItemSelectAll.Name = "ButtonItemSelectAll";
             this.ButtonItemSelectAll.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithText;
             this.ButtonItemSelectAll.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.OnSelectAllItemClick);
@@ -536,7 +535,7 @@ namespace DevExpress.XtraGrid.Demos {
             // 
             this.btnSelectNone.Caption = "Select none";
             this.btnSelectNone.Id = 55;
-            this.btnSelectNone.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("btnSelectNone.ImageOptions.SvgImage")));
+            this.btnSelectNone.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_btnselectnone";
             this.btnSelectNone.Name = "btnSelectNone";
             this.btnSelectNone.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithText;
             this.btnSelectNone.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.OnSelectNoneItemClick);
@@ -545,7 +544,7 @@ namespace DevExpress.XtraGrid.Demos {
             // 
             this.ButtonItemInvertSelection.Caption = "Invert selection";
             this.ButtonItemInvertSelection.Id = 56;
-            this.ButtonItemInvertSelection.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("ButtonItemInvertSelection.ImageOptions.SvgImage")));
+            this.ButtonItemInvertSelection.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_buttoniteminvertselection";
             this.ButtonItemInvertSelection.Name = "ButtonItemInvertSelection";
             this.ButtonItemInvertSelection.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithText;
             this.ButtonItemInvertSelection.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.OnInvertSelectionItemClick);
@@ -563,7 +562,7 @@ namespace DevExpress.XtraGrid.Demos {
             this.ButtonItemDelete.Caption = "Delete";
             this.ButtonItemDelete.DropDownControl = this.PopupMenuDeleteButton;
             this.ButtonItemDelete.Id = 99;
-            this.ButtonItemDelete.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("ButtonItemDelete.ImageOptions.SvgImage")));
+            this.ButtonItemDelete.ImageOptions.ImageUri.Uri = "xaf/action_delete";
             this.ButtonItemDelete.Name = "ButtonItemDelete";
             this.ButtonItemDelete.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.Large;
             // 
@@ -598,7 +597,7 @@ namespace DevExpress.XtraGrid.Demos {
             this.btnOpen.Caption = "Open";
             this.btnOpen.Enabled = false;
             this.btnOpen.Id = 134;
-            this.btnOpen.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("btnOpen.ImageOptions.SvgImage")));
+            this.btnOpen.ImageOptions.ImageUri.Uri = "scheduling/open2";
             this.btnOpen.Name = "btnOpen";
             this.btnOpen.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithText;
             this.btnOpen.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.OnOpenItemClick);
@@ -625,26 +624,26 @@ namespace DevExpress.XtraGrid.Demos {
             this.rgbiViewStyle.Gallery.DrawImageBackground = false;
             galleryItemGroup1.Caption = "ViewStyleGroup";
             galleryItem1.Caption = "Extra large view";
-            galleryItem1.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("resource.SvgImage")));
+            galleryItem1.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_galleryitem1";
             galleryItem1.Tag = 1;
             galleryItem2.Caption = "Large icons";
             galleryItem2.Checked = true;
-            galleryItem2.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("resource.SvgImage1")));
+            galleryItem2.ImageOptions.ImageUri.Uri = "windemoicons/windemo_document4";
             galleryItem2.Tag = 2;
             galleryItem3.Caption = "Medium icons";
-            galleryItem3.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("resource.SvgImage2")));
+            galleryItem3.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_galleryitem3";
             galleryItem3.Tag = 3;
             galleryItem4.Caption = "Small icons";
-            galleryItem4.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("resource.SvgImage3")));
+            galleryItem4.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_galleryitem4";
             galleryItem4.Tag = 4;
             galleryItem5.Caption = "List";
-            galleryItem5.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("resource.SvgImage4")));
+            galleryItem5.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_galleryitem5";
             galleryItem5.Tag = 6;
             galleryItem6.Caption = "Tiles";
-            galleryItem6.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("resource.SvgImage5")));
+            galleryItem6.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_galleryitem6";
             galleryItem6.Tag = 5;
             galleryItem7.Caption = "Content";
-            galleryItem7.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("resource.SvgImage6")));
+            galleryItem7.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_galleryitem7";
             galleryItem7.Tag = 7;
             galleryItemGroup1.Items.AddRange(new DevExpress.XtraBars.Ribbon.GalleryItem[] {
             galleryItem1,
@@ -947,7 +946,7 @@ namespace DevExpress.XtraGrid.Demos {
             this.btnUpTo.AutoSizeMode = DevExpress.XtraEditors.LabelAutoSizeMode.None;
             this.btnUpTo.BorderStyle = DevExpress.XtraEditors.Controls.BorderStyles.NoBorder;
             this.navigationPanel.SetColumn(this.btnUpTo, 3);
-            this.btnUpTo.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("btnUpTo.ImageOptions.SvgImage")));
+            this.btnUpTo.ImageOptions.ImageUri.Uri = "windemoicons/windemo_btnupto";
             this.btnUpTo.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.btnUpTo.Location = new System.Drawing.Point(79, 8);
             this.btnUpTo.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
@@ -970,7 +969,7 @@ namespace DevExpress.XtraGrid.Demos {
             this.btnNavigationHistory.AutoSizeMode = DevExpress.XtraEditors.LabelAutoSizeMode.None;
             this.btnNavigationHistory.BorderStyle = DevExpress.XtraEditors.Controls.BorderStyles.NoBorder;
             this.navigationPanel.SetColumn(this.btnNavigationHistory, 2);
-            this.btnNavigationHistory.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("btnNavigationHistory.ImageOptions.SvgImage")));
+            this.btnNavigationHistory.ImageOptions.ImageUri.Uri = "icon%20builder/actions_arrow3down";
             this.btnNavigationHistory.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.btnNavigationHistory.Location = new System.Drawing.Point(55, 8);
             this.btnNavigationHistory.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
@@ -1030,7 +1029,7 @@ namespace DevExpress.XtraGrid.Demos {
             this.editSearch.Margin = new System.Windows.Forms.Padding(0, 6, 0, 6);
             this.editSearch.MenuManager = this.RibbonControl;
             this.editSearch.Name = "editSearch";
-            editorButtonImageOptions3.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("editorButtonImageOptions3.SvgImage")));
+            editorButtonImageOptions3.ImageUri.Uri = "icon%20builder/actions_zoom";
             editorButtonImageOptions3.SvgImageSize = new System.Drawing.Size(16, 16);
             this.editSearch.Properties.Buttons.AddRange(new DevExpress.XtraEditors.Controls.EditorButton[] {
             new DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Glyph, "", -1, true, true, false, editorButtonImageOptions3, new DevExpress.Utils.KeyShortcut(System.Windows.Forms.Keys.None), serializableAppearanceObject9, serializableAppearanceObject10, serializableAppearanceObject11, serializableAppearanceObject12, "", null, null, DevExpress.Utils.ToolTipAnchor.Default)});
@@ -1052,7 +1051,7 @@ namespace DevExpress.XtraGrid.Demos {
             this.btnForward.AutoSizeMode = DevExpress.XtraEditors.LabelAutoSizeMode.None;
             this.btnForward.BorderStyle = DevExpress.XtraEditors.Controls.BorderStyles.NoBorder;
             this.navigationPanel.SetColumn(this.btnForward, 1);
-            this.btnForward.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("btnForward.ImageOptions.SvgImage")));
+            this.btnForward.ImageOptions.ImageUri.Uri = "icon%20builder/actions_arrow4right";
             this.btnForward.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.btnForward.Location = new System.Drawing.Point(31, 8);
             this.btnForward.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);
@@ -1075,7 +1074,7 @@ namespace DevExpress.XtraGrid.Demos {
             this.btnBack.AutoSizeMode = DevExpress.XtraEditors.LabelAutoSizeMode.None;
             this.btnBack.BorderStyle = DevExpress.XtraEditors.Controls.BorderStyles.NoBorder;
             this.navigationPanel.SetColumn(this.btnBack, 0);
-            this.btnBack.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("btnBack.ImageOptions.SvgImage")));
+            this.btnBack.ImageOptions.ImageUri.Uri = "icon%20builder/actions_arrow4left";
             this.btnBack.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.btnBack.Location = new System.Drawing.Point(7, 8);
             this.btnBack.Margin = new System.Windows.Forms.Padding(2, 0, 2, 0);

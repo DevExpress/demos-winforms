@@ -1,0 +1,431 @@
+﻿@namespace DevExpress.AI.Demos
+@using System.Globalization
+@using System.Text.Json
+@using System.Threading.Tasks
+@using DevExpress.AI.Demos.Agents.AGUIServerTools
+@using DevExpress.AI.Demos.Models
+@using DevExpress.AIIntegration.Blazor.Chat
+@using DevExpress.Blazor
+@using Microsoft.AspNetCore.Components.Web
+@using Microsoft.Extensions.AI
+
+@foreach(var deletedOrder in GetToolResults<DeletedOrderResult>(AGUIServerToolsFunctions.DeleteOrderToolName)) {
+    var order = deletedOrder.Order;
+    <section class="dx-orders-template">
+        <div class="dx-orders-template-header d-flex align-items-center p-3 gap-1 justify-content-start">
+            <span class="dx-orders-template-icon">@AGUISharedIcons.Delete</span>
+            <div class="dx-orders-template-title">@deletedOrder.Message</div>
+        </div>
+        @if(order != null) {
+            <div class="p-3 d-flex flex-column gap-3">
+                <div class="dx-order-summary d-flex">
+                    <AGUIServerToolsOrderSummaryEntry Label="Customer">
+                        @order.Customer
+                    </AGUIServerToolsOrderSummaryEntry>
+                    <AGUIServerToolsOrderSummaryEntry Label="Status">
+                        <div class="@GetStatusClass(order.Status)">@order.Status</div>
+                    </AGUIServerToolsOrderSummaryEntry>
+                    <AGUIServerToolsOrderSummaryEntry Label="Priority">
+                        <div class="dx-priority-badge d-inline-flex align-items-center mw-100 overflow-hidden">
+                            <div class="@GetPriorityClass(order.Priority)"></div>
+                            <div class="dx-priority-text">
+                                @order.Priority
+                            </div>
+                        </div>
+                    </AGUIServerToolsOrderSummaryEntry>
+                    <AGUIServerToolsOrderSummaryEntry Label="Total">
+                        @AGUISharedTemplateHelper.FormatCurrency(order.Total)
+                    </AGUIServerToolsOrderSummaryEntry>
+                </div>
+            </div>
+        }
+    </section>
+}
+
+@foreach(var orders in GetToolResults<IReadOnlyList<OrderSummary>>(AGUIServerToolsFunctions.GetOrdersToolName)) {
+    <section class="dx-orders-template overflow-hidden border-0">
+        <DxGrid Data="@orders"
+                GridlinesVisible="Gridlines.Outside | Gridlines.Horizontal"
+                CssClass="dx-orders-grid"
+                AllowSort="true"
+                HighlightRowOnHover="true"
+                VirtualScrollingEnabled="true"
+                VirtualScrollingMode="GridVirtualScrollingMode.Rows"
+                TextWrapEnabled="false"
+                SkeletonRowsEnabled="true"
+                DataItemDeleting="OnDataItemDeletingAsync"
+                ColumnResizeMode="GridColumnResizeMode.ColumnsContainer">
+            <Columns>
+                <DxGridDataColumn FieldName="@nameof(OrderSummary.OrderId)"
+                                  Caption="Order"
+                                  Width="14%">
+                    <CellDisplayTemplate>
+                        @{
+                            var order = (OrderSummary)context.DataItem;
+                        }
+                        <a class="dx-order-link"
+                           href="#"
+                           @onclick:preventDefault="true"
+                           @onclick="() => SelectOrderAsync(order.OrderId)">
+                            @order.OrderId
+                        </a>
+                    </CellDisplayTemplate>
+                </DxGridDataColumn>
+                <DxGridDataColumn FieldName="@nameof(OrderSummary.Customer)"
+                                  Caption="Customer"
+                                  Width="27%" />
+                <DxGridDataColumn FieldName="@nameof(OrderSummary.Status)"
+                                  Caption="Status"
+                                  Width="17%">
+                    <CellDisplayTemplate>
+                        @{
+                            var order = (OrderSummary)context.DataItem;
+                        }
+                        <div class="@GetStatusClass(order.Status)">@order.Status</div>
+                    </CellDisplayTemplate>
+                </DxGridDataColumn>
+                <DxGridDataColumn FieldName="@nameof(OrderSummary.OrderDate)"
+                                  Caption="Order Date"
+                                  Width="15%">
+                    <CellDisplayTemplate>
+                        @{
+                            var order = (OrderSummary)context.DataItem;
+                        }
+                        @FormatDate(order.OrderDate)
+                    </CellDisplayTemplate>
+                </DxGridDataColumn>
+                <DxGridDataColumn FieldName="@nameof(OrderSummary.Total)"
+                                  Caption="Total"
+                                  Width="22%"
+                                  DisplayFormat="C"
+                                  CaptionAlignment="GridTextAlignment.Right" />
+                <DxGridCommandColumn NewButtonVisible="false"
+                                     EditButtonVisible="false" />
+            </Columns>
+            <TotalSummary>
+                <DxGridSummaryItem SummaryType="GridSummaryItemType.Count"
+                                   FieldName="@nameof(OrderSummary.OrderId)" />
+                <DxGridSummaryItem SummaryType="GridSummaryItemType.Sum"
+                                   FieldName="@nameof(OrderSummary.Total)"
+                                   ValueDisplayFormat="C" />
+            </TotalSummary>
+        </DxGrid>
+    </section>
+}
+
+@foreach(var order in GetToolResults<OrderDetails>(AGUIServerToolsFunctions.GetOrderDetailsToolName)) {
+    <section class="dx-orders-template overflow-hidden">
+        <div class="p-3 d-flex flex-column gap-3">
+            <div class="dx-order-summary d-flex">
+                <AGUIServerToolsOrderSummaryEntry Label="Order">
+                    @order.OrderId
+                </AGUIServerToolsOrderSummaryEntry>
+                <AGUIServerToolsOrderSummaryEntry Label="Customer">
+                    @order.Customer
+                </AGUIServerToolsOrderSummaryEntry>
+                <AGUIServerToolsOrderSummaryEntry Label="Status">
+                    <div class="@GetStatusClass(order.Status)">@order.Status</div>
+                </AGUIServerToolsOrderSummaryEntry>
+                <AGUIServerToolsOrderSummaryEntry Label="Order Date">
+                    @FormatDate(order.OrderDate)
+                </AGUIServerToolsOrderSummaryEntry>
+            </div>
+
+            <DxGrid Data="@order.Lines"
+                    CssClass="dx-order-lines-grid"
+                    AllowSort="false">
+                <Columns>
+                    <DxGridDataColumn FieldName="@nameof(OrderLine.ProductId)"
+                                      Caption="Product ID"
+                                      Width="20%" />
+                    <DxGridDataColumn FieldName="@nameof(OrderLine.Product)"
+                                      Caption="Product"
+                                      Width="20%" />
+                    <DxGridDataColumn FieldName="@nameof(OrderLine.Quantity)"
+                                      Caption="Quantity"
+                                      Width="20%" />
+                    <DxGridDataColumn FieldName="@nameof(OrderLine.UnitPrice)"
+                                      Caption="Unit Price"
+                                      DisplayFormat="C"
+                                      Width="20%" />
+                    <DxGridDataColumn FieldName="@nameof(OrderLine.Amount)"
+                                      Caption="Amount"
+                                      DisplayFormat="C"
+                                      Width="20%" />
+                </Columns>
+                <TotalSummary>
+                    <DxGridSummaryItem SummaryType="GridSummaryItemType.Sum"
+                                       FieldName="@nameof(OrderLine.Amount)"
+                                       ValueDisplayFormat="C" />
+                </TotalSummary>
+            </DxGrid>
+        </div>
+    </section>
+}
+
+@{
+    var text = AGUISharedTemplateHelper.GetText(Message);
+}
+@if(!string.IsNullOrEmpty(text)) {
+    <div class="dx-message-text">@AGUISharedTemplateHelper.ToHtml(text)</div>
+} else if(Message.FunctionCalls.Any(AGUIServerToolsModule.IsOrderNotFoundResult)) {
+    <div class="dx-message-text">No such order could be found.</div>
+}
+
+<style>
+    .dx-orders-template {
+        margin: 2px 0 8px;
+        border: 1px solid var(--dxds-color-border-subtle, var(--bs-border-color));
+        border-radius: 8px;
+        background: var(--dxds-color-bg, var(--bs-body-bg));
+    }
+
+    .dx-orders-template-header {
+        border-bottom: 1px solid var(--dxds-color-border-subtle, var(--bs-border-color));
+    }
+
+    .dx-orders-template-title {
+        font-size: var(--dxds-font-size-title-sm, 16px);
+        line-height: var(--dxds-line-height-title-sm, 24px);
+        font-weight: var(--dxds-font-weight-title-default, 700);
+    }
+
+    .dx-orders-grid {
+        --dxbl-grid-border-radius: 8px;
+        max-height: 244px;
+    }
+
+    /* The backdrop shades only the chat control's web content, not the panels around it. Hide the backdrop of the delete confirmation. */
+    .dxbl-modal:has(.dxbl-grid-confirm-dialog-buttons) {
+        --dxbl-popup-back-bg: transparent;
+    }
+
+    .dx-orders-grid :is(td, th),
+    .dx-order-lines-grid :is(td, th) {
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+
+    .dx-order-link {
+        cursor: pointer;
+        color: var(--dxds-color-content-primary, rgba(var(--bs-link-color-rgb),var(--bs-link-opacity,1)));
+        font-weight: var(--dxds-font-weight-base-strong, 700);
+        text-decoration: underline;
+        text-underline-offset: 2px;
+    }
+
+    .dx-order-link:hover {
+        color: var(--dxds-color-content-primary-hovered, rgba(var(--bs-link-hover-color-rgb),var(--bs-link-opacity,1)));
+    }
+
+    .dx-status-badge,
+    .dx-priority-badge {
+        min-height: 18px;
+        padding: 3px 7px;
+        border: 1px solid;
+        border-radius: 8px;
+        font-size: var(--dxds-font-size-caption-md, 12px);
+        font-weight: var(--dxds-font-weight-caption-strong, 700);
+        line-height: var(--dxds-line-height-caption-md, 16px);
+        text-overflow: ellipsis;
+        white-space: nowrap;
+    }
+
+    .dx-priority-badge {
+        gap: 6px;
+        border: 1px solid var(--dxds-color-border, var(--bs-border-color));
+    }
+
+    .dx-priority-indicator {
+        width: 6px;
+        height: 6px;
+        border-radius: 50%;
+        background: var(--dxds-primary-100, var(--bs-primary));
+    }
+
+    .dx-status-hold {
+        background: var(--dxds-color-bg-warning-subtler, var(--bs-warning-bg-subtle));
+        color: var(--dxds-color-content-warning, var(--bs-warning-text-emphasis));
+        border-color: var(--dxds-color-border-warning, var(--bs-warning-border-subtle));
+    }
+
+    .dx-status-processing {
+        background: var(--dxds-color-bg-low, var(--bs-gray-100));
+        color: var(--dxds-color-content-subtle, var(--bs-gray-700));
+        border-color: var(--dxds-color-border, var(--bs-border-color));
+    }
+
+    .dx-status-ready {
+        background: var(--dxds-color-bg-primary-subtler, var(--bs-primary-bg-subtle));
+        color: var(--dxds-color-content-primary, var(--bs-primary));
+        border-color: var(--dxds-color-border-primary, var(--bs-primary-border-subtle));
+    }
+
+    .dx-status-shipped {
+        background: var(--dxds-color-bg-success-subtler, var(--bs-success-bg-subtle));
+        color: var(--dxds-color-content-success, var(--bs-success-text-emphasis));
+        border-color: var(--dxds-color-border-success, var(--bs-success-border-subtle));
+    }
+
+    .dx-priority-priority {
+        background: var(--dxds-color-content-primary, var(--bs-primary));
+    }
+
+    .dx-priority-standard,
+    .dx-priority-review {
+        background: var(--dxds-color-content-gray, var(--bs-gray-700));
+    }
+
+    .dx-priority-expedited {
+        background: var(--dxds-color-content-warning, var(--bs-warning));
+    }
+
+    .dx-order-summary {
+        gap: 14px;
+    }
+
+    .dx-order-summary-entry {
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+    }
+
+    .dx-order-summary-entry:not(:last-child) {
+        border-right: 1px solid var(--dxds-color-border-subtle, var(--bs-border-color));
+    }
+
+    .dx-order-summary-wording {
+        min-width: 0;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        white-space: nowrap;
+        font-size: 14px;
+        color: var(--dxds-color-content-subtle);
+    }
+
+    .dx-order-summary-value {
+        color: var(--dxds-color-content);
+        font-weight: var(--dxds-font-weight-base-strong, 700);
+        font-size: var(--dxds-font-size-base-md, 14px);
+        line-height: var(--dxds-line-height-base-md, 20px);
+        margin-right: 3px;
+        display: flex;
+        align-items: center;
+        gap: 4px;
+    }
+
+    .dx-message-text p {
+        margin: 0;
+    }
+
+    @@media (max-width: 700px) {
+        .dx-orders-template {
+            width: 100%;
+        }
+
+        .dx-orders-template-header {
+            padding: 7px 8px;
+        }
+
+        .dx-orders-template-title {
+            font-size: 13px;
+        }
+
+        .dx-orders-grid,
+        .dx-order-lines-grid {
+            font-size: 12px;
+        }
+
+        .dx-status-badge,
+        .dx-priority-badge {
+            min-height: 16px;
+            padding: 2px 4px;
+            font-size: 10px;
+        }
+
+        .dx-order-summary {
+            gap: 4px;
+            padding: 8px;
+            font-size: 11px;
+        }
+    }
+</style>
+
+@code {
+    [Parameter] public BlazorChatMessage Message { get; set; } = default!;
+    [Parameter] public Func<string, Task> ShowOrderDetailsAsync { get; set; } = default!;
+    [Parameter] public Func<OrderSummary, Task> DeleteOrderAsync { get; set; } = default!;
+
+    static readonly JsonSerializerOptions JsonOptions = new JsonSerializerOptions(JsonSerializerDefaults.Web);
+
+    // Order tools return JSON. Read the results of the specified tool from the message's function calls.
+    IEnumerable<T> GetToolResults<T>(string toolName) where T : class {
+        foreach(var functionCall in Message.FunctionCalls) {
+            if(functionCall.Request?.Name != toolName)
+                continue;
+            var value = ReadToolResult<T>(functionCall.Result);
+            if(value != null)
+                yield return value;
+        }
+    }
+
+    static T ReadToolResult<T>(FunctionResultContent result) where T : class {
+        var json = result?.Result as string;
+        if(string.IsNullOrWhiteSpace(json))
+            return null;
+        try {
+            return JsonSerializer.Deserialize<T>(json, JsonOptions);
+        } catch(JsonException) {
+            return null;
+        }
+    }
+
+    async Task SelectOrderAsync(string orderId) {
+        if(ShowOrderDetailsAsync != null)
+            await ShowOrderDetailsAsync(orderId);
+    }
+
+    async Task OnDataItemDeletingAsync(GridDataItemDeletingEventArgs args) {
+        var order = (OrderSummary)args.DataItem;
+        if(DeleteOrderAsync != null)
+            await DeleteOrderAsync(order);
+    }
+
+    static string FormatDate(DateOnly date) => date.ToString("MM/dd/yyyy", CultureInfo.InvariantCulture);
+
+    static string GetStatusClass(string status) {
+        string suffix;
+        switch(status.ToLowerInvariant()) {
+            case "shipped":
+                suffix = "shipped";
+                break;
+            case "ready to ship":
+                suffix = "ready";
+                break;
+            case "on hold":
+                suffix = "hold";
+                break;
+            default:
+                suffix = "processing";
+                break;
+        }
+        return $"dx-status-badge d-inline-flex align-items-center mw-100 overflow-hidden dx-status-{suffix}";
+    }
+
+    static string GetPriorityClass(string priority) {
+        string suffix;
+        switch(priority.ToLowerInvariant()) {
+            case "priority":
+            case "expedited":
+            case "review":
+                suffix = priority.ToLowerInvariant();
+                break;
+            default:
+                suffix = "standard";
+                break;
+        }
+        return $"dx-priority-indicator dx-priority-{suffix}";
+    }
+}

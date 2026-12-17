@@ -233,12 +233,12 @@ namespace DevExpress.XtraGrid.Demos {
             // 
             // svgImageCollection1
             // 
-            this.svgImageCollection1.Add("Discount", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Discount"))));
-            this.svgImageCollection1.Add("Sales", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Sales"))));
-            this.svgImageCollection1.Add("UnitPrice", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.UnitPrice"))));
-            this.svgImageCollection1.Add("Product", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Product"))));
-            this.svgImageCollection1.Add("Quantity", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Quantity"))));
-            this.svgImageCollection1.Add("order_id", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.order_id"))));
+            this.svgImageCollection1.Add("Discount", "icon%20builder/shopping_percent");
+            this.svgImageCollection1.Add("Sales", "icon%20builder/shopping_shoppingcart");
+            this.svgImageCollection1.Add("UnitPrice", "dashboards/currency");
+            this.svgImageCollection1.Add("Product", "icon%20builder/shopping_box");
+            this.svgImageCollection1.Add("Quantity", "icon%20builder/shopping_shoppingbasket");
+            this.svgImageCollection1.Add("order_id", "windemoicons/windemo_order_id");
             // 
             // StyleConditions
             // 

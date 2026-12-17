@@ -280,14 +280,14 @@
             // 
             this.bbiSave.Caption = "Save";
             this.bbiSave.Id = 8;
-            this.bbiSave.ImageOptions.SvgImage = global::DevExpress.MVVM.Demos.Properties.Resources.Save;
+            this.bbiSave.ImageOptions.ImageUri.Uri = "outlook%20inspired/save";
             this.bbiSave.Name = "bbiSave";
             // 
             // bbiReset
             // 
             this.bbiReset.Caption = "Reset Changes";
             this.bbiReset.Id = 11;
-            this.bbiReset.ImageOptions.SvgImage = global::DevExpress.MVVM.Demos.Properties.Resources.ResetView;
+            this.bbiReset.ImageOptions.ImageUri.Uri = "windemoicons/mvvmmaindemo/mvvmmaindemo_resetview";
             this.bbiReset.Name = "bbiReset";
             // 
             // ribbonControl1

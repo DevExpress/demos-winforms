@@ -17,12 +17,17 @@ namespace DevExpress.ApplicationUI.Demos {
             AddDocument();
             AddDocument();
         }
+        static readonly string[] documentImageUris = {
+            "windemoicons/windemo_document4",
+            "icon%20builder/security_lock",
+            "windemoicons/windemo_contactus",
+            "windemoicons/windemo_document2"
+        };
         int i = 0;
         void AddDocument() {
             XtraUserControl child = new XtraUserControl();
             DocumentSettings settings = new DocumentSettings();
             settings.Caption = "Document" + (i++).ToString();
-            settings.Image = svgImageCollection1.GetImage(i % (svgImageCollection1.Count - 1));
             DocumentSettings.Attach(child, settings);
             child.Padding = new Padding(16);
             LabelControl label = new LabelControl();
@@ -30,7 +35,8 @@ namespace DevExpress.ApplicationUI.Demos {
             label.AutoSizeMode = LabelAutoSizeMode.Vertical;
             label.Parent = child;
             label.Dock = DockStyle.Fill;
-            tabbedView.AddDocument(child);
+            var document = tabbedView.AddDocument(child);
+            document.ImageOptions.ImageUri.Uri = documentImageUris[i % documentImageUris.Length];
         }
     }
 }

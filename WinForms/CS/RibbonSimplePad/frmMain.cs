@@ -27,6 +27,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
         public static string FileNames = "RibbonMRUFiles.ini";
         public static string FolderNames = "RibbonMRUFolders.ini";
         public frmMain() {
+            DevExpress.DXperience.Demos.MainFormHelper.SetIconSetBySkin();
             InitializeComponent();
             CreateColorPopup(popupControlContainer1);
             InitSkinGallery();
@@ -76,7 +77,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
                     wnMessage = new RibbonMessageArgs();
                     wnMessage.Caption = "What's New";
                     wnMessage.Text = "Explore new WinForms-related features that we introduced in our recent major update.";
-                    wnMessage.ImageOptions.SvgImage = siModified.ImageOptions.SvgImage;
+                    wnMessage.ImageOptions.ImageUri.Uri = siModified.ImageOptions.ImageUri.Uri;
                     wnMessage.Buttons = new DialogResult[] { DialogResult.OK };
                     wnMessage.Showing += delegate (object sender, RibbonMessageShowingArgs e) {
                         BarButtonItem button = e?.Buttons[DialogResult.OK];
@@ -95,7 +96,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
                     docMessage = new RibbonMessageArgs();
                     docMessage.Text = "Want to know how to display alerts within the Ribbon Message Bar?";
                     docMessage.Icon = MessageBoxIcon.Question;
-                    docMessage.ImageOptions.SvgImage = recentPinItem2.ImageOptions.ItemNormal.SvgImage;
+                    docMessage.ImageOptions.ImageUri.Uri = recentPinItem2.ImageOptions.ItemNormal.ImageUri.Uri;
                     docMessage.Buttons = new DialogResult[] { DialogResult.Yes, DialogResult.No };
                     docMessage.Showing += delegate (object sender, RibbonMessageShowingArgs e) {
                         Ribbon.Messages[docMessage].ShowCloseItem = false;
@@ -170,9 +171,9 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             else
                 pad.DocName = DocumentName;
             pad.MdiParent = this;
-            pad.Closed += new EventHandler(Pad_Closed);
-            pad.ShowPopupMenu += new EventHandler(Pad_ShowPopupMenu);
-            pad.ShowMiniToolbar += new EventHandler(pad_ShowMiniToolbar);
+            pad.FormClosed += Pad_Closed;
+            pad.ShowPopupMenu += Pad_ShowPopupMenu;
+            pad.ShowMiniToolbar += pad_ShowMiniToolbar;
             pad.Show();
             InitNewDocument(pad.RTBMain);
         }
@@ -183,7 +184,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             ShowSelectionMiniToolbar();
         }
 
-        void Pad_Closed(object sender, EventArgs e) {
+        void Pad_Closed(object sender, FormClosedEventArgs e) {
             CloseFind();
         }
         void Pad_ShowPopupMenu(object sender, EventArgs e) {
@@ -1321,10 +1322,10 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
         GalleryDropDown CreateOrientationGallery() {
             GalleryDropDown res = CreateListBoxGallery();
             GalleryItem portraitItem = new GalleryItem();
-            portraitItem.ImageOptions.SvgImage = global::DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.PageOrientationPortrait1;
+            portraitItem.ImageOptions.ImageUri.Uri = "spreadsheet/portrait";
             portraitItem.Caption = "Portrait Orientation";
             GalleryItem landscapeItem = new GalleryItem();
-            landscapeItem.ImageOptions.SvgImage = global::DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.PageOrientationLandscape1;
+            landscapeItem.ImageOptions.ImageUri.Uri = "spreadsheet/landscape";
             landscapeItem.Caption = "Landscape Orientation";
             res.Gallery.Groups[0].Items.Add(portraitItem);
             res.Gallery.Groups[0].Items.Add(landscapeItem);
@@ -1335,22 +1336,22 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
         GalleryDropDown CreateMarginsGallery() {
             GalleryDropDown res = CreateListBoxGallery();
             GalleryItem normal = new GalleryItem();
-            normal.ImageOptions.SvgImage = global::DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.PageMarginsNormal1;
+            normal.ImageOptions.ImageUri.Uri = "richedit/pagemarginsnormal";
             normal.Caption = "Normal";
             normal.Description = "Top:\t25 mm\tBottom:\t25 mm\nLeft:\t25 mm\tRight:\t25 mm";
             normal.Tag = new Padding(25, 25, 25, 25);
             GalleryItem narrow = new GalleryItem();
-            narrow.ImageOptions.SvgImage = Properties.Resources.PageMarginsNarrow1;
+            narrow.ImageOptions.ImageUri.Uri = "richedit/pagemarginsnarrow";
             narrow.Caption = "Narrow";
             narrow.Description = "Top:\t12 mm\tBottom:\t12 mm\nLeft:\t12 mm\tRight:\t12 mm";
             narrow.Tag = new Padding(12, 12, 12, 12);
             GalleryItem moderate = new GalleryItem();
-            moderate.ImageOptions.SvgImage = Properties.Resources.PageMarginsModerate1;
+            moderate.ImageOptions.ImageUri.Uri = "richedit/pagemarginsmoderate";
             moderate.Caption = "Moderate";
             moderate.Description = "Top:\t25 mm\tBottom:\t25 mm\nLeft:\t19 mm\tRight:\t19 mm";
             moderate.Tag = new Padding(19, 25, 19, 25);
             GalleryItem wide = new GalleryItem();
-            wide.ImageOptions.SvgImage = Properties.Resources.PageMarginsWide1;
+            wide.ImageOptions.ImageUri.Uri = "richedit/pagemarginswide";
             wide.Caption = "Wide";
             wide.Description = "Top:\t25 mm\tBottom:\t25 mm\nLeft:\t50 mm\tRight:\t50 mm";
             wide.Tag = new Padding(50, 25, 50, 25);
@@ -1365,42 +1366,42 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
         GalleryDropDown CreatePageSizeGallery() {
             GalleryDropDown res = CreateListBoxGallery();
             GalleryItem letter = new GalleryItem();
-            letter.ImageOptions.SvgImage = Properties.Resources.PaperKind_Letter1;
+            letter.ImageOptions.ImageUri.Uri = "windemoicons/ribbonsimplepad/ribbonsimplepad_paperkind_letter";
             letter.Caption = "Letter";
             letter.Description = "215 mm x 279 mm";
             letter.Tag = DXPaperKind.Letter;
             GalleryItem tabloid = new GalleryItem();
-            tabloid.ImageOptions.SvgImage = Properties.Resources.PaperKind_Tabloid1;
+            tabloid.ImageOptions.ImageUri.Uri = "windemoicons/ribbonsimplepad/ribbonsimplepad_paperkind_a3";
             tabloid.Caption = "Tabloid";
             tabloid.Description = "279 mm x 431 mm";
             tabloid.Tag = DXPaperKind.Tabloid;
             GalleryItem legal = new GalleryItem();
-            legal.ImageOptions.SvgImage = Properties.Resources.PaperKind_Legal1;
+            legal.ImageOptions.ImageUri.Uri = "windemoicons/ribbonsimplepad/ribbonsimplepad_paperkind_a4";
             legal.Caption = "Legal";
             legal.Description = "215 mm x 355 mm";
             legal.Tag = DXPaperKind.Legal;
             GalleryItem executive = new GalleryItem();
-            executive.ImageOptions.SvgImage = Properties.Resources.PaperKind_Executive1;
+            executive.ImageOptions.ImageUri.Uri = "windemoicons/ribbonsimplepad/ribbonsimplepad_paperkind_a5";
             executive.Caption = "Executive";
             executive.Description = "184 mm x 266 mm";
             executive.Tag = DXPaperKind.Executive;
             GalleryItem a3 = new GalleryItem();
-            a3.ImageOptions.SvgImage = Properties.Resources.PaperKind_A31;
+            a3.ImageOptions.ImageUri.Uri = "windemoicons/ribbonsimplepad/ribbonsimplepad_paperkind_a3";
             a3.Caption = "A3";
             a3.Description = "296 mm x 420 mm";
             a3.Tag = DXPaperKind.A3;
             GalleryItem a4 = new GalleryItem();
-            a4.ImageOptions.SvgImage = Properties.Resources.PaperKind_A41;
+            a4.ImageOptions.ImageUri.Uri = "windemoicons/ribbonsimplepad/ribbonsimplepad_paperkind_a4";
             a4.Caption = "A4";
             a4.Description = "210 mm x 296 mm";
             a4.Tag = DXPaperKind.A4;
             GalleryItem a5 = new GalleryItem();
-            a5.ImageOptions.SvgImage = Properties.Resources.PaperKind_A51;
+            a5.ImageOptions.ImageUri.Uri = "windemoicons/ribbonsimplepad/ribbonsimplepad_paperkind_a5";
             a5.Caption = "A5";
             a5.Description = "148 mm x 210 mm";
             a5.Tag = DXPaperKind.A5;
             GalleryItem a6 = new GalleryItem();
-            a6.ImageOptions.SvgImage = Properties.Resources.PaperKind_A61;
+            a6.ImageOptions.ImageUri.Uri = "windemoicons/ribbonsimplepad/ribbonsimplepad_paperkind_a6";
             a6.Caption = "A6";
             a6.Description = "105 mm x 148 mm";
             a6.Tag = DXPaperKind.A6;
@@ -1419,12 +1420,12 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
         GalleryDropDown CreateCollateGallery() {
             GalleryDropDown res = CreateListBoxGallery();
             GalleryItem collated = new GalleryItem();
-            collated.ImageOptions.SvgImage = global::DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.Page_;
+            collated.ImageOptions.ImageUri.Uri = "windemoicons/windemo_page_";
             collated.Caption = "Collated";
             collated.Description = "1,2,3   1,2,3  1,2,3";
             collated.Tag = true;
             GalleryItem uncollated = new GalleryItem();
-            uncollated.ImageOptions.SvgImage = global::DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.Page_;
+            uncollated.ImageOptions.ImageUri.Uri = "windemoicons/windemo_page_";
             uncollated.Caption = "Uncollated";
             uncollated.Description = "1,1,1  2,2,2  3,3,3";
             uncollated.Tag = false;
@@ -1437,12 +1438,12 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
         GalleryDropDown CreateDuplexGallery() {
             GalleryDropDown res = CreateListBoxGallery();
             GalleryItem oneSided = new GalleryItem();
-            oneSided.ImageOptions.SvgImage = global::DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.Page_;
+            oneSided.ImageOptions.ImageUri.Uri = "windemoicons/windemo_page_";
             oneSided.Caption = "Print One Sided";
             oneSided.Description = "Only print on one side of the page";
             oneSided.Tag = false;
             GalleryItem twoSided = new GalleryItem();
-            twoSided.ImageOptions.SvgImage = global::DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.Page_;
+            twoSided.ImageOptions.ImageUri.Uri = "windemoicons/windemo_page_";
             twoSided.Caption = "Manually Print on Both Sides";
             twoSided.Description = "Reload paper when prompted to print the second side";
             twoSided.Tag = false;
@@ -1465,7 +1466,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
             try {
                 foreach(var printerItem in printerItemContainer.Items) {
                     GalleryItem item = new GalleryItem();
-                    item.ImageOptions.SvgImage = this.printButton.ImageOptions.SvgImage;
+                    item.ImageOptions.ImageUri.Uri = this.printButton.ImageOptions.ImageUri.Uri;
                     item.Caption = printerItem.FullName;
                     res.Gallery.Groups[0].Items.Add(item);
                     if(printerItem.FullName == defaultPrinterName)
@@ -1516,14 +1517,14 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
         void UpdatePrintPageOrientation(GalleryItem item) {
             if(item == null) return;
             ddbOrientation.Text = item.Caption;
-            ddbOrientation.ImageOptions.SvgImage = item.ImageOptions.SvgImage;
+            ddbOrientation.ImageOptions.ImageUri.Uri = item.ImageOptions.ImageUri.Uri;
             if(ddbOrientation.DropDownControl != null) {
                 this.printControl2.PrintingSystem.PageSettings.Landscape = ((GalleryDropDown)ddbOrientation.DropDownControl).Gallery.Groups[0].Items[1].Checked;
             }
         }
         void UpdatePrintPageMargins(GalleryItem item) {
             if(item == null) return;
-            this.ddbMargins.ImageOptions.SvgImage = item.ImageOptions.SvgImage;
+            this.ddbMargins.ImageOptions.ImageUri.Uri = item.ImageOptions.ImageUri.Uri;
             this.ddbMargins.Text = item.Caption;
             this.ddbMargins.Tag = item.Tag;
             Padding p = (Padding)item.Tag;
@@ -1536,7 +1537,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
         }
         void UpdatePrintPageSize(GalleryItem item) {
             if(item == null) return;
-            this.ddbPaperSize.ImageOptions.SvgImage = item.ImageOptions.SvgImage;
+            this.ddbPaperSize.ImageOptions.ImageUri.Uri = item.ImageOptions.ImageUri.Uri;
             this.ddbPaperSize.Text = item.Caption;
             if(this.printControl2.PrintingSystem != null) {
                 this.printControl2.PrintingSystem.PageSettings.PaperKind = (DXPaperKind)item.Tag;
@@ -1544,14 +1545,14 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
         }
         void UpdatePrintPageCollate(GalleryItem item) {
             if(item == null) return;
-            this.ddbCollate.ImageOptions.SvgImage = item.ImageOptions.SvgImage;
+            this.ddbCollate.ImageOptions.ImageUri.Uri = item.ImageOptions.ImageUri.Uri;
             this.ddbCollate.Text = item.Caption;
             this.ddbCollate.Tag = item.Tag;
         }
         void UpdatePrintPagePrinters(GalleryItem item) {
             if(item == null) return;
             this.ddbPrinter.Text = item.Caption;
-            this.ddbPrinter.ImageOptions.SvgImage = item.ImageOptions.SvgImage;
+            this.ddbPrinter.ImageOptions.ImageUri.Uri = item.ImageOptions.ImageUri.Uri;
         }
         void zoomTrackBarControl1_EditValueChanged(object sender, EventArgs e) {
             if(updatedZoom) return;
@@ -1635,7 +1636,7 @@ namespace DevExpress.XtraBars.Demos.RibbonSimplePad {
         void UpdatePrintPageDuplex(GalleryItem item) {
             if(item == null) return;
             this.ddbDuplex.Text = item.Caption;
-            this.ddbDuplex.ImageOptions.SvgImage = item.ImageOptions.SvgImage;
+            this.ddbDuplex.ImageOptions.ImageUri.Uri = item.ImageOptions.ImageUri.Uri;
             this.ddbDuplex.Tag = item.Tag;
         }
         #endregion

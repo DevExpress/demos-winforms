@@ -45,38 +45,43 @@ Namespace DevExpress.XtraMap.Demos
             Me.DisableZoomOptions()
             Me.ChkShowMinimap.Enabled = False
         End Sub
+
+        Protected Overrides Sub OnLookAndFeelChanged()
+            MyBase.OnLookAndFeelChanged()
+            Me.ItemsDataAdapter?.Load()
+        End Sub
     End Class
 
     Public Class ClusterFactory
         Inherits DevExpress.XtraMap.DefaultClusterItemFactory
 
-        Private ReadOnly image As DevExpress.Utils.Svg.SvgImage
+        Private ReadOnly images As DevExpress.Utils.SvgImageCollection
 
         Public Sub New(ByVal svgImageCollection1 As DevExpress.Utils.SvgImageCollection)
-            Me.image = svgImageCollection1(0)
+            Me.images = svgImageCollection1
         End Sub
 
         Protected Overrides Function CreateItemInstance(ByVal objects As System.Collections.Generic.IList(Of DevExpress.XtraMap.MapItem)) As MapItem
             Dim dX As Integer = DevExpress.XtraMap.Demos.DemoUtils.DipToPixels(15)
             Dim dY As Integer = DevExpress.XtraMap.Demos.DemoUtils.DipToPixels(20)
-            Return New DevExpress.XtraMap.MapPushpin() With {.SvgImage = Me.image, .SvgImageSize = New System.Drawing.Size(32, 32), .TextOrigin =(New System.Drawing.Point(dX, dY))}
+            Return New DevExpress.XtraMap.MapPushpin() With {.SvgImage = Me.images(0), .SvgImageSize = New System.Drawing.Size(32, 32), .TextOrigin =(New System.Drawing.Point(dX, dY))}
         End Function
     End Class
 
     Public Class ItemFactory
         Inherits DevExpress.XtraMap.DefaultMapItemFactory
 
-        Private ReadOnly image As DevExpress.Utils.Svg.SvgImage
+        Private ReadOnly images As DevExpress.Utils.SvgImageCollection
 
         Public Sub New(ByVal svgImageCollection1 As DevExpress.Utils.SvgImageCollection)
-            Me.image = svgImageCollection1(0)
+            Me.images = svgImageCollection1
         End Sub
 
         Protected Overrides Sub InitializeItem(ByVal item As DevExpress.XtraMap.MapItem, ByVal obj As Object)
             MyBase.InitializeItem(item, obj)
             Dim pin As DevExpress.XtraMap.MapPushpin = TryCast(item, DevExpress.XtraMap.MapPushpin)
             If pin IsNot Nothing Then
-                pin.SvgImage = Me.image
+                pin.SvgImage = Me.images(0)
                 pin.SvgImageSize = New System.Drawing.Size(20, 20)
             End If
 

@@ -18,7 +18,6 @@
         /// the contents of this method with the code editor.
         /// </summary>
         private void InitializeComponent() {
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(HitInfo));
             this.label3 = new DevExpress.XtraEditors.LabelControl();
             this.label4 = new DevExpress.XtraEditors.LabelControl();
             this.label5 = new DevExpress.XtraEditors.LabelControl();
@@ -138,9 +137,9 @@
             this.navBarGroup2.Expanded = true;
             this.navBarGroup2.GroupCaptionUseImage = DevExpress.XtraNavBar.NavBarImage.Large;
             this.navBarGroup2.GroupStyle = DevExpress.XtraNavBar.NavBarGroupStyle.SmallIconsList;
+            this.navBarGroup2.ImageOptions.ImageUri.Uri = "icon%20builder/security_personalid";
             this.navBarGroup2.ImageOptions.LargeImageSize = new System.Drawing.Size(32, 32);
             this.navBarGroup2.ImageOptions.SmallImageSize = new System.Drawing.Size(16, 16);
-            this.navBarGroup2.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("navBarGroup2.ImageOptions.SvgImage")));
             this.navBarGroup2.ItemLinks.AddRange(new DevExpress.XtraNavBar.NavBarItemLink[] {
             new DevExpress.XtraNavBar.NavBarItemLink(this.navBarItem6),
             new DevExpress.XtraNavBar.NavBarItemLink(this.navBarItem7),
@@ -150,25 +149,25 @@
             // navBarItem6
             // 
             this.navBarItem6.Caption = "Calendar";
+            this.navBarItem6.ImageOptions.ImageUri.Uri = "icon%20builder/actions_calendar";
             this.navBarItem6.ImageOptions.LargeImageSize = new System.Drawing.Size(32, 32);
             this.navBarItem6.ImageOptions.SmallImageSize = new System.Drawing.Size(16, 16);
-            this.navBarItem6.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("navBarItem6.ImageOptions.SvgImage")));
             this.navBarItem6.Name = "navBarItem6";
             // 
             // navBarItem7
             // 
             this.navBarItem7.Caption = "Task";
+            this.navBarItem7.ImageOptions.ImageUri.Uri = "windemoicons/windemo_task";
             this.navBarItem7.ImageOptions.LargeImageSize = new System.Drawing.Size(32, 32);
             this.navBarItem7.ImageOptions.SmallImageSize = new System.Drawing.Size(16, 16);
-            this.navBarItem7.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("navBarItem7.ImageOptions.SvgImage")));
             this.navBarItem7.Name = "navBarItem7";
             // 
             // navBarItem5
             // 
             this.navBarItem5.Caption = "Report";
+            this.navBarItem5.ImageOptions.ImageUri.Uri = "icon%20builder/business_report";
             this.navBarItem5.ImageOptions.LargeImageSize = new System.Drawing.Size(32, 32);
             this.navBarItem5.ImageOptions.SmallImageSize = new System.Drawing.Size(16, 16);
-            this.navBarItem5.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("navBarItem5.ImageOptions.SvgImage")));
             this.navBarItem5.Name = "navBarItem5";
             // 
             // navBarGroup1
@@ -177,9 +176,9 @@
             this.navBarGroup1.Expanded = true;
             this.navBarGroup1.GroupCaptionUseImage = DevExpress.XtraNavBar.NavBarImage.Large;
             this.navBarGroup1.GroupStyle = DevExpress.XtraNavBar.NavBarGroupStyle.SmallIconsText;
+            this.navBarGroup1.ImageOptions.ImageUri.Uri = "windemoicons/windemo_contactus";
             this.navBarGroup1.ImageOptions.LargeImageSize = new System.Drawing.Size(32, 32);
             this.navBarGroup1.ImageOptions.SmallImageSize = new System.Drawing.Size(16, 16);
-            this.navBarGroup1.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("navBarGroup1.ImageOptions.SvgImage")));
             this.navBarGroup1.ItemLinks.AddRange(new DevExpress.XtraNavBar.NavBarItemLink[] {
             new DevExpress.XtraNavBar.NavBarItemLink(this.navBarItem1),
             new DevExpress.XtraNavBar.NavBarItemLink(this.navBarItem2),
@@ -191,35 +190,35 @@
             // navBarItem1
             // 
             this.navBarItem1.Caption = "Inbox";
+            this.navBarItem1.ImageOptions.ImageUri.Uri = "windemoicons/navbarmaindemo/navbarmaindemo_navbaritem1";
             this.navBarItem1.ImageOptions.LargeImageSize = new System.Drawing.Size(32, 32);
             this.navBarItem1.ImageOptions.SmallImageSize = new System.Drawing.Size(16, 16);
-            this.navBarItem1.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("navBarItem1.ImageOptions.SvgImage")));
             this.navBarItem1.Name = "navBarItem1";
             // 
             // navBarItem2
             // 
             this.navBarItem2.Caption = "Outbox";
+            this.navBarItem2.ImageOptions.ImageUri.Uri = "windemoicons/navbarmaindemo/navbarmaindemo_navbaritem2";
             this.navBarItem2.ImageOptions.LargeImageSize = new System.Drawing.Size(32, 32);
             this.navBarItem2.ImageOptions.SmallImageSize = new System.Drawing.Size(16, 16);
-            this.navBarItem2.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("navBarItem2.ImageOptions.SvgImage")));
             this.navBarItem2.Name = "navBarItem2";
             // 
             // navBarItem3
             // 
             this.navBarItem3.Caption = "Sent Items";
             this.navBarItem3.Enabled = false;
+            this.navBarItem3.ImageOptions.ImageUri.Uri = "icon%20builder/actions_send";
             this.navBarItem3.ImageOptions.LargeImageSize = new System.Drawing.Size(32, 32);
             this.navBarItem3.ImageOptions.SmallImageSize = new System.Drawing.Size(16, 16);
-            this.navBarItem3.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("navBarItem3.ImageOptions.SvgImage")));
             this.navBarItem3.Name = "navBarItem3";
             // 
             // navBarItem4
             // 
             this.navBarItem4.Caption = "Deleted Items";
             this.navBarItem4.Enabled = false;
+            this.navBarItem4.ImageOptions.ImageUri.Uri = "icon%20builder/actions_trash";
             this.navBarItem4.ImageOptions.LargeImageSize = new System.Drawing.Size(32, 32);
             this.navBarItem4.ImageOptions.SmallImageSize = new System.Drawing.Size(16, 16);
-            this.navBarItem4.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("navBarItem4.ImageOptions.SvgImage")));
             this.navBarItem4.Name = "navBarItem4";
             // 
             // lbHitTest

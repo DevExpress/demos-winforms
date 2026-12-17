@@ -69,25 +69,5 @@ namespace DevExpress.XtraCharts.Demos.Properties {
                 return ((byte[])(obj));
             }
         }
-        
-        /// <summary>
-        ///   Looks up a localized resource of type System.Byte[].
-        /// </summary>
-        internal static byte[] Designer {
-            get {
-                object obj = ResourceManager.GetObject("Designer", resourceCulture);
-                return ((byte[])(obj));
-            }
-        }
-        
-        /// <summary>
-        ///   Looks up a localized resource of type System.Byte[].
-        /// </summary>
-        internal static byte[] Palette {
-            get {
-                object obj = ResourceManager.GetObject("Palette", resourceCulture);
-                return ((byte[])(obj));
-            }
-        }
     }
 }

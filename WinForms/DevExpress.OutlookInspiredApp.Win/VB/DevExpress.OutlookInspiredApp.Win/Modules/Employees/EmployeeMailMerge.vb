@@ -1,9 +1,8 @@
 Imports System
+Imports DevExpress.IconLibrary
 Imports System.Drawing
-Imports DevExpress.DevAV.Common.Utils
 Imports DevExpress.DevAV.ViewModels
 Imports DevExpress.Utils
-Imports DevExpress.Utils.Svg
 Imports DevExpress.XtraGrid.Views.Base
 Imports DevExpress.XtraLayout.Utils
 
@@ -54,6 +53,7 @@ Namespace DevExpress.DevAV.Modules
             cbMailTemplate.EditValue = mailTemplate
             LoadTemplate(mailTemplate)
             SynchronizeCurrentRecordWithRichEdit()
+            richEditControl.Document.Fields.Update()
         End Sub
 
         Private Sub LoadTemplate(ByVal mailTemplate As EmployeeMailTemplate)
@@ -115,22 +115,11 @@ Namespace DevExpress.DevAV.Modules
         Private Shared Function CreateSvgImageCollection() As SvgImageCollection
             Dim ret As SvgImageCollection = New SvgImageCollection()
             ret.ImageSize = New Size(16, 16)
-            ret.Add(SvgImage.FromResources(GetFluentIconName("icon_employee_quick_award_16"), GetType(MainForm).Assembly))
-            ret.Add(SvgImage.FromResources(GetFluentIconName("icon_employee_quick_probation_notice_16"), GetType(MainForm).Assembly))
-            ret.Add(SvgImage.FromResources(GetFluentIconName("icon_employee_quick_excellence_16"), GetType(MainForm).Assembly))
-            ret.Add(SvgImage.FromResources(GetFluentIconName("icon_employee_quick_thank_16"), GetType(MainForm).Assembly))
-            ret.Add(SvgImage.FromResources(GetFluentIconName("icon_employee_quick_welcome_16"), GetType(MainForm).Assembly))
-            Return ret
-        End Function
-
-        Private Shared Function CreateImageCollection() As ImageCollection
-            Dim ret As ImageCollection = New ImageCollection()
-            ret.ImageSize = New Size(16, 16)
-            ret.AddImage(Properties.Resources.icon_employee_quick_thank_16)
-            ret.AddImage(Properties.Resources.icon_employee_quick_probation_notice_16)
-            ret.AddImage(Properties.Resources.icon_employee_quick_excellence_16)
-            ret.AddImage(Properties.Resources.icon_employee_quick_award_16)
-            ret.AddImage(Properties.Resources.icon_employee_quick_welcome_16)
+            ret.Add("award", CStr(Icons.Trophy))
+            ret.Add("probation_notice", CStr(Icons.TimerChronometerStarted))
+            ret.Add("excellence", CStr(Icons.Award))
+            ret.Add("thank", CStr(Icons.ThumbLike))
+            ret.Add("welcome", CStr(Icons.Handshake))
             Return ret
         End Function
 

@@ -121,7 +121,7 @@
             resources.ApplyResources(this.bbiReply, "bbiReply");
             this.bbiReply.Enabled = false;
             this.bbiReply.Id = 0;
-            this.bbiReply.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("bbiReply.ImageOptions.SvgImage")));
+            this.bbiReply.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_bbireply";
             this.bbiReply.Name = "bbiReply";
             this.bbiReply.PaintStyle = DevExpress.XtraBars.BarItemPaintStyle.CaptionGlyph;
             this.bbiReply.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.bbiReply_ItemClick);
@@ -131,7 +131,7 @@
             resources.ApplyResources(this.bbiReplyAll, "bbiReplyAll");
             this.bbiReplyAll.Enabled = false;
             this.bbiReplyAll.Id = 1;
-            this.bbiReplyAll.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("bbiReplyAll.ImageOptions.SvgImage")));
+            this.bbiReplyAll.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_bbireplyall";
             this.bbiReplyAll.Name = "bbiReplyAll";
             this.bbiReplyAll.PaintStyle = DevExpress.XtraBars.BarItemPaintStyle.CaptionGlyph;
             this.bbiReplyAll.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.bbiReplyAll_ItemClick);
@@ -141,7 +141,7 @@
             resources.ApplyResources(this.bbiForward, "bbiForward");
             this.bbiForward.Enabled = false;
             this.bbiForward.Id = 2;
-            this.bbiForward.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("bbiForward.ImageOptions.SvgImage")));
+            this.bbiForward.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_bbiforward";
             this.bbiForward.Name = "bbiForward";
             this.bbiForward.PaintStyle = DevExpress.XtraBars.BarItemPaintStyle.CaptionGlyph;
             this.bbiForward.ItemClick += new DevExpress.XtraBars.ItemClickEventHandler(this.bbiForward_ItemClick);

@@ -26,7 +26,6 @@ Namespace DevExpress.XtraGrid.Demos
         ''' </summary>
         Private Sub InitializeComponent()
             Dim tileItemElement1 As DevExpress.XtraEditors.TileItemElement = New DevExpress.XtraEditors.TileItemElement()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.XtraGrid.Demos.KanbanEditControl))
             Me.layoutControl1 = New DevExpress.XtraLayout.LayoutControl()
             Me.progressBarControl1 = New DevExpress.XtraEditors.ProgressBarControl()
             Me.gridControl1 = New DevExpress.XtraGrid.GridControl()
@@ -195,7 +194,7 @@ Namespace DevExpress.XtraGrid.Demos
             ' addMemberItem
             ' 
             tileItemElement1.ImageOptions.ImageAlignment = DevExpress.XtraEditors.TileItemContentAlignment.MiddleCenter
-            tileItemElement1.ImageOptions.SvgImage = CType((resources.GetObject("resource.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            tileItemElement1.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_simplecontextbutton1"
             tileItemElement1.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             tileItemElement1.Text = ""
             Me.addMemberItem.Elements.Add(tileItemElement1)

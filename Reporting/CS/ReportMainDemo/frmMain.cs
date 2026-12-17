@@ -11,6 +11,9 @@ using DevExpress.DXperience.Demos;
 using DevExpress.Internal;
 using DevExpress.Utils;
 using DevExpress.XtraEditors;
+#if !NET
+using DevExpress.Data.NetCompatibility.Extensions;
+#endif
 
 namespace XtraReportsDemos {
     public class frmMain : DevExpress.DXperience.Demos.RibbonMainForm {
@@ -154,7 +157,7 @@ namespace XtraReportsDemos {
                 if(manifestResourceStream == null)
                     return null;
                 byte[] data = new byte[(int)manifestResourceStream.Length];
-                manifestResourceStream.Read(data, 0, data.Length);
+                manifestResourceStream.ReadExactly(data);
                 try {
                     string location = Path.GetDirectoryName(typeof(frmMain).Assembly.Location);
                     string fullAssemblyPath = Path.Combine(location, assemblyName);

@@ -330,7 +330,6 @@ Namespace DevExpress.DevAV.Modules
             Me.tvTasks.TileSpans.Add(tableSpan3)
             Me.tvTasks.TileSpans.Add(tableSpan4)
             tileViewItemElement1.ColumnIndex = 2
-            tileViewItemElement1.ImageOptions.Image = Global.DevExpress.DevAV.Properties.Resources.MediumPriority
             tileViewItemElement1.ImageOptions.ImageAlignment = DevExpress.XtraEditors.TileItemContentAlignment.MiddleRight
             tileViewItemElement1.Name = "PriorityImage"
             tileViewItemElement1.Text = ""
@@ -579,7 +578,6 @@ Namespace DevExpress.DevAV.Modules
             tileViewItemElement16.Appearance.Normal.Options.UseFont = True
             tileViewItemElement16.Appearance.Normal.Options.UseForeColor = True
             tileViewItemElement16.ColumnIndex = 2
-            tileViewItemElement16.ImageOptions.Image = Global.DevExpress.DevAV.Properties.Resources.icon_about_16
             tileViewItemElement16.ImageOptions.ImageAlignment = DevExpress.XtraEditors.TileItemContentAlignment.MiddleRight
             tileViewItemElement16.ImageOptions.ImageToTextAlignment = DevExpress.XtraEditors.TileControlImageToTextAlignment.Top
             tileViewItemElement16.Name = "RaiseImage"
@@ -592,10 +590,8 @@ Namespace DevExpress.DevAV.Modules
             tileViewItemElement17.Appearance.Normal.Options.UseFont = True
             tileViewItemElement17.Appearance.Normal.Options.UseForeColor = True
             tileViewItemElement17.ColumnIndex = 3
-            tileViewItemElement17.ImageOptions.Image = Global.DevExpress.DevAV.Properties.Resources.icon_about_16
             tileViewItemElement17.ImageOptions.ImageAlignment = DevExpress.XtraEditors.TileItemContentAlignment.MiddleLeft
             tileViewItemElement17.ImageOptions.ImageToTextAlignment = DevExpress.XtraEditors.TileControlImageToTextAlignment.Top
-            tileViewItemElement17.ImageOptions.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
             tileViewItemElement17.Name = "BonusImage"
             tileViewItemElement17.RowIndex = 2
             tileViewItemElement17.Text = "Bonus"
@@ -672,10 +668,10 @@ Namespace DevExpress.DevAV.Modules
             Me.buttonImages.Add("WindowsUIButtonGlyph_0", CType((resources.GetObject("buttonImages.WindowsUIButtonGlyph_0")), DevExpress.Utils.Svg.SvgImage))
             Me.buttonImages.Add("WindowsUIButtonGlyph_1", CType((resources.GetObject("buttonImages.WindowsUIButtonGlyph_1")), DevExpress.Utils.Svg.SvgImage))
             Me.buttonImages.Add("WindowsUIButtonGlyph_2", CType((resources.GetObject("buttonImages.WindowsUIButtonGlyph_2")), DevExpress.Utils.Svg.SvgImage))
-            Me.images.Add("glyph_message", "image://svgimages/outlook inspired/glyph_message.svg")
-            Me.images.Add("glyph_phone", "image://svgimages/outlook inspired/glyph_phone.svg")
-            Me.images.Add("electronics_video", "image://svgimages/icon builder/electronics_video.svg")
-            Me.images.Add("glyph_mail", "image://svgimages/outlook inspired/glyph_mail.svg")
+            Me.images.Add("glyph_message", "icon/comment;Neutral")
+            Me.images.Add("glyph_phone", "icon/phone_call;Neutral")
+            Me.images.Add("electronics_video", "icon/video_camera;Neutral")
+            Me.images.Add("glyph_mail", "icon/mail;Neutral")
             Me.layoutControlGroup1.CustomizationFormText = "Root"
             Me.layoutControlGroup1.EnableIndentsWithoutBorders = DevExpress.Utils.DefaultBoolean.[True]
             Me.layoutControlGroup1.GroupBordersVisible = False

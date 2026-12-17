@@ -148,7 +148,7 @@
             this.colCategoryID.ColumnEdit = this.repositoryItemImageComboBox1;
             this.colCategoryID.FieldName = "CategoryID";
             this.colCategoryID.ImageOptions.Alignment = ((System.Drawing.StringAlignment)(resources.GetObject("colCategoryID.ImageOptions.Alignment")));
-            this.colCategoryID.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("colCategoryID.ImageOptions.SvgImage")));
+            this.colCategoryID.ImageOptions.ImageUri.Uri = "dashboards/new";
             this.colCategoryID.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.colCategoryID.Name = "colCategoryID";
             this.colCategoryID.OptionsColumn.AllowGroup = DevExpress.Utils.DefaultBoolean.True;

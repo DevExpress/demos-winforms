@@ -5,7 +5,6 @@ namespace DevExpress.AI.Demos {
         public MemoEditAIModule() {
             InitializeComponent();
             UpdatePicture();
-            UpdatePaddings();
             layoutControlGroup3.Padding = new XtraLayout.Utils.Padding(0,
                 layoutControlGroup3.Padding.Right,
                 0,
@@ -14,9 +13,6 @@ namespace DevExpress.AI.Demos {
         protected override void OnLookAndFeelChanged() {
             base.OnLookAndFeelChanged();
             UpdatePicture();
-        }
-        protected override void UpdatePaddings() {
-            UpdateBottomSpacings(lciUcDisclaimerPanel1, ucDisclaimerPanel1.RoundedPanelOffset);
         }
 
         void UpdatePicture() {

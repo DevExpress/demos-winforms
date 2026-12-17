@@ -91,7 +91,6 @@ Namespace DevExpress.XtraScheduler.Demos.Reporting
         ''' 
         Private Sub InitializeComponent()
             components = New System.ComponentModel.Container()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(ReportPreviewControlBase))
             printControl = New PrintControl()
             fStoragePrintAdapter = New SchedulerStoragePrintAdapter()
             fSchedulerStorage = New SchedulerStorage(components)

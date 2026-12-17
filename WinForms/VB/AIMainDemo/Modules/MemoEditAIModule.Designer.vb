@@ -33,7 +33,6 @@ Namespace DevExpress.AI.Demos
             Me.roundedSkinPanel1 = New DevExpress.XtraEditors.RoundedSkinPanel()
             Me.memoEdit1 = New DevExpress.XtraEditors.MemoEdit()
             Me.layoutControl2 = New DevExpress.XtraLayout.LayoutControl()
-            Me.ucDisclaimerPanel1 = New DevExpress.AI.Demos.ucDisclaimerPanel()
             Me.pictureEdit2 = New DevExpress.XtraEditors.PictureEdit()
             Me.labelControl1 = New DevExpress.XtraEditors.LabelControl()
             Me.layoutControlGroup1 = New DevExpress.XtraLayout.LayoutControlGroup()
@@ -41,7 +40,6 @@ Namespace DevExpress.AI.Demos
             Me.layoutControlGroup3 = New DevExpress.XtraLayout.LayoutControlGroup()
             Me.lciLabelControl1 = New DevExpress.XtraLayout.LayoutControlItem()
             Me.lciPictureEdit2 = New DevExpress.XtraLayout.LayoutControlItem()
-            Me.lciUcDisclaimerPanel1 = New DevExpress.XtraLayout.LayoutControlItem()
             Me.behaviorManager1 = New DevExpress.Utils.Behaviors.BehaviorManager(Me.components)
             CType((Me.roundedSkinPanel1), System.ComponentModel.ISupportInitialize).BeginInit()
             Me.roundedSkinPanel1.SuspendLayout()
@@ -54,7 +52,6 @@ Namespace DevExpress.AI.Demos
             CType((Me.layoutControlGroup3), System.ComponentModel.ISupportInitialize).BeginInit()
             CType((Me.lciLabelControl1), System.ComponentModel.ISupportInitialize).BeginInit()
             CType((Me.lciPictureEdit2), System.ComponentModel.ISupportInitialize).BeginInit()
-            CType((Me.lciUcDisclaimerPanel1), System.ComponentModel.ISupportInitialize).BeginInit()
             CType((Me.behaviorManager1), System.ComponentModel.ISupportInitialize).BeginInit()
             Me.SuspendLayout()
             ' 
@@ -88,7 +85,6 @@ Namespace DevExpress.AI.Demos
             ' layoutControl2
             ' 
             Me.layoutControl2.AllowCustomization = False
-            Me.layoutControl2.Controls.Add(Me.ucDisclaimerPanel1)
             Me.layoutControl2.Controls.Add(Me.pictureEdit2)
             Me.layoutControl2.Controls.Add(Me.labelControl1)
             Me.layoutControl2.Controls.Add(Me.roundedSkinPanel1)
@@ -102,14 +98,6 @@ Namespace DevExpress.AI.Demos
             Me.layoutControl2.Size = New System.Drawing.Size(784, 432)
             Me.layoutControl2.TabIndex = 3
             Me.layoutControl2.Text = "layoutControl2"
-            ' 
-            ' ucDisclaimerPanel1
-            ' 
-            Me.ucDisclaimerPanel1.AutoSizeMode = System.Windows.Forms.AutoSizeMode.GrowAndShrink
-            Me.ucDisclaimerPanel1.Location = New System.Drawing.Point(0, 0)
-            Me.ucDisclaimerPanel1.Name = "ucDisclaimerPanel1"
-            Me.ucDisclaimerPanel1.Size = New System.Drawing.Size(784, 103)
-            Me.ucDisclaimerPanel1.TabIndex = 5
             ' 
             ' pictureEdit2
             ' 
@@ -139,7 +127,7 @@ Namespace DevExpress.AI.Demos
             ' 
             Me.layoutControlGroup1.EnableIndentsWithoutBorders = DevExpress.Utils.DefaultBoolean.[False]
             Me.layoutControlGroup1.GroupBordersVisible = False
-            Me.layoutControlGroup1.Items.AddRange(New DevExpress.XtraLayout.BaseLayoutItem() {Me.lciRoundedSkinPanel1, Me.layoutControlGroup3, Me.lciUcDisclaimerPanel1})
+            Me.layoutControlGroup1.Items.AddRange(New DevExpress.XtraLayout.BaseLayoutItem() {Me.lciRoundedSkinPanel1, Me.layoutControlGroup3})
             Me.layoutControlGroup1.Name = "Root"
             Me.layoutControlGroup1.Size = New System.Drawing.Size(784, 432)
             Me.layoutControlGroup1.TextVisible = False
@@ -147,10 +135,10 @@ Namespace DevExpress.AI.Demos
             ' lciRoundedSkinPanel1
             ' 
             Me.lciRoundedSkinPanel1.Control = Me.roundedSkinPanel1
-            Me.lciRoundedSkinPanel1.Location = New System.Drawing.Point(0, 103)
+            Me.lciRoundedSkinPanel1.Location = New System.Drawing.Point(0, 0)
             Me.lciRoundedSkinPanel1.Name = "lciRoundedSkinPanel1"
             Me.lciRoundedSkinPanel1.Padding = New DevExpress.XtraLayout.Utils.Padding(0, 0, 0, 0)
-            Me.lciRoundedSkinPanel1.Size = New System.Drawing.Size(468, 329)
+            Me.lciRoundedSkinPanel1.Size = New System.Drawing.Size(468, 432)
             Me.lciRoundedSkinPanel1.TextVisible = False
             ' 
             ' layoutControlGroup3
@@ -158,9 +146,9 @@ Namespace DevExpress.AI.Demos
             Me.layoutControlGroup3.EnableIndentsWithoutBorders = DevExpress.Utils.DefaultBoolean.[True]
             Me.layoutControlGroup3.GroupBordersVisible = False
             Me.layoutControlGroup3.Items.AddRange(New DevExpress.XtraLayout.BaseLayoutItem() {Me.lciLabelControl1, Me.lciPictureEdit2})
-            Me.layoutControlGroup3.Location = New System.Drawing.Point(468, 103)
+            Me.layoutControlGroup3.Location = New System.Drawing.Point(468, 0)
             Me.layoutControlGroup3.Name = "layoutControlGroup3"
-            Me.layoutControlGroup3.Size = New System.Drawing.Size(316, 329)
+            Me.layoutControlGroup3.Size = New System.Drawing.Size(316, 432)
             Me.layoutControlGroup3.TextVisible = False
             ' 
             ' lciLabelControl1
@@ -179,15 +167,6 @@ Namespace DevExpress.AI.Demos
             Me.lciPictureEdit2.Name = "lciPictureEdit2"
             Me.lciPictureEdit2.Size = New System.Drawing.Size(284, 99)
             Me.lciPictureEdit2.TextVisible = False
-            ' 
-            ' lciUcDisclaimerPanel1
-            ' 
-            Me.lciUcDisclaimerPanel1.Control = Me.ucDisclaimerPanel1
-            Me.lciUcDisclaimerPanel1.Location = New System.Drawing.Point(0, 0)
-            Me.lciUcDisclaimerPanel1.Name = "lciUcDisclaimerPanel1"
-            Me.lciUcDisclaimerPanel1.Padding = New DevExpress.XtraLayout.Utils.Padding(0, 0, 0, 0)
-            Me.lciUcDisclaimerPanel1.Size = New System.Drawing.Size(784, 103)
-            Me.lciUcDisclaimerPanel1.TextVisible = False
             ' 
             ' MemoEditAIModule
             ' 
@@ -208,7 +187,6 @@ Namespace DevExpress.AI.Demos
             CType((Me.layoutControlGroup3), System.ComponentModel.ISupportInitialize).EndInit()
             CType((Me.lciLabelControl1), System.ComponentModel.ISupportInitialize).EndInit()
             CType((Me.lciPictureEdit2), System.ComponentModel.ISupportInitialize).EndInit()
-            CType((Me.lciUcDisclaimerPanel1), System.ComponentModel.ISupportInitialize).EndInit()
             CType((Me.behaviorManager1), System.ComponentModel.ISupportInitialize).EndInit()
             Me.ResumeLayout(False)
         End Sub
@@ -235,9 +213,5 @@ Namespace DevExpress.AI.Demos
         Private lciRoundedSkinPanel1 As DevExpress.XtraLayout.LayoutControlItem
 
         Private layoutControlGroup3 As DevExpress.XtraLayout.LayoutControlGroup
-
-        Private ucDisclaimerPanel1 As DevExpress.AI.Demos.ucDisclaimerPanel
-
-        Private lciUcDisclaimerPanel1 As DevExpress.XtraLayout.LayoutControlItem
     End Class
 End Namespace

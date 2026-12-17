@@ -221,8 +221,7 @@ Namespace DevExpress.XtraGrid.Demos
             ' 
             resources.ApplyResources(Me.colContactName, "colContactName")
             Me.colContactName.FieldName = "ContactName"
-            Me.colContactName.ImageOptions.ImageIndex =(CInt((resources.GetObject("colContactName.ImageOptions.ImageIndex"))))
-            Me.colContactName.ImageOptions.SvgImage = CType((resources.GetObject("colContactName.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.colContactName.ImageOptions.ImageUri.Uri = "business%20objects/bo_contact"
             Me.colContactName.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.colContactName.Name = "colContactName"
             ' 
@@ -266,7 +265,7 @@ Namespace DevExpress.XtraGrid.Demos
             ' 
             resources.ApplyResources(Me.colPhone, "colPhone")
             Me.colPhone.FieldName = "Phone"
-            Me.colPhone.ImageOptions.SvgImage = CType((resources.GetObject("colPhone.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.colPhone.ImageOptions.ImageUri.Uri = "outlook%20inspired/glyph_phone"
             Me.colPhone.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.colPhone.Name = "colPhone"
             ' 
@@ -292,7 +291,7 @@ Namespace DevExpress.XtraGrid.Demos
             Me.chJoined.Appearance.Options.UseTextOptions = True
             Me.chJoined.Appearance.TextOptions.WordWrap = DevExpress.Utils.WordWrap.Wrap
             Me.chJoined.Cursor = System.Windows.Forms.Cursors.Hand
-            Me.chJoined.ImageOptions.SvgImage = CType((resources.GetObject("chJoined.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.chJoined.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_chjoined"
             resources.ApplyResources(Me.chJoined, "chJoined")
             Me.chJoined.Name = "chJoined"
             Me.chJoined.Tag = "Merged Group Panel"
@@ -307,7 +306,7 @@ Namespace DevExpress.XtraGrid.Demos
             Me.chOwner.Appearance.TextOptions.WordWrap = DevExpress.Utils.WordWrap.Wrap
             Me.chOwner.Checked = True
             Me.chOwner.Cursor = System.Windows.Forms.Cursors.Hand
-            Me.chOwner.ImageOptions.SvgImage = CType((resources.GetObject("chOwner.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.chOwner.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_chowner"
             resources.ApplyResources(Me.chOwner, "chOwner")
             Me.chOwner.Name = "chOwner"
             Me.chOwner.Tag = "Separate Group Panels"

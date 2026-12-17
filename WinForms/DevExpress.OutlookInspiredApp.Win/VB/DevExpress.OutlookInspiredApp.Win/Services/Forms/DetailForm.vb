@@ -1,4 +1,3 @@
-Imports DevExpress.DevAV.Common.Utils
 Imports DevExpress.DevAV.Modules
 Imports DevExpress.DevAV.ViewModels
 
@@ -15,8 +14,6 @@ Namespace DevExpress.DevAV
                 mainViewModel = TryCast(CType(AppHelper.MainForm, ISupportViewModel).ViewModel, MainViewModel)
                 If mainViewModel IsNot Nothing Then BindCommands(mainViewModel)
             End If
-
-            SwapFluentIcons(Me)
         End Sub
 
         Private mainViewModel As MainViewModel

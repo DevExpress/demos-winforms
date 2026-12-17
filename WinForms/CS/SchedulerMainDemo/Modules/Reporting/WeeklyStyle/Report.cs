@@ -1,4 +1,5 @@
-using System;
+﻿using System;
+using System.ComponentModel;
 using DevExpress.XtraScheduler.Reporting;
 
 namespace DevExpress.XtraScheduler.Demos.Reporting.WeeklyStyle
@@ -12,9 +13,9 @@ namespace DevExpress.XtraScheduler.Demos.Reporting.WeeklyStyle
 
 			InitializeComponent();
 		}
-
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public int ResourceCount { get { return reportWeekView1.VisibleResourceCount; } set {	reportWeekView1.VisibleResourceCount = value; } }
-
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public int ColumnCount {
             get { return reportWeekView1.VisibleWeekDayColumnCount; }
             set {
@@ -38,4 +39,3 @@ namespace DevExpress.XtraScheduler.Demos.Reporting.WeeklyStyle
 
 	}
 }
- 

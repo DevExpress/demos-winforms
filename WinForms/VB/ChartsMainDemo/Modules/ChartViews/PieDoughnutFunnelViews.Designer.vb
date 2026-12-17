@@ -19,7 +19,6 @@ Namespace DevExpress.XtraCharts.Demos
         ''' </summary>
         Private Overloads Sub InitializeComponent()
             Me.components = New System.ComponentModel.Container()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.XtraCharts.Demos.PieDoughnutFunnelViewsDemo))
             Dim series1 As DevExpress.XtraCharts.Series = New DevExpress.XtraCharts.Series()
             Dim pieSeriesLabel1 As DevExpress.XtraCharts.PieSeriesLabel = New DevExpress.XtraCharts.PieSeriesLabel()
             Dim seriesPoint1 As DevExpress.XtraCharts.SeriesPoint = New DevExpress.XtraCharts.SeriesPoint("Russia", New Object() {(CObj((17.0752R)))}, 0)
@@ -65,6 +64,7 @@ Namespace DevExpress.XtraCharts.Demos
             Dim chartTitle5 As DevExpress.XtraCharts.ChartTitle = New DevExpress.XtraCharts.ChartTitle()
             Dim legend1 As DevExpress.XtraCharts.Legend = New DevExpress.XtraCharts.Legend()
             Dim customLegendItem1 As DevExpress.XtraCharts.CustomLegendItem = New DevExpress.XtraCharts.CustomLegendItem()
+            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.XtraCharts.Demos.PieDoughnutFunnelViewsDemo))
             Dim customLegendItem2 As DevExpress.XtraCharts.CustomLegendItem = New DevExpress.XtraCharts.CustomLegendItem()
             Dim customLegendItem3 As DevExpress.XtraCharts.CustomLegendItem = New DevExpress.XtraCharts.CustomLegendItem()
             Dim customLegendItem4 As DevExpress.XtraCharts.CustomLegendItem = New DevExpress.XtraCharts.CustomLegendItem()
@@ -228,8 +228,7 @@ Namespace DevExpress.XtraCharts.Demos
             Me.documentPie.ControlName = "dockPanelPie"
             Me.documentPie.FloatLocation = New System.Drawing.Point(0, 0)
             Me.documentPie.FloatSize = New System.Drawing.Size(200, 200)
-            Me.documentPie.ImageOptions.SvgImage = CType((resources.GetObject("documentPie.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
-            Me.documentPie.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
+            Me.documentPie.ImageOptions.ImageUri.Uri = "business%20objects/bo_dashboard"
             Me.documentPie.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.[False]
             Me.documentPie.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.[True]
             Me.documentPie.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.[False]
@@ -240,8 +239,7 @@ Namespace DevExpress.XtraCharts.Demos
             Me.documentDoughnut.ControlName = "dockPanelDoughnut"
             Me.documentDoughnut.FloatLocation = New System.Drawing.Point(0, 0)
             Me.documentDoughnut.FloatSize = New System.Drawing.Size(200, 200)
-            Me.documentDoughnut.ImageOptions.SvgImage = CType((resources.GetObject("documentDoughnut.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
-            Me.documentDoughnut.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
+            Me.documentDoughnut.ImageOptions.ImageUri.Uri = "chart/charttype_doughnut"
             Me.documentDoughnut.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.[False]
             Me.documentDoughnut.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.[True]
             Me.documentDoughnut.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.[False]
@@ -252,8 +250,7 @@ Namespace DevExpress.XtraCharts.Demos
             Me.documentNestedDoughnut.ControlName = "dockPanelNestedDoughnut"
             Me.documentNestedDoughnut.FloatLocation = New System.Drawing.Point(0, 0)
             Me.documentNestedDoughnut.FloatSize = New System.Drawing.Size(200, 200)
-            Me.documentNestedDoughnut.ImageOptions.SvgImage = CType((resources.GetObject("documentNestedDoughnut.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
-            Me.documentNestedDoughnut.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
+            Me.documentNestedDoughnut.ImageOptions.ImageUri.Uri = "chart/charttype_nesteddoughnut"
             Me.documentNestedDoughnut.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.[False]
             Me.documentNestedDoughnut.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.[True]
             Me.documentNestedDoughnut.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.[False]
@@ -264,8 +261,7 @@ Namespace DevExpress.XtraCharts.Demos
             Me.documentFunnel.ControlName = "dockPanelFunnel"
             Me.documentFunnel.FloatLocation = New System.Drawing.Point(0, 0)
             Me.documentFunnel.FloatSize = New System.Drawing.Size(200, 200)
-            Me.documentFunnel.ImageOptions.SvgImage = CType((resources.GetObject("documentFunnel.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
-            Me.documentFunnel.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
+            Me.documentFunnel.ImageOptions.ImageUri.Uri = "chart/charttype_funnel"
             Me.documentFunnel.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.[False]
             Me.documentFunnel.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.[True]
             Me.documentFunnel.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.[False]

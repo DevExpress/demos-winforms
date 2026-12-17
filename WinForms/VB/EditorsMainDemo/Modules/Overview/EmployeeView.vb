@@ -6,8 +6,9 @@ Namespace DevExpress.XtraEditors.Demos.Modules.Overview
         Public Sub New()
             InitializeComponent()
             StatusImageComboBoxEdit.Properties.Items.AddEnum(Of EmployeeStatus)()
-            Call EditorHelpers.CreatePersonPrefixImageComboBox(PrefixImageComboBoxEdit.Properties, Nothing)
-            colPriority.ColumnEdit = EditorHelpers.CreateTaskPriorityImageComboBox(Nothing, gridControlTasks.RepositoryItems)
+            Dim prefixEdit = EditorHelpers.CreatePersonPrefixImageComboBox(PrefixImageComboBoxEdit.Properties, Nothing)
+            Dim priorityEdit = EditorHelpers.CreateTaskPriorityImageComboBox(Nothing, gridControlTasks.RepositoryItems)
+            colPriority.ColumnEdit = priorityEdit
             DepartmentImageComboBoxEdit.Properties.Items.AddEnum(Of EmployeeDepartment)()
             StateImageComboBoxEdit.Properties.Items.AddEnum(Of StateEnum)()
             bindingSource.Add(CreateDefaultEmployee())

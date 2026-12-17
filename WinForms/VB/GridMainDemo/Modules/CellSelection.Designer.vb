@@ -155,7 +155,7 @@ Namespace DevExpress.XtraGrid.Demos
             ' 
             resources.ApplyResources(Me.colContactName, "colContactName")
             Me.colContactName.FieldName = "ContactName"
-            Me.colContactName.ImageOptions.SvgImage = CType((resources.GetObject("colContactName.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.colContactName.ImageOptions.ImageUri.Uri = "business%20objects/bo_contact"
             Me.colContactName.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.colContactName.Name = "colContactName"
             ' 
@@ -169,7 +169,7 @@ Namespace DevExpress.XtraGrid.Demos
             ' 
             resources.ApplyResources(Me.colAddress, "colAddress")
             Me.colAddress.FieldName = "Address"
-            Me.colAddress.ImageOptions.SvgImage = CType((resources.GetObject("colAddress.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.colAddress.ImageOptions.ImageUri.Uri = "business%20objects/bo_address"
             Me.colAddress.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.colAddress.Name = "colAddress"
             ' 

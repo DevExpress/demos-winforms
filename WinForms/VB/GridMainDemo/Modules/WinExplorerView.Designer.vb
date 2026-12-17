@@ -29,7 +29,6 @@ Namespace DevExpress.XtraGrid.Demos
         ''' </summary>
         Private Sub InitializeComponent()
             Me.components = New System.ComponentModel.Container()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.XtraGrid.Demos.ExplorerView))
             Dim superToolTip1 As DevExpress.Utils.SuperToolTip = New DevExpress.Utils.SuperToolTip()
             Dim toolTipItem1 As DevExpress.Utils.ToolTipItem = New DevExpress.Utils.ToolTipItem()
             Dim galleryItemGroup1 As DevExpress.XtraBars.Ribbon.GalleryItemGroup = New DevExpress.XtraBars.Ribbon.GalleryItemGroup()
@@ -211,7 +210,7 @@ Namespace DevExpress.XtraGrid.Demos
             Me.ButtonItemHelp.Caption = "Help"
             Me.ButtonItemHelp.Id = 15
             Me.ButtonItemHelp.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.[True]
-            Me.ButtonItemHelp.ImageOptions.SvgImage = CType((resources.GetObject("ButtonItemHelp.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.ButtonItemHelp.ImageOptions.ImageUri.Uri = "outlook%20inspired/needassistance"
             Me.ButtonItemHelp.Name = "ButtonItemHelp"
             AddHandler Me.ButtonItemHelp.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.OnHelpButtonItemClick)
             ' 
@@ -219,7 +218,7 @@ Namespace DevExpress.XtraGrid.Demos
             ' 
             Me.ButtonItemNavigationPane.Caption = "Navigation pane"
             Me.ButtonItemNavigationPane.Id = 16
-            Me.ButtonItemNavigationPane.ImageOptions.SvgImage = CType((resources.GetObject("ButtonItemNavigationPane.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.ButtonItemNavigationPane.ImageOptions.ImageUri.Uri = "xaf/navigationoptions"
             Me.ButtonItemNavigationPane.LinksPersistInfo.AddRange(New DevExpress.XtraBars.LinkPersistInfo() {New DevExpress.XtraBars.LinkPersistInfo(Me.ButtonCheckItemNavigationPane), New DevExpress.XtraBars.LinkPersistInfo(Me.ButtonCheckItemShowFavorites, True), New DevExpress.XtraBars.LinkPersistInfo(Me.ButtonCheckItemShowLibraries)})
             Me.ButtonItemNavigationPane.Name = "ButtonItemNavigationPane"
             Me.ButtonItemNavigationPane.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.Large
@@ -279,7 +278,7 @@ Namespace DevExpress.XtraGrid.Demos
             ' 
             Me.btnHideSelectedItems.Caption = "Hide selected items"
             Me.btnHideSelectedItems.Id = 29
-            Me.btnHideSelectedItems.ImageOptions.SvgImage = CType((resources.GetObject("btnHideSelectedItems.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.btnHideSelectedItems.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_btnhideselecteditems"
             Me.btnHideSelectedItems.Name = "btnHideSelectedItems"
             Me.btnHideSelectedItems.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.Large
             ' 
@@ -287,7 +286,7 @@ Namespace DevExpress.XtraGrid.Demos
             ' 
             Me.ButtonItemCopy.Caption = "Copy"
             Me.ButtonItemCopy.Id = 38
-            Me.ButtonItemCopy.ImageOptions.SvgImage = CType((resources.GetObject("ButtonItemCopy.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.ButtonItemCopy.ImageOptions.ImageUri.Uri = "dashboards/duplicate"
             Me.ButtonItemCopy.Name = "ButtonItemCopy"
             Me.ButtonItemCopy.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.Large
             toolTipItem1.Text = "The command is not implemented"
@@ -298,7 +297,7 @@ Namespace DevExpress.XtraGrid.Demos
             ' 
             Me.ButtonItemPaste.Caption = "Paste"
             Me.ButtonItemPaste.Id = 39
-            Me.ButtonItemPaste.ImageOptions.SvgImage = CType((resources.GetObject("ButtonItemPaste.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.ButtonItemPaste.ImageOptions.ImageUri.Uri = "edit/paste"
             Me.ButtonItemPaste.Name = "ButtonItemPaste"
             Me.ButtonItemPaste.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.Large
             ' 
@@ -306,7 +305,7 @@ Namespace DevExpress.XtraGrid.Demos
             ' 
             Me.ButtonItemCut.Caption = "Cut"
             Me.ButtonItemCut.Id = 40
-            Me.ButtonItemCut.ImageOptions.SvgImage = CType((resources.GetObject("ButtonItemCut.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.ButtonItemCut.ImageOptions.ImageUri.Uri = "icon%20builder/actions_cut"
             Me.ButtonItemCut.ImageOptions.SvgImageSize = New System.Drawing.Size(8, 8)
             Me.ButtonItemCut.Name = "ButtonItemCut"
             Me.ButtonItemCut.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithText
@@ -316,7 +315,7 @@ Namespace DevExpress.XtraGrid.Demos
             Me.btnCopyItem.Caption = "Copy path"
             Me.btnCopyItem.Enabled = False
             Me.btnCopyItem.Id = 41
-            Me.btnCopyItem.ImageOptions.SvgImage = CType((resources.GetObject("btnCopyItem.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.btnCopyItem.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_btncopyitem"
             Me.btnCopyItem.ImageOptions.SvgImageSize = New System.Drawing.Size(8, 8)
             Me.btnCopyItem.Name = "btnCopyItem"
             Me.btnCopyItem.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithText
@@ -327,7 +326,7 @@ Namespace DevExpress.XtraGrid.Demos
             Me.ButtonItemMoveTo.Caption = "Move to"
             Me.ButtonItemMoveTo.Enabled = False
             Me.ButtonItemMoveTo.Id = 43
-            Me.ButtonItemMoveTo.ImageOptions.SvgImage = CType((resources.GetObject("ButtonItemMoveTo.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.ButtonItemMoveTo.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_buttonitemmoveto"
             Me.ButtonItemMoveTo.LinksPersistInfo.AddRange(New DevExpress.XtraBars.LinkPersistInfo() {New DevExpress.XtraBars.LinkPersistInfo(Me.ButtonItemDocuments), New DevExpress.XtraBars.LinkPersistInfo(Me.ButtonItemMusic), New DevExpress.XtraBars.LinkPersistInfo(Me.ButtonItemVideos), New DevExpress.XtraBars.LinkPersistInfo(Me.ButtonItemPictures), New DevExpress.XtraBars.LinkPersistInfo(Me.ButtonItemChooseLocation, True)})
             Me.ButtonItemMoveTo.Name = "ButtonItemMoveTo"
             Me.ButtonItemMoveTo.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.Large
@@ -336,14 +335,14 @@ Namespace DevExpress.XtraGrid.Demos
             ' 
             Me.ButtonItemDocuments.Caption = "Documents"
             Me.ButtonItemDocuments.Id = 106
-            Me.ButtonItemDocuments.ImageOptions.SvgImage = CType((resources.GetObject("ButtonItemDocuments.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.ButtonItemDocuments.ImageOptions.ImageUri.Uri = "pdf%20viewer/singlepageview"
             Me.ButtonItemDocuments.Name = "ButtonItemDocuments"
             ' 
             ' ButtonItemMusic
             ' 
             Me.ButtonItemMusic.Caption = "Music"
             Me.ButtonItemMusic.Id = 107
-            Me.ButtonItemMusic.ImageOptions.SvgImage = CType((resources.GetObject("ButtonItemMusic.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.ButtonItemMusic.ImageOptions.ImageUri.Uri = "windemoicons/windemo_document2"
             Me.ButtonItemMusic.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.ButtonItemMusic.Name = "ButtonItemMusic"
             ' 
@@ -351,14 +350,14 @@ Namespace DevExpress.XtraGrid.Demos
             ' 
             Me.ButtonItemVideos.Caption = "Videos"
             Me.ButtonItemVideos.Id = 108
-            Me.ButtonItemVideos.ImageOptions.SvgImage = CType((resources.GetObject("ButtonItemVideos.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.ButtonItemVideos.ImageOptions.ImageUri.Uri = "windemoicons/windemo_video"
             Me.ButtonItemVideos.Name = "ButtonItemVideos"
             ' 
             ' ButtonItemPictures
             ' 
             Me.ButtonItemPictures.Caption = "Pictures"
             Me.ButtonItemPictures.Id = 109
-            Me.ButtonItemPictures.ImageOptions.SvgImage = CType((resources.GetObject("ButtonItemPictures.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.ButtonItemPictures.ImageOptions.ImageUri.Uri = "richedit/insertfigurecaption"
             Me.ButtonItemPictures.Name = "ButtonItemPictures"
             ' 
             ' ButtonItemChooseLocation
@@ -372,7 +371,7 @@ Namespace DevExpress.XtraGrid.Demos
             Me.ButtonItemCopyTo.Caption = "Copy to"
             Me.ButtonItemCopyTo.Enabled = False
             Me.ButtonItemCopyTo.Id = 44
-            Me.ButtonItemCopyTo.ImageOptions.SvgImage = CType((resources.GetObject("ButtonItemCopyTo.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.ButtonItemCopyTo.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_buttonitemcopyto"
             Me.ButtonItemCopyTo.LinksPersistInfo.AddRange(New DevExpress.XtraBars.LinkPersistInfo() {New DevExpress.XtraBars.LinkPersistInfo(Me.ButtonItemDocuments), New DevExpress.XtraBars.LinkPersistInfo(Me.ButtonItemMusic), New DevExpress.XtraBars.LinkPersistInfo(Me.ButtonItemVideos), New DevExpress.XtraBars.LinkPersistInfo(Me.ButtonItemPictures), New DevExpress.XtraBars.LinkPersistInfo(Me.ButtonItemChooseLocation, True)})
             Me.ButtonItemCopyTo.Name = "ButtonItemCopyTo"
             Me.ButtonItemCopyTo.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.Large
@@ -381,7 +380,7 @@ Namespace DevExpress.XtraGrid.Demos
             ' 
             Me.ButtonItemRename.Caption = "Rename"
             Me.ButtonItemRename.Id = 46
-            Me.ButtonItemRename.ImageOptions.SvgImage = CType((resources.GetObject("ButtonItemRename.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.ButtonItemRename.ImageOptions.ImageUri.Uri = "dashboards/renamedatasource"
             Me.ButtonItemRename.Name = "ButtonItemRename"
             Me.ButtonItemRename.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.Large
             ' 
@@ -389,7 +388,7 @@ Namespace DevExpress.XtraGrid.Demos
             ' 
             Me.ButtonItemNewFolder.Caption = "New folder"
             Me.ButtonItemNewFolder.Id = 47
-            Me.ButtonItemNewFolder.ImageOptions.SvgImage = CType((resources.GetObject("ButtonItemNewFolder.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.ButtonItemNewFolder.ImageOptions.ImageUri.Uri = "dashboards/open"
             Me.ButtonItemNewFolder.Name = "ButtonItemNewFolder"
             Me.ButtonItemNewFolder.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithText
             ' 
@@ -397,7 +396,7 @@ Namespace DevExpress.XtraGrid.Demos
             ' 
             Me.ButtonItemNewItem.Caption = "New item"
             Me.ButtonItemNewItem.Id = 48
-            Me.ButtonItemNewItem.ImageOptions.SvgImage = CType((resources.GetObject("ButtonItemNewItem.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.ButtonItemNewItem.ImageOptions.ImageUri.Uri = "dashboards/new"
             Me.ButtonItemNewItem.LinksPersistInfo.AddRange(New DevExpress.XtraBars.LinkPersistInfo() {New DevExpress.XtraBars.LinkPersistInfo(Me.ButtonItemNewFolder), New DevExpress.XtraBars.LinkPersistInfo(Me.ButtonItemNewShortcut), New DevExpress.XtraBars.LinkPersistInfo(Me.ButtonItemNewBitmapImage), New DevExpress.XtraBars.LinkPersistInfo(Me.ButtonItemNewContact), New DevExpress.XtraBars.LinkPersistInfo(Me.ButtonItemNewJournalDocument), New DevExpress.XtraBars.LinkPersistInfo(Me.ButtonItemNewRichTextDocument), New DevExpress.XtraBars.LinkPersistInfo(Me.ButtonItemNewTextDocument), New DevExpress.XtraBars.LinkPersistInfo(Me.ButtonItemCompressedFolder)})
             Me.ButtonItemNewItem.Name = "ButtonItemNewItem"
             Me.ButtonItemNewItem.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithText
@@ -448,7 +447,7 @@ Namespace DevExpress.XtraGrid.Demos
             ' 
             Me.ButtonItemEdit.Caption = "Edit"
             Me.ButtonItemEdit.Id = 52
-            Me.ButtonItemEdit.ImageOptions.SvgImage = CType((resources.GetObject("ButtonItemEdit.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.ButtonItemEdit.ImageOptions.ImageUri.Uri = "xaf/action_edit"
             Me.ButtonItemEdit.Name = "ButtonItemEdit"
             Me.ButtonItemEdit.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithText
             ' 
@@ -456,7 +455,7 @@ Namespace DevExpress.XtraGrid.Demos
             ' 
             Me.ButtonItemSelectAll.Caption = "Select all"
             Me.ButtonItemSelectAll.Id = 54
-            Me.ButtonItemSelectAll.ImageOptions.SvgImage = CType((resources.GetObject("ButtonItemSelectAll.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.ButtonItemSelectAll.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_buttonitemselectall"
             Me.ButtonItemSelectAll.Name = "ButtonItemSelectAll"
             Me.ButtonItemSelectAll.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithText
             AddHandler Me.ButtonItemSelectAll.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.OnSelectAllItemClick)
@@ -465,7 +464,7 @@ Namespace DevExpress.XtraGrid.Demos
             ' 
             Me.btnSelectNone.Caption = "Select none"
             Me.btnSelectNone.Id = 55
-            Me.btnSelectNone.ImageOptions.SvgImage = CType((resources.GetObject("btnSelectNone.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.btnSelectNone.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_btnselectnone"
             Me.btnSelectNone.Name = "btnSelectNone"
             Me.btnSelectNone.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithText
             AddHandler Me.btnSelectNone.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.OnSelectNoneItemClick)
@@ -474,7 +473,7 @@ Namespace DevExpress.XtraGrid.Demos
             ' 
             Me.ButtonItemInvertSelection.Caption = "Invert selection"
             Me.ButtonItemInvertSelection.Id = 56
-            Me.ButtonItemInvertSelection.ImageOptions.SvgImage = CType((resources.GetObject("ButtonItemInvertSelection.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.ButtonItemInvertSelection.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_buttoniteminvertselection"
             Me.ButtonItemInvertSelection.Name = "ButtonItemInvertSelection"
             Me.ButtonItemInvertSelection.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithText
             AddHandler Me.ButtonItemInvertSelection.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.OnInvertSelectionItemClick)
@@ -492,7 +491,7 @@ Namespace DevExpress.XtraGrid.Demos
             Me.ButtonItemDelete.Caption = "Delete"
             Me.ButtonItemDelete.DropDownControl = Me.PopupMenuDeleteButton
             Me.ButtonItemDelete.Id = 99
-            Me.ButtonItemDelete.ImageOptions.SvgImage = CType((resources.GetObject("ButtonItemDelete.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.ButtonItemDelete.ImageOptions.ImageUri.Uri = "xaf/action_delete"
             Me.ButtonItemDelete.Name = "ButtonItemDelete"
             Me.ButtonItemDelete.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.Large
             ' 
@@ -527,7 +526,7 @@ Namespace DevExpress.XtraGrid.Demos
             Me.btnOpen.Caption = "Open"
             Me.btnOpen.Enabled = False
             Me.btnOpen.Id = 134
-            Me.btnOpen.ImageOptions.SvgImage = CType((resources.GetObject("btnOpen.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.btnOpen.ImageOptions.ImageUri.Uri = "scheduling/open2"
             Me.btnOpen.Name = "btnOpen"
             Me.btnOpen.RibbonStyle = DevExpress.XtraBars.Ribbon.RibbonItemStyles.SmallWithText
             AddHandler Me.btnOpen.ItemClick, New DevExpress.XtraBars.ItemClickEventHandler(AddressOf Me.OnOpenItemClick)
@@ -554,26 +553,26 @@ Namespace DevExpress.XtraGrid.Demos
             Me.rgbiViewStyle.Gallery.DrawImageBackground = False
             galleryItemGroup1.Caption = "ViewStyleGroup"
             galleryItem1.Caption = "Extra large view"
-            galleryItem1.ImageOptions.SvgImage = CType((resources.GetObject("resource.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            galleryItem1.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_galleryitem1"
             galleryItem1.Tag = 1
             galleryItem2.Caption = "Large icons"
             galleryItem2.Checked = True
-            galleryItem2.ImageOptions.SvgImage = CType((resources.GetObject("resource.SvgImage1")), DevExpress.Utils.Svg.SvgImage)
+            galleryItem2.ImageOptions.ImageUri.Uri = "windemoicons/windemo_document4"
             galleryItem2.Tag = 2
             galleryItem3.Caption = "Medium icons"
-            galleryItem3.ImageOptions.SvgImage = CType((resources.GetObject("resource.SvgImage2")), DevExpress.Utils.Svg.SvgImage)
+            galleryItem3.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_galleryitem3"
             galleryItem3.Tag = 3
             galleryItem4.Caption = "Small icons"
-            galleryItem4.ImageOptions.SvgImage = CType((resources.GetObject("resource.SvgImage3")), DevExpress.Utils.Svg.SvgImage)
+            galleryItem4.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_galleryitem4"
             galleryItem4.Tag = 4
             galleryItem5.Caption = "List"
-            galleryItem5.ImageOptions.SvgImage = CType((resources.GetObject("resource.SvgImage4")), DevExpress.Utils.Svg.SvgImage)
+            galleryItem5.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_galleryitem5"
             galleryItem5.Tag = 6
             galleryItem6.Caption = "Tiles"
-            galleryItem6.ImageOptions.SvgImage = CType((resources.GetObject("resource.SvgImage5")), DevExpress.Utils.Svg.SvgImage)
+            galleryItem6.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_galleryitem6"
             galleryItem6.Tag = 5
             galleryItem7.Caption = "Content"
-            galleryItem7.ImageOptions.SvgImage = CType((resources.GetObject("resource.SvgImage6")), DevExpress.Utils.Svg.SvgImage)
+            galleryItem7.ImageOptions.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_galleryitem7"
             galleryItem7.Tag = 7
             galleryItemGroup1.Items.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItem() {galleryItem1, galleryItem2, galleryItem3, galleryItem4, galleryItem5, galleryItem6, galleryItem7})
             Me.rgbiViewStyle.Gallery.Groups.AddRange(New DevExpress.XtraBars.Ribbon.GalleryItemGroup() {galleryItemGroup1})
@@ -836,7 +835,7 @@ Namespace DevExpress.XtraGrid.Demos
             Me.btnUpTo.AutoSizeMode = DevExpress.XtraEditors.LabelAutoSizeMode.None
             Me.btnUpTo.BorderStyle = DevExpress.XtraEditors.Controls.BorderStyles.NoBorder
             Me.navigationPanel.SetColumn(Me.btnUpTo, 3)
-            Me.btnUpTo.ImageOptions.SvgImage = CType((resources.GetObject("btnUpTo.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.btnUpTo.ImageOptions.ImageUri.Uri = "windemoicons/windemo_btnupto"
             Me.btnUpTo.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.btnUpTo.Location = New System.Drawing.Point(79, 8)
             Me.btnUpTo.Margin = New System.Windows.Forms.Padding(2, 0, 2, 0)
@@ -859,7 +858,7 @@ Namespace DevExpress.XtraGrid.Demos
             Me.btnNavigationHistory.AutoSizeMode = DevExpress.XtraEditors.LabelAutoSizeMode.None
             Me.btnNavigationHistory.BorderStyle = DevExpress.XtraEditors.Controls.BorderStyles.NoBorder
             Me.navigationPanel.SetColumn(Me.btnNavigationHistory, 2)
-            Me.btnNavigationHistory.ImageOptions.SvgImage = CType((resources.GetObject("btnNavigationHistory.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.btnNavigationHistory.ImageOptions.ImageUri.Uri = "icon%20builder/actions_arrow3down"
             Me.btnNavigationHistory.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.btnNavigationHistory.Location = New System.Drawing.Point(55, 8)
             Me.btnNavigationHistory.Margin = New System.Windows.Forms.Padding(2, 0, 2, 0)
@@ -915,7 +914,7 @@ Namespace DevExpress.XtraGrid.Demos
             Me.editSearch.Margin = New System.Windows.Forms.Padding(0, 6, 0, 6)
             Me.editSearch.MenuManager = Me.RibbonControl
             Me.editSearch.Name = "editSearch"
-            editorButtonImageOptions3.SvgImage = CType((resources.GetObject("editorButtonImageOptions3.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            editorButtonImageOptions3.ImageUri.Uri = "icon%20builder/actions_zoom"
             editorButtonImageOptions3.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.editSearch.Properties.Buttons.AddRange(New DevExpress.XtraEditors.Controls.EditorButton() {New DevExpress.XtraEditors.Controls.EditorButton(DevExpress.XtraEditors.Controls.ButtonPredefines.Glyph, "", -1, True, True, False, editorButtonImageOptions3, New DevExpress.Utils.KeyShortcut(System.Windows.Forms.Keys.None), serializableAppearanceObject9, serializableAppearanceObject10, serializableAppearanceObject11, serializableAppearanceObject12, "", Nothing, Nothing, DevExpress.Utils.ToolTipAnchor.[Default])})
             Me.navigationPanel.SetRow(Me.editSearch, 0)
@@ -936,7 +935,7 @@ Namespace DevExpress.XtraGrid.Demos
             Me.btnForward.AutoSizeMode = DevExpress.XtraEditors.LabelAutoSizeMode.None
             Me.btnForward.BorderStyle = DevExpress.XtraEditors.Controls.BorderStyles.NoBorder
             Me.navigationPanel.SetColumn(Me.btnForward, 1)
-            Me.btnForward.ImageOptions.SvgImage = CType((resources.GetObject("btnForward.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.btnForward.ImageOptions.ImageUri.Uri = "icon%20builder/actions_arrow4right"
             Me.btnForward.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.btnForward.Location = New System.Drawing.Point(31, 8)
             Me.btnForward.Margin = New System.Windows.Forms.Padding(2, 0, 2, 0)
@@ -959,7 +958,7 @@ Namespace DevExpress.XtraGrid.Demos
             Me.btnBack.AutoSizeMode = DevExpress.XtraEditors.LabelAutoSizeMode.None
             Me.btnBack.BorderStyle = DevExpress.XtraEditors.Controls.BorderStyles.NoBorder
             Me.navigationPanel.SetColumn(Me.btnBack, 0)
-            Me.btnBack.ImageOptions.SvgImage = CType((resources.GetObject("btnBack.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
+            Me.btnBack.ImageOptions.ImageUri.Uri = "icon%20builder/actions_arrow4left"
             Me.btnBack.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
             Me.btnBack.Location = New System.Drawing.Point(7, 8)
             Me.btnBack.Margin = New System.Windows.Forms.Padding(2, 0, 2, 0)

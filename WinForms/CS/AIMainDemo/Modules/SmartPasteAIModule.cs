@@ -2,7 +2,9 @@
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.ComponentModel.DataAnnotations;
+using System.Globalization;
 using System.Runtime.CompilerServices;
+using System.Text;
 using System.Windows.Forms;
 using DevExpress.AIIntegration.WinForms;
 using DevExpress.Data.Utils;
@@ -18,15 +20,15 @@ namespace DevExpress.AI.Demos {
     public partial class SmartPasteAIModule : AITutorialControl {
         private const string LayoutCopyText = @"Payment: Amount - $123.00
 Statement Date: 10/15/2024
-Account Number: 133244556
+Account #: 1332 4455 6
 Name: John Smith
-Contact: (123) 456-7890
-Email: john@myemail.com
+Contact: +1 123.456.7890
+Email: John.SMITH@MyEmail.COM
 Address:
 - 123 Elm St Apt 4B
 - New York, NY 10001";
         private const string GridCopyText = @"Transactions 
-- Hanari Carnes - Invoice amount due: $123.00, due by 10/30/2024. Status: Processed ✅
+- HANARI CARNES LTD. - Invoice amount due: $123.00, due by 10/30/2024. Status: Processed ✅
 - Que Delicia - Amount: $231.00 | Due date: 10/29/2024 | Not processed yet 
 - Romero y tomillo - $369.00 required by 10/28/2024, Processed ✅ 
 - Mere Paillard - Payment: $158.00, due: 10/31/2024, unprocessed 
@@ -49,9 +51,12 @@ Reminder: 1 hour before the meeting.";
         GridColumn colDate;
         GridColumn colPayment;
         GridColumn colProcessed;
+        RepositoryItemComboBox companyEdit;
+        SmartPasteDemoValueParser demoValueParser;
 
         public SmartPasteAIModule() {
             InitializeComponent();
+            checkEditValueParser.AutoSizeInLayoutControl = true;
             InitLayoutControl();
             tabPane1_SelectedPageIndexChanged(tabPane1, EventArgs.Empty);
             UpdatePaddings();
@@ -63,6 +68,7 @@ Reminder: 1 hour before the meeting.";
             base.OnLoad(e);
             gridControl1.ForceInitialize();
             InitGridControl();
+            InitValueParser();
         }
 
         protected override void DoHide() {
@@ -73,7 +79,12 @@ Reminder: 1 hour before the meeting.";
         }
 
         protected override void UpdatePaddings() {
-            UpdateBottomSpacings(lciUcDisclaimerPanel1, ucDisclaimerPanel1.RoundedPanelOffset);
+            UpdateCopyPanelHeight();
+        }
+        void UpdateCopyPanelHeight() {
+            int contentHeight = checkEditValueParser.Bounds.Bottom + labelControl3.Top;
+            int panelBorders = sidePanel2.Height - sidePanel2.ClientSize.Height;
+            sidePanel2.Height = contentHeight + panelBorders;
         }
 
         void InitLayoutControl() {
@@ -112,10 +123,10 @@ Reminder: 1 hour before the meeting.";
             colProcessed.Caption = "Processed";
 
             // The Company column uses a ComboBox in-place editor that shows a list of available companies.
-            RepositoryItemComboBox riComboBox = new RepositoryItemComboBox();
-            riComboBox.Items.AddRange(SmartPasteDataHelper.companies);
-            gridControl1.RepositoryItems.Add(riComboBox);
-            colCompany.ColumnEdit = riComboBox;
+            companyEdit = new RepositoryItemComboBox();
+            companyEdit.Items.AddRange(SmartPasteDataHelper.companies);
+            gridControl1.RepositoryItems.Add(companyEdit);
+            colCompany.ColumnEdit = companyEdit;
 
             // Hide a column.
             colID.Visible = false;
@@ -131,6 +142,23 @@ Reminder: 1 hour before the meeting.";
             };
             var smartPasteBehavior = behaviorManager1.GetBehavior<SmartPasteBehavior>(gridControl1.MainView);
             smartPasteBehavior.Properties.ItemDescriptions.AddRange(itemsDescriptions);
+        }
+
+        void InitValueParser() {
+            demoValueParser = new SmartPasteDemoValueParser(emailEdit1.Properties, radioGroup1.Properties, companyEdit);
+            UpdateValueParser();
+        }
+        void UpdateValueParser() {
+            SmartPasteEditValueParser valueParser = SmartPasteEditValueParser.Default;
+            if(checkEditValueParser.Checked)
+                valueParser = demoValueParser;
+            behaviorManager1.GetBehavior<SmartPasteBehavior>(layoutControl1).Properties.EditValueParser = valueParser;
+            behaviorManager1.GetBehavior<SmartPasteBehavior>(gridControl1.MainView).Properties.EditValueParser = valueParser;
+        }
+        void checkEditValueParser_CheckedChanged(object sender, EventArgs e) {
+            if(demoValueParser == null)
+                return;
+            UpdateValueParser();
         }
         void ViewInvalidValueException(object sender, InvalidValueExceptionEventArgs e) {
             e.ExceptionMode = DevExpress.XtraEditors.Controls.ExceptionMode.Ignore;
@@ -165,7 +193,92 @@ Reminder: 1 hour before the meeting.";
             }
             else {
                 memoEdit1.Text = SchedulerCopyText;
-            }            
+            }
+            // The Scheduler behavior does not use a value parser.
+            if(checkEditValueParser != null)
+                checkEditValueParser.Enabled = tabPane1.SelectedPage != schedulerControlTabNavigationPage;
+        }
+    }
+
+    public class SmartPasteDemoValueParser : SmartPasteEditValueParser {
+        readonly RepositoryItem emailItem;
+        readonly RepositoryItem accountItem;
+        readonly RepositoryItemComboBox companyItem;
+
+        public SmartPasteDemoValueParser(RepositoryItem emailItem, RepositoryItem accountItem, RepositoryItemComboBox companyItem) {
+            this.emailItem = emailItem;
+            this.accountItem = accountItem;
+            this.companyItem = companyItem;
+        }
+
+        public override object ParseEditValue(RepositoryItem repositoryItem, string value) {
+            if(repositoryItem == null || string.IsNullOrEmpty(value))
+                return base.ParseEditValue(repositoryItem, value);
+            // Email addresses are case-insensitive. Store them in lower case.
+            if(repositoryItem == emailItem)
+                return value.Trim().ToLowerInvariant();
+            // Account numbers can include group separators. Keep digits only.
+            if(repositoryItem == accountItem)
+                return GetAccountNumber(value);
+            // The base parser converts an option number to a combo box item. If an AI service returns
+            // a company name instead of an option number, find the closest item in the predefined list.
+            if(repositoryItem == companyItem)
+                return ParseCompany(value);
+            return base.ParseEditValue(repositoryItem, value);
+        }
+
+        object ParseCompany(string value) {
+            object parsedValue = base.ParseEditValue(companyItem, value);
+            string companyName = Convert.ToString(parsedValue);
+            if(IsPredefinedCompany(companyName))
+                return parsedValue;
+            return FindClosestCompany(companyName);
+        }
+        bool IsPredefinedCompany(string companyName) {
+            foreach(object listItem in companyItem.Items) {
+                if(string.Equals(Convert.ToString(listItem), companyName, StringComparison.Ordinal))
+                    return true;
+            }
+            return false;
+        }
+        object FindClosestCompany(string companyName) {
+            string normalizedName = NormalizeText(companyName);
+            if(normalizedName.Length == 0)
+                return companyName;
+            foreach(object candidate in companyItem.Items) {
+                string normalizedCandidate = NormalizeText(Convert.ToString(candidate));
+                if(normalizedCandidate.Length == 0)
+                    continue;
+                if(normalizedCandidate.StartsWith(normalizedName, StringComparison.Ordinal) ||
+                    normalizedName.StartsWith(normalizedCandidate, StringComparison.Ordinal))
+                    return candidate;
+            }
+            return companyName;
+        }
+        static string NormalizeText(string value) {
+            string decomposedValue = value.Normalize(NormalizationForm.FormD);
+            StringBuilder normalizedValue = new StringBuilder(decomposedValue.Length);
+            foreach(char decomposedSymbol in decomposedValue) {
+                if(CharUnicodeInfo.GetUnicodeCategory(decomposedSymbol) == UnicodeCategory.NonSpacingMark)
+                    continue;
+                if(char.IsLetterOrDigit(decomposedSymbol))
+                    normalizedValue.Append(char.ToLowerInvariant(decomposedSymbol));
+            }
+            return normalizedValue.ToString();
+        }
+        static string GetAccountNumber(string value) {
+            string accountDigits = GetDigits(value);
+            if(accountDigits.Length == 0)
+                return value.Trim();
+            return accountDigits;
+        }
+        static string GetDigits(string value) {
+            StringBuilder digits = new StringBuilder(value.Length);
+            foreach(char valueSymbol in value) {
+                if(char.IsDigit(valueSymbol))
+                    digits.Append(valueSymbol);
+            }
+            return digits.ToString();
         }
     }
 

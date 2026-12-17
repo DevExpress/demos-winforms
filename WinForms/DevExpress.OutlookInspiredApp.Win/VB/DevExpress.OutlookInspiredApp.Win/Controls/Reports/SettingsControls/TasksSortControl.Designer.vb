@@ -48,8 +48,7 @@ Namespace DevExpress.DevAV
             Me.settingsLayout.TabIndex = 3
             Me.btnDueDate.Checked = True
             Me.btnDueDate.GroupIndex = 1
-            Me.btnDueDate.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.btnDueDate.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.ShowDueDate.svg"
+            Me.btnDueDate.ImageUri.Uri = "icon/calendar_due_date"
             Me.btnDueDate.Location = New System.Drawing.Point(0, 0)
             Me.btnDueDate.MaximumSize = New System.Drawing.Size(0, 40)
             Me.btnDueDate.MinimumSize = New System.Drawing.Size(0, 40)
@@ -61,8 +60,7 @@ Namespace DevExpress.DevAV
             Me.btnDueDate.Text = "Sort by Due Date"
             AddHandler Me.btnDueDate.CheckedChanged, New System.EventHandler(AddressOf Me.btnDueDate_CheckedChanged)
             Me.btnStartDate.GroupIndex = 1
-            Me.btnStartDate.ImageUri.ResourceType = GetType(DevExpress.DevAV.MainForm)
-            Me.btnStartDate.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.ShowStartDate.svg"
+            Me.btnStartDate.ImageUri.Uri = "icon/calendar_timer"
             Me.btnStartDate.Location = New System.Drawing.Point(0, 40)
             Me.btnStartDate.MaximumSize = New System.Drawing.Size(0, 40)
             Me.btnStartDate.MinimumSize = New System.Drawing.Size(0, 40)

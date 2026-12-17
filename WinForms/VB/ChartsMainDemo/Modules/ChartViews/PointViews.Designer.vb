@@ -19,7 +19,6 @@ Namespace DevExpress.XtraCharts.Demos
         ''' </summary>
         Private Overloads Sub InitializeComponent()
             Me.components = New System.ComponentModel.Container()
-            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(DevExpress.XtraCharts.Demos.PointViewsDemo))
             Dim trackBarLabel1 As DevExpress.XtraEditors.Repository.TrackBarLabel = New DevExpress.XtraEditors.Repository.TrackBarLabel()
             Dim trackBarLabel2 As DevExpress.XtraEditors.Repository.TrackBarLabel = New DevExpress.XtraEditors.Repository.TrackBarLabel()
             Dim trackBarLabel3 As DevExpress.XtraEditors.Repository.TrackBarLabel = New DevExpress.XtraEditors.Repository.TrackBarLabel()
@@ -156,8 +155,7 @@ Namespace DevExpress.XtraCharts.Demos
             Me.documentPoint.ControlName = "dockPanelPoint"
             Me.documentPoint.FloatLocation = New System.Drawing.Point(0, 0)
             Me.documentPoint.FloatSize = New System.Drawing.Size(200, 200)
-            Me.documentPoint.ImageOptions.SvgImage = CType((resources.GetObject("documentPoint.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
-            Me.documentPoint.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
+            Me.documentPoint.ImageOptions.ImageUri.Uri = "chart/charttype_point"
             Me.documentPoint.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.[False]
             Me.documentPoint.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.[True]
             Me.documentPoint.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.[False]
@@ -168,8 +166,7 @@ Namespace DevExpress.XtraCharts.Demos
             Me.documentBubble.ControlName = "dockPanelBubble"
             Me.documentBubble.FloatLocation = New System.Drawing.Point(0, 0)
             Me.documentBubble.FloatSize = New System.Drawing.Size(200, 200)
-            Me.documentBubble.ImageOptions.SvgImage = CType((resources.GetObject("documentBubble.ImageOptions.SvgImage")), DevExpress.Utils.Svg.SvgImage)
-            Me.documentBubble.ImageOptions.SvgImageSize = New System.Drawing.Size(16, 16)
+            Me.documentBubble.ImageOptions.ImageUri.Uri = "chart/charttype_bubble"
             Me.documentBubble.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.[False]
             Me.documentBubble.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.[True]
             Me.documentBubble.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.[False]
@@ -610,11 +607,11 @@ Namespace DevExpress.XtraCharts.Demos
             xyDiagram2.AxisY.Title.Visibility = DevExpress.Utils.DefaultBoolean.[True]
             xyDiagram2.AxisY.VisibleInPanesSerializable = "-1"
             xyDiagram2.AxisY.VisualRange.Auto = False
-            xyDiagram2.AxisY.VisualRange.MaxValueSerializable = "9.6"
-            xyDiagram2.AxisY.VisualRange.MinValueSerializable = "0.6"
+            xyDiagram2.AxisY.VisualRange.MaxValueSerializable = "310"
+            xyDiagram2.AxisY.VisualRange.MinValueSerializable = "130"
             xyDiagram2.AxisY.WholeRange.Auto = False
-            xyDiagram2.AxisY.WholeRange.MaxValueSerializable = "9.6"
-            xyDiagram2.AxisY.WholeRange.MinValueSerializable = "0.6"
+            xyDiagram2.AxisY.WholeRange.MaxValueSerializable = "370"
+            xyDiagram2.AxisY.WholeRange.MinValueSerializable = "0"
             Me.chartBubble.Diagram = xyDiagram2
             Me.chartBubble.Dock = System.Windows.Forms.DockStyle.Fill
             Me.chartBubble.Legend.AlignmentHorizontal = DevExpress.XtraCharts.LegendAlignmentHorizontal.Center

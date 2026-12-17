@@ -1,4 +1,5 @@
-using System;
+﻿using System;
+using System.ComponentModel;
 using DevExpress.XtraScheduler.Reporting;
 
 namespace DevExpress.XtraScheduler.Demos.Reporting.GroupType {
@@ -11,7 +12,8 @@ namespace DevExpress.XtraScheduler.Demos.Reporting.GroupType {
 
 			InitializeComponent();
 		}
-        
+
+        [DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)]
         public SchedulerGroupType GroupType {
             get { return reportWeekView1.GroupType; }
             set { reportWeekView1.GroupType = value; }

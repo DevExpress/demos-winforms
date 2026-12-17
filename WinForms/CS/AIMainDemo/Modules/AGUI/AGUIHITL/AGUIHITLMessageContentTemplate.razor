@@ -1,0 +1,180 @@
+﻿@namespace DevExpress.AI.Demos
+@using System.Text.Json
+@using System.Threading.Tasks
+@using AGUI.Abstractions
+@using DevExpress.AI.Demos.Models
+@using DevExpress.AI.Demos.Services.AGUIHITL
+@using DevExpress.AIIntegration.Blazor.Chat
+@using DevExpress.Blazor
+@using Microsoft.Extensions.AI
+
+@if(process != null) {
+    @if(ShowApprovalCard) {
+        var purchaseOrder = approval.PurchaseOrder;
+        if(!approvalResponded) {
+            <AGUIHITLOrderCard CssClass="dx-hitl-card dx-hitl-approval-card"
+                               Title="Review purchase order details"
+                               PurchaseOrder="@purchaseOrder"
+                               Approved="@approved">
+                <div class="dx-hitl-actions d-flex justify-content-end p-3">
+                    <div class="d-flex gap-1">
+                        <DxButton Text="Approve"
+                                  RenderStyle="ButtonRenderStyle.Primary"
+                                  Click="() => RespondAsync(true)"
+                                  Enabled="@(purchaseOrder.Total <= AGUIHITLRepository.Budget)" />
+                        <DxButton Text="Reject"
+                                  RenderStyle="ButtonRenderStyle.Secondary"
+                                  Click="() => RespondAsync(false)" />
+                    </div>
+                </div>
+            </AGUIHITLOrderCard>
+        } else {
+            <div class="@GetResultMessageCssClass()">
+                <span class="dx-hitl-result-message-icon d-flex">@(approved == false ? AGUISharedIcons.CloseCircle : AGUISharedIcons.CheckmarkCircle)</span>
+                <div class="dx-hitl-message-text">
+                    @approvalMessage
+                </div>
+            </div>
+        }
+    } else if(issuedPurchaseOrder != null) {
+        <AGUIHITLOrderCard CssClass="dx-hitl-card dx-hitl-result-card w-100 overflow-hidden"
+                           Title="@(HasFailed ? "Purchase order rejected" : "Purchase order issued")"
+                           Approved="@(!HasFailed)"
+                           PurchaseOrder="@issuedPurchaseOrder" />
+    }
+}
+
+@{
+    var text = AGUISharedTemplateHelper.GetText(Message);
+}
+@if(!string.IsNullOrEmpty(text)) {
+    <div class="dx-hitl-message-text">@AGUISharedTemplateHelper.ToHtml(text)</div>
+}
+
+<style>
+    .dx-hitl-actions {
+        border-top: 1px solid var(--dxds-color-border-subtle, var(--bs-border-color));
+    }
+
+    .dx-hitl-actions button {
+        font-weight: var(--dxds-font-weight-base-default, 700);
+    }
+
+    .dx-hitl-result-message {
+        border-radius: 8px;
+        border: 1px solid;
+        background-color: var(--dxds-color-bg, var(--bs-gray-100));
+        border-color: var(--dxds-color-border-subtle, var(--bs-border-color));
+    }
+
+    .dx-hitl-result-message-icon {
+        color: var(--dxds-color-content-success, var(--bs-success));
+    }
+
+    .dx-hitl-rejected {
+        background-color: var(--dxds-color-bg-danger-subtler, #FAE5E7);
+        border-color: var(--dxds-color-border-danger, var(--bs-danger));
+    }
+
+    .dx-hitl-rejected .dx-hitl-result-message-icon {
+        color: var(--dxds-color-content-danger);
+    }
+
+    .dx-hitl-message-text p {
+        margin: 0;
+    }
+</style>
+
+@code {
+    [Parameter] public BlazorChatMessage Message { get; set; } = default!;
+    [Parameter] public Func<List<AIContent>, Task<bool>> SendContentsAsync { get; set; } = default!;
+    [CascadingParameter] public DxAIChat Chat { get; set; } = default!;
+
+    static readonly JsonSerializerOptions JsonOptions = new JsonSerializerOptions(JsonSerializerDefaults.Web);
+
+    BlazorChatMessage renderedMessage;
+    PurchaseOrderProcess process;
+    PurchaseOrder issuedPurchaseOrder;
+    InterruptRequestContent interruptRequest;
+    PurchaseOrderApprovalRequest approval;
+    bool approvalResponded;
+    string approvalMessage;
+    bool? approved;
+
+    bool HasFailed => process?.Status == PurchaseOrderProcessStatus.Failed;
+
+    bool ShowApprovalCard => interruptRequest != null
+        && approval?.PurchaseOrder != null
+        && process?.Status == PurchaseOrderProcessStatus.AwaitingApproval;
+
+    protected override void OnParametersSet() {
+        // Read the message contents once. The approval card edits the deserialized purchase order,
+        // and the user's changes must survive the next render of the chat.
+        if(!ReferenceEquals(renderedMessage, Message)) {
+            renderedMessage = Message;
+            process = Message.Contents.OfType<OrderProcessContent>().Select(content => content.Process).LastOrDefault();
+            issuedPurchaseOrder = Message.Contents.OfType<IssuedOrderContent>().Select(content => content.PurchaseOrder).LastOrDefault();
+            interruptRequest = Message.Contents.OfType<InterruptRequestContent>().FirstOrDefault();
+            approval = ReadApprovalRequest(interruptRequest);
+        }
+        // A new user message ends the run without an answer to the approval request.
+        // The workflow keeps no pending state, so the draft is treated as rejected and no purchase order is issued.
+        if(!approvalResponded && ShowApprovalCard && IsFollowedByUserMessage())
+            SetResponse(false);
+    }
+
+    bool IsFollowedByUserMessage() {
+        var messages = Chat?.SaveMessages();
+        if(messages == null)
+            return false;
+        return messages
+            .SkipWhile(message => !ReferenceEquals(message, Message))
+            .Skip(1)
+            .Any(message => message.Role == ChatMessageRole.User && !message.Contents.OfType<InterruptResponseContent>().Any());
+    }
+
+    void SetResponse(bool isApproved) {
+        approvalResponded = true;
+        approved = isApproved;
+        approvalMessage = $"Purchase order {(isApproved ? "approved" : "rejected")}";
+    }
+
+    async Task RespondAsync(bool isApproved) {
+        if(approvalResponded || !ShowApprovalCard)
+            return;
+
+        SetResponse(isApproved);
+        var decision = new ApprovalDecision(isApproved ? "approve" : "reject", approval.PurchaseProcessId, approval.PurchaseOrder);
+        bool delivered = false;
+        try {
+            delivered = await SendContentsAsync(new List<AIContent> {
+                new InterruptResponseContent(interruptRequest.RequestId) {
+                    Payload = JsonSerializer.SerializeToElement(decision, JsonOptions)
+                }
+            });
+        } finally {
+            // Restores the buttons so that the user can answer again.
+            if(!delivered) {
+                approvalResponded = false;
+                approved = null;
+                approvalMessage = null;
+                StateHasChanged();
+            }
+        }
+    }
+
+    static PurchaseOrderApprovalRequest ReadApprovalRequest(InterruptRequestContent request) {
+        if(request?.Metadata == null || request.Metadata.Value.ValueKind != JsonValueKind.Object)
+            return null;
+        try {
+            return request.Metadata.Value.Deserialize<PurchaseOrderApprovalRequest>(JsonOptions);
+        } catch(JsonException) {
+            return null;
+        }
+    }
+
+    string GetResultMessageCssClass() {
+        var cssClass = "dx-hitl-result-message d-flex align-items-center gap-2 p-2 w-100";
+        return approved == false ? cssClass + " dx-hitl-rejected" : cssClass;
+    }
+}

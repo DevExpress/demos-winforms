@@ -32,6 +32,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
         Public Shared FolderNames As String = "RibbonMRUFolders.ini"
 
         Public Sub New()
+            DXperience.Demos.MainFormHelper.SetIconSetBySkin()
             InitializeComponent()
             CreateColorPopup(popupControlContainer1)
             InitSkinGallery()
@@ -86,7 +87,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
                     wnMessage = New RibbonMessageArgs()
                     wnMessage.Caption = "What's New"
                     wnMessage.Text = "Explore new WinForms-related features that we introduced in our recent major update."
-                    wnMessage.ImageOptions.SvgImage = siModified.ImageOptions.SvgImage
+                    wnMessage.ImageOptions.ImageUri.Uri = siModified.ImageOptions.ImageUri.Uri
                     wnMessage.Buttons = New DialogResult() {DialogResult.OK}
                     AddHandler wnMessage.Showing, Sub(ByVal sender, ByVal e)
                         Dim button As BarButtonItem = e?.Buttons(DialogResult.OK)
@@ -107,7 +108,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
                     docMessage = New RibbonMessageArgs()
                     docMessage.Text = "Want to know how to display alerts within the Ribbon Message Bar?"
                     docMessage.Icon = MessageBoxIcon.Question
-                    docMessage.ImageOptions.SvgImage = recentPinItem2.ImageOptions.ItemNormal.SvgImage
+                    docMessage.ImageOptions.ImageUri.Uri = recentPinItem2.ImageOptions.ItemNormal.ImageUri.Uri
                     docMessage.Buttons = New DialogResult() {DialogResult.Yes, DialogResult.No}
                     AddHandler docMessage.Showing, Sub(ByVal sender, ByVal e) Ribbon.Messages(docMessage).ShowCloseItem = False
                 End If
@@ -199,9 +200,9 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             End If
 
             pad.MdiParent = Me
-            AddHandler pad.Closed, New EventHandler(AddressOf Pad_Closed)
-            AddHandler pad.ShowPopupMenu, New EventHandler(AddressOf Pad_ShowPopupMenu)
-            AddHandler pad.ShowMiniToolbar, New EventHandler(AddressOf pad_ShowMiniToolbar)
+            AddHandler pad.FormClosed, AddressOf Pad_Closed
+            AddHandler pad.ShowPopupMenu, AddressOf Pad_ShowPopupMenu
+            AddHandler pad.ShowMiniToolbar, AddressOf pad_ShowMiniToolbar
             pad.Show()
             InitNewDocument(pad.RTBMain)
         End Sub
@@ -211,7 +212,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             ShowSelectionMiniToolbar()
         End Sub
 
-        Private Sub Pad_Closed(ByVal sender As Object, ByVal e As EventArgs)
+        Private Sub Pad_Closed(ByVal sender As Object, ByVal e As FormClosedEventArgs)
             CloseFind()
         End Sub
 
@@ -1137,9 +1138,9 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             If saveFileDialog.ShowDialog() <> DialogResult.OK Then Return
             Dim report As XtraReport = New XtraReport()
              ''' Cannot convert InvocationExpressionSyntax, System.InvalidCastException: Unable to cast object of type 'Microsoft.CodeAnalysis.VisualBasic.Syntax.EmptyStatementSyntax' to type 'Microsoft.CodeAnalysis.VisualBasic.Syntax.ArgumentListSyntax'.
-'''    at ICSharpCode.CodeConverter.VB.NodesVisitor.VisitInvocationExpression(InvocationExpressionSyntax node) in C:\a\_work\dxvcs\dxvcs\Temp\NetStudio.v26.1.2005\XPF\Utils\CSharpToVBConverter.Demos\CodeConverter-master\CodeConverter\VB\NodesVisitor.cs:line 1392
+'''    at ICSharpCode.CodeConverter.VB.NodesVisitor.VisitInvocationExpression(InvocationExpressionSyntax node) in C:\a\_work\dxvcs\dxvcs\Temp\NetStudio.v26.2.2005\XPF\Utils\CSharpToVBConverter.Demos\CodeConverter-master\CodeConverter\VB\NodesVisitor.cs:line 1392
 '''    at Microsoft.CodeAnalysis.CSharp.CSharpSyntaxVisitor`1.Visit(SyntaxNode node)
-'''    at ICSharpCode.CodeConverter.VB.CommentConvertingVisitorWrapper`1.Accept(SyntaxNode csNode, Boolean addSourceMapping) in C:\a\_work\dxvcs\dxvcs\Temp\NetStudio.v26.1.2005\XPF\Utils\CSharpToVBConverter.Demos\CodeConverter-master\CodeConverter\VB\CommentConvertingVisitorWrapper.cs:line 26
+'''    at ICSharpCode.CodeConverter.VB.CommentConvertingVisitorWrapper`1.Accept(SyntaxNode csNode, Boolean addSourceMapping) in C:\a\_work\dxvcs\dxvcs\Temp\NetStudio.v26.2.2005\XPF\Utils\CSharpToVBConverter.Demos\CodeConverter-master\CodeConverter\VB\CommentConvertingVisitorWrapper.cs:line 26
 ''' 
 ''' Input:
 '''             report.Bands.Add(new DevExpress.XtraReports.UI.DetailBand() {
@@ -1383,9 +1384,9 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             CType(ddbDuplex.DropDownControl, GalleryDropDown).Manager = manager
             Dim report As XtraReport = New XtraReport()
              ''' Cannot convert InvocationExpressionSyntax, System.InvalidCastException: Unable to cast object of type 'Microsoft.CodeAnalysis.VisualBasic.Syntax.EmptyStatementSyntax' to type 'Microsoft.CodeAnalysis.VisualBasic.Syntax.ArgumentListSyntax'.
-'''    at ICSharpCode.CodeConverter.VB.NodesVisitor.VisitInvocationExpression(InvocationExpressionSyntax node) in C:\a\_work\dxvcs\dxvcs\Temp\NetStudio.v26.1.2005\XPF\Utils\CSharpToVBConverter.Demos\CodeConverter-master\CodeConverter\VB\NodesVisitor.cs:line 1392
+'''    at ICSharpCode.CodeConverter.VB.NodesVisitor.VisitInvocationExpression(InvocationExpressionSyntax node) in C:\a\_work\dxvcs\dxvcs\Temp\NetStudio.v26.2.2005\XPF\Utils\CSharpToVBConverter.Demos\CodeConverter-master\CodeConverter\VB\NodesVisitor.cs:line 1392
 '''    at Microsoft.CodeAnalysis.CSharp.CSharpSyntaxVisitor`1.Visit(SyntaxNode node)
-'''    at ICSharpCode.CodeConverter.VB.CommentConvertingVisitorWrapper`1.Accept(SyntaxNode csNode, Boolean addSourceMapping) in C:\a\_work\dxvcs\dxvcs\Temp\NetStudio.v26.1.2005\XPF\Utils\CSharpToVBConverter.Demos\CodeConverter-master\CodeConverter\VB\CommentConvertingVisitorWrapper.cs:line 26
+'''    at ICSharpCode.CodeConverter.VB.CommentConvertingVisitorWrapper`1.Accept(SyntaxNode csNode, Boolean addSourceMapping) in C:\a\_work\dxvcs\dxvcs\Temp\NetStudio.v26.2.2005\XPF\Utils\CSharpToVBConverter.Demos\CodeConverter-master\CodeConverter\VB\CommentConvertingVisitorWrapper.cs:line 26
 ''' 
 ''' Input:
 '''             report.Bands.Add(new DevExpress.XtraReports.UI.DetailBand() {
@@ -1472,10 +1473,10 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
         Private Function CreateOrientationGallery() As GalleryDropDown
             Dim res As GalleryDropDown = CreateListBoxGallery()
             Dim portraitItem As GalleryItem = New GalleryItem()
-            portraitItem.ImageOptions.SvgImage = Global.DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.PageOrientationPortrait1
+            portraitItem.ImageOptions.ImageUri.Uri = "spreadsheet/portrait"
             portraitItem.Caption = "Portrait Orientation"
             Dim landscapeItem As GalleryItem = New GalleryItem()
-            landscapeItem.ImageOptions.SvgImage = Global.DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.PageOrientationLandscape1
+            landscapeItem.ImageOptions.ImageUri.Uri = "spreadsheet/landscape"
             landscapeItem.Caption = "Landscape Orientation"
             res.Gallery.Groups(0).Items.Add(portraitItem)
             res.Gallery.Groups(0).Items.Add(landscapeItem)
@@ -1487,22 +1488,22 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
         Private Function CreateMarginsGallery() As GalleryDropDown
             Dim res As GalleryDropDown = CreateListBoxGallery()
             Dim normal As GalleryItem = New GalleryItem()
-            normal.ImageOptions.SvgImage = Global.DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.PageMarginsNormal1
+            normal.ImageOptions.ImageUri.Uri = "richedit/pagemarginsnormal"
             normal.Caption = "Normal"
             normal.Description = "Top:" & Microsoft.VisualBasic.Constants.vbTab & "25 mm" & Microsoft.VisualBasic.Constants.vbTab & "Bottom:" & Microsoft.VisualBasic.Constants.vbTab & "25 mm" & Microsoft.VisualBasic.Constants.vbLf & "Left:" & Microsoft.VisualBasic.Constants.vbTab & "25 mm" & Microsoft.VisualBasic.Constants.vbTab & "Right:" & Microsoft.VisualBasic.Constants.vbTab & "25 mm"
             normal.Tag = New Padding(25, 25, 25, 25)
             Dim narrow As GalleryItem = New GalleryItem()
-            narrow.ImageOptions.SvgImage = Properties.Resources.PageMarginsNarrow1
+            narrow.ImageOptions.ImageUri.Uri = "richedit/pagemarginsnarrow"
             narrow.Caption = "Narrow"
             narrow.Description = "Top:" & Microsoft.VisualBasic.Constants.vbTab & "12 mm" & Microsoft.VisualBasic.Constants.vbTab & "Bottom:" & Microsoft.VisualBasic.Constants.vbTab & "12 mm" & Microsoft.VisualBasic.Constants.vbLf & "Left:" & Microsoft.VisualBasic.Constants.vbTab & "12 mm" & Microsoft.VisualBasic.Constants.vbTab & "Right:" & Microsoft.VisualBasic.Constants.vbTab & "12 mm"
             narrow.Tag = New Padding(12, 12, 12, 12)
             Dim moderate As GalleryItem = New GalleryItem()
-            moderate.ImageOptions.SvgImage = Properties.Resources.PageMarginsModerate1
+            moderate.ImageOptions.ImageUri.Uri = "richedit/pagemarginsmoderate"
             moderate.Caption = "Moderate"
             moderate.Description = "Top:" & Microsoft.VisualBasic.Constants.vbTab & "25 mm" & Microsoft.VisualBasic.Constants.vbTab & "Bottom:" & Microsoft.VisualBasic.Constants.vbTab & "25 mm" & Microsoft.VisualBasic.Constants.vbLf & "Left:" & Microsoft.VisualBasic.Constants.vbTab & "19 mm" & Microsoft.VisualBasic.Constants.vbTab & "Right:" & Microsoft.VisualBasic.Constants.vbTab & "19 mm"
             moderate.Tag = New Padding(19, 25, 19, 25)
             Dim wide As GalleryItem = New GalleryItem()
-            wide.ImageOptions.SvgImage = Properties.Resources.PageMarginsWide1
+            wide.ImageOptions.ImageUri.Uri = "richedit/pagemarginswide"
             wide.Caption = "Wide"
             wide.Description = "Top:" & Microsoft.VisualBasic.Constants.vbTab & "25 mm" & Microsoft.VisualBasic.Constants.vbTab & "Bottom:" & Microsoft.VisualBasic.Constants.vbTab & "25 mm" & Microsoft.VisualBasic.Constants.vbLf & "Left:" & Microsoft.VisualBasic.Constants.vbTab & "50 mm" & Microsoft.VisualBasic.Constants.vbTab & "Right:" & Microsoft.VisualBasic.Constants.vbTab & "50 mm"
             wide.Tag = New Padding(50, 25, 50, 25)
@@ -1518,42 +1519,42 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
         Private Function CreatePageSizeGallery() As GalleryDropDown
             Dim res As GalleryDropDown = CreateListBoxGallery()
             Dim letter As GalleryItem = New GalleryItem()
-            letter.ImageOptions.SvgImage = Properties.Resources.PaperKind_Letter1
+            letter.ImageOptions.ImageUri.Uri = "windemoicons/ribbonsimplepad/ribbonsimplepad_paperkind_letter"
             letter.Caption = "Letter"
             letter.Description = "215 mm x 279 mm"
             letter.Tag = DXPaperKind.Letter
             Dim tabloid As GalleryItem = New GalleryItem()
-            tabloid.ImageOptions.SvgImage = Properties.Resources.PaperKind_Tabloid1
+            tabloid.ImageOptions.ImageUri.Uri = "windemoicons/ribbonsimplepad/ribbonsimplepad_paperkind_a3"
             tabloid.Caption = "Tabloid"
             tabloid.Description = "279 mm x 431 mm"
             tabloid.Tag = DXPaperKind.Tabloid
             Dim legal As GalleryItem = New GalleryItem()
-            legal.ImageOptions.SvgImage = Properties.Resources.PaperKind_Legal1
+            legal.ImageOptions.ImageUri.Uri = "windemoicons/ribbonsimplepad/ribbonsimplepad_paperkind_a4"
             legal.Caption = "Legal"
             legal.Description = "215 mm x 355 mm"
             legal.Tag = DXPaperKind.Legal
             Dim executive As GalleryItem = New GalleryItem()
-            executive.ImageOptions.SvgImage = Properties.Resources.PaperKind_Executive1
+            executive.ImageOptions.ImageUri.Uri = "windemoicons/ribbonsimplepad/ribbonsimplepad_paperkind_a5"
             executive.Caption = "Executive"
             executive.Description = "184 mm x 266 mm"
             executive.Tag = DXPaperKind.Executive
             Dim a3 As GalleryItem = New GalleryItem()
-            a3.ImageOptions.SvgImage = Properties.Resources.PaperKind_A31
+            a3.ImageOptions.ImageUri.Uri = "windemoicons/ribbonsimplepad/ribbonsimplepad_paperkind_a3"
             a3.Caption = "A3"
             a3.Description = "296 mm x 420 mm"
             a3.Tag = DXPaperKind.A3
             Dim a4 As GalleryItem = New GalleryItem()
-            a4.ImageOptions.SvgImage = Properties.Resources.PaperKind_A41
+            a4.ImageOptions.ImageUri.Uri = "windemoicons/ribbonsimplepad/ribbonsimplepad_paperkind_a4"
             a4.Caption = "A4"
             a4.Description = "210 mm x 296 mm"
             a4.Tag = DXPaperKind.A4
             Dim a5 As GalleryItem = New GalleryItem()
-            a5.ImageOptions.SvgImage = Properties.Resources.PaperKind_A51
+            a5.ImageOptions.ImageUri.Uri = "windemoicons/ribbonsimplepad/ribbonsimplepad_paperkind_a5"
             a5.Caption = "A5"
             a5.Description = "148 mm x 210 mm"
             a5.Tag = DXPaperKind.A5
             Dim a6 As GalleryItem = New GalleryItem()
-            a6.ImageOptions.SvgImage = Properties.Resources.PaperKind_A61
+            a6.ImageOptions.ImageUri.Uri = "windemoicons/ribbonsimplepad/ribbonsimplepad_paperkind_a6"
             a6.Caption = "A6"
             a6.Description = "105 mm x 148 mm"
             a6.Tag = DXPaperKind.A6
@@ -1573,12 +1574,12 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
         Private Function CreateCollateGallery() As GalleryDropDown
             Dim res As GalleryDropDown = CreateListBoxGallery()
             Dim collated As GalleryItem = New GalleryItem()
-            collated.ImageOptions.SvgImage = Global.DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.Page_
+            collated.ImageOptions.ImageUri.Uri = "windemoicons/windemo_page_"
             collated.Caption = "Collated"
             collated.Description = "1,2,3   1,2,3  1,2,3"
             collated.Tag = True
             Dim uncollated As GalleryItem = New GalleryItem()
-            uncollated.ImageOptions.SvgImage = Global.DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.Page_
+            uncollated.ImageOptions.ImageUri.Uri = "windemoicons/windemo_page_"
             uncollated.Caption = "Uncollated"
             uncollated.Description = "1,1,1  2,2,2  3,3,3"
             uncollated.Tag = False
@@ -1592,12 +1593,12 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
         Private Function CreateDuplexGallery() As GalleryDropDown
             Dim res As GalleryDropDown = CreateListBoxGallery()
             Dim oneSided As GalleryItem = New GalleryItem()
-            oneSided.ImageOptions.SvgImage = Global.DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.Page_
+            oneSided.ImageOptions.ImageUri.Uri = "windemoicons/windemo_page_"
             oneSided.Caption = "Print One Sided"
             oneSided.Description = "Only print on one side of the page"
             oneSided.Tag = False
             Dim twoSided As GalleryItem = New GalleryItem()
-            twoSided.ImageOptions.SvgImage = Global.DevExpress.XtraBars.Demos.RibbonSimplePad.Properties.Resources.Page_
+            twoSided.ImageOptions.ImageUri.Uri = "windemoicons/windemo_page_"
             twoSided.Caption = "Manually Print on Both Sides"
             twoSided.Description = "Reload paper when prompted to print the second side"
             twoSided.Tag = False
@@ -1620,7 +1621,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
             Try
                 For Each printerItem In printerItemContainer.Items
                     Dim item As GalleryItem = New GalleryItem()
-                    item.ImageOptions.SvgImage = printButton.ImageOptions.SvgImage
+                    item.ImageOptions.ImageUri.Uri = printButton.ImageOptions.ImageUri.Uri
                     item.Caption = printerItem.FullName
                     res.Gallery.Groups(0).Items.Add(item)
                     If Equals(printerItem.FullName, defaultPrinterName) Then defaultPrinter = item
@@ -1682,7 +1683,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
         Private Sub UpdatePrintPageOrientation(ByVal item As GalleryItem)
             If item Is Nothing Then Return
             ddbOrientation.Text = item.Caption
-            ddbOrientation.ImageOptions.SvgImage = item.ImageOptions.SvgImage
+            ddbOrientation.ImageOptions.ImageUri.Uri = item.ImageOptions.ImageUri.Uri
             If ddbOrientation.DropDownControl IsNot Nothing Then
                 printControl2.PrintingSystem.PageSettings.Landscape = CType(ddbOrientation.DropDownControl, GalleryDropDown).Gallery.Groups(0).Items(1).Checked
             End If
@@ -1690,7 +1691,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
 
         Private Sub UpdatePrintPageMargins(ByVal item As GalleryItem)
             If item Is Nothing Then Return
-            ddbMargins.ImageOptions.SvgImage = item.ImageOptions.SvgImage
+            ddbMargins.ImageOptions.ImageUri.Uri = item.ImageOptions.ImageUri.Uri
             ddbMargins.Text = item.Caption
             ddbMargins.Tag = item.Tag
             Dim p As Padding = CType(item.Tag, Padding)
@@ -1704,7 +1705,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
 
         Private Sub UpdatePrintPageSize(ByVal item As GalleryItem)
             If item Is Nothing Then Return
-            ddbPaperSize.ImageOptions.SvgImage = item.ImageOptions.SvgImage
+            ddbPaperSize.ImageOptions.ImageUri.Uri = item.ImageOptions.ImageUri.Uri
             ddbPaperSize.Text = item.Caption
             If printControl2.PrintingSystem IsNot Nothing Then
                 printControl2.PrintingSystem.PageSettings.PaperKind = CType(item.Tag, DXPaperKind)
@@ -1713,7 +1714,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
 
         Private Sub UpdatePrintPageCollate(ByVal item As GalleryItem)
             If item Is Nothing Then Return
-            ddbCollate.ImageOptions.SvgImage = item.ImageOptions.SvgImage
+            ddbCollate.ImageOptions.ImageUri.Uri = item.ImageOptions.ImageUri.Uri
             ddbCollate.Text = item.Caption
             ddbCollate.Tag = item.Tag
         End Sub
@@ -1721,7 +1722,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
         Private Sub UpdatePrintPagePrinters(ByVal item As GalleryItem)
             If item Is Nothing Then Return
             ddbPrinter.Text = item.Caption
-            ddbPrinter.ImageOptions.SvgImage = item.ImageOptions.SvgImage
+            ddbPrinter.ImageOptions.ImageUri.Uri = item.ImageOptions.ImageUri.Uri
         End Sub
 
         Private Sub zoomTrackBarControl1_EditValueChanged(ByVal sender As Object, ByVal e As EventArgs)
@@ -1817,7 +1818,7 @@ Namespace DevExpress.XtraBars.Demos.RibbonSimplePad
         Private Sub UpdatePrintPageDuplex(ByVal item As GalleryItem)
             If item Is Nothing Then Return
             ddbDuplex.Text = item.Caption
-            ddbDuplex.ImageOptions.SvgImage = item.ImageOptions.SvgImage
+            ddbDuplex.ImageOptions.ImageUri.Uri = item.ImageOptions.ImageUri.Uri
             ddbDuplex.Tag = item.Tag
         End Sub
 #End Region

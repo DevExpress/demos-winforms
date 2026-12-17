@@ -129,7 +129,7 @@ namespace DevExpress.XtraPivotGrid.Demos.Modules {
         void checkQuantityBonusOnCheckedChanged(object sender, EventArgs e) {
             fieldQuantityBonus.Visible = checkQuantityBonus.Checked;
             if(fieldQuantityBonus.Visible)
-                fieldQuantityBonus.DataBinding = new ExpressionDataBinding(string.Format("Iif([{0}] > 100, [{1}] * 0.1, 0)", fieldQuantity.Name, fieldExtendedPrice.Name));
+                fieldQuantityBonus.DataBinding = new ExpressionDataBinding(string.Format("Iif([{0}] > 100, [{1}] * 0.1m, 0)", fieldQuantity.Name, fieldExtendedPrice.Name));
             else
                 fieldQuantityBonus.DataBinding = new ExpressionDataBinding("0");
         }

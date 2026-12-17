@@ -1,3 +1,4 @@
+Imports System.ComponentModel
 Imports DevExpress.XtraScheduler.Reporting
 
 Namespace DevExpress.XtraScheduler.Demos.Reporting.AutoHeight
@@ -13,6 +14,7 @@ Namespace DevExpress.XtraScheduler.Demos.Reporting.AutoHeight
             InitializeComponent()
         End Sub
 
+        <DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)>
         Public Property VisibleResourceCount As Integer
             Get
                 Return reportTimelineView1.VisibleResourceCount
@@ -23,6 +25,7 @@ Namespace DevExpress.XtraScheduler.Demos.Reporting.AutoHeight
             End Set
         End Property
 
+        <DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)>
         Public Property CellsLayoutType As ControlContentLayoutType
             Get
                 Return timelineCells.VerticalLayoutType
@@ -33,6 +36,7 @@ Namespace DevExpress.XtraScheduler.Demos.Reporting.AutoHeight
             End Set
         End Property
 
+        <DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)>
         Public Property CellsHeight As Single Implements IAutoHeightReport.CellsHeight
             Get
                 Return timelineCells.HeightF
@@ -43,6 +47,7 @@ Namespace DevExpress.XtraScheduler.Demos.Reporting.AutoHeight
             End Set
         End Property
 
+        <DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)>
         Public Property CellsCanShrink As Boolean Implements IAutoHeightReport.CellsCanShrink
             Get
                 Return timelineCells.CanShrink
@@ -53,6 +58,7 @@ Namespace DevExpress.XtraScheduler.Demos.Reporting.AutoHeight
             End Set
         End Property
 
+        <DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)>
         Public Property CellsCanGrow As Boolean Implements IAutoHeightReport.CellsCanGrow
             Get
                 Return timelineCells.CanGrow
@@ -63,6 +69,7 @@ Namespace DevExpress.XtraScheduler.Demos.Reporting.AutoHeight
             End Set
         End Property
 
+        <DesignerSerializationVisibility(DesignerSerializationVisibility.Hidden)>
         Public Property CompressWeekend As Boolean
             Get
                 Return False

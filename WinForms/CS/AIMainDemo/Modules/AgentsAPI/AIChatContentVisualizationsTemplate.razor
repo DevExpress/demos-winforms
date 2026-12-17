@@ -1,0 +1,191 @@
+@namespace DevExpress.AI.Demos
+@using System.Linq
+@using DevExpress.AIIntegration.Blazor.Chat
+@using DevExpress.AIIntegration.Chat
+@using DevExpress.Blazor
+@using Microsoft.Extensions.AI
+
+@switch(Kind) {
+    case AIChatContentVisualizationKind.Reasoning:
+        <ol class="cv-steps">
+            @foreach(var step in ParseReasoningSteps(Message.ReasoningText)) {
+                <li class="cv-step">
+                    @if(step.Title != null) {
+                        <div class="cv-step-title">@step.Title</div>
+                    }
+                    <div class="cv-step-text">@(new MarkupString(MarkdownRenderHelper.ToHtml(step.Text)))</div>
+                </li>
+            }
+        </ol>
+        break;
+    case AIChatContentVisualizationKind.FunctionCalls:
+        foreach(var call in Message.FunctionCalls.Where(c => c.Request != null)) {
+            <div class="cv-call">
+                <div class="cv-header">
+                    <span class="cv-title">@GetToolCallTitle(call.Request)</span>
+                    <span class="@GetCallBadgeClass(call)">@GetCallStateText(call)</span>
+                </div>
+                @ToolCallArguments(call.Request)
+                @if(GetCallResultText(call) is string resultText) {
+                    <div class="cv-result">@resultText</div>
+                }
+            </div>
+        }
+        break;
+    case AIChatContentVisualizationKind.ToolApproval:
+        foreach(var request in Message.ToolApprovalRequests.Where(r => r.State == AIChatToolApprovalState.Pending)) {
+            var toolCall = request.ToolCall as FunctionCallContent;
+            <div class="cv-approval">
+                <div class="cv-header">
+                    <span class="cv-title">@GetToolCallTitle(toolCall)</span>
+                    <span class="cv-badge">Awaiting approval</span>
+                </div>
+                @ToolCallArguments(toolCall)
+                <div class="cv-actions">
+                    <DxButton Text="Approve" RenderStyle="ButtonRenderStyle.Primary" Click="() => ApproveAsync(request)" />
+                    <DxButton Text="Reject" RenderStyle="ButtonRenderStyle.Secondary" RenderStyleMode="ButtonRenderStyleMode.Outline" Click="() => RejectAsync(request)" />
+                </div>
+            </div>
+        }
+        break;
+}
+
+<style>
+    .cv-header {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+    }
+    .cv-title {
+        font-weight: var(--dxds-font-weight-base-strong, 700);
+    }
+
+    .cv-badge {
+        flex-shrink: 0;
+        padding: 2px 8px;
+        font-size: 0.85em;
+        line-height: 1.4;
+        white-space: nowrap;
+        color: var(--dxds-color-content-subtle, var(--bs-secondary-color));
+        border: 1px solid currentColor;
+        border-radius: 999px;
+    }
+    .cv-badge.is-success {
+        color: var(--dxds-color-content-success, var(--bs-success));
+    }
+    .cv-badge.is-danger {
+        color: var(--dxds-color-content-danger, var(--bs-danger));
+    }
+
+    .cv-args {
+        display: grid;
+        grid-template-columns: auto 1fr;
+        gap: 4px 12px;
+        color: var(--dxds-color-content-subtle, var(--bs-secondary-color));
+    }
+    .cv-arg-key {
+        white-space: nowrap;
+    }
+    .cv-arg-value {
+        word-break: break-word;
+        font-weight: var(--dxds-font-weight-base-strong, 700);
+        color: var(--dxds-color-content, var(--bs-body-color));
+    }
+
+    .cv-call {
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+    }
+    .cv-call + .cv-call {
+        padding-top: 12px;
+        border-top: 1px solid var(--dxds-color-border, var(--bs-border-color));
+    }
+    .cv-result {
+        word-break: break-word;
+        color: var(--dxds-color-content-subtle, var(--bs-secondary-color));
+    }
+
+    .cv-approval {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+        padding: 12px 16px;
+        border: 1px solid var(--dxds-color-border, var(--bs-border-color));
+        border-radius: var(--dxds-border-radius-40, var(--bs-border-radius));
+    }
+    .cv-approval:not(:last-child) {
+        margin-bottom: 12px;
+    }
+    .cv-actions {
+        display: flex;
+        gap: 8px;
+    }
+
+    .cv-steps {
+        display: flex;
+        flex-direction: column;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+    }
+    .cv-step {
+        position: relative;
+        padding-inline-start: 24px;
+        padding-bottom: 12px;
+    }
+    .cv-step:last-child {
+        padding-bottom: 0;
+    }
+    .cv-step::before {
+        content: "";
+        position: absolute;
+        inset-block-start: 5px;
+        inset-inline-start: 0;
+        width: 10px;
+        height: 10px;
+        background: var(--dxds-color-content-primary, var(--bs-primary));
+        border-radius: 50%;
+    }
+    .cv-step:not(:last-child)::after {
+        content: "";
+        position: absolute;
+        inset-block: 20px 2px;
+        inset-inline-start: 4px;
+        width: 2px;
+        background: var(--dxds-color-border, var(--bs-border-color));
+    }
+    .cv-step-title {
+        font-weight: var(--dxds-font-weight-base-strong, 700);
+    }
+    .cv-step-text {
+        color: var(--dxds-color-content-subtle, var(--bs-secondary-color));
+    }
+
+    .cv-step-text > :first-child {
+        margin-top: 0;
+    }
+    .cv-step-text > :last-child {
+        margin-bottom: 0;
+    }
+    .cv-step-text p,
+    .cv-step-text ul,
+    .cv-step-text ol {
+        margin: 0 0 8px;
+    }
+    .cv-step-text ul,
+    .cv-step-text ol {
+        padding-inline-start: 24px;
+    }
+ 
+</style>
+
+@code {
+    RenderFragment<FunctionCallContent> ToolCallArguments => toolCall => @<div class="cv-args">
+        @foreach(var row in GetToolCallRows(toolCall)) {
+            <span class="cv-arg-key">@row.Key</span>
+            <span class="cv-arg-value">@row.Value</span>
+        }
+    </div>;
+}

@@ -4,7 +4,6 @@ using System.ComponentModel;
 using Microsoft.Win32;
 
 namespace DevExpress.XtraTreeList.Demos {
-#pragma warning disable CA1416 // Validate platform compatibility
 #pragma warning disable DX0020
     public partial class TreeListRegViewer : TutorialControl {
         public override TreeList MainControl {
@@ -285,5 +284,4 @@ namespace DevExpress.XtraTreeList.Demos {
         }
     }
 #pragma warning restore DX0020
-#pragma warning restore CA1416 // Validate platform compatibility
 }

@@ -19,7 +19,6 @@ namespace DevExpress.XtraLayout.Demos {
         /// </summary>
         private void InitializeComponent() {
             this.components = new System.ComponentModel.Container();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Employees));
             this.layoutControl1 = new DevExpress.XtraDataLayout.DataLayoutControl();
             this.lookUpEdit1 = new DevExpress.XtraEditors.LookUpEdit();
             this.dsEmployees1 = new DevExpress.XtraLayout.Demos.dsEmployees();
@@ -372,14 +371,14 @@ namespace DevExpress.XtraLayout.Demos {
             // 
             // svgImageCollection1
             // 
-            this.svgImageCollection1.Add("Person", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Person"))));
-            this.svgImageCollection1.Add("House", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.House"))));
-            this.svgImageCollection1.Add("Notes", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Notes"))));
-            this.svgImageCollection1.Add("OrderDetails", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.OrderDetails"))));
-            this.svgImageCollection1.Add("Settings", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Settings"))));
-            this.svgImageCollection1.Add("Categories", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Categories"))));
-            this.svgImageCollection1.Add("Product", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Product"))));
-            this.svgImageCollection1.Add("OrderDetails", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.OrderDetails1"))));
+            this.svgImageCollection1.Add("Person", "windemoicons/layoutmaindemo/layoutmaindemo_person");
+            this.svgImageCollection1.Add("House", "windemoicons/layoutmaindemo/layoutmaindemo_house");
+            this.svgImageCollection1.Add("Notes", "windemoicons/layoutmaindemo/layoutmaindemo_notes");
+            this.svgImageCollection1.Add("OrderDetails", "windemoicons/layoutmaindemo/layoutmaindemo_orderdetails");
+            this.svgImageCollection1.Add("Settings", "windemoicons/layoutmaindemo/layoutmaindemo_settings");
+            this.svgImageCollection1.Add("Categories", "icon%20builder/shopping_store");
+            this.svgImageCollection1.Add("Product", "windemoicons/layoutmaindemo/layoutmaindemo_product");
+            this.svgImageCollection1.Add("OrderDetails", "windemoicons/layoutmaindemo/layoutmaindemo_orderdetails");
             // 
             // layoutControlGroup1
             // 

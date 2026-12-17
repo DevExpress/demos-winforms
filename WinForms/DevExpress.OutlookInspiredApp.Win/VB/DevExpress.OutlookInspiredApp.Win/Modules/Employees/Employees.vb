@@ -1,7 +1,7 @@
 Imports System
+Imports DevExpress.IconLibrary
 Imports System.Drawing
 Imports System.Windows.Forms
-Imports DevExpress.DevAV.Common.Utils
 Imports DevExpress.DevAV.Modules.Helpers
 Imports DevExpress.DevAV.Presenters
 Imports DevExpress.DevAV.ViewModels
@@ -32,7 +32,6 @@ Namespace DevExpress.DevAV.Modules
             InitViewKind()
             InitViewLayout()
             InitEditors()
-            SwapFluentIcons(Me)
         End Sub
 
         Protected Overrides Sub OnDisposing()
@@ -171,8 +170,9 @@ Namespace DevExpress.DevAV.Modules
         }
 #End If
         Private Sub InitEditors()
-            colPrefix.ImageOptions.ImageUri.ResourceType = GetType(DevAV.MainForm)
-            colPrefix.ImageOptions.ImageUri.Uri = GetFluentIconName("resource://DevExpress.DevAV.Resources.icon-prefix-16.png")
+            Dim icon = Icons.UserDetails
+            icon.Size = IconSize.Size16
+            colPrefix.ImageOptions.ImageUri.Uri = icon
             colPrefix.ColumnEdit = EditorHelpers.CreatePersonPrefixImageComboBox(Nothing, gridControl.RepositoryItems)
         End Sub
 

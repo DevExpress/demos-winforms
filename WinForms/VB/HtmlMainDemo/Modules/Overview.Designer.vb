@@ -70,7 +70,7 @@ Namespace DevExpress.HTML.Demos
             Me.htmlContentControl.HtmlImages = Me.svgImageCollection1
             Me.htmlContentControl.HtmlTemplate.Styles = resources.GetString("htmlContentControl.HtmlTemplate.Styles")
             Me.htmlContentControl.HtmlTemplate.Template = resources.GetString("htmlContentControl.HtmlTemplate.Template")
-            Me.htmlContentControl.Location = New System.Drawing.Point(17, 11)
+            Me.htmlContentControl.Location = New System.Drawing.Point(11, 11)
             Me.htmlContentControl.Margin = New System.Windows.Forms.Padding(0)
             Me.htmlContentControl.MinimumSize = New System.Drawing.Size(0, 630)
             Me.htmlContentControl.Name = "htmlContentControl"
@@ -140,7 +140,7 @@ Namespace DevExpress.HTML.Demos
             Me.htmlOverviewDescription.HtmlImages = Me.svgImageCollection1
             Me.htmlOverviewDescription.HtmlTemplate.Styles = ".container{" & Global.Microsoft.VisualBasic.Constants.vbCrLf & "display:flex;" & Global.Microsoft.VisualBasic.Constants.vbCrLf & "flex-direction: column;" & Global.Microsoft.VisualBasic.Constants.vbCrLf & "justify-content: space-betwe" & "en;" & Global.Microsoft.VisualBasic.Constants.vbCrLf & "padding:20px;" & Global.Microsoft.VisualBasic.Constants.vbCrLf & "color:@ControlText;" & Global.Microsoft.VisualBasic.Constants.vbCrLf & "}" & Global.Microsoft.VisualBasic.Constants.vbCrLf & ".text{" & Global.Microsoft.VisualBasic.Constants.vbCrLf & Global.Microsoft.VisualBasic.Constants.vbTab & "word-wrap: normal;" & Global.Microsoft.VisualBasic.Constants.vbCrLf & Global.Microsoft.VisualBasic.Constants.vbTab & "font-s" & "ize:10pt;" & Global.Microsoft.VisualBasic.Constants.vbCrLf & "}"
             Me.htmlOverviewDescription.HtmlTemplate.Template = resources.GetString("htmlOverviewDescription.HtmlTemplate.Template")
-            Me.htmlOverviewDescription.Location = New System.Drawing.Point(652, 11)
+            Me.htmlOverviewDescription.Location = New System.Drawing.Point(646, 11)
             Me.htmlOverviewDescription.Margin = New System.Windows.Forms.Padding(0)
             Me.htmlOverviewDescription.Name = "htmlOverviewDescription"
             Me.htmlOverviewDescription.Size = New System.Drawing.Size(382, 630)
@@ -157,7 +157,7 @@ Namespace DevExpress.HTML.Demos
             Me.layoutControl1.Name = "layoutControl1"
             Me.layoutControl1.OptionsCustomizationForm.DesignTimeCustomizationFormPositionAndSize = New System.Drawing.Rectangle(1822, 1242, 650, 400)
             Me.layoutControl1.Root = Me.Root
-            Me.layoutControl1.Size = New System.Drawing.Size(1051, 651)
+            Me.layoutControl1.Size = New System.Drawing.Size(928, 604)
             Me.layoutControl1.TabIndex = 2
             Me.layoutControl1.Text = "layoutControl1"
             ' 
@@ -184,13 +184,13 @@ Namespace DevExpress.HTML.Demos
             rowDefinition3.Height = 100R
             rowDefinition3.SizeType = System.Windows.Forms.SizeType.Percent
             Me.Root.OptionsTableLayoutGroup.RowDefinitions.AddRange(New DevExpress.XtraLayout.RowDefinition() {rowDefinition1, rowDefinition2, rowDefinition3})
-            Me.Root.Size = New System.Drawing.Size(1051, 652)
+            Me.Root.Size = New System.Drawing.Size(1039, 652)
             Me.Root.TextVisible = False
             ' 
             ' layoutControlItem2
             ' 
             Me.layoutControlItem2.Control = Me.htmlOverviewDescription
-            Me.layoutControlItem2.Location = New System.Drawing.Point(627, 1)
+            Me.layoutControlItem2.Location = New System.Drawing.Point(621, 1)
             Me.layoutControlItem2.Name = "layoutControlItem2"
             Me.layoutControlItem2.OptionsTableLayoutItem.ColumnIndex = 2
             Me.layoutControlItem2.OptionsTableLayoutItem.RowIndex = 1
@@ -201,7 +201,7 @@ Namespace DevExpress.HTML.Demos
             ' layoutControlItem1
             ' 
             Me.layoutControlItem1.Control = Me.htmlContentControl
-            Me.layoutControlItem1.Location = New System.Drawing.Point(7, 1)
+            Me.layoutControlItem1.Location = New System.Drawing.Point(1, 1)
             Me.layoutControlItem1.MaxSize = New System.Drawing.Size(0, 670)
             Me.layoutControlItem1.MinSize = New System.Drawing.Size(24, 670)
             Me.layoutControlItem1.Name = "layoutControlItem1"
@@ -219,7 +219,7 @@ Namespace DevExpress.HTML.Demos
             Me.Controls.Add(Me.layoutControl1)
             Me.Margin = New System.Windows.Forms.Padding(4, 5, 4, 5)
             Me.Name = "Overview"
-            Me.Size = New System.Drawing.Size(1056, 656)
+            Me.Size = New System.Drawing.Size(933, 609)
             CType((Me.htmlContentControl), System.ComponentModel.ISupportInitialize).EndInit()
             Me.htmlContentControl.ResumeLayout(False)
             CType((Me.textEditPhone.Properties), System.ComponentModel.ISupportInitialize).EndInit()

@@ -17,7 +17,6 @@
         /// </summary>
         private void InitializeComponent() {
             this.components = new System.ComponentModel.Container();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(FinancialViewsDemo));
             DevExpress.XtraCharts.XYDiagram xyDiagram1 = new DevExpress.XtraCharts.XYDiagram();
             DevExpress.XtraCharts.Series series1 = new DevExpress.XtraCharts.Series();
             DevExpress.XtraCharts.StockSeriesLabel stockSeriesLabel1 = new DevExpress.XtraCharts.StockSeriesLabel();
@@ -135,8 +134,7 @@
             this.documentCandleStick.ControlName = "dockPanelCandleStick";
             this.documentCandleStick.FloatLocation = new System.Drawing.Point(0, 0);
             this.documentCandleStick.FloatSize = new System.Drawing.Size(200, 200);
-            this.documentCandleStick.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("documentCandleStick.ImageOptions.SvgImage")));
-            this.documentCandleStick.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
+            this.documentCandleStick.ImageOptions.ImageUri.Uri = "chart/charttype_candlestick";
             this.documentCandleStick.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.False;
             this.documentCandleStick.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.True;
             this.documentCandleStick.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.False;
@@ -147,8 +145,7 @@
             this.documentStock.ControlName = "dockPanelStock";
             this.documentStock.FloatLocation = new System.Drawing.Point(0, 0);
             this.documentStock.FloatSize = new System.Drawing.Size(200, 200);
-            this.documentStock.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("documentStock.ImageOptions.SvgImage")));
-            this.documentStock.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
+            this.documentStock.ImageOptions.ImageUri.Uri = "chart/charttype_stock";
             this.documentStock.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.False;
             this.documentStock.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.True;
             this.documentStock.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.False;

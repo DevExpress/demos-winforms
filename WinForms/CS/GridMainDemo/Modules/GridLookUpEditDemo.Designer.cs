@@ -146,7 +146,7 @@ namespace DevExpress.XtraGrid.Demos {
             this.colCategoryID.ColumnEdit = this.repositoryItemImageComboBox1;
             this.colCategoryID.FieldName = "CategoryID";
             this.colCategoryID.ImageOptions.Alignment = ((System.Drawing.StringAlignment)(resources.GetObject("colCategoryID.ImageOptions.Alignment")));
-            this.colCategoryID.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("colCategoryID.ImageOptions.SvgImage")));
+            this.colCategoryID.ImageOptions.ImageUri.Uri = "dashboards/new";
             this.colCategoryID.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
             this.colCategoryID.Name = "colCategoryID";
             this.colCategoryID.OptionsColumn.AllowGroup = DevExpress.Utils.DefaultBoolean.True;
@@ -251,7 +251,7 @@ namespace DevExpress.XtraGrid.Demos {
             this.colName});
             contextButton1.AlignmentOptions.Position = DevExpress.Utils.ContextItemPosition.Far;
             contextButton1.Id = new System.Guid("3c2a68ae-c0c8-45ae-9d32-ed4596b39df3");
-            contextButton1.ImageOptionsCollection.ItemNormal.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("resource.SvgImage")));
+            contextButton1.ImageOptionsCollection.ItemNormal.ImageUri.Uri = "windemoicons/gridmaindemo/gridmaindemo_contextbutton1";
             contextButton1.ImageOptionsCollection.ItemNormal.SvgImageSize = new System.Drawing.Size(16, 16);
             contextButton1.Name = "contextButton1";
             resources.ApplyResources(contextButton1, "contextButton1");
@@ -714,14 +714,14 @@ namespace DevExpress.XtraGrid.Demos {
             // 
             // svgImageCollection1
             // 
-            this.svgImageCollection1.Add("Beverages", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Beverages"))));
-            this.svgImageCollection1.Add("condiments", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.condiments"))));
-            this.svgImageCollection1.Add("confections", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.confections"))));
-            this.svgImageCollection1.Add("DairyProduct", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.DairyProduct"))));
-            this.svgImageCollection1.Add("grains_cereals", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.grains_cereals"))));
-            this.svgImageCollection1.Add("MeatPoultry", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.MeatPoultry"))));
-            this.svgImageCollection1.Add("produce", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.produce"))));
-            this.svgImageCollection1.Add("Seafood", ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("svgImageCollection1.Seafood"))));
+            this.svgImageCollection1.Add("Beverages", "windemoicons/windemo_beverages");
+            this.svgImageCollection1.Add("condiments", "windemoicons/windemo_condiments");
+            this.svgImageCollection1.Add("confections", "windemoicons/windemo_confections");
+            this.svgImageCollection1.Add("DairyProduct", "windemoicons/windemo_dairyproduct");
+            this.svgImageCollection1.Add("grains_cereals", "windemoicons/windemo_grains_cereals");
+            this.svgImageCollection1.Add("MeatPoultry", "windemoicons/windemo_meatpoultry");
+            this.svgImageCollection1.Add("produce", "windemoicons/windemo_produce");
+            this.svgImageCollection1.Add("Seafood", "windemoicons/windemo_seafood");
             // 
             // GridLookUpEditDemo
             // 

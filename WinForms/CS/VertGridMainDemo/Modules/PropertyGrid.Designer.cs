@@ -237,7 +237,7 @@ namespace DevExpress.XtraVerticalGrid.Demos {
             this.tabAppearance.FieldNames.Add("Size.Height");
             this.tabAppearance.FieldNames.Add("Size.Width");
             this.tabAppearance.FieldNames.Add("Angle");
-            this.tabAppearance.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("tabAppearance.ImageOptions.SvgImage")));
+            this.tabAppearance.ImageOptions.ImageUri.Uri = "windemoicons/vertgridmaindemo/vertgridmaindemo_tabappearance";
             this.tabAppearance.ImageOptions.SvgImageSize = new System.Drawing.Size(24, 24);
             this.tabAppearance.Name = "tabAppearance";
             this.tabAppearance.UseCaption = false;
@@ -247,7 +247,7 @@ namespace DevExpress.XtraVerticalGrid.Demos {
             this.tabOptions.FieldNames.Add("categoryBehavior");
             this.tabOptions.FieldNames.Add("categoryExpand___Collapse");
             this.tabOptions.FieldNames.Add("categoryLayout");
-            this.tabOptions.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("tabOptions.ImageOptions.SvgImage")));
+            this.tabOptions.ImageOptions.ImageUri.Uri = "windemoicons/vertgridmaindemo/vertgridmaindemo_taboptions";
             this.tabOptions.ImageOptions.SvgImageSize = new System.Drawing.Size(22, 22);
             this.tabOptions.Name = "tabOptions";
             this.tabOptions.UseCaption = false;

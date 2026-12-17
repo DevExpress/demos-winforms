@@ -273,18 +273,14 @@ namespace DevExpress.DevAV.Modules {
             this.biSave.Caption = "Save";
             this.biSave.Id = 1;
             this.biSave.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.biSave.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.biSave.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Save.svg";
+            this.biSave.ImageOptions.ImageUri.Uri = "icon/save;Neutral";
             this.biSave.Name = "biSave";
             
             
             
             this.biClose.Caption = "Close";
             this.biClose.Id = 2;
-            this.biClose.ImageOptions.Image = global::DevExpress.DevAV.Properties.Resources.icon_close_16;
-            this.biClose.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.biClose.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Close.svg";
-            this.biClose.ImageOptions.LargeImage = global::DevExpress.DevAV.Properties.Resources.icon_close_32;
+            this.biClose.ImageOptions.ImageUri.Uri = "icon/close_circle";
             this.biClose.ItemShortcut = new DevExpress.XtraBars.BarShortcut(System.Windows.Forms.Keys.Escape);
             this.biClose.Name = "biClose";
             
@@ -293,8 +289,7 @@ namespace DevExpress.DevAV.Modules {
             this.biSaveAndClose.Caption = "Save && Close";
             this.biSaveAndClose.Id = 3;
             this.biSaveAndClose.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.biSaveAndClose.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.biSaveAndClose.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.SaveAndClose.svg";
+            this.biSaveAndClose.ImageOptions.ImageUri.Uri = "icon/save_close";
             this.biSaveAndClose.Name = "biSaveAndClose";
             
             
@@ -302,8 +297,7 @@ namespace DevExpress.DevAV.Modules {
             this.biDelete.Caption = "Delete";
             this.biDelete.Id = 4;
             this.biDelete.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.biDelete.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.biDelete.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Delete.svg";
+            this.biDelete.ImageOptions.ImageUri.Uri = "icon/close";
             this.biDelete.Name = "biDelete";
             
             
@@ -311,8 +305,7 @@ namespace DevExpress.DevAV.Modules {
             this.biDriving.Caption = "Driving";
             this.biDriving.Id = 5;
             this.biDriving.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.biDriving.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.biDriving.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Driving.svg";
+            this.biDriving.ImageOptions.ImageUri.Uri = "icon/vehicle_car_front";
             this.biDriving.Name = "biDriving";
             
             
@@ -320,8 +313,7 @@ namespace DevExpress.DevAV.Modules {
             this.biWalking.Caption = "Walking";
             this.biWalking.Id = 6;
             this.biWalking.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.biWalking.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.biWalking.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Walking.svg";
+            this.biWalking.ImageOptions.ImageUri.Uri = "icon/person_walking;Neutral";
             this.biWalking.Name = "biWalking";
             
             
@@ -329,8 +321,7 @@ namespace DevExpress.DevAV.Modules {
             this.biPrint.Caption = "Print";
             this.biPrint.Id = 8;
             this.biPrint.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.biPrint.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.biPrint.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Print.svg";
+            this.biPrint.ImageOptions.ImageUri.Uri = "icon/printer";
             this.biPrint.Name = "biPrint";
             
             
@@ -338,8 +329,7 @@ namespace DevExpress.DevAV.Modules {
             this.biPrintPreview.Caption = "Print Preview";
             this.biPrintPreview.Id = 9;
             this.biPrintPreview.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.biPrintPreview.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.biPrintPreview.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.PrintPreview.svg";
+            this.biPrintPreview.ImageOptions.ImageUri.Uri = "icon/merge_field_view_data";
             this.biPrintPreview.Name = "biPrintPreview";
             
             
@@ -347,8 +337,7 @@ namespace DevExpress.DevAV.Modules {
             this.barExportItem.Caption = "Export";
             this.barExportItem.Id = 11;
             this.barExportItem.ImageOptions.AllowGlyphSkinning = DevExpress.Utils.DefaultBoolean.False;
-            this.barExportItem.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.barExportItem.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.Export.svg";
+            this.barExportItem.ImageOptions.ImageUri.Uri = "icon/save_export";
             this.barExportItem.ImageOptions.LargeImageIndex = 50;
             this.barExportItem.Name = "barExportItem";
             
@@ -465,7 +454,7 @@ namespace DevExpress.DevAV.Modules {
             
             
             this.swapRouteButtons.AllowGlyphSkinning = false;
-            windowsUIButtonImageOptions1.Image = global::DevExpress.DevAV.Properties.Resources.icon_revert_direction_14;
+            windowsUIButtonImageOptions1.ImageUri.Uri = "icon/arrow_swap";
             this.swapRouteButtons.Buttons.AddRange(new DevExpress.XtraEditors.ButtonPanel.IBaseButton[] {
             new DevExpress.XtraBars.Docking2010.WindowsUIButton("Driving", false, windowsUIButtonImageOptions1, DevExpress.XtraBars.Docking2010.ButtonStyle.PushButton, "", -1, true, null, true, false, true, null, -1, false)});
             this.swapRouteButtons.ContentAlignment = System.Drawing.ContentAlignment.MiddleRight;
@@ -478,8 +467,8 @@ namespace DevExpress.DevAV.Modules {
             
             
             this.routeButtons.AllowGlyphSkinning = false;
-            windowsUIButtonImageOptions2.Image = global::DevExpress.DevAV.Properties.Resources.icon_walking_14;
-            windowsUIButtonImageOptions3.Image = global::DevExpress.DevAV.Properties.Resources.icon_driving_14;
+            windowsUIButtonImageOptions2.ImageUri.Uri = "icon/person_walking";
+            windowsUIButtonImageOptions3.ImageUri.Uri = "icon/vehicle_car_front";
             this.routeButtons.Buttons.AddRange(new DevExpress.XtraEditors.ButtonPanel.IBaseButton[] {
             new DevExpress.XtraBars.Docking2010.WindowsUIButton("Walking", false, windowsUIButtonImageOptions2, DevExpress.XtraBars.Docking2010.ButtonStyle.PushButton, "", -1, true, null, true, false, true, null, -1, false),
             new DevExpress.XtraBars.Docking2010.WindowsUIButton("Driving", false, windowsUIButtonImageOptions3, DevExpress.XtraBars.Docking2010.ButtonStyle.PushButton, "", -1, true, null, true, false, true, null, -1, false)});
@@ -620,8 +609,7 @@ namespace DevExpress.DevAV.Modules {
             this.ItemForPointB.Control = this.editPointB;
             this.ItemForPointB.ControlAlignment = System.Drawing.ContentAlignment.MiddleLeft;
             this.ItemForPointB.CustomizationFormText = "B";
-            this.ItemForPointB.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.ItemForPointB.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.MapItem.icon-B-24.png";
+            this.ItemForPointB.ImageOptions.ImageUri.Uri = "icon/route_end";
             this.ItemForPointB.ImageOptions.ImageToTextDistance = 0;
             this.ItemForPointB.Location = new System.Drawing.Point(0, 226);
             this.ItemForPointB.Name = "ItemForPointB";
@@ -634,8 +622,7 @@ namespace DevExpress.DevAV.Modules {
             this.ItemForPointA.Control = this.editPointA;
             this.ItemForPointA.ControlAlignment = System.Drawing.ContentAlignment.BottomLeft;
             this.ItemForPointA.CustomizationFormText = "A";
-            this.ItemForPointA.ImageOptions.ImageUri.ResourceType = typeof(DevExpress.DevAV.MainForm);
-            this.ItemForPointA.ImageOptions.ImageUri.Uri = "resource://DevExpress.DevAV.Resources.MapItem.icon-A-24.png";
+            this.ItemForPointA.ImageOptions.ImageUri.Uri = "icon/route_start";
             this.ItemForPointA.ImageOptions.ImageToTextDistance = 0;
             this.ItemForPointA.Location = new System.Drawing.Point(0, 164);
             this.ItemForPointA.Name = "ItemForPointA";

@@ -14,7 +14,6 @@ namespace DevExpress.DevAV.Modules {
             BindCommands();
             BindMap();
             LookAndFeel.StyleChanged += LookAndFeel_StyleChanged;
-            FluentIconHelper.SwapFluentIcons(this);
         }
         protected override void OnMVVMContextReleasing() {
             ViewModel.StageChanged -= ViewModel_StageChanged;

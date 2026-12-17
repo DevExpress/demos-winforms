@@ -17,7 +17,6 @@
         /// </summary>
         private void InitializeComponent() {
             this.components = new System.ComponentModel.Container();
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(PolarViewsDemo));
             DevExpress.XtraCharts.Series series1 = new DevExpress.XtraCharts.Series();
             DevExpress.XtraCharts.RadarPointSeriesLabel radarPointSeriesLabel1 = new DevExpress.XtraCharts.RadarPointSeriesLabel();
             DevExpress.XtraCharts.PolarPointSeriesView polarPointSeriesView1 = new DevExpress.XtraCharts.PolarPointSeriesView();
@@ -205,8 +204,7 @@
             this.documentPoint.ControlName = "dockPanelPoint";
             this.documentPoint.FloatLocation = new System.Drawing.Point(0, 0);
             this.documentPoint.FloatSize = new System.Drawing.Size(200, 200);
-            this.documentPoint.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("documentPoint.ImageOptions.SvgImage")));
-            this.documentPoint.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
+            this.documentPoint.ImageOptions.ImageUri.Uri = "chart/charttype_polarpoint";
             this.documentPoint.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.False;
             this.documentPoint.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.True;
             this.documentPoint.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.False;
@@ -217,8 +215,7 @@
             this.documentLine.ControlName = "dockPanelLine";
             this.documentLine.FloatLocation = new System.Drawing.Point(0, 0);
             this.documentLine.FloatSize = new System.Drawing.Size(200, 200);
-            this.documentLine.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("documentLine.ImageOptions.SvgImage")));
-            this.documentLine.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
+            this.documentLine.ImageOptions.ImageUri.Uri = "chart/charttype_polarline";
             this.documentLine.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.False;
             this.documentLine.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.True;
             this.documentLine.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.False;
@@ -229,8 +226,7 @@
             this.documentArea.ControlName = "dockPanelArea";
             this.documentArea.FloatLocation = new System.Drawing.Point(0, 0);
             this.documentArea.FloatSize = new System.Drawing.Size(200, 200);
-            this.documentArea.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("documentArea.ImageOptions.SvgImage")));
-            this.documentArea.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
+            this.documentArea.ImageOptions.ImageUri.Uri = "chart/charttype_polararea";
             this.documentArea.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.False;
             this.documentArea.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.True;
             this.documentArea.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.False;
@@ -241,8 +237,7 @@
             this.documentScatterLine.ControlName = "dockPanelScatterLine";
             this.documentScatterLine.FloatLocation = new System.Drawing.Point(0, 0);
             this.documentScatterLine.FloatSize = new System.Drawing.Size(200, 200);
-            this.documentScatterLine.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("documentScatterLine.ImageOptions.SvgImage")));
-            this.documentScatterLine.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
+            this.documentScatterLine.ImageOptions.ImageUri.Uri = "chart/charttype_scatterpolarline";
             this.documentScatterLine.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.False;
             this.documentScatterLine.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.True;
             this.documentScatterLine.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.False;
@@ -253,8 +248,7 @@
             this.documentRangeArea.ControlName = "dockPanelRangeArea";
             this.documentRangeArea.FloatLocation = new System.Drawing.Point(0, 0);
             this.documentRangeArea.FloatSize = new System.Drawing.Size(200, 200);
-            this.documentRangeArea.ImageOptions.SvgImage = ((DevExpress.Utils.Svg.SvgImage)(resources.GetObject("documentRangeArea.ImageOptions.SvgImage")));
-            this.documentRangeArea.ImageOptions.SvgImageSize = new System.Drawing.Size(16, 16);
+            this.documentRangeArea.ImageOptions.ImageUri.Uri = "chart/charttype_polarrangearea";
             this.documentRangeArea.Properties.AllowClose = DevExpress.Utils.DefaultBoolean.False;
             this.documentRangeArea.Properties.AllowFloat = DevExpress.Utils.DefaultBoolean.True;
             this.documentRangeArea.Properties.AllowFloatOnDoubleClick = DevExpress.Utils.DefaultBoolean.False;

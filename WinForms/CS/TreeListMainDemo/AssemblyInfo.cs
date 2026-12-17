@@ -1,4 +1,4 @@
-using System.Reflection;
+﻿using System.Reflection;
 using System.Runtime.InteropServices;
 using DevExpress.DXperience.Demos;
 
@@ -13,16 +13,13 @@ using DevExpress.DXperience.Demos;
 [assembly: AssemblyCopyright(AssemblyInfo.AssemblyCopyright)]
 [assembly: AssemblyTrademark("DevExpress WinForms")]
 [assembly: AssemblyCulture("")]
-#if NET
-[assembly: System.Runtime.Versioning.SupportedOSPlatform("windows")]
-#endif
 // Setting ComVisible to false makes the types in this assembly not visible 
 // to COM components.  If you need to access a type in this assembly from 
 // COM, set the ComVisible attribute to true on that type.
-[assembly: ComVisible(false)] 
+[assembly: ComVisible(false)]
 #if NET
+[assembly: System.Runtime.Versioning.SupportedOSPlatform("windows")]
 [assembly: System.Runtime.Versioning.TargetPlatformAttribute("Windows")]
-[assembly: System.Runtime.Versioning.SupportedOSPlatformAttribute("Windows")]
 #endif
 
 // Version information for an assembly consists of the following four values:
